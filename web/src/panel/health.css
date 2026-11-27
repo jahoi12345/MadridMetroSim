@@ -1,0 +1,58 @@
+/* Data health tab. Colour is reserved for status and data; the chrome stays neutral (tokens from styles.css). */
+
+/* Headline: the one sentence that answers "is it collecting?", the largest text in the tab. */
+.hl-head { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 6px; font-size: 20px; line-height: 1.3; font-weight: 650; color: var(--ink); letter-spacing: -.01em; }
+.hl-head code { font-size: 15px; font-weight: 500; }
+.hl-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--idle); transform: translateY(-2px); }
+.hl-head.good .hl-dot { background: var(--good); }
+.hl-head.warn .hl-dot { background: var(--warn); }
+.hl-head.bad .hl-dot { background: var(--bad); }
+
+/* The expired-timetable note: one quiet line, details on demand. */
+.hl-quiet { font-size: 12px; color: var(--ink-3); margin: 4px 0 0; }
+.hl-quiet summary { cursor: pointer; }
+.hl-quiet p { margin: 4px 0 0 14px; color: var(--ink-2); }
+
+.hl-cards { display: grid; gap: 10px; }
+.hl-card { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; min-width: 0; }
+.hl-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13.5px; }
+.hl-card .err, .hl-card .meta { margin: 0; }
+
+/* Status pills: a pale tint of the state with dark text. */
+.hl-pill { flex: none; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; color: var(--ink); background: var(--surface-2); }
+.hl-pill.ok { background: color-mix(in srgb, var(--good) 16%, var(--surface)); }
+.hl-pill.failing { background: color-mix(in srgb, var(--bad) 16%, var(--surface)); }
+.hl-pill.stopped { background: color-mix(in srgb, var(--warn) 18%, var(--surface)); }
+.hl-pill.never { color: var(--ink-2); }
+
+/* Uptime strip: one thin bar per clock hour, oldest on the left. */
+.hl-strip { display: flex; gap: 2px; height: 26px; margin-top: 2px; }
+.hl-bar { flex: 1 1 0; min-width: 0; border-radius: 2px; background: color-mix(in srgb, var(--idle) 22%, transparent); }
+.hl-bar.good { background: var(--good); }
+.hl-bar.warn { background: var(--warn); }
+.hl-bar.bad { background: var(--bad); }
+.hl-strip-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-3); margin-top: 3px; }
+
+.hl-facts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; font-size: 12.5px; color: var(--ink-2); }
+.hl-facts .num { font-variant-numeric: tabular-nums; }
+.hl-dash { color: var(--ink-3); }
+
+/* Live line: one hue, straight segments, a flat 12% fill; only the leading dot moves. */
+.hl-live { width: 100%; height: 120px; margin-top: 4px; }
+.hl-live-line { fill: none; stroke: var(--good); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.hl-live-fill { fill: color-mix(in srgb, var(--good) 12%, transparent); stroke: none; }
+.hl-live-fail { stroke: var(--bad); stroke-width: 2; }
+.hl-live-dot { fill: var(--good); stroke: var(--surface); stroke-width: 1.5; }
+.hl-live-pulse { fill: var(--good); transform-box: fill-box; transform-origin: center; animation: hl-pulse 1.8s var(--ease-out) infinite; }
+.hl-live-badge { fill: var(--surface-2); stroke: var(--border); }
+.chart text.hl-live-badge-text { fill: var(--ink); font-weight: 600; }
+@keyframes hl-pulse {
+  from { transform: scale(1); opacity: .5; }
+  to { transform: scale(3); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hl-live-pulse { animation: none; opacity: 0; }
+}
+
+/* Band names ("Punta mañana") can be wider than their three hours on a phone: cut them short, the title has them. */
+.cov-band { min-width: 0; overflow: hidden; text-overflow: ellipsis; }

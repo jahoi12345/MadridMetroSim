@@ -1,0 +1,168 @@
+{
+ "station": "estrella",
+ "drawing_config": "scripts/drawings/estrella.json",
+ "note": "Authored from Albert's 2D drawing 'Estrella' (2024; no 3D model). North points up. Two side platforms with a vestibule beyond each end. West: the Estrella Polar Accés down to a vestibule with the gates, a flight down to a corridor crossing over the tracks beyond the platform ends, and from its two ends a long flight down along the track to each platform's end. East: the same corridor and flights, a flight up to the Moratalaz vestibule, from which one Accés rises at once (Camino de los Vinateros, impares) and a long corridor runs south to the other (pares). No lift is drawn or listed (CRTM: not step-free). The small landings in the two east Accés flights are not modelled (the entrance stairs run straight from the street point).",
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "Estrella Polar vestibule (west)",
+   "level": "hallW",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "ringW",
+   "name": "West corridor over the tracks",
+   "level": "ringW",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "Moratalaz vestibule and corridor (east)",
+   "level": "hallE",
+   "pieces": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "ringE",
+   "name": "East corridor over the tracks",
+   "level": "ringE",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, north)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, south)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors. Piece 3 is the far (north) platform, Sentido Puerta de Arganda; piece 4 the near (south) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "ringW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "ringE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Estrella Polar",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     80,
+     106
+    ]
+   },
+   "note": "west Accés; the foot of its thin flight"
+  },
+  {
+   "name": "Camino de los Vinateros, impares",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1508,
+     580
+    ]
+   },
+   "note": "north-east Accés, flights 12 and 14; the foot of 14"
+  },
+  {
+   "name": "Camino de los Vinateros, pares",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1384,
+     806
+    ]
+   },
+   "note": "south-east Accés at the end of the long corridor; the foot of its short lower flight"
+  }
+ ]
+}

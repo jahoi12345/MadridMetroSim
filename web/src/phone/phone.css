@@ -1,0 +1,97 @@
+/* ---------- app mode (phone/appMode.js): the iOS app ----------
+   The page runs edge to edge (viewport-fit=cover): the map goes under the status bar and the home
+   indicator, and everything that must stay clear of them is padded by the safe-area insets. */
+:root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+
+html.app-mode, html.app-mode body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+html.app-mode body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+html.app-mode input { -webkit-user-select: text; user-select: text; }
+
+/* The map's controls: only "find me" stays; it sits under the status bar. */
+.app-mode .map-stack { top: calc(var(--sat) + 8px); }
+.app-mode .map-stack .stack-group:not(:nth-child(2)) { display: none; } /* zoom, layers, legend (MapView's MapStack) */
+.app-mode .map-legend { display: none; }
+.app-mode .leaflet-control-attribution { font-size: 9px; opacity: .7; }
+/* Toasts rise from the bottom, clear of the sheet's head and Back button. */
+.app-mode .toaster { top: auto; bottom: calc(var(--sab) + 12px); }
+/* The route view without the desktop's extras: typing hints, a second "use my location" (trips already
+   start from it), and testing a route of your own. */
+.app-mode #rt-hint, .app-mode .rt-loc, .app-mode .rt-custom, .app-mode .rt-copy { display: none; }
+.app-mode .intro-controls { top: calc(var(--sat) + 8px); }
+
+@media (max-width: 700px) {
+  .app-mode .panel.sheet { height: calc(100dvh - var(--sat) - 8px); }
+  .app-mode .panel.sheet .tab-body { padding-bottom: calc(24px + var(--sab) + var(--sheet-hidden, 0px)); }
+  .app-mode .leaflet-bottom.leaflet-right { bottom: calc(var(--peek-h, 200px) + 4px); }
+}
+
+/* The sheet's head: the handle, then (away from home) a back button and where you are. */
+.app-mode .sheet-head .tabs { display: none; }
+.ph-head { display: flex; align-items: center; gap: 6px; padding: 0 12px 6px; min-height: 36px; }
+.ph-back {
+  display: inline-flex; align-items: center; gap: 2px; height: 36px; padding: 0 10px 0 4px; border: 0; border-radius: 999px;
+  background: none; color: var(--accent); font: inherit; font-size: 16px; font-weight: 600;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.ph-back:active { transform: scale(.96); }
+.ph-back svg { width: 22px; height: 22px; transform: rotate(90deg); fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ph-title { font-size: 16px; font-weight: 700; color: var(--ink); }
+
+/* ---------- the home sheet ---------- */
+.ph-home { display: flex; flex-direction: column; gap: 12px; padding: 4px 16px 16px; }
+.ph-where {
+  display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 16px; border: 0; border-radius: 14px;
+  background: var(--surface-2); color: var(--ink-3); font: inherit; font-size: 17px; font-weight: 600; text-align: left;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.ph-where svg { width: 20px; height: 20px; fill: none; stroke: var(--ink-2); stroke-width: 2.2; stroke-linecap: round; }
+.ph-places { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ph-place {
+  display: flex; align-items: center; justify-content: center; gap: 8px; height: 46px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 15px; font-weight: 600;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.ph-place .ico { width: 18px; height: 18px; }
+.ph-where:active, .ph-place:active, .ph-station-head:active { transform: scale(.97); }
+
+.ph-h { margin: 6px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--ink-3); }
+.ph-note { margin: 0; color: var(--ink-3); font-size: 15px; line-height: 1.4; }
+.ph-note.small { font-size: 13px; padding: 2px 0 4px; }
+.ph-link { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 600; }
+
+.ph-station { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); padding: 4px 12px 8px; }
+.ph-station-head {
+  display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none;
+  color: var(--ink); font: inherit; text-align: left; transition: transform var(--dur-press) var(--ease-out);
+}
+.ph-station-name { flex: 1; min-width: 0; font-size: 16px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph-walk { font-size: 13px; color: var(--ink-3); white-space: nowrap; }
+.ph-station-head .ico { width: 16px; height: 16px; transform: rotate(-90deg); color: var(--ink-3); }
+
+.ph-dep { display: flex; align-items: center; gap: 10px; min-height: 40px; border-top: 1px solid var(--border); }
+.ph-dest { flex: 1; min-width: 0; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph-mins { display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.ph-mins b { font-size: 20px; font-weight: 750; color: var(--good); }
+.ph-mins .ph-now { font-size: 16px; }
+.ph-mins .ph-second { font-size: 15px; color: var(--ink-3); }
+.ph-mins small { font-size: 12px; color: var(--ink-3); }
+.ph-none { color: var(--ink-3); }
+
+/* Settings, folded at the bottom. */
+.ph-settings { border-top: 1px solid var(--border); padding-top: 8px; margin-top: 4px; }
+.ph-settings summary { list-style: none; min-height: 40px; display: flex; align-items: center; font-weight: 600; color: var(--ink-2); }
+.ph-settings summary::-webkit-details-marker { display: none; }
+.ph-set-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; font-size: 15px; }
+.ph-seg { display: inline-grid; grid-auto-flow: column; padding: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); }
+.ph-seg button { height: 32px; padding: 0 14px; border: 0; border-radius: 999px; background: none; color: var(--ink-2); font: inherit; font-size: 14px; font-weight: 600; }
+.ph-seg button.on { background: var(--ink); color: var(--surface); }
+.ph-switch {
+  appearance: none; -webkit-appearance: none; position: relative; width: 51px; height: 31px; margin: 0; border-radius: 999px;
+  background: var(--border); transition: background var(--dur) var(--ease-out);
+}
+.ph-switch::after {
+  content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .2); transition: transform var(--dur) var(--ease-out);
+}
+.ph-switch:checked { background: var(--good); }
+.ph-switch:checked::after { transform: translateX(20px); }

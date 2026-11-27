@@ -1,0 +1,600 @@
+{
+ "station": "alcorcon-central",
+ "drawing_config": "scripts/drawings/alcorcon-central.json",
+ "note": "Authored from Albert's 2D drawing 'Alcorcón Central' (2021); no 3D model. Line 12 (MetroSur) has two side platforms under a vestibule at their north-east end (unpaid piece 5, paid piece 6); the Cercanías C-5 runs at street level north-west of it, with two side platforms (line C) behind ticket gates: the north one opens onto the Renfe north hall (piece 2), the south one onto a walkway (piece 3) that leads out to Avda. Móstoles. The Metro vestibule reaches the walkway by one flight (pieces 11 and 13), and the Renfe north hall by a passage under the Cercanías tracks and a flight up (piece 9). The passage under the tracks is hidden in the drawing; it is laid out from OpenStreetMap's level -1 corridors (1272827144, 1272827147, 1272827148) and steps (1272827149). Depths: vestibule -6.3 m and platforms -12 m from the drawing's lifts and flights; the Renfe side -0.5 m (OSM level 0). None is published.",
+ "floors": [
+  {
+   "id": "vest",
+   "name": "Metro vestibule (unpaid and paid)",
+   "level": "mhall",
+   "pieces": [
+    5,
+    6
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "under1",
+   "name": "Passage under the Cercanías (from the Metro vestibule to the Renfe street lift)",
+   "level": "mhall",
+   "px": [
+    [
+     454,
+     408
+    ],
+    [
+     436,
+     380
+    ],
+    [
+     404,
+     342
+    ],
+    [
+     388,
+     348
+    ],
+    [
+     419,
+     386
+    ],
+    [
+     437,
+     414
+    ]
+   ],
+   "note": "hidden in the drawing: 4 m wide along OSM's level -1 corridors, from the vestibule's north-west arm (446, 411 px) to the foot of the Ascensor exterior RENFE"
+  },
+  {
+   "id": "under2",
+   "name": "Passage under the Cercanías (branch to the Renfe north hall flight)",
+   "level": "mhall",
+   "px": [
+    [
+     432,
+     388
+    ],
+    [
+     473,
+     370
+    ],
+    [
+     464,
+     361
+    ],
+    [
+     423,
+     378
+    ]
+   ],
+   "note": "hidden: OSM corridor 1272827148, to the foot of steps 1272827149"
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north-west; towards Móstoles, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     144,
+     741
+    ],
+    [
+     521,
+     482
+    ],
+    [
+     535,
+     491
+    ],
+    [
+     159,
+     751
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide), 5-9.3 m north-west of the track axis (CRTM's north-west track is at -3.3 m; Albert draws the platform out to -11 m), from the drawn south-west end on 115 m: its north-east part runs on hidden under the vestibule"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south-east; towards Leganés, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     190,
+     772
+    ],
+    [
+     567,
+     512
+    ],
+    [
+     581,
+     522
+    ],
+    [
+     204,
+     781
+    ]
+   ],
+   "note": "as L12-N, 4.4-8.7 m south-east of the track axis (CRTM's south-east track is at +1.6 m), along piece 8"
+  },
+  {
+   "id": "C-N",
+   "name": "Cercanías C-5 platform, north (Vía 2)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "C-S",
+   "name": "Cercanías C-5 platform, south (Vía 1)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "renfeN",
+   "name": "Renfe north hall",
+   "level": "cerc",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "walk",
+   "name": "Walkway south of the Cercanías, towards Avda. Móstoles",
+   "level": "cerc",
+   "pieces": [
+    3
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     396,
+     518
+    ]
+   },
+   "to": {
+    "floor": "L12-N",
+    "px": [
+     355,
+     598
+    ]
+   },
+   "note": "piece 14, its foot moved 16 px onto the 4.3 m platform strip (Albert draws the platform wider)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     448,
+     490
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft on the paid hall, to the north-west platform; its foot is hidden"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     515,
+     515
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's east edge, to the south-east platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "walk",
+    "px": [
+     600,
+     325
+    ]
+   },
+   "to": {
+    "floor": "vest",
+    "px": [
+     512,
+     448
+    ]
+   },
+   "note": "pieces 11 and 13: one flight, seen either side of the street lift, from the walkway down to the Metro vestibule"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "walk",
+    "px": [
+     640,
+     296
+    ]
+   },
+   "to": {
+    "floor": "C-S",
+    "px": [
+     636,
+     288
+    ]
+   },
+   "note": "through the ticket gates on the south platform's south edge"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "vest",
+    "px": [
+     446,
+     413
+    ]
+   },
+   "to": {
+    "floor": "under1",
+    "px": [
+     446,
+     409
+    ]
+   },
+   "note": "the vestibule's north-west arm runs on into the passage under the tracks"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "under1",
+    "px": [
+     428,
+     383
+    ]
+   },
+   "to": {
+    "floor": "under2",
+    "px": [
+     430,
+     383
+    ]
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfeN",
+    "px": [
+     507,
+     262
+    ]
+   },
+   "to": {
+    "floor": "under2",
+    "px": [
+     468,
+     365
+    ]
+   },
+   "note": "piece 9: from its drawn top down to the foot of OSM's steps 1272827149 (level -1 to 0); the drawn flight runs the same way, down to the south-west"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "renfeN",
+    "px": [
+     530,
+     228
+    ]
+   },
+   "to": {
+    "floor": "C-N",
+    "px": [
+     540,
+     236
+    ]
+   },
+   "note": "through the ticket gates between the hall and the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor exterior",
+   "kind": "lift",
+   "to": {
+    "floor": "vest",
+    "px": [
+     535,
+     455
+    ]
+   },
+   "note": "the tall street lift labelled Accés"
+  },
+  {
+   "name": "Avda. Móstoles-Navalcarnero",
+   "to": {
+    "floor": "vest",
+    "px": [
+     640,
+     497
+    ]
+   },
+   "note": "piece 12, from the vestibule's east end"
+  },
+  {
+   "name": "Avda. Móstoles-Bailén",
+   "to": {
+    "floor": "vest",
+    "px": [
+     521,
+     520
+    ]
+   },
+   "note": "piece 15, the thin flight off the vestibule's south edge"
+  },
+  {
+   "name": "Avda. Móstoles",
+   "to": {
+    "floor": "walk",
+    "px": [
+     662,
+     300
+    ]
+   },
+   "note": "the walkway's open end (the drawing's Accés fades out there); the walkway is at street level, so this is a few steps"
+  },
+  {
+   "name": "C/ Berlín por 2º vestíbulo renfe",
+   "to": {
+    "floor": "renfeN",
+    "px": [
+     550,
+     185
+    ]
+   },
+   "note": "the steps at the Renfe north hall's north corner (Accés)"
+  },
+  {
+   "name": "Ascensor exterior RENFE",
+   "kind": "lift",
+   "to": {
+    "floor": "under1",
+    "px": [
+     396,
+     345
+    ]
+   },
+   "note": "the street lift at the Renfe north hall's west end, down to the passage under the tracks (OSM elevator 11819533702, level 0;-1)"
+  },
+  {
+   "name": "C/ Berlín Hospital",
+   "to": {
+    "floor": "under1",
+    "px": [
+     410,
+     360
+    ]
+   },
+   "note": "the flight at the far west (Accés), drawn coming out from under the Cercanías; its foot is hidden, so it is taken from the passage"
+  }
+ ],
+ "authored_path": "scripts/authored/alcorcon-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alcorcon_central.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías C-5 platforms and Renfe halls",
+   "m": -0.5
+  },
+  {
+   "id": "mhall",
+   "name": "Metro vestibule and passage under the Cercanías",
+   "m": -6.3
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -12.0
+  }
+ ],
+ "entrance_names": [
+  "Correspondencia RENFE",
+  "C/ Berlín Hospital",
+  "C/ Berlín por 2º vestíbulo renfe",
+  "Ascensor exterior RENFE",
+  "Avda. Móstoles-Navalcarnero",
+  "Avda. Móstoles-Bailén",
+  "Ascensor exterior",
+  "Avda. Móstoles"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (vest -> L12-N) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (vest -> L12-S) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   2.8
+  ],
+  [
+   "link 2 (vest -> L12-N) start",
+   1.2
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (vest -> L12-S) start",
+   0.9
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "link 4 (walk -> vest) start",
+   0.9
+  ],
+  [
+   "link 4 end",
+   0.5
+  ],
+  [
+   "link 5 (walk -> C-S) start",
+   0.3
+  ],
+  [
+   "link 5 end",
+   1.8
+  ],
+  [
+   "link 6 (vest -> under1) start",
+   1.0
+  ],
+  [
+   "link 6 end",
+   0.3
+  ],
+  [
+   "link 7 (under1 -> under2) start",
+   0.3
+  ],
+  [
+   "link 7 end",
+   0.3
+  ],
+  [
+   "link 8 (renfeN -> under2) start",
+   0.9
+  ],
+  [
+   "link 8 end",
+   0.4
+  ],
+  [
+   "link 9 (renfeN -> C-N) start",
+   1.2
+  ],
+  [
+   "link 9 end",
+   0.8
+  ],
+  [
+   "entrance Ascensor exterior",
+   1.2
+  ],
+  [
+   "entrance Avda. Móstoles-Navalcarnero",
+   1.9
+  ],
+  [
+   "entrance Avda. Móstoles-Bailén",
+   2.6
+  ],
+  [
+   "entrance Avda. Móstoles",
+   0.5
+  ],
+  [
+   "entrance C/ Berlín por 2º vestíbulo renfe",
+   0.4
+  ],
+  [
+   "entrance Ascensor exterior RENFE",
+   0.4
+  ],
+  [
+   "entrance C/ Berlín Hospital",
+   0.5
+  ]
+ ]
+}

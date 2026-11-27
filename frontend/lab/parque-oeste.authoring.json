@@ -1,0 +1,255 @@
+{
+ "station": "parque-oeste",
+ "drawing_config": "scripts/drawings/parque-oeste.json",
+ "note": "Authored from Albert's 2D drawing 'Parque Oeste' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at the west end (unpaid piece 3, paid piece 2 past the barriers). Calle Estambul stairs (piece 7) and the street lift come down into the unpaid part; from the paid hall one flight goes down to each platform (north: 8, south: 9), and a lift to each. Depths from the drawing's lifts and stair slopes (hall -9.3 m, platforms -18.6 m); none is published.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; towards Alcorcón Central, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     173,
+     316
+    ],
+    [
+     728,
+     127
+    ],
+    [
+     739,
+     140
+    ],
+    [
+     184,
+     329
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide), 6.3-10.6 m north of the track axis (its inner edge where Albert draws it, pieces 5 and 0; he draws it 10 m wide), along the drawn platform's 115 m; its west part is hidden under the hall"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; towards Móstoles, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     205,
+     353
+    ],
+    [
+     760,
+     164
+    ],
+    [
+     771,
+     177
+    ],
+    [
+     216,
+     366
+    ]
+   ],
+   "note": "a 4.3 m strip, 1.6-5.9 m south of the track axis (CRTM's south track is at +0.1 m), along the drawn platform (pieces 6, 4, 1), 115 m"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     310,
+     202
+    ]
+   },
+   "to": {
+    "floor": "L12-N",
+    "px": [
+     372,
+     252
+    ]
+   },
+   "note": "piece 8, its foot moved 20 px onto the 4.3 m platform strip (Albert draws the platform about 10 m wide)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     381,
+     284
+    ]
+   },
+   "to": {
+    "floor": "L12-S",
+    "px": [
+     442,
+     284
+    ]
+   },
+   "note": "piece 9, its foot moved 29 px onto the 4.3 m platform strip (Albert draws the platform about 12 m wide)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     262,
+     223
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft on the paid hall, to the north platform; its foot is hidden"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     318,
+     251
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south edge, to the south platform; placed over the 4.3 m platform strip (the drawn shaft stands at the wide drawn platform's back, about 6 m further south)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Estambul",
+   "to": {
+    "floor": "hall",
+    "px": [
+     158,
+     222
+    ]
+   },
+   "note": "piece 7"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     175,
+     210
+    ]
+   },
+   "note": "the street lift labelled Accés"
+  }
+ ],
+ "authored_path": "scripts/authored/parque-oeste.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_oeste.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -9.3
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -18.6
+  }
+ ],
+ "entrance_names": [
+  "Estambul",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-N) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (hall -> L12-S) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   0.2
+  ],
+  [
+   "link 2 (hall -> L12-N) start",
+   2.6
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L12-S) start",
+   0.3
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Estambul",
+   0.9
+  ],
+  [
+   "entrance Ascensor",
+   0.6
+  ]
+ ]
+}

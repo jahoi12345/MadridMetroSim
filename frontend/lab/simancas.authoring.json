@@ -1,0 +1,397 @@
+{
+ "station": "simancas",
+ "drawing_config": "scripts/drawings/simancas.json",
+ "note": "Authored from Albert's 2D drawing 'Simancas' (2024; no 3D model). North points up. Two side platforms with a vestibule beyond each end. West (Pitis) end: the Zaratán corridor (a flight from the street, then a step) and the Castillo de Uclés flight meet in one vestibule; past the gates a long flight goes down to a corridor over the tracks, with a flight down to each platform. East end: the Amposta vestibule, two flights with a landing down to a corridor over the tracks, a flight to the north platform (Sentido Estadio Metropolitano) and a thin flight to the south one (Sentido Pitis). No lift is drawn or listed. Depths from the drawing (rails and stair slopes; the west vestibule and Zaratán corridor pinned by hand so both west entrance flights run at a standard slope): vestibules -4.6 to -7 m, corridors over the tracks -15 to -16 m, platforms -20.2 m; no published figure.",
+ "floors": [
+  {
+   "id": "corrZ",
+   "name": "Zaratán corridor",
+   "level": "corrZ",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hallW",
+   "name": "Castillo de Uclés vestibule",
+   "level": "hallW",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bridgeW",
+   "name": "West corridor over the tracks",
+   "level": "bridgeW",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "Amposta vestibule",
+   "level": "hallE",
+   "pieces": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the Amposta flights",
+   "level": "landE",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "bridgeE",
+   "name": "East corridor over the tracks",
+   "level": "bridgeE",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L7-ESTADIO",
+   "name": "Line 7 platform, Sentido Estadio Metropolitano (side, north)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L7-PITIS",
+   "name": "Line 7 platform, Sentido Pitis (side, south)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    5
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "corrZ",
+    "px": [
+     126,
+     207
+    ]
+   },
+   "to": {
+    "floor": "hallW",
+    "px": [
+     122,
+     230
+    ]
+   },
+   "note": "the step in the Zaratán corridor (piece 11), placed by its ends"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "bridgeW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "bridgeW"
+   },
+   "to": {
+    "floor": "L7-ESTADIO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "bridgeW"
+   },
+   "to": {
+    "floor": "L7-PITIS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "landE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "landE"
+   },
+   "to": {
+    "floor": "bridgeE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "bridgeE"
+   },
+   "to": {
+    "floor": "L7-ESTADIO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bridgeE",
+    "px": [
+     942,
+     670
+    ]
+   },
+   "to": {
+    "floor": "L7-PITIS",
+    "px": [
+     900,
+     695
+    ]
+   },
+   "note": "thin flight drawn edge-on, not extracted as a piece"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Zaratán",
+   "to": {
+    "floor": "corrZ",
+    "px": [
+     161,
+     100
+    ]
+   },
+   "note": "flight 10; its foot"
+  },
+  {
+   "name": "Castillo de Uclés",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     79,
+     302
+    ]
+   },
+   "note": "flight 12, drawn cut short; its foot"
+  },
+  {
+   "name": "Amposta",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1376,
+     482
+    ]
+   },
+   "note": "flight 15; its foot"
+  }
+ ],
+ "authored_path": "scripts/authored/simancas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/simancas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "corrZ",
+   "name": "Zaratán corridor",
+   "m": -5.5
+  },
+  {
+   "id": "hallW",
+   "name": "Castillo de Uclés vestibule",
+   "m": -7.0
+  },
+  {
+   "id": "bridgeW",
+   "name": "West corridor over the tracks",
+   "m": -15.12
+  },
+  {
+   "id": "hallE",
+   "name": "Amposta vestibule",
+   "m": -4.58
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the Amposta flights",
+   "m": -10.5
+  },
+  {
+   "id": "bridgeE",
+   "name": "East corridor over the tracks",
+   "m": -16.28
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -20.19
+  }
+ ],
+ "entrance_names": [
+  "Amposta",
+  "Castillo de Uclés",
+  "Zaratán"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (corrZ -> hallW) start",
+   0.5
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (hallW -> bridgeW) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   1.0
+  ],
+  [
+   "link 2 (bridgeW -> L7-ESTADIO) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   0.6
+  ],
+  [
+   "link 3 (bridgeW -> L7-PITIS) start",
+   1.0
+  ],
+  [
+   "link 3 end",
+   0.6
+  ],
+  [
+   "link 4 (hallE -> landE) start",
+   0.7
+  ],
+  [
+   "link 4 end",
+   0.7
+  ],
+  [
+   "link 5 (landE -> bridgeE) start",
+   0.7
+  ],
+  [
+   "link 5 end",
+   0.7
+  ],
+  [
+   "link 6 (bridgeE -> L7-ESTADIO) start",
+   0.9
+  ],
+  [
+   "link 6 end",
+   0.7
+  ],
+  [
+   "link 7 (bridgeE -> L7-PITIS) start",
+   1.2
+  ],
+  [
+   "link 7 end",
+   0.5
+  ],
+  [
+   "entrance Zaratán",
+   1.5
+  ],
+  [
+   "entrance Castillo de Uclés",
+   0.3
+  ],
+  [
+   "entrance Amposta",
+   1.2
+  ]
+ ]
+}

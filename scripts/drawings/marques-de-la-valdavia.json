@@ -1,0 +1,151 @@
+{
+ "station_file": "frontend/lab/marques-de-la-valdavia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/marques_de_la_valdavia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   517,
+   112,
+   554,
+   148
+  ],
+  [
+   135,
+   203,
+   153,
+   219
+  ],
+  [
+   813,
+   452,
+   831,
+   468
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -22.0,
+    35.6
+   ],
+   "px": [
+    770,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn east end, towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint along the track, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    -82.0,
+    -31.6
+   ],
+   "px": [
+    320,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn west end, towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -39.13,
+    -35.88
+   ],
+   "px": [
+    545,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 545) in the direction the view draws straight down the page (yaw 18.7 deg). The straight track left the tilt free; pinned at 20-50 deg the rails fit best at 40-50 deg (3.7 px against 4.9-5.5), and this is the 40 deg solution"
+  }
+ ],
+ "entrances_note": "North points up. Two vestibules: east (a stair Accés and a street lift, gates, a paid hall at the platforms' east end, nearer CRTM's 'Marqués de la Valdavia' hall point) and west (a long passage to the Paseo de la Chopera Accés). Only the east one is modelled: the west hall is drawn behind gates at the level of the bridge over the tracks, but its two short Accés flights can't climb from there, so its levels aren't clear. CRTM's east entrance points are addresses (both Marqués de la Valdavia 21) and are left out of the fit; the view comes from the platforms (90 m end controls on CRTM's track) and a yaw control.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -51.97,
+   2.0
+  ],
+  "y_px": 144,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 363 there; published depth 22 m (rails 20.95 m down) at the lifts' scale (83 + 147 px for 22 m, 10.45 px/m) puts the street 219 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "East vestibule and paid hall",
+   "fixed_m": -7.9,
+   "note": "the street lift (83 px) and the hall-to-platform lifts (147 px) split the published 22 m 36:64"
+  },
+  "inter": {
+   "name": "Intermediate level: the bridge over the tracks",
+   "fixed_m": -16.5,
+   "note": "assumed 5.5 m over the platforms; the brochure lists 'nivel intermedio' but gives no figure"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -22.0,
+   "note": "published, Comunidad de Madrid 2007 brochure"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    826,
+    847
+   ],
+   "top_px": 179,
+   "bottom_px": 260,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    645,
+    662
+   ],
+   "top_px": 321,
+   "bottom_px": 467,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "paid hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 16,
+   "top": "inter",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 22 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Marqués de la Valdavia page: 'una anchura máxima de casi 36 metros y una profundidad de 22 metros' (three levels: vestíbulo, nivel intermedio y andén).",
+ "floors": {},
+ "exits": []
+}

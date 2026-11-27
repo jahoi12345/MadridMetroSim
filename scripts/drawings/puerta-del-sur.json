@@ -1,0 +1,245 @@
+{
+ "station_file": "frontend/lab/puerta-del-sur.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puerta_del_sur.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10",
+  "12"
+ ],
+ "track_colours": {
+  "10": [
+   0,
+   0,
+   128
+  ],
+  "12": [
+   164,
+   184,
+   88
+  ]
+ },
+ "blank": [
+  [
+   378,
+   141,
+   414,
+   178
+  ],
+  [
+   416,
+   141,
+   458,
+   178
+  ],
+  [
+   760,
+   144,
+   782,
+   166
+  ],
+  [
+   188,
+   228,
+   210,
+   249
+  ],
+  [
+   694,
+   531,
+   715,
+   553
+  ],
+  [
+   200,
+   330,
+   400,
+   530
+  ]
+ ],
+ "blank_note": "line badges (navy 10, green 12) in the title and beside the direction arrows, which share the rail colours; plus the line 10 rails south-west of the platforms' middle [200,330,400,530], because CRTM's line 10 track starts at the platforms' middle (the terminus point) and the tail rails beyond it pulled the view fit off (Olímpico entrance 400 px out)",
+ "entrances_px": {
+  "Avenida de la Libertad, impares": [
+   756,
+   64
+  ],
+  "Ascensor": [
+   714,
+   172
+  ],
+  "Avenida de la Libertad, pares": [
+   672,
+   226
+  ],
+  "Olímpico Francisco Fernández Ochoa": [
+   84,
+   374
+  ]
+ },
+ "entrances_note": "North-east group by position: the long north-east stair (piece 16) is impares (CRTM's most northerly), the tall shaft labelled Accés is the street lift, the short stair (piece 18) beside it pares. The far-west stair (piece 22) is Olímpico Francisco Fernández Ochoa.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 172,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallNE": {
+   "name": "Alcalde Joaquín Vilumbrales hall (north-east, over line 10)"
+  },
+  "hallSW": {
+   "name": "Olímpico Fernández Ochoa hall (south-west bridge over line 10)"
+  },
+  "l10": {
+   "name": "Line 10 platforms and the line 12 transfer halls",
+   "track": "10"
+  },
+  "l12": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallNE",
+  "-2": "l10",
+  "-3": "l12"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    706,
+    722
+   ],
+   "top_px": 172,
+   "bottom_px": 241,
+   "top": "street",
+   "bottom": "hallNE",
+   "weight": 1,
+   "note": "street lift (Ascensor) to the north-east vestibule; OSM's elevator node is 2.5 m from where this puts it"
+  },
+  {
+   "x_px": [
+    667,
+    684
+   ],
+   "top_px": 213,
+   "bottom_px": 287,
+   "top": "hallNE",
+   "bottom": "l10",
+   "weight": 0,
+   "note": "through the north-east hall to line 10's south-east platform; its cap stands ~26 px above the hall (Albert draws the internal shafts with an overrun), so unweighted"
+  },
+  {
+   "x_px": [
+    600,
+    615
+   ],
+   "top_px": 172,
+   "bottom_px": 207,
+   "top": "hallNE",
+   "bottom": "l10",
+   "weight": 0,
+   "note": "north-east hall to line 10's north-west platform; only the overrun above the hall is visible"
+  },
+  {
+   "x_px": [
+    459,
+    476
+   ],
+   "top_px": 266,
+   "bottom_px": 299,
+   "top": "l10",
+   "bottom": "l12",
+   "weight": 0,
+   "note": "north-west transfer hall (piece 5) down to line 12; only the overrun is visible"
+  },
+  {
+   "x_px": [
+    576,
+    593
+   ],
+   "top_px": 337,
+   "bottom_px": 371,
+   "top": "l10",
+   "bottom": "l12",
+   "weight": 0,
+   "note": "south-east transfer hall (piece 8) down to line 12; only the overrun is visible"
+  },
+  {
+   "x_px": [
+    449,
+    467
+   ],
+   "top_px": 413,
+   "bottom_px": 488,
+   "top": "l10",
+   "bottom": "l12",
+   "weight": 0,
+   "note": "line 10's south-east platform down to line 12's south-west platform (piece 13). Unweighted: it conflicts with the line 12 rails (see depth_note)"
+  },
+  {
+   "x_px": [
+    333,
+    350
+   ],
+   "top_px": 343,
+   "bottom_px": 384,
+   "top": "hallSW",
+   "bottom": "l10",
+   "weight": 0,
+   "note": "shaft at the south-west hall / line 10 north-west platform corner; which floors it joins is unclear, so it is not authored"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "hallNE"
+  },
+  {
+   "comp": 18,
+   "top": "street",
+   "bottom": "hallNE"
+  },
+  {
+   "comp": 22,
+   "top": "street",
+   "bottom": "hallSW"
+  },
+  {
+   "comp": 17,
+   "top": "hallNE",
+   "bottom": "l10"
+  },
+  {
+   "comp": 19,
+   "top": "hallNE",
+   "bottom": "l10"
+  },
+  {
+   "comp": 20,
+   "top": "l10",
+   "bottom": "l12"
+  },
+  {
+   "comp": 21,
+   "top": "l10",
+   "bottom": "l12"
+  },
+  {
+   "comp": 23,
+   "top": "l10",
+   "bottom": "l12"
+  },
+  {
+   "comp": 24,
+   "top": "l10",
+   "bottom": "l12"
+  }
+ ],
+ "exits": [],
+ "depth_note": "No published depth found (web search, the CRTM PDFs in the scratch folder; Wikipedia/UrbanRail only say line 10 is on the upper level and line 12 below). Depths come from the drawing: the street lift, both lines' rails and the stair slopes: north-east hall -9.2 m, south-west hall -6.6 m, line 10 -15.7 m. The line 12 rails alone put line 12 at -16.6 m, under 1 m below line 10, which it crosses beneath: not possible. The stairs and the line 12 lift shaft put it 6.7-9.4 m below line 10. The rails still place line 12 in plan (as drawn); its real depth is ASSUMED in the authored file's real_depths."
+}

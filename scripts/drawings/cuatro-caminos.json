@@ -1,0 +1,58 @@
+{
+  "station_file": "frontend/lab/cuatro-caminos.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuatro_caminos.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "blank": [[500, 400, 880, 540], [505, 210, 540, 238], [1810, 400, 1845, 432], [1262, 525, 1295, 552], [975, 538, 1003, 562], [105, 925, 135, 952]],
+  "entrances_px": {
+    "Bravo Murillo": [102, 83], "Reina Victoria, pares": [187, 270], "Reina Victoria, impares": [376, 262],
+    "Santa Engracia": [810, 184], "Ascensor exterior": [765, 190], "Maudes": [1790, 276]
+  },
+  "street_px": {"entrance": "Ascensor exterior", "y_px": 187},
+  "levels": {
+    "street": {"name": "Street"},
+    "c0": {"name": "West passages"},
+    "hall": {"name": "Ticket hall"},
+    "l1": {"name": "Line 1 platforms", "track": "1"},
+    "l2": {"name": "Line 2 platform", "track": "2"},
+    "c6": {"name": "Landing"},
+    "c11": {"name": "Underpass"},
+    "c9": {"name": "Landing"},
+    "c12": {"name": "Landing"},
+    "mezz": {"name": "Line 6 mezzanine"},
+    "l6": {"name": "Line 6 platforms", "track": "6"}
+  },
+  "crtm_levels": {"-1": "hall", "-2": "l1", "-3": "l6"},
+  "lifts": [
+    {"x_px": [752, 777], "top_px": 187, "bottom_px": 261, "top": "street", "bottom": "hall", "weight": 3},
+    {"x_px": [925, 973], "top_px": 216, "bottom_px": 712, "top": "street", "bottom": "mezz", "weight": 3},
+    {"x_px": [979, 1001], "top_px": 280, "bottom_px": 348, "top": "hall", "bottom": "l1", "weight": 0},
+    {"x_px": [531, 555], "top_px": 580, "bottom_px": 723, "top": "mezz", "bottom": "l6", "weight": 0, "note": "bottom hidden behind the platform"},
+    {"x_px": [681, 704], "top_px": 604, "bottom_px": 754, "top": "mezz", "bottom": "l6", "weight": 0, "note": "bottom hidden behind the platform"}
+  ],
+  "depth_anchors": [{"level": "l6", "m": -49, "weight": 0.3, "source": "Metro de Madrid: Cuatro Caminos L6 is 49 m deep"}],
+  "floors": {
+    "hall": [1, 2, 3, 8], "c0": [0, 4], "l1": [5, 7], "l2": [10], "c6": [6], "c9": [9], "c12": [12], "c11": [11],
+    "mezz": [14, 15, 17], "l6": [13, 16, 18, 19, 20, 21, 22, 23]
+  },
+  "stairs": [
+    {"comp": 25, "top": "c0", "bottom": "hall"},
+    {"comp": 28, "top": "hall", "bottom": "l1"},
+    {"comp": 31, "top": "hall", "bottom": "l1"},
+    {"comp": 30, "top": "hall", "bottom": "l1"},
+    {"comp": 32, "top": "hall", "bottom": "c6"},
+    {"comp": 33, "top": "hall", "bottom": "l1"},
+    {"comp": 34, "top": "hall", "bottom": "l1"},
+    {"comp": 35, "top": "hall", "bottom": "l2"},
+    {"comp": 36, "top": "c9", "bottom": "c12"},
+    {"comp": 37, "top": "hall", "bottom": "l1"},
+    {"comp": 38, "top": "l1", "bottom": "c11"},
+    {"comp": 39, "top": "l1", "bottom": "c11"},
+    {"comp": 41, "top": "c12", "bottom": "mezz"},
+    {"comp": 42, "top": "mezz", "bottom": "l6"},
+    {"comp": 43, "top": "mezz", "bottom": "l6"},
+    {"px": [[665, 330], [556, 378]], "top": "c6", "bottom": "c9", "width": 3, "note": "ramp drawn side-on, no top face"}
+  ],
+  "exits": [
+    {"comp": 24, "from": "c0"}, {"comp": 26, "from": "hall"}, {"comp": 27, "from": "hall"}, {"comp": 29, "from": "hall"}
+  ]
+}

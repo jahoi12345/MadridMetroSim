@@ -1,0 +1,4 @@
+/* styles.css is the original frontend's stylesheet, kept unchanged. It lays out <body>'s children
+   (top bar, then the map/panel row) as a full-height column; React renders them inside #root, so let
+   #root's children take part in that layout directly. */
+#root { display: contents; }

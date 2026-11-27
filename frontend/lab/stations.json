@@ -1,0 +1,3776 @@
+{
+ "stations": [
+  {
+   "slug": "alonso-martinez",
+   "name": "Alonso Martinez",
+   "source": "albert",
+   "lines": [
+    "4",
+    "5",
+    "10"
+   ],
+   "line_colours": {
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "4": 2,
+    "5": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "model_file": "models/alonso_martinez.gltf",
+   "note": null
+  },
+  {
+   "slug": "arguelles",
+   "name": "Argüelles",
+   "source": "albert",
+   "lines": [
+    "3",
+    "4",
+    "6"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "3": 2,
+    "4": 2,
+    "6": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "model_file": "models/arguelles.gltf",
+   "note": null
+  },
+  {
+   "slug": "avenida-de-america",
+   "name": "Avenida de America",
+   "source": "albert",
+   "lines": [
+    "4",
+    "6",
+    "7",
+    "9"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "4": 2,
+    "6": 3,
+    "7": 4,
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "model_file": "models/av_america.gltf",
+   "note": null
+  },
+  {
+   "slug": "colombia",
+   "name": "Colombia",
+   "source": "albert",
+   "lines": [
+    "8",
+    "9"
+   ],
+   "line_colours": {
+    "8": {
+     "color": "#EC82B1",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "8": 2,
+    "9": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "model_file": "models/colombia.gltf",
+   "note": null
+  },
+  {
+   "slug": "cuatro-caminos",
+   "name": "Cuatro Caminos",
+   "source": "albert",
+   "lines": [
+    "1",
+    "2",
+    "6"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "2": 2,
+    "6": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "model_file": "models/cuatro_caminos.gltf",
+   "note": "Depths corrected (line 6 at 49 m)."
+  },
+  {
+   "slug": "nuevos-ministerios",
+   "name": "Nuevos Ministerios",
+   "source": "albert",
+   "lines": [
+    "6",
+    "8",
+    "10"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "8": {
+     "color": "#EC82B1",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "6": 2,
+    "8": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "model_file": "models/nnmm.gltf",
+   "note": null
+  },
+  {
+   "slug": "opera",
+   "name": "Opera",
+   "source": "albert",
+   "lines": [
+    "2",
+    "5",
+    "R"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "R": {
+     "color": "#FFFFFF",
+     "text_color": "#005AA9"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "5": 2,
+    "R": 1
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "model_file": "models/opera.gltf",
+   "note": "Ramal platform included."
+  },
+  {
+   "slug": "plaza-de-castilla",
+   "name": "Plaza de Castilla",
+   "source": "albert",
+   "lines": [
+    "1",
+    "9",
+    "10"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "10": 2,
+    "9": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "model_file": "models/pl_castilla.gltf",
+   "note": null
+  },
+  {
+   "slug": "sol",
+   "name": "Sol",
+   "source": "albert",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "2": 2,
+    "3": 2
+   },
+   "entrances": 0,
+   "connected": 1.0,
+   "model_file": "models/sol.gltf",
+   "note": "Albert's 2009–2021 layout: no Gran Vía passage. Entrances not matched to CRTM names."
+  },
+  {
+   "slug": "chamartin",
+   "name": "Chamartin",
+   "source": "authored",
+   "lines": [
+    "1",
+    "10"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/chamartin.png",
+   "note": "No published depth: line 1 depth derived from Albert's usual depth stretch."
+  },
+  {
+   "slug": "diego-de-leon",
+   "name": "Diego de Leon",
+   "source": "authored",
+   "lines": [
+    "4",
+    "5",
+    "6"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "4": 2,
+    "5": 2,
+    "6": 2
+   },
+   "entrances": 8,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/diego_de_leon.png",
+   "note": "Line 6 platforms about 35 m off (the drawing enlarges that area)."
+  },
+  {
+   "slug": "gran-via",
+   "name": "Gran Via",
+   "source": "authored",
+   "lines": [
+    "1",
+    "5"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "5": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/sol_gran_via.png",
+   "note": "Passage to Sol modelled level and short."
+  },
+  {
+   "slug": "moncloa",
+   "name": "Moncloa",
+   "source": "authored",
+   "lines": [
+    "3",
+    "6"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 2,
+    "3": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/moncloa.png",
+   "note": "Checked against OpenStreetMap: platforms and hall within a few metres."
+  },
+  {
+   "slug": "plaza-de-espana",
+   "name": "Plaza de España",
+   "source": "authored",
+   "lines": [
+    "3",
+    "10"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "3": 2,
+    "10": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/plaza_de_espana.png",
+   "note": "East entrance street is ~30 m higher (one street level per station); no Noviciado passage."
+  },
+  {
+   "slug": "plaza-eliptica",
+   "name": "Plaza Eliptica",
+   "source": "authored",
+   "lines": [
+    "6",
+    "11"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "11": {
+     "color": "#009B3A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 3,
+    "11": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/plaza_eliptica.png",
+   "note": "Depths from an assumed scale; line 11 platforms 16–29 m from CRTM."
+  },
+  {
+   "slug": "principe-pio",
+   "name": "Principe Pio",
+   "source": "authored",
+   "lines": [
+    "6",
+    "R",
+    "10"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "R": {
+     "color": "#FFFFFF",
+     "text_color": "#005AA9"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 2,
+    "R": 1,
+    "10": 2,
+    "6": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/principe_pio.png",
+   "note": "Line 6/10 shared platforms; Cercanías on two levels."
+  },
+  {
+   "slug": "cuatro-caminos",
+   "name": "Cuatro Caminos",
+   "source": "authored",
+   "lines": [
+    "1",
+    "2",
+    "6"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "2": 2,
+    "6": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuatro_caminos.png",
+   "note": "Test case: authored from the drawing without the glTF, ~16% from the glTF's times."
+  },
+  {
+   "slug": "atocha",
+   "name": "Atocha",
+   "source": "authored",
+   "lines": [
+    "1",
+    "C"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 5,
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/atocha_renfe.png",
+   "note": "Depths from the BOE (8 May 2008) for the Atocha complex. Includes the Cercanías vestibule and 5 Cercanías platforms; they sit 35–45 m south of OSM's, so Metro–Cercanías times may run a little high."
+  },
+  {
+   "slug": "legazpi",
+   "name": "Legazpi",
+   "source": "authored",
+   "lines": [
+    "3",
+    "6"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "3": 2,
+    "6": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/legazpi.png",
+   "note": "No published depth: levels from the drawing's rails and stair slopes. CRTM's street lift isn't in the 2020 drawing; placed at CRTM's point."
+  },
+  {
+   "slug": "pacifico",
+   "name": "Pacífico",
+   "source": "authored",
+   "lines": [
+    "1",
+    "6"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 3,
+    "1": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pacifico.png",
+   "note": "No published depth: levels from the drawing. The two halls are joined by a ramp (my reading); Line 6's centre-platform stair foot is hidden."
+  },
+  {
+   "slug": "callao",
+   "name": "Callao",
+   "source": "authored",
+   "lines": [
+    "3",
+    "5"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "3": 2,
+    "5": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/callao.png",
+   "note": "Line 3 anchored at −9 m, the typical depth of 1919–44 stations (no published figure for Callao). Several hidden lift feet; the dark flight between Line 5's platforms is modelled level."
+  },
+  {
+   "slug": "tribunal",
+   "name": "Tribunal",
+   "source": "authored",
+   "lines": [
+    "1",
+    "10"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "10": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tribunal.png",
+   "note": "No published depth: Line 10 fits at −43 m. The flights from Line 1's platforms down to the passage under the tracks are assumed; all flights timed as stairs. Platforms come out ~15% long."
+  },
+  {
+   "slug": "mendez-alvaro",
+   "name": "Méndez Álvaro",
+   "source": "authored",
+   "lines": [
+    "6",
+    "C"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 4,
+    "6": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mendez_alvaro.png",
+   "note": "Includes both Cercanías levels (Pasillo Verde at the surface, C-5 below) as line C. Line 6 depth assumed at −21.5 m (era average; the drawing alone gives −45 m). Line 6 platforms sit 14–20 m from CRTM's points and come out long (~122 m)."
+  },
+  {
+   "slug": "manuel-becerra",
+   "name": "Manuel Becerra",
+   "source": "authored",
+   "lines": [
+    "2",
+    "6"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "6": 3
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_becerra.png",
+   "note": "All depths assumed (the drawing alone puts Line 2 above the street): Albert's usual depth stretch for Line 6 (−25.4 m), era average for Line 2 (−9 m). Platforms come out long (L6 ~157 m), so the long L2–L6 change may run high."
+  },
+  {
+   "slug": "bilbao",
+   "name": "Bilbao",
+   "source": "authored",
+   "lines": [
+    "1",
+    "4"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "4": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/bilbao.png",
+   "note": "Depths from the drawing's lifts and rails (agree to ~1 m): Line 4 −9.1 m, Line 1 −12.2 m. The hall → Line 1 stair is assumed (hidden behind the lift shafts). Luchana entrances are ~250 m from Line 4."
+  },
+  {
+   "slug": "oporto",
+   "name": "Oporto",
+   "source": "authored",
+   "lines": [
+    "5",
+    "6"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "5": 2,
+    "6": 3
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/oporto.png",
+   "note": "Depths from the drawing: Line 5 −8.3 m, Line 6 −23.2 m. The flight over Line 6's track ends is modelled level, so side-platform times may be 10–15 s short."
+  },
+  {
+   "slug": "embajadores",
+   "name": "Embajadores – Acacias",
+   "source": "authored",
+   "lines": [
+    "3",
+    "5",
+    "C"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "3": 2,
+    "5": 2,
+    "C": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/embajadores_acacias.png",
+   "note": "Embajadores (Line 3, Cercanías C-5) and Acacias (Line 5) as one model joined by their passage. Depths from the drawing, checked against OSM. Acacias' Pº Esperanza entrance is placed from CRTM."
+  },
+  {
+   "slug": "canal",
+   "name": "Canal",
+   "source": "authored",
+   "lines": [
+    "2",
+    "7"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/canal.png",
+   "note": "Depths assumed: Line 7 at −21.5 m (1945–95 era average; the drawing alone gives −48 m for a cut-and-cover station), which puts Line 2 at −10 m. The Line 2 east ↔ Line 7 change goes back up through the hall."
+  },
+  {
+   "slug": "mar-de-cristal",
+   "name": "Mar de Cristal",
+   "source": "authored",
+   "lines": [
+    "4",
+    "8"
+   ],
+   "line_colours": {
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "8": {
+     "color": "#EC82B1",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "4": 2,
+    "8": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mar_de_cristal.png",
+   "note": "Depths assumed (described as 'muy superficial'; the drawing alone gives L8 −48 m): L8 −20.2 m from Albert's usual depth stretch. No under-track passage is drawn, so the Line 4 east ↔ Line 8 change goes through the hall and may run long."
+  },
+  {
+   "slug": "ventas",
+   "name": "Ventas",
+   "source": "authored",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "5": 2,
+    "2": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ventas.png",
+   "note": "Depths assumed: Line 5 −11 m (reached by a ramp from a shallow hall), Line 2 −9 m (1919–44 era average). The two 'Plaza de Toros' entrances are placed by position."
+  },
+  {
+   "slug": "sainz-de-baranda",
+   "name": "Sainz de Baranda",
+   "source": "authored",
+   "lines": [
+    "6",
+    "9"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 3,
+    "9": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/sainz_de_baranda.png",
+   "note": "Depths assumed: Line 6 at −18 m (low end of the 1945–95 range; the drawing alone gives −42 m), Line 9 then −24.8 m. Platforms come out long (~130 m), so street → Line 9 (up to ~5 min) probably runs high. Short flights to Line 6 placed from small dark wedges."
+  },
+  {
+   "slug": "casa-de-campo",
+   "name": "Casa de Campo",
+   "source": "authored",
+   "lines": [
+    "5",
+    "10"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "5": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/casa_de_campo.png",
+   "note": "Cross-platform interchange: Line 5's terminal track runs between Line 10's two, so L5 ↔ L10 on the same platform is 0 s. Depth (platforms −31.6 m) from the drawing alone and doubtful; a shallower reading (~−15 m) breaks the lift shafts. Platforms come out ~160 m long."
+  },
+  {
+   "slug": "guzman-el-bueno",
+   "name": "Guzmán el Bueno",
+   "source": "authored",
+   "lines": [
+    "6",
+    "7"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 2,
+    "7": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/guzman_el_bueno.png",
+   "note": "Line 6 at −46 m from the Comunidad de Madrid's 1994 book (p. 60); Line 7 above it at −29 m, as OSM has. The west entrances (Los Vascos, Reina Victoria pares) reach Line 7 only along the whole of Line 6: 8–9 min, partly because platforms come out 10–25% long. The corridor under Line 7's tracks is added from OSM."
+  },
+  {
+   "slug": "pueblo-nuevo",
+   "name": "Pueblo Nuevo",
+   "source": "authored",
+   "lines": [
+    "5",
+    "7"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "5": 2,
+    "7": 3
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pueblo_nuevo.png",
+   "note": "Depths from the drawing (street and Line 7 lifts, rails and stairs): Line 5 −16.6 m, Line 7 −27.6 m. The flight from Line 7's central platform up to the distributor is assumed (hidden; the drawing's flow arrow points to it)."
+  },
+  {
+   "slug": "aeropuerto-t4",
+   "name": "Aeropuerto T4",
+   "source": "authored",
+   "lines": [
+    "8",
+    "C"
+   ],
+   "line_colours": {
+    "8": {
+     "color": "#EC82B1",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "8": 2,
+    "C": 1
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aeropuerto_t4.png",
+   "note": "Line 8 and the Cercanías C-1/C-10 island side by side under Terminal 4. The station hall is taken as the terminal floor (−0.45 m); the drawing's other terminal accesses aren't modelled. Line 8 sits 16–17 m from CRTM's points, which look wrong (between the Metro and Cercanías tracks); it fits OSM's tracks."
+  },
+  {
+   "slug": "san-bernardo",
+   "name": "San Bernardo",
+   "source": "authored",
+   "lines": [
+    "2",
+    "4"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "4": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_bernardo.png",
+   "note": "Shallow: depths from the drawing (Line 4 −6.6 m, Line 2 −9.5 m; Wikipedia agrees Line 4 is the shallower). Line 4's platforms are only the drawn west pieces (~31 m); the part under the Carranza galleries may really be platform too."
+  },
+  {
+   "slug": "piramides",
+   "name": "Pirámides",
+   "source": "authored",
+   "lines": [
+    "5",
+    "C"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 2,
+    "5": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/piramides.png",
+   "note": "Real depths from the Comunidad de Madrid page on the 1999 Metro–Cercanías link: Line 5 −21 m, Metro vestibule −11 m, RENFE vestibule −5.9 m. Includes the Cercanías platforms (line C). The RENFE vestibule isn't drawn, so it is a small hand-drawn floor."
+  },
+  {
+   "slug": "nunez-de-balboa",
+   "name": "Núñez de Balboa",
+   "source": "authored",
+   "lines": [
+    "5",
+    "9"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "5": 2,
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/nunez_de_balboa.png",
+   "note": "Depths from the drawing (stair slopes and Line 9's rails agree): Line 5 −19.5 m, Line 9 −40.9 m. A very long passage joins the lines (L5 ↔ L9 3–4 min). The plaza entrance's stair top sits ~6 m below the fitted street, so the Line 9 end may be up to ~6 m too deep."
+  },
+  {
+   "slug": "goya",
+   "name": "Goya",
+   "source": "authored",
+   "lines": [
+    "2",
+    "4"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "4": 2
+   },
+   "entrances": 10,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/goya.png",
+   "note": "Depths from the drawing, held by three street-lift shafts: Line 2 −7.6 m, Line 4 −15.6 m. CRTM's 'Centro Comercial' entrance is left out (its point is ~200 m from the drawn department-store access)."
+  },
+  {
+   "slug": "gregorio-maranon",
+   "name": "Gregorio Marañón",
+   "source": "authored",
+   "lines": [
+    "7",
+    "10"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    },
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/gregorio_maranon.png",
+   "note": "Depths assumed: Line 7 −16 m (post-1995 average; the drawing alone gives −6.4 m), Line 10 −12.2 m. Near-side platforms sit 5–13 m from CRTM's points. No direct stairs join the two far platforms, so that change takes ~139 s; the others 24–48 s."
+  },
+  {
+   "slug": "principe-de-vergara",
+   "name": "Príncipe de Vergara",
+   "source": "authored",
+   "lines": [
+    "2",
+    "9"
+   ],
+   "line_colours": {
+    "2": {
+     "color": "#ED1C24",
+     "text_color": "#FFFFFF"
+    },
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "2": 2,
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/principe_de_vergara.png",
+   "note": "Depths from the drawing (two street-lift shafts, rails, stairs): Line 2 −5.7 m (shallow for 1924), Line 9 −20.6 m. Line 2 platforms come out ~68 m against OSM's 90 m. The foot of Line 9's far-platform lift is hidden (13 m passage)."
+  },
+  {
+   "slug": "aluche",
+   "name": "Aluche",
+   "source": "authored",
+   "lines": [
+    "5",
+    "C"
+   ],
+   "line_colours": {
+    "5": {
+     "color": "#8FD400",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "5": 2,
+    "C": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aluche.png",
+   "note": "Line 5 is on a viaduct (+8.9 m) over the vestibules; Cercanías C-5 below at −15.7 m (depths from the drawing). The builder was changed so an elevated platform isn't taken for street. C-5 runs ~27° off OSM's bearing, so its platforms sit 4–20 m from OSM's."
+  },
+  {
+   "slug": "puerta-del-sur",
+   "name": "Puerta del Sur",
+   "source": "authored",
+   "lines": [
+    "10",
+    "12"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    },
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2,
+    "12": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puerta_del_sur.png",
+   "note": "Line 10 −15.7 m from the drawing; Line 12 ASSUMED −24 m (its rails alone put it <1 m below Line 10, which it crosses under). Line 12's platforms are drawn only at their ends; the hidden middle is filled along the rails."
+  },
+  {
+   "slug": "colonia-jardin",
+   "name": "Colonia Jardín",
+   "source": "authored",
+   "lines": [
+    "10",
+    "ML2",
+    "ML3"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    },
+    "ML2": {
+     "color": "#4F7FD0",
+     "text_color": "#FFFFFF"
+    },
+    "ML3": {
+     "color": "#4F7FD0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "ML2": 1,
+    "ML3": 1,
+    "10": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/colonia_jardin.png",
+   "note": "Line 10 ASSUMED −22 m (Albert's usual depth stretch; the drawing alone gives −39.5 m). Metro Ligero ML2/ML3 platforms are included, but sit 24–40 m north of OSM's: a single straight track left the view's tilt to judgement."
+  },
+  {
+   "slug": "laguna",
+   "name": "Laguna",
+   "source": "authored",
+   "lines": [
+    "6",
+    "C"
+   ],
+   "line_colours": {
+    "6": {
+     "color": "#98989B",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "6": 3,
+    "C": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/laguna.png",
+   "note": "Depths from the drawing: Line 6 −22.6 m, Cercanías C-5 −26.2 m. Placement is weak: C-5 sits 20–36 m from OSM's tunnel (17° off), and two of Line 6's three platforms are 10–14 m from CRTM's points. Platforms come out long (130–143 m)."
+  },
+  {
+   "slug": "el-casar",
+   "name": "El Casar",
+   "source": "authored",
+   "lines": [
+    "3",
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "3": {
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 2,
+    "3": 2,
+    "12": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_casar.png",
+   "note": "Line 3 at −14 m (Comunidad de Madrid); Cercanías C-3 at grade (−0.5 m, per OSM's level tags); Line 12 −10.4 m from the drawing. Line 3's platforms sit 30–43 m from CRTM's points, which are themselves ~20 m off OSM. The L3/L12 passage under the Cercanías is hidden and modelled as a slope."
+  },
+  {
+   "slug": "pinar-de-chamartin",
+   "name": "Pinar de Chamartín",
+   "source": "authored",
+   "lines": [
+    "1",
+    "4",
+    "ML1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    },
+    "4": {
+     "color": "#B65518",
+     "text_color": "#FFFFFF"
+    },
+    "ML1": {
+     "color": "#4F7FD0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2,
+    "4": 2,
+    "ML1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pinar_de_chamartin.png",
+   "note": "Terminus for Lines 1 and 4 sharing a central platform (0 s change), with Metro Ligero ML1 above the hall. Depths ASSUMED (Albert's usual depth stretch; the drawing alone gives −42.6 m): platforms −22.3 m. CRTM's tracks disagreed with the drawing and OSM, so OSM's axis was used. Platforms come out ~68 m, probably short."
+  },
+  {
+   "slug": "pitis",
+   "name": "Pitis",
+   "source": "authored",
+   "lines": [
+    "7",
+    "C"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 2,
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pitis.png",
+   "note": "Line 7's terminus, with the Cercanías platforms reached through the Renfe underpass (taken from OSM). Depths assumed from the drawing's lifts and stairs (no published figure): street hall −7.7 m, Metro hall −12.4 m, Line 7 −18.4 m, Cercanías −2 m. The drawing is not one parallel view, so the Renfe side is the weakest part."
+  },
+  {
+   "slug": "arroyo-fresno",
+   "name": "Arroyofresno",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arroyofresno.png",
+   "note": "Depths assumed (Albert's usual depth stretch; no published figure): hall −9.4 m, Line 7 −14.9 m. The hall-to-platform lift was left out of the plan fit."
+  },
+  {
+   "slug": "lacoma",
+   "name": "Lacoma",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/lacoma.png",
+   "note": "Depths assumed (Albert's usual depth stretch; no published figure): hall −11.3 m, Line 7 −16.8 m. The flight down to the far platform is hidden in the drawing and placed by judgement."
+  },
+  {
+   "slug": "avenida-de-la-ilustracion",
+   "name": "Avenida de la Ilustración",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/avenida_de_la_ilustracion.png",
+   "note": "Deep station; depths assumed from the drawing's lifts and stairs (no published figure): hall −25.6 m, Line 7 −31.8 m. The plan fit is steeper than usual, and flight 26 was left out of it."
+  },
+  {
+   "slug": "penagrande",
+   "name": "Peñagrande",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/penagrande.png",
+   "note": "Depths assumed (Albert's usual depth stretch; no published figure): hall −6.8 m, Line 7 −15.2 m. The flights down to the far platform are hidden in the drawing and placed by judgement."
+  },
+  {
+   "slug": "antonio-machado",
+   "name": "Antonio Machado",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/antonio_machado.png",
+   "note": "Depths assumed (no published figure): hall −7.5 m, Line 7 −13.0 m. The far platform's lift foot is hidden in the drawing and placed by judgement."
+  },
+  {
+   "slug": "valdezarza",
+   "name": "Valdezarza",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdezarza.png",
+   "note": "Depths assumed (Albert's usual depth stretch; no published figure): hall −20.9 m, Line 7 −26.7 m. The east entrances sit 12–15 m off CRTM's points, joined to them by level passages."
+  },
+  {
+   "slug": "francos-rodriguez",
+   "name": "Francos Rodríguez",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/francos_rodriguez.png",
+   "note": "Depth assumed: Line 7 −17.9 m from Albert's usual 2.08× depth stretch (the drawing alone gives −45 m; Albert tags it 'profunda', so it may be deeper). A mezzanine bridges the tracks 8 m above the platforms; the Moguer stair is at OSM's point (CRTM's is 29 m off, across the tracks)."
+  },
+  {
+   "slug": "islas-filipinas",
+   "name": "Islas Filipinas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 5,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/islas_filipinas.png",
+   "note": "Depth assumed: Line 7 −16 m (post-1995 average; Albert's stretch gives −12.4 m, too low for the mezzanine to clear the trains). The north platform comes out 89 m: its west end is hidden under the mezzanine. The back lift's foot is hidden and placed by judgement."
+  },
+  {
+   "slug": "alonso-cano",
+   "name": "Alonso Cano",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alonso_cano.png",
+   "note": "Depth assumed: Line 7 −17.9 m (1998 cut-and-cover extension; the mezzanine over the tracks needs at least ~17 m). Entrances fitted at OSM's points, 10–19 m from CRTM's, which bring the platforms from 160 m to 118 m; OSM's platforms sit 0.6 m (median) from the authored ones."
+  },
+  {
+   "slug": "cartagena",
+   "name": "Cartagena",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cartagena.png",
+   "note": "No lifts. Depth assumed: Line 7 −33 m ('profunda'; Avenida de América's Line 7 is at −39.5 m), reached by three long flights under the vestibule. Placed with CRTM's platform point as a control point; platforms 106 m."
+  },
+  {
+   "slug": "parque-de-las-avenidas",
+   "name": "Parque de las Avenidas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_de_las_avenidas.png",
+   "note": "No lifts. Depth assumed: Line 7 −15 m from Albert's usual depth stretch. The plan scale rests on two control points that assume 115 m platforms around CRTM's platform point; without them the platforms came out ~165 m."
+  },
+  {
+   "slug": "barrio-de-la-concepcion",
+   "name": "Barrio de la Concepción",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_de_la_concepcion.png",
+   "note": "Depth assumed: Line 7 −23.1 m from Albert's usual depth stretch. Everything is at the platforms' east end; the vestibule is pinned just above the mezzanine, so the Martínez Villergas stair is one long flight. Plan scale from two control points assuming 115 m platforms."
+  },
+  {
+   "slug": "ascao",
+   "name": "Ascao",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ascao.png",
+   "note": "Depths from the drawing alone (no published figure): vestibule −15.7 m, mezzanine over the tracks −25.8 m, platforms −30.3 m. One entrance, no lift. Line 7's straight track left the scale free, so the platform ends were placed by assumption (115 m, centred between CRTM's and OSM's points)."
+  },
+  {
+   "slug": "garcia-noblejas",
+   "name": "García Noblejas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/garcia_noblejas.png",
+   "note": "Depths from the drawing alone: vestibules −5.5 to −6 m, platforms −23.3 m. A vestibule at each end, each with a corridor over the tracks and flights to both side platforms. No lift."
+  },
+  {
+   "slug": "simancas",
+   "name": "Simancas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/simancas.png",
+   "note": "Depths from the drawing (platforms −20.2 m); the west vestibule (−7 m) and Zaratán corridor (−5.5 m) pinned so both west entrance flights run at a standard slope. OSM's tunnel and stop nodes here are a crude straight line 30–58 m off; CRTM's points agree within 4 m. No lift."
+  },
+  {
+   "slug": "san-blas",
+   "name": "San Blas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_blas.png",
+   "note": "Depths from the drawing (vestibule −8.1 m, platforms −18.8 m); the mezzanine over the tracks is assumed at −14 m (the drawing alone leaves it too low to clear a train). Platform ends placed by assumption (115 m, centred on CRTM's points); they come out ~130 m. No lift."
+  },
+  {
+   "slug": "las-musas",
+   "name": "Las Musas",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/las_musas.png",
+   "note": "Depths from the drawing alone: vestibule −4.2 m, mezzanine −10.9 m, platforms −21.7 m. CRTM's track data stops at the station, so only the Pitis half of the rails was fitted. CRTM's impares entrance name has a leading space, kept. No lift."
+  },
+  {
+   "slug": "estadio-metropolitano",
+   "name": "Estadio Metropolitano",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estadio_metropolitano.png",
+   "note": "Terminus of Line 7 and 7B on one central platform (Line 7 north-east face, 7B south-west face, gates between); the side platforms face out-of-service tracks and are plain floors. Depths assumed (vestibule −6 m, platforms −12.1 m). The view's tilt and scale were set with an assumed control point; placement is weak. Estocolmo is drawn exit only."
+  },
+  {
+   "slug": "barrio-del-puerto",
+   "name": "Barrio del Puerto",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_del_puerto.png",
+   "note": "MetroEste (7b). Depths from the drawing (no published figure): hall −7.8 m, platforms −15.3 m. The street lift's foot is read from a shaft standing in the hall's void; the north platform's part under the hall is hidden."
+  },
+  {
+   "slug": "coslada-central",
+   "name": "Coslada Central",
+   "source": "authored",
+   "lines": [
+    "7",
+    "C"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 1,
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/coslada_central.png",
+   "note": "MetroEste (7b) with the Renfe link: the Metro unpaid hall leads through the Renfe gates and a flight up to the west Cercanías platform (at grade). The far Cercanías platform (behind a hidden underpass) and Renfe's own street accesses are left out. Depths assumed from Albert's usual stretch (platforms −11.2 m); the Cercanías platform sits ~20 m from OSM's."
+  },
+  {
+   "slug": "la-rambla",
+   "name": "La Rambla",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_rambla.png",
+   "note": "MetroEste (7b). Platforms placed as 90 m centred on CRTM's points (control points); depths from the drawing: hall −5.4 m, platforms −11.9 m."
+  },
+  {
+   "slug": "san-fernando",
+   "name": "San Fernando",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_fernando.png",
+   "note": "MetroEste (7b), with a mezzanine over the tracks. Platforms come out 72–83 m (90 m built): the drawing's scale is set by its two entrances. Depths assumed (2.3× stretch): platforms −15.2 m."
+  },
+  {
+   "slug": "jarama",
+   "name": "Jarama",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/jarama.png",
+   "note": "MetroEste (7b). Platforms placed as 90 m centred on CRTM's points; depths from the drawing: hall −5.3 m, platforms −11.6 m."
+  },
+  {
+   "slug": "henares",
+   "name": "Henares",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/henares.png",
+   "note": "MetroEste (7b). Platforms placed as 90 m centred on CRTM's points; depths from the drawing: hall −6.6 m, platforms −13.4 m."
+  },
+  {
+   "slug": "hospital-del-henares",
+   "name": "Hospital del Henares",
+   "source": "authored",
+   "lines": [
+    "7"
+   ],
+   "line_colours": {
+    "7": {
+     "color": "#EE7518",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "7": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_del_henares.png",
+   "note": "MetroEste (7b) terminus; only the south track is in regular service, the north platform is modelled but normally unused. Weak placement: CRTM's stairs entrance is 55 m from its lift against ~25 m drawn (entrances fit within ~14 m). Depths assumed (2.3× stretch): platforms −15.1 m."
+  },
+  {
+   "slug": "parque-de-lisboa",
+   "name": "Parque de Lisboa",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_lisboa.png",
+   "note": "MetroSur, with a bridge over the tracks at the vestibule's east end. Depths from the drawing alone (no published figure): hall −3.4 m, platforms −12.8 m. Plan scale from control points assuming 115 m platforms; the Avda. de Leganés flight is drawn cut short and left out of the fit."
+  },
+  {
+   "slug": "alcorcon-central",
+   "name": "Alcorcón Central",
+   "source": "authored",
+   "lines": [
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2,
+    "C": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alcorcon_central.png",
+   "note": "MetroSur with the Renfe link: the Cercanías C-5 at street level, its two platforms behind Renfe gates, reached from the Metro vestibule by one flight up to the south walkway and by a passage under the tracks to the Renfe north hall (hidden in the drawing, laid out from OSM's level −1 corridors). Depths from the drawing's lifts and flights (no published figure): vestibule −6.3 m, platforms −12.0 m; Cercanías assumed −0.5 m (OSM level 0)."
+  },
+  {
+   "slug": "parque-oeste",
+   "name": "Parque Oeste",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_oeste.png",
+   "note": "MetroSur. Depths from the drawing's lifts and stair slopes alone (no published figure), remapped onto the plan fit: hall −9.3 m, platforms −18.6 m. Plan scale from control points assuming 115 m platforms."
+  },
+  {
+   "slug": "universidad-rey-juan-carlos",
+   "name": "Universidad Rey Juan Carlos",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/universidad_rey_juan_carlos.png",
+   "note": "MetroSur, running north-south here. Depths from the drawing's lifts and stair slopes alone (no published figure), remapped onto the plan fit: hall −10.0 m, platforms −19.9 m. Plan scale from control points assuming 115 m platforms."
+  },
+  {
+   "slug": "mostoles-central",
+   "name": "Móstoles Central",
+   "source": "authored",
+   "lines": [
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2,
+    "C": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mostoles_central.png",
+   "note": "MetroSur beside the Cercanías C-5: both Cercanías platforms open at about street level onto the Renfe halls, joined to the Metro by a passage under the tracks (hidden in the drawing). Depths ALL ASSUMED (Albert's usual 2.08× depth stretch; the drawing alone gives −40 m): platforms −19.3 m, vestibule −9.6 m, passage −2.7 m, Cercanías −0.5 m. The least certain station of the batch, a reading of a complex drawing; the drawn platforms (143 m) are cut to 115 m."
+  },
+  {
+   "slug": "pradillo",
+   "name": "Pradillo",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pradillo.png",
+   "note": "MetroSur, with a bridge over the tracks. Depths ASSUMED (Albert's usual 2.08× depth stretch; the drawing alone gives −34.5 m): hall −9.8 m, bridge −16.7 m, platforms −23.7 m. Plan scale from control points along a 115 m platform."
+  },
+  {
+   "slug": "hospital-de-mostoles",
+   "name": "Hospital de Móstoles",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_de_mostoles.png",
+   "note": "MetroSur. Depths from the drawing's lifts and stair slopes alone (no published figure), remapped onto the plan fit: hall −5.8 m, platforms −12.5 m. Plan scale from control points along a 115 m platform."
+  },
+  {
+   "slug": "manuela-malasana",
+   "name": "Manuela Malasaña",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuela_malasana.png",
+   "note": "MetroSur. Platforms placed as 115 m from the drawing relative to the street lift (control points); depths from the drawing: hall −6.9 m, platforms −13.6 m."
+  },
+  {
+   "slug": "loranca",
+   "name": "Loranca",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/loranca.png",
+   "note": "MetroSur, with a bridge over the tracks. Platforms placed as 115 m (control points); depths from the drawing: hall −5.9 m, platforms −12.3 m."
+  },
+  {
+   "slug": "hospital-de-fuenlabrada",
+   "name": "Hospital de Fuenlabrada",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_de_fuenlabrada.png",
+   "note": "MetroSur, with a long unpaid corridor to the Universidad entrance. Depths ASSUMED (2.3x stretch): hall −6.4 m, platforms −13.2 m. The drawn hall sits ~17–20 m south-west of CRTM's entrances, so Universidad times may run long."
+  },
+  {
+   "slug": "parque-europa",
+   "name": "Parque Europa",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_europa.png",
+   "note": "MetroSur. Platforms placed as 115 m (control points); depths from the drawing: hall −7.9 m, platforms −14.8 m."
+  },
+  {
+   "slug": "fuenlabrada-central",
+   "name": "Fuenlabrada Central",
+   "source": "authored",
+   "lines": [
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 1,
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/fuenlabrada_central.png",
+   "note": "MetroSur with the Renfe link: Pº de la Estación and the Metro hall reach the Renfe underpass and a flight up to the Cercanías platform beside the Metro (at grade). The other two Cercanías platforms and Renfe's own accesses (behind a hidden underpass) are left out. Depths ASSUMED (2.3x stretch): hall −11.6 m, platforms −18.7 m; the north platform's flight foot is hidden and assumed."
+  },
+  {
+   "slug": "parque-de-los-estados",
+   "name": "Parque de los Estados",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_de_los_estados.png",
+   "note": "MetroSur. Platforms placed as 115 m (control points); depths from the drawing: hall −6.6 m, platforms −13.4 m."
+  },
+  {
+   "slug": "arroyo-culebro",
+   "name": "Arroyo Culebro",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arroyo_culebro.png",
+   "note": "MetroSur. Platforms placed as 115 m (control points); depths from the drawing: hall −6.8 m, platforms −12.1 m."
+  },
+  {
+   "slug": "conservatorio",
+   "name": "Conservatorio",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/conservatorio.png",
+   "note": "Depths from the drawing (no published figure): hall −7.4 m, platforms −14.4 m. Platforms placed from the street lift and a 115 m length; CRTM's platform points sit inside them, 26% from the south-west end."
+  },
+  {
+   "slug": "alonso-de-mendoza",
+   "name": "Alonso de Mendoza",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alonso_de_mendoza.png",
+   "note": "Fitted turned 180° against Albert's own north arrow and 'sentit' labels (read with north to the left): CRTM and OSM agree with the fit, which puts the hall at the platforms' north end. Depths from the drawing: hall −10.6 m, platforms −18.4 m."
+  },
+  {
+   "slug": "getafe-central",
+   "name": "Getafe Central",
+   "source": "authored",
+   "lines": [
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "C": 1,
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/getafe_central.png",
+   "note": "Line 12 plus the Renfe link: street-level concourse, two flights down to the Renfe hall and the C-4 island platform, one flight down to the Metro hall. Depths from 30° flights are DEEP and unverified: Renfe hall −19.0 m, Metro hall −27.5 m, platforms −36.4 m, read at a 1.2–1.35× depth scale; Albert's usual 2.1–2.4× stretch would give about half (platforms ~−18 m). No lift is drawn between the Renfe and Metro halls. The C-4 island's position is weak (12–15 m east of OSM's tracks)."
+  },
+  {
+   "slug": "juan-de-la-cierva",
+   "name": "Juan de la Cierva",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/juan_de_la_cierva.png",
+   "note": "Depths from the drawing: hall −9.3 m, platforms −16.3 m. Platforms placed from the street lift and a 115 m length; CRTM's platform points sit inside them, 77% along."
+  },
+  {
+   "slug": "los-espartales",
+   "name": "Los Espartales",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/los_espartales.png",
+   "note": "Depths from the drawing: hall −6.6 m, platforms −11.8 m (5.2 m between them, a tight fit over the trains). A second flight to the north platform, hidden behind the bridge, is left out."
+  },
+  {
+   "slug": "el-bercial",
+   "name": "El Bercial",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_bercial.png",
+   "note": "Vestibule at about street level (CRTM level 0), platforms −7.9 m from the drawing. With no street lift, the platforms are placed so CRTM's platform points sit 74% along, as at the other MetroSur stations; the access passage then lands on CRTM's vestibule point."
+  },
+  {
+   "slug": "el-carrascal",
+   "name": "El Carrascal",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_carrascal.png",
+   "note": "MetroSur. Depths from the drawing (no published figure): hall −6.6 m, platforms −13.6 m. Placed by the three street accesses with the yaw pinned; CRTM's platform points sit 15 m west of the drawn platform centre."
+  },
+  {
+   "slug": "julian-besteiro",
+   "name": "Julián Besteiro",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/julian_besteiro.png",
+   "note": "MetroSur. Depths from the drawing (no published figure): hall −7.8 m, platforms −15.8 m. The street flights are drawn short, so the platforms are placed as 115 m from the street lift; CRTM's platform points sit 44 m west of their centre."
+  },
+  {
+   "slug": "casa-del-reloj",
+   "name": "Casa del Reloj",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/casa_del_reloj.png",
+   "note": "MetroSur, with a large paid hall over the tracks and two flights to each platform (one seen only through the hall's void). Depths from the drawing (no published figure): hall −7.0 m, platforms −14.0 m."
+  },
+  {
+   "slug": "hospital-severo-ochoa",
+   "name": "Hospital Severo Ochoa",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_severo_ochoa.png",
+   "note": "MetroSur. Depths from the drawing (no published figure): hall −6.6 m, platforms −13.4 m. Placed by the three street accesses (platforms come out 114 m)."
+  },
+  {
+   "slug": "leganes-central",
+   "name": "Leganés Central",
+   "source": "authored",
+   "lines": [
+    "12",
+    "C"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2,
+    "C": 1
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/leganes_central.png",
+   "note": "MetroSur under the Cercanías C-5, with the Renfe link to the west Cercanías platform (Vías 2-4); the other Cercanías platforms, behind a hidden underpass, are left out, as are Renfe's own accesses. Depths from the drawing: underpass level −5.7 m, Metro hall −13.1 m, platforms −21.2 m. The flight to the east platform is assumed (only its top is drawn). Placed by the street accesses: the platforms sit 40 m north of CRTM's points."
+  },
+  {
+   "slug": "san-nicasio",
+   "name": "San Nicasio",
+   "source": "authored",
+   "lines": [
+    "12"
+   ],
+   "line_colours": {
+    "12": {
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "12": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_nicasio.png",
+   "note": "MetroSur. DOUBTFUL PLACEMENT: as drawn (north up) the platforms run south-east from the vestibule, but CRTM's and OSM's platform points are about 60 m beyond the vestibule's north-west side. Walking times are fine either way; no carriage hints until its direction is checked. Depths from the drawing: hall −6.8 m, platforms −12.1 m."
+  },
+  {
+   "slug": "mirasierra",
+   "name": "Mirasierra",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mirasierra.png",
+   "note": "Depths from the drawing's lifts and stairs (no published figure): vestibule −21.4 m, platforms −29.1 m, with two landings on the long street stairs. The drawing puts the street lift and stairs much nearer the platforms than CRTM's entrance points (CRTM's street lift is about 50 m further east); the walks start at CRTM's points, with a level passage at the bottom."
+  },
+  {
+   "slug": "paco-de-lucia",
+   "name": "Paco de Lucía",
+   "source": "authored",
+   "lines": [
+    "9",
+    "C"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2,
+    "C": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/paco_de_lucia.png",
+   "note": "Line 9's terminus beside the Mirasierra-Paco de Lucía Cercanías station, sharing its street hall (assumed −0.5 m; its way in is level). Depths from the drawing's lifts and stairs: Cercanías +5.9 m (above the street hall), Metro hall −12.4 m, Line 9 −18.8 m. The Cercanías platforms sit a median 0 m (worst 4.3 m) from OSM's. The lift feet under the Cercanías platforms are hidden and joined by short assumed passages."
+  },
+  {
+   "slug": "herrera-oria",
+   "name": "Herrera Oria",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/herrera_oria.png",
+   "note": "Depths from the drawing's stair slopes alone (no lifts, no published figure): west vestibule −2.1 m, bridges over the tracks −25.1 m, platforms −30.3 m, east vestibule −11.6 m. A vestibule at each end, each with a bridge over the tracks and flights to both side platforms."
+  },
+  {
+   "slug": "barrio-del-pilar",
+   "name": "Barrio del Pilar",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_del_pilar.png",
+   "note": "Depths from the drawing's stair slopes alone (no lifts, no published figure): north vestibule −19.5 m (least certain), platforms −32.2 m, south vestibule −4.5 m. Laid out like Herrera Oria: a vestibule at each end with a bridge over the tracks. The two CRTM 'Ginzo de Limia, pares' entrances are placed by position."
+  },
+  {
+   "slug": "ventilla",
+   "name": "Ventilla",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ventilla.png",
+   "note": "Depths from the drawing's stair slopes alone (no lifts, no published figure): vestibule −8.5 m, platforms −21.8 m. The flight to the south-west platform is hidden under the vestibule and its course is assumed. Yaw from the north arrow only."
+  },
+  {
+   "slug": "duque-de-pastrana",
+   "name": "Duque de Pastrana",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/duque_de_pastrana.png",
+   "note": "Depths ASSUMED (no lifts, no published figure; the flights alone don't fix the depth scale): Line 9's usual stretch in these drawings gives the vestibule −7.8 m and the platforms −20.1 m. One entrance, no lift."
+  },
+  {
+   "slug": "pio-xii",
+   "name": "Pío XII",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pio_xii.png",
+   "note": "Depths from the drawing (rails and stair slopes agree): vestibules −5.0/−6.6 m, corridors over the tracks −13.2/−12.7 m, platforms −21.5 m; no published figure. A single straight track left the view's yaw free, so it is pinned by a control point from the square corridors over the tracks. Tracks drawn as single lines, so the platforms are the drawn pieces. Both entrances share CRTM's name 'Avda. de Pío XII'. No lift."
+  },
+  {
+   "slug": "concha-espina",
+   "name": "Concha Espina",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/concha_espina.png",
+   "note": "Depths from the drawing's flights alone (remapped; the rails collapse the depth scale): vestibules −5.4/−6.8 m, corridors over the tracks −16.7/−18.1 m, platforms −26.0 m; no published figure. The south vestibule's drawn height is pinned by hand for placement. Yaw pinned by a control point (single straight track). No lift."
+  },
+  {
+   "slug": "cruz-del-rayo",
+   "name": "Cruz del Rayo",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cruz_del_rayo.png",
+   "note": "Depths from the drawing (rails and stairs; the two ends agree to 1 m): vestibules −4.0/−4.2 m, corridors over the tracks −21.3/−22.0 m, platforms −29.7 m; no published figure. Yaw half-pinned by control points (the four entrances alone give a 15° skew). The south flights (three, with two landings) make street → platform 166–182 s. No lift."
+  },
+  {
+   "slug": "ibiza",
+   "name": "Ibiza",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ibiza.png",
+   "note": "Depths from the drawing (rails and stairs agree): vestibule −3.9 m, corridor over the tracks −16.3 m, platforms −22.7 m; no published figure. One entrance and a straight track left yaw and scale free: pinned by a yaw control and the ends of a 115 m platform centred on CRTM's point. No lift."
+  },
+  {
+   "slug": "estrella",
+   "name": "Estrella",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estrella.png",
+   "note": "Depths from the drawing (rails and stairs agree, −19.8 vs −20.5 m): vestibules −5.3/−6.5 m, corridors over the tracks −9.0/−11.6 m, platforms −19.8 m; no published figure. Yaw half-pinned by control points. The small landings in the east Accés flights are not modelled. No lift."
+  },
+  {
+   "slug": "vinateros",
+   "name": "Vinateros",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vinateros.png",
+   "note": "Depths from the drawing with the rails (platforms −20.8 m) but weakly held: the flights alone suggest −16 m (west) to −25 m (east), so ±5 m. The south-east Accés landing is pinned by hand. Yaw half-pinned by control points. No lift."
+  },
+  {
+   "slug": "artilleros",
+   "name": "Artilleros",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/artilleros.png",
+   "note": "Depths from the drawing (rails and flights agree, flights 28–33°): vestibules −5.6/−4.4 m, landings −12.2/−12.4 m, corridors over the tracks −18.8/−20.9 m, platforms −27.6 m; no published figure. Yaw half-pinned by control points from the corridor crossing the tracks at right angles. The two lower Accés are drawn cut short; the east entrances join the drawn vestibule by 3–7 m passages. No lift."
+  },
+  {
+   "slug": "pavones",
+   "name": "Pavones",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pavones.png",
+   "note": "Depths from the drawing (rails and all four flights agree at 30°): vestibule −6.8 m, platforms −15.6 m; no published figure. View fixed by control points (115 m platforms centred on CRTM's points, yaw from the vestibule's square edges). Street lift at CRTM's point onto the walkway over the tracks, platform lifts as drawn; the drawn street lift beside the Hacienda de Pavones Accés (no CRTM entrance) and flight 12 by the gates are left out."
+  },
+  {
+   "slug": "valdebernardo",
+   "name": "Valdebernardo",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdebernardo.png",
+   "note": "Depths from the drawing (rails and all seven flights agree at 30°): south vestibule −8.9 m, north vestibule −8.6 m, platforms −18.4 m; no published figure. View fixed by control points (115 m platforms centred on CRTM's points). Street lift and two platform lifts at the north vestibule; entrances within 3–8 m of CRTM's points."
+  },
+  {
+   "slug": "vicalvaro",
+   "name": "Vicálvaro",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vicalvaro_metro.png",
+   "note": "Depths from the drawing (rails and all four flights agree at 30°): upper hall −3.6 m, vestibule −11.2 m, platforms −20.7 m; no published figure. View fixed by control points (115 m platforms centred on CRTM's points). Street lift and two platform lifts; the street lift's foot is 8 m from CRTM's point."
+  },
+  {
+   "slug": "san-cipriano",
+   "name": "San Cipriano",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_cipriano.png",
+   "note": "Depths from the drawing (flights 14, 16 and 17 at 28–29°, with the rails): upper corridor −5.8 m, hall and mezzanine −11.4 m, platforms −17.9 m; no published figure. View fixed by control points (115 m platforms centred on CRTM's north platform point); the drawn Accés lands 9 m from OSM's pares door and the street lift on OSM's lift. Street lift to the hall, lifts from the hall to both platforms. CRTM's pares and impares points are street addresses (nos. 44 and 55); network.EXIT_COORDS moves both exits to OSM's doors. The impares door is not drawn; its stairs are assumed. Flight 15 and the area north of the tracks can't be read and are left out."
+  },
+  {
+   "slug": "puerta-de-arganda",
+   "name": "Puerta de Arganda",
+   "source": "authored",
+   "lines": [
+    "9",
+    "C"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    },
+    "C": {
+     "color": "#E2001A",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 3,
+    "C": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vicalvaro.png",
+   "note": "Line 9 (from Paco de Lucía) meets 9B (to Arganda del Rey) across the central platform: Line 9's terminus track is the north-east one (side platform L9-S and central face L9-C), 9B's the south-west one (central face L9B-C). With the Renfe link: the vestibule's Renfe gates lead to an underpass with a flight and a lift up to each Cercanías platform in service (C-2/C-7, at grade). Depths assumed: street level from the Cercanías rails at grade, then the drawing's Metro rails and flights (30°): vestibule −11.5 m, platforms −20.9 m. View fitted on the Metro alone with two control points (the Metro rails fit just as well turned 180°); the Cercanías side is not in the fit. CRTM's 'Terminal de Autobuses' and 'Terminal Autobús - RENFE' (5 m apart, one drawn Accés) are one entrance in the graph, so the second keeps the CRTM estimate."
+  },
+  {
+   "slug": "rivas-urbanizaciones",
+   "name": "Rivas Urbanizaciones",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 1
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_urbanizaciones.png",
+   "note": "Line 9B (TFM). One island platform in a cutting; the hall is at street level over the tracks at its north-west end, with a flight and a lift down. Platform depth assumed −6.5 m (6 m below the hall, so the hall clears the far track; the drawing alone gives only 3.7 m); no published figure. Placed as a 115 m island moved 22 m south-east of CRTM's platform points so the drawn hall sits on OSM's station building. CRTM's entrance is about 45 m beyond the drawn Accés, joined by a level passage."
+  },
+  {
+   "slug": "rivas-futura",
+   "name": "Rivas Futura",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_futura.png",
+   "note": "Line 9B (TFM). A two-level podium in the slope: street-level plaza and hall, platforms 13.5 m below (from the drawing: both hall flights at 30°; no published figure), and a west public space with a car park at platform level, joined to the plaza by an exterior flight, an escalator and an exterior lift. Plan scale (115 m platforms) checked against OSM: tracks 4.4 m apart, hall within 4–7 m of OSM's station building. Concepción Arenal comes from the avenue's bridge along OSM's east footway. CRTM's Marie Curie and Ascensor exterior points are the address Calle Marie Curie 5; network.EXIT_COORDS moves them to their doors (the top of the exterior flight, and the exterior lift)."
+  },
+  {
+   "slug": "rivas-vaciamadrid",
+   "name": "Rivas Vaciamadrid",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_vaciamadrid.png",
+   "note": "Line 9B (TFM). Elevated: two side platforms on a viaduct, +6.4 m, 6.9 m above a street-level hall under it (from the drawing: the rails, a lift and a flight agree; no published figure). The passage under the viaduct to the far side is hidden in the drawing and assumed. Each platform has a flight and a lift. No Renfe link is drawn."
+  },
+  {
+   "slug": "la-poveda",
+   "name": "La Poveda",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_poveda.png",
+   "note": "Line 9B (TFM), the same layout as Rivas Vaciamadrid. Elevated: two side platforms on a viaduct, +6.1 m, 6.6 m above a street-level hall under it (from the drawing; no published figure). The passage under the viaduct to the north side is hidden in the drawing and assumed. Each platform has a flight and a lift."
+  },
+  {
+   "slug": "arganda-del-rey",
+   "name": "Arganda del Rey",
+   "source": "authored",
+   "lines": [
+    "9"
+   ],
+   "line_colours": {
+    "9": {
+     "color": "#A60084",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "9": 1
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arganda_del_rey.png",
+   "note": "Line 9B (TFM) terminus. One island platform with only its east face in regular service (the west track is drawn 'via sense servei habitual'), at −10.5 m. From the island's end, a passage leads to two flights and a lift up to the street-level hall (from the drawing: both flights at 30°; no published figure). CRTM's track stops at its platform points, so for the fit it is extended to the terminus (scripts/drawings/arganda-del-rey.station.json)."
+  },
+  {
+   "slug": "valdeacederas",
+   "name": "Valdeacederas",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdeacederas.png",
+   "note": "Platforms 7 m below the street (COAM Urbanismo 33 chart); the drawing only places the pieces. Two side platforms with a vestibule over the tracks beyond each end and a flight down to each platform from both. No lifts. Platforms come out ~100 m (built 90 m)."
+  },
+  {
+   "slug": "tetuan",
+   "name": "Tetuán",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tetuan.png",
+   "note": "Platforms 8 m below the street (COAM Urbanismo 33 chart); the drawing only places the pieces. Two side platforms on a curve, with a vestibule over the tracks beyond each end and a flight down to each platform from both; General Margallo is reached along a long unpaid corridor. No lifts."
+  },
+  {
+   "slug": "estrecho",
+   "name": "Estrecho",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estrecho.png",
+   "note": "Platforms 6 m below the street (COAM Urbanismo 33 chart); vestibules kept 3.2 m above them so trains clear. Two side platforms with a vestibule and two Accés beyond each end; the north-west platform is one flight down, the south-east one two flights with a landing. No lifts."
+  },
+  {
+   "slug": "alvarado",
+   "name": "Alvarado",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alvarado.png",
+   "note": "Platforms 6 m below the street (COAM Urbanismo 33 chart). One vestibule at the north end with two Accés; a flight to the west platform, a bridge and two flights to the east one. No lifts. Plan scale from two control points assuming 90 m platforms (the Accés alone left it free)."
+  },
+  {
+   "slug": "rios-rosas",
+   "name": "Ríos Rosas",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rios_rosas.png",
+   "note": "Platforms 7 m below the street (COAM Urbanismo 33 chart). North-west vestibule with two Accés and a flight to each platform; south-east vestibule below platform level, reached by a flight down from the east platform and a passage under the tracks (assumed short flight from the west platform). No lifts."
+  },
+  {
+   "slug": "iglesia",
+   "name": "Iglesia",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 7,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/iglesia.png",
+   "note": "Platforms 7 m below the street (COAM Urbanismo 33 chart). Three vestibules: north-east and south-west halls with street lifts at about platform level (CRTM: west platform step-free, east restricted), joined by a flight across the tracks; Sagunto at the end of a long corridor, with a passage under the tracks. All 7 CRTM entrances linked."
+  },
+  {
+   "slug": "tirso-de-molina",
+   "name": "Tirso de Molina",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tirso_de_molina.png",
+   "note": "Platforms 9 m below the street (COAM Urbanismo 33 chart). West vestibule over the tracks with a flight to each platform; at the east end the Magdalena Accés lands north of the tracks, a flight crosses down to a vestibule over the south platform, and a bridge leads back to the north platform. No lifts. Magdalena's stair top is at OSM's point (10 m from CRTM's)."
+  },
+  {
+   "slug": "anton-martin",
+   "name": "Antón Martín",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/anton_martin.png",
+   "note": "Platforms 10 m below the street (COAM Urbanismo 33 chart). West vestibule (Magdalena along a long corridor, Amor de Dios) with a flight to the north platform and two flights via a landing over the tracks to the south one; east vestibule over the tracks with both Atocha Accés and a flight up from each platform. No lifts. Magdalena's stair top is at OSM's point (17 m from CRTM's)."
+  },
+  {
+   "slug": "estacion-del-arte",
+   "name": "Estación del Arte",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estacion_del_arte.png",
+   "note": "Platforms 5 m below the street (COAM Urbanismo 33 chart, bar 'Atocha', its name until 2019). Shallow: halls at platform level, one Accés at each end; the far platform at each end is reached over a bridge across the tracks. No lifts. View fixed with a yaw control from the north arrow."
+  },
+  {
+   "slug": "menendez-pelayo",
+   "name": "Menéndez Pelayo",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/menendez_pelayo.png",
+   "note": "Platforms 5 m below the street (COAM Urbanismo 33 chart). West vestibule over the tracks (Gutenberg) with a flight to each platform; north-east and south-east halls at platform level, each serving one platform (the Comercio Accés and the two street lifts, missing from CRTM, are not graph entrances)."
+  },
+  {
+   "slug": "puente-de-vallecas",
+   "name": "Puente de Vallecas",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puente_de_vallecas.png",
+   "note": "Platforms 6 m below the street (COAM Urbanismo 33 chart). North-west vestibule (Peña Prieta) beside the tracks with a flight down to the north platform, and a corridor round over the tracks to the south one; south-east vestibule (both Albufera Accés) with a flight down to the south platform and a short flight up onto a crossing over the tracks to the north one. No lifts."
+  },
+  {
+   "slug": "nueva-numancia",
+   "name": "Nueva Numancia",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/nueva_numancia.png",
+   "note": "Platforms 7 m below the street (COAM Urbanismo 33 chart); levels over the tracks kept 3.2 m above them. North-west vestibule over the tracks with both Norte Accés and a flight down to each platform; south-east vestibule with both Sur Accés, two short flights down to a landing over the tracks and a flight from it to each platform. No lifts."
+  },
+  {
+   "slug": "portazgo",
+   "name": "Portazgo",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 6,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/portazgo.png",
+   "note": "Platforms 20 m below the street (COAM Urbanismo 33 chart). North-west vestibule with two Accés and a long flight down to each platform; south-east vestibule with two Accés, flights down to a landing over the tracks and a flight from it to each platform. Two street lifts in the middle, one to each platform's lobby. Platforms come out ~120 m (built 90 m)."
+  },
+  {
+   "slug": "buenos-aires",
+   "name": "Buenos Aires",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/buenos_aires.png",
+   "note": "Platforms 18 m below the street (COAM Urbanismo 33 chart of the 1993-98 extensions). One vestibule west of the platforms with both Accés; past the gates a flight down to a ring-shaped landing over the tracks and a long flight from it to each platform's west end. No lifts. Plan scale from two platform-end control points (90 m platforms)."
+  },
+  {
+   "slug": "alto-del-arenal",
+   "name": "Alto del Arenal",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alto_del_arenal.png",
+   "note": "Platforms 20 m below the street (COAM Urbanismo 33 chart of the 1993-98 extensions). One large vestibule over the platforms' west half with both Albufera Accés and the street lift; past the gates a long flight down to a landing over the tracks and a flight to each platform, and a lift from the vestibule to each platform. Plan scale from two platform-end control points (90 m platforms)."
+  },
+  {
+   "slug": "miguel-hernandez",
+   "name": "Miguel Hernandez",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 3
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/miguel_hernandez.png",
+   "note": "Platforms 15 m below the street (COAM Urbanismo 33 chart of the 1993-98 extensions). Spanish solution: two side platforms and a central one. A long unpaid corridor round the west end joins the Rafael Alberti Accés, the south Accés and the car-park passage, down to the vestibule (street lift); past the gates a flight to each side platform, a flight through an opening in the floor to the central one, and two lifts to the central platform."
+  },
+  {
+   "slug": "santiago-bernabeu",
+   "name": "Santiago Bernabéu",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/santiago_bernabeu.png",
+   "note": "Platforms 22 m below the street (COAM Urbanismo 33 chart, bar 'Lima'); the drawing only places the pieces. Two side platforms with a vestibule well beyond each end: three flights and two landings up to the north-east one (Castellana impares and pares), a flight up from each platform to a passage over the tracks and one more to the south-west one (Plaza de Lima, Castellana pares). No lifts. Castellana impares at OSM's door (network.EXIT_COORDS)."
+  },
+  {
+   "slug": "cuzco",
+   "name": "Cuzco",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuzco.png",
+   "note": "Platforms 22 m below the street (COAM Urbanismo 33 chart); the drawing only places the pieces. Two side platforms. One vestibule south of them under the Castellana, with an Accés each side of the road; past the gates a flight down to a landing over the tracks at the platforms' south end, then a flight down to each platform. No lifts. View fixed by a yaw control (corridors drawn square to the track)."
+  },
+  {
+   "slug": "fuencarral",
+   "name": "Fuencarral",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/fuencarral.png",
+   "note": "Platforms 7 m below the street (COAM Urbanismo 33 chart); the drawing only places the pieces, and the landing over the tracks is kept 3.5 m above the platforms for clearance. Two side platforms. One Accés and vestibule at the north end, west of the tracks; a corridor and a few steps down to a landing over the tracks beyond the platforms' north end, then a flight down to each platform. No lifts. Plan scale from two control points assuming 115 m platforms (one Accés left it free)."
+  },
+  {
+   "slug": "congosto",
+   "name": "Congosto",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/congosto.png",
+   "note": "Platforms 11 m below the street (COAM Urbanismo 33 chart of the 1993-98 extensions). One vestibule over the platforms' south-east half with the Plaza de Congosto and Congosto Accés and a street lift; past the gates two flights and a lift down to each platform. View fitted to OSM's track (CRTM's has no usable points here)."
+  },
+  {
+   "slug": "villa-de-vallecas",
+   "name": "Villa de Vallecas",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/villa_de_vallecas.png",
+   "note": "Platforms 22 m below the street (COAM Urbanismo 33 chart of the 1993-98 extensions, bar 'Sierra Gador'). One vestibule over the platforms' north part with the García Lorca and Sierra Vieja Accés and a street lift; past the gates a long flight down to a landing over the tracks and flights to each platform, and a lift to each platform. View fitted to OSM's track with platform-end control points (90 m platforms)."
+  },
+  {
+   "slug": "la-gavia",
+   "name": "La Gavia",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_gavia.png",
+   "note": "Platforms about 11.5 m below the street (no published figure; from the drawing's lift shafts and flights). The 2007 Ensanche de Vallecas design: one Accés and a street lift side by side into the unpaid hall, past the gates a paid hall over the tracks with flights and a lift to each platform. CRTM's station is ~100 m off; fitted to OSM's track, entrance and lift (network.EXIT_COORDS)."
+  },
+  {
+   "slug": "las-suertes",
+   "name": "Las Suertes",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/las_suertes.png",
+   "note": "Platforms about 11.5 m below the street (no published figure; from the drawn flights at 30°). The 2007 Ensanche de Vallecas design: one Accés and a street lift side by side at the end of a long unpaid corridor, past the gates a paid hall over the tracks with flights and a lift to each platform. View fitted to OSM's track with platform-end controls."
+  },
+  {
+   "slug": "valdecarros",
+   "name": "Valdecarros",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdecarros.png",
+   "note": "The Line 1 terminus. Platforms about 14 m below the street (no published figure; from the drawn flights at 30°). The 2007 Ensanche de Vallecas design: one Accés and a street lift side by side at the end of a long unpaid corridor, past the gates a paid hall over the tracks with flights and a lift to each platform. View fitted to OSM's track with platform-end controls."
+  },
+  {
+   "slug": "bambu",
+   "name": "Bambu",
+   "source": "authored",
+   "lines": [
+    "1"
+   ],
+   "line_colours": {
+    "1": {
+     "color": "#2DBEF0",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "1": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/bambu.png",
+   "note": "Platforms assumed about 11.5 m below the street (no published figure). One Accés from C/ Bambú with the street lift beside it, down a long unpaid corridor to the gates; past them a paid hall over the tracks with flights and a lift to each platform. View fitted to OSM's track with platform-end controls; the lift is at the entrance (network.EXIT_COORDS)."
+  },
+  {
+   "slug": "begona",
+   "name": "Begoña",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/begona.png",
+   "note": "Platforms 20 m below the street (COAM Urbanismo 33 chart); the drawing only places the pieces. Two side platforms. North: San Modesto vestibule, a flight down to a landing over the tracks, then a flight and a lift to each platform. South: a long passage from the Ciudad Sanitaria La Paz entrance to the south vestibule, then a flight to each platform. The drawing's two street lifts (not CRTM accesses) are not linked as entrances."
+  },
+  {
+   "slug": "lago",
+   "name": "Lago",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 1,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/lago.png",
+   "note": "No published depth (the COAM chart has no bar for Lago); platforms set 6.5 m below the street so the hall can bridge the electrified tracks, between the drawing's lift (15 m) and flight (4 m) readings. Two side platforms in the line's cutting through the Casa de Campo. One entrance at street level into a hall over the tracks at the platforms' east end; a flight and a lift down to each platform. Plan scale from two control points assuming 115 m platforms."
+  },
+  {
+   "slug": "aviacion-espanola",
+   "name": "Aviación Española",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aviacion_espanola.png",
+   "note": "No published depth; platforms 23 m and hall 10 m below the street from the drawing's flight slopes (its lift shafts read deeper). Two side platforms. A stair Accés and a street lift come down to a hall that bridges the tracks at the platforms' east end; a flight and a lift down to each platform. Hall placement conflicts with CRTM's platform points (~150 m): hold carriage hints until checked."
+  },
+  {
+   "slug": "cuatro-vientos",
+   "name": "Cuatro Vientos",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 4,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuatro_vientos.png",
+   "note": "No published depth; platforms 19.5 m and hall 12.7 m below the street from the drawing's flight slopes (its lift shafts read deeper). Line 10 only: two side platforms below a hall over the tracks; Pº de los Húsares and Ascensor nº1 at the north end of a long corridor, Pº de Extremadura and Ascensor nº2 by the vestibule; a flight and a lift to each platform. The Cercanías station east of it is not modelled."
+  },
+  {
+   "slug": "joaquin-vilumbrales",
+   "name": "Joaquín Vilumbrales",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 1
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/joaquin_vilumbrales.png",
+   "note": "No published depth; island platform 15 m and vestibule 7.6 m below the street from the drawing's flight slopes (its lift shafts read deeper). One vestibule at the platform's south-west end with two stair Accés and a street lift; a flight and a lift down to the island."
+  },
+  {
+   "slug": "hospital-infanta-sofia",
+   "name": "Hospital Infanta Sofía",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 3,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_infanta_sofia.png",
+   "note": "Platforms 12.6 m below the street (Comunidad de Madrid 2007 Metronorte brochure, 'profundidad máxima'); the drawing only places the pieces. Terminus of 10B: two side platforms either side of the one track in use. A vestibule beyond their east end with Accés north (Poeta Rafael Morales) and east (towards the hospital, with a street lift); a flight and a lift down to each platform. Plan scale from 90 m platforms ending at CRTM's platform points."
+  },
+  {
+   "slug": "la-granja",
+   "name": "La Granja",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_granja.png",
+   "note": "Platforms 26 m below the street (Comunidad de Madrid 2007 Metronorte brochure); the drawing only places the pieces. Two side platforms. A stair Accés and a street lift down to the vestibule; past the gates, a flight to an intermediate level over the tracks, then a flight to each platform; a lift from the paid hall to each platform. Plan from 90 m platforms at CRTM's platform points."
+  },
+  {
+   "slug": "montecarmelo",
+   "name": "Montecarmelo",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/montecarmelo.png",
+   "note": "Platforms 18 m below the street (Comunidad de Madrid 2007 Metronorte brochure, 'profundidad media'); the drawing only places the pieces. Two side platforms (90 m). One Accés (a flight and a street lift) down to an unpaid hall beside the paid hall over the platforms' middle; a flight and a lift to each platform. The door is placed from the fitted drawing (network.EXIT_COORDS: CRTM's points are the address, 61-62 m away); low-medium confidence."
+  },
+  {
+   "slug": "manuel-de-falla",
+   "name": "Manuel de Falla",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_de_falla.png",
+   "note": "Platforms 16 m below the street (Comunidad de Madrid 2007 Metronorte brochure); the drawing only places the pieces. Two side platforms. A stair Accés at the end of a corridor and a street lift down to the vestibule; past the gates a paid hall over the tracks at the platforms' Tres Olivos end, with flights and a lift to each platform. The door is placed from the fitted drawing (network.EXIT_COORDS: CRTM's points are the address, 88-99 m away); low-medium confidence."
+  },
+  {
+   "slug": "reyes-catolicos",
+   "name": "Reyes Católicos",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/reyes_catolicos.png",
+   "note": "Platforms 14.5 m below the street (Comunidad de Madrid 2007 Metronorte brochure); the drawing only places the pieces. Two side platforms. A short stair Accés and a street lift beside the vestibule at the platforms' Hospital end; a paid hall over the tracks with a flight and a lift to each platform. The doors are placed from the fitted drawing (network.EXIT_COORDS: CRTM's points are the address, 39-44 m away); low-medium confidence."
+  },
+  {
+   "slug": "baunatal",
+   "name": "Baunatal",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/baunatal.png",
+   "note": "Platforms 12 m below the street (Comunidad de Madrid 2007 Metronorte brochure); the drawing only places the pieces. Two side platforms. The vestibule (street lift, gates) and a paid hall over the tracks at the platforms' east end; the stair Accés at the end of a long corridor further east. View fitted to OSM's Line 10 track (CRTM's bends at the station), OSM's street lift and 90 m platforms."
+  },
+  {
+   "slug": "marques-de-la-valdavia",
+   "name": "Marqués de la Valdavia",
+   "source": "authored",
+   "lines": [
+    "10"
+   ],
+   "line_colours": {
+    "10": {
+     "color": "#005AA9",
+     "text_color": "#FFFFFF"
+    }
+   },
+   "platforms": {
+    "10": 2
+   },
+   "entrances": 2,
+   "connected": 1.0,
+   "drawing": "https://albertguillaumes.cat/estacions/img/madrid/marques_de_la_valdavia.png",
+   "note": "Platforms 22 m below the street (Comunidad de Madrid 2007 Metronorte brochure); the drawing only places the pieces. Two side platforms. East vestibule only: a stair Accés and a street lift, gates, a paid hall at the platforms' east end with a flight and a lift to the north platform and, by a bridge over the tracks, a flight to the south one (plus a lift). The west vestibule (Paseo de la Chopera) is not modelled."
+  }
+ ]
+}

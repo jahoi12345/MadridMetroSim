@@ -1,0 +1,196 @@
+{
+ "station_file": "scripts/drawings/aeropuerto-t4.station.json",
+ "station_file_note": "frontend/lab/aeropuerto-t4.json with OSM's Line 8 and Cercanías tracks (see that file's note): CRTM's Line 8 track has only one point within the fitter's 220 m radius",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aeropuerto_t4.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "8"
+ ],
+ "track_colours": {
+  "8": [
+   255,
+   85,
+   221
+  ]
+ },
+ "blank": [
+  [
+   624,
+   280,
+   666,
+   320
+  ],
+  [
+   648,
+   424,
+   668,
+   443
+  ],
+  [
+   684,
+   280,
+   724,
+   322
+  ],
+  [
+   794,
+   592,
+   814,
+   612
+  ]
+ ],
+ "blank_note": "line badges in the title (8, Cercanías logo) and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "control point: Line 8 east track, buffer end",
+   "crtm": [
+    23.4,
+    -69.9
+   ],
+   "px": [
+    273,
+    196
+   ],
+   "note": "not an entrance: OSM way 548847492 ends at z = -70 (the terminus); matched to the north end of the back pink rail. Only its horizontal position is used"
+  },
+  {
+   "name": "control point: Line 8 west track, buffer end",
+   "crtm": [
+    -0.2,
+    -69.4
+   ],
+   "px": [
+    209,
+    235
+   ],
+   "note": "not an entrance: OSM way 442950325's north end, matched to the north end of the front pink rail. Only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North arrow points up-left, along the tracks; the Metro (east) is drawn at the back, the Cercanías (west) in front, as in OSM. CRTM has one entrance, 'Terminal T4', at level 0 like its hall: the station hall (the upper slab, piece 0) is the terminal floor passengers walk in on, and is treated as street level. The two 'Accés a terminal' (a ramp or escalator at the hall's south-east end, and glazed lifts on its east side) lead on to the terminal's other floors and are not modelled.",
+ "street_px": {
+  "crtm": [
+   7.3,
+   -45.4
+  ],
+  "y_px": 198,
+  "note": "tuned so the station hall comes out at street level (-0.5 m): CRTM puts the entrance and the hall at the same level (0)"
+ },
+ "levels": {
+  "street": {
+   "name": "Terminal T4 floor (treated as street)"
+  },
+  "hall": {
+   "name": "Station hall and the two landings over the tracks"
+  },
+  "plat8": {
+   "name": "Line 8 platform",
+   "track": "8"
+  },
+  "platc": {
+   "name": "Cercanías platform",
+   "track": "C"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-1": "plat8"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    83,
+    96
+   ],
+   "top_px": 176,
+   "bottom_px": 232,
+   "top": "hall",
+   "bottom": "platc",
+   "weight": 1,
+   "note": "north landing, front shaft"
+  },
+  {
+   "x_px": [
+    105,
+    118
+   ],
+   "top_px": 165,
+   "bottom_px": 221,
+   "top": "hall",
+   "bottom": "platc",
+   "weight": 1,
+   "note": "north landing, back shaft"
+  },
+  {
+   "x_px": [
+    215,
+    228
+   ],
+   "top_px": 161,
+   "bottom_px": 216,
+   "top": "hall",
+   "bottom": "plat8",
+   "weight": 1,
+   "note": "south landing, front shaft"
+  },
+  {
+   "x_px": [
+    237,
+    249
+   ],
+   "top_px": 150,
+   "bottom_px": 204,
+   "top": "hall",
+   "bottom": "plat8",
+   "weight": 1,
+   "note": "south landing, back shaft"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "px": [
+    [
+     252,
+     173
+    ],
+    [
+     300,
+     256
+    ]
+   ],
+   "top": "hall",
+   "bottom": "plat8"
+  },
+  {
+   "px": [
+    [
+     272,
+     161
+    ],
+    [
+     322,
+     244
+    ]
+   ],
+   "top": "hall",
+   "bottom": "plat8"
+  },
+  {
+   "px": [
+    [
+     190,
+     221
+    ],
+    [
+     237,
+     284
+    ]
+   ],
+   "top": "hall",
+   "bottom": "platc"
+  }
+ ],
+ "stair_notes": "the two escalators from the south landing to the Line 8 platform (pieces 6+10 and 5+9, split where the back rail passes in front) and the one from the north landing's front corner to the Cercanías platform (pieces 11+14)",
+ "exits": []
+}

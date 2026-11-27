@@ -1,0 +1,199 @@
+{
+  "station_file": "frontend/lab/pacifico.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pacifico.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "1",
+    "6"
+  ],
+  "blank": [
+    [
+      1200,
+      176,
+      1226,
+      199
+    ],
+    [
+      1128,
+      352,
+      1215,
+      396
+    ],
+    [
+      1780,
+      450,
+      1802,
+      472
+    ],
+    [
+      1003,
+      260,
+      1030,
+      284
+    ],
+    [
+      66,
+      558,
+      92,
+      582
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Doctor Esquerdo, impares",
+      "px": [
+        718,
+        94
+      ]
+    },
+    {
+      "name": "Doctor Esquerdo, pares",
+      "px": [
+        940,
+        128
+      ]
+    },
+    {
+      "name": "Sánchez Barcaíztegui",
+      "px": [
+        1622,
+        392
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        -50.8,
+        71.8
+      ],
+      "px": [
+        784,
+        72
+      ],
+      "note": "position from OSM's street lift (node 3257510595): CRTM's point for it is about 23 m off and projects 150 px from the drawn shaft"
+    }
+  ],
+  "street_px": {
+    "entrance": "Ascensor",
+    "crtm": [
+      -50.8,
+      71.8
+    ],
+    "y_px": 72,
+    "note": "top of the street lift shaft"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hall": {
+      "name": "Ticket halls and Doctor Esquerdo passage"
+    },
+    "hallL1": {
+      "name": "Line 1 ticket hall"
+    },
+    "land": {
+      "name": "Landing on the stairs down to line 6"
+    },
+    "l6mezz": {
+      "name": "Line 6 mezzanine"
+    },
+    "l1": {
+      "name": "Line 1 platforms",
+      "track": "1"
+    },
+    "l6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l1",
+    "-3": "l6"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        774,
+        794
+      ],
+      "top_px": 72,
+      "bottom_px": 148,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 2,
+      "note": "street lift (CRTM 'Ascensor') down to the Doctor Esquerdo hall"
+    },
+    {
+      "x_px": [
+        848,
+        873
+      ],
+      "top_px": 134,
+      "bottom_px": 276,
+      "top": "hall",
+      "bottom": "l6mezz",
+      "weight": 0,
+      "note": "from the paid landing behind the hall's west turnstiles (CRTM hall 'Dr. Esquerdo - Línea 6 - Ascensor') to the line 6 mezzanine; weight 0: as drawn it is 50-60% taller than the rails allow, and weighting it collapses the vertical scale (L6 at -63 m)"
+    },
+    {
+      "x_px": [
+        708,
+        734
+      ],
+      "top_px": 288,
+      "bottom_px": 373,
+      "top": "l6mezz",
+      "bottom": "l6",
+      "weight": 0,
+      "note": "mezzanine to the line 6 central platform; weight 0: as drawn it is 50-60% taller than the rails allow, and weighting it collapses the vertical scale (L6 at -63 m)"
+    }
+  ],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 16,
+      "top": "hallL1",
+      "bottom": "l1"
+    },
+    {
+      "comp": 19,
+      "top": "hallL1",
+      "bottom": "l1"
+    },
+    {
+      "px": [
+        [
+          1080,
+          130
+        ],
+        [
+          1022,
+          206
+        ]
+      ],
+      "top": "hallL1",
+      "bottom": "land",
+      "note": "pieces 15 and 17: one flight passing behind the corridor"
+    },
+    {
+      "comp": 21,
+      "top": "land",
+      "bottom": "l6mezz"
+    },
+    {
+      "comp": 23,
+      "top": "l6mezz",
+      "bottom": "l6"
+    },
+    {
+      "comp": 24,
+      "top": "l6mezz",
+      "bottom": "l6"
+    }
+  ],
+  "exits": [],
+  "depth_note": "No published depth for Pacífico was found (CRTM book, Comunidad de Madrid and Metro history PDFs, Wikipedia). Depths are the drawing's own fit: rails, the street lift and 30-degree stairs; vertical scale 12.3 px/m, 1.75x the plan scale."
+}

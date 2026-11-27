@@ -1,0 +1,240 @@
+{
+ "station": "montecarmelo",
+ "drawing_config": "scripts/drawings/montecarmelo.json",
+ "note": "Authored from Albert's 2D drawing 'Montecarmelo' (2024, titled 'Montecarlmelo'; no 3D model). Two side platforms (90 m). One Accés (a flight and a street lift side by side) comes down to an unpaid hall beside the paid hall that bridges the tracks at the platforms' middle; from it a flight and a lift down to each platform.",
+ "real_depths": {
+  "hall": {
+   "m": -9.0,
+   "source": "Halfway down: the street lift and the hall-to-platform lift are drawn the same height (87 px)."
+  },
+  "plat": {
+   "m": -18.0,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Montecarmelo page: 'La estación tiene una profundidad media de 18 metros'."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall over the tracks and the unpaid hall at the Accés",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ],
+   "note_join": "2 is the unpaid hall at the foot of the Accés flight and street lift, 1 the paid hall over the tracks past the gates"
+  },
+  {
+   "id": "plat-u",
+   "name": "Line 10 platform (side, drawn behind the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    4,
+    0
+   ],
+   "join_gap_px": 110
+  },
+  {
+   "id": "plat-l",
+   "name": "Line 10 platform (side, drawn in front of the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    6,
+    5,
+    3
+   ],
+   "join_gap_px": 60
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    4,
+    0,
+    6,
+    5,
+    3
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     400,
+     215
+    ]
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     472,
+     300
+    ]
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. Monasterio de Silos",
+   "crtm_m": 61,
+   "to": {
+    "floor": "hall",
+    "px": [
+     446,
+     245
+    ]
+   },
+   "note": "the Accés flight (7 and 8, split by the lift); its foot. At the door placed from the fitted drawing (network.EXIT_COORDS; the station file's entrance carries it), 61-62 m from CRTM's address point; low-medium confidence"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm_m": 62,
+   "to": {
+    "floor": "hall",
+    "px": [
+     485,
+     255
+    ]
+   },
+   "note": "street lift beside the flight, where the drawing puts it. At the door placed from the fitted drawing (network.EXIT_COORDS; the station file's entrance carries it), 61-62 m from CRTM's address point; low-medium confidence"
+  }
+ ],
+ "authored_path": "scripts/authored/montecarmelo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/montecarmelo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks",
+   "m": -9.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -18.0
+  }
+ ],
+ "entrance_names": [
+  "Avda. Monasterio de Silos",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> plat-u) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   1.1
+  ],
+  [
+   "link 1 (hall -> plat-l) start",
+   0.6
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (hall -> plat-u) start",
+   1.2
+  ],
+  [
+   "link 2 lift foot",
+   1.0
+  ],
+  [
+   "link 3 (hall -> plat-l) start",
+   1.4
+  ],
+  [
+   "link 3 lift foot",
+   6.4
+  ],
+  [
+   "entrance Avda. Monasterio de Silos",
+   0.4
+  ],
+  [
+   "entrance Ascensor",
+   0.9
+  ]
+ ]
+}

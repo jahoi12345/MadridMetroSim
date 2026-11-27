@@ -1,0 +1,133 @@
+{
+ "station_file": "frontend/lab/san-cipriano.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_cipriano.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   44,
+   200,
+   62,
+   218
+  ],
+  [
+   808,
+   442,
+   826,
+   460
+  ],
+  [
+   657,
+   222,
+   694,
+   256
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -62.12,
+    17.01
+   ],
+   "px": [
+    486.7,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the north platform's middle (placed at CRTM's 'Sentido Puerta de Arganda' point) along the direction the drawing shows as vertical, at its mid pixel. It pins the view's yaw at 331.6 deg (tilt 37.8), solved from the drawn track direction (0.938, 0.347) and the mezzanine's west edge across it (0.721, -0.693), which meet the track at right angles. A straight track leaves the yaw otherwise free."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -138.55,
+    -21.6
+   ],
+   "px": [
+    204.7,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end (piece 4), 57.5 m west of its middle along CRTM's track, for a 115 m platform (Line 9's six-car platforms, as at Vicálvaro and Valdebernardo; the south platform's drawn ends are level with these)"
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -23.75,
+    -14.74
+   ],
+   "px": [
+    768.7,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn east end (piece 7), 57.5 m east of its middle"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "crtm": [
+   -99.2,
+   -6.0
+  ],
+  "y_px": 149,
+  "note": "street level at the street lift: OSM's elevator node 4794233458 at (-99.2, -6.0) (9 m from CRTM's 'Ascensor' point) falls on the drawn tall shaft's column (u 361.6 against 360) at v 149 if the shaft's top face (v 102-111) stands 3.6 m above the street, as Albert draws them; the pares Accés top then comes out 9 m from OSM's 'San Cipriano, pares' node, a check"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "upper": {
+   "name": "Upper corridor (from the Accés)",
+   "source": "fit: flight 12 (the Accés's first flight)"
+  },
+  "hall": {
+   "name": "Hall and mezzanine over the tracks",
+   "source": "fit: flights 14, 16 and 17 at 28-29 deg, with the rails"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "source": "fit: the rails and flights 16 and 17"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 12,
+   "top": "street",
+   "bottom": "upper"
+  },
+  {
+   "comp": 14,
+   "top": "upper",
+   "bottom": "hall"
+  },
+  {
+   "comp": 16,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 17,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up. CRTM lists three entrances on one vestibule (228): 'San Cipriano, pares' (Calle de San Cipriano 44), 'San Cipriano, impares' (no. 55) and 'Ascensor' (no. 52, lift). CRTM's points are the street ADDRESSES' positions, not the doors: pares is 74 m west and impares 193 m east of OSM's doors (they are 290 m apart along Calle de San Cipriano, while the station is about 40 m across); network.EXIT_COORDS moves both exits to OSM's doors. OSM has the three doors at the station's west end, either side of Calle de San Cipriano: 'San Cipriano, pares' (node 4794233460, (-131.8, -8.7), south side, wheelchair=no), 'San Cipriano, impares' (4794233459, (-108.6, -35.1), north side) and the lift (4794233458, (-99.2, -6.0), wheelchair=yes; 9 m from CRTM's 'Ascensor'). The drawing shows one Accés: at this fit its top lands 9 m from OSM's pares door, so it is pares; impares is not drawn (it would come down to the upper corridor's north end, 10 m away). The tall shaft is the street lift (on OSM's door's column, u 361.6 against 360). None of the entrances is a fit point.",
+ "depth_note": "No published depth (CRTM: hall NIVEL -1, platforms -2). From the drawing, one set of levels fits every flight that can be read (12, 14, 16, 17): street 0, upper corridor -5.8 m, hall and mezzanine -11.4 m, platforms -17.9 m, at 10.2 px per m (2.2x the plan scale, Albert's usual stretch), with street level set at the street lift (OSM's door, shaft top 4 m above it). The long flight 14 (corridor to hall) and flights 16 (hall to north platform) and 17 (mezzanine to south platform) all run at 28-29 deg, and their drawn ends land within 1-3 m of the floors they join; the Accés (flights 12 and 13 with a landing) drops 5.8 m. The north platform is reached from the hall by flight 16 and by the small lift. Flight 15 (behind the small lift) is NOT read: its drawn ends sit 6 m or more from any pair of floors, nor is the platform-level area north of the tracks (piece 2) that the curved passage from the north platform leads to; both are left out. The lifts agree with Albert's usual 1-4 m of shaft standing above the top floor: the street lift reaches the hall, the small one goes from the hall to the north platform (its foot hidden under the hall) and the left one from the mezzanine to the south platform. Neighbours for comparison: Vicálvaro -20.7 m, Valdebernardo -18.4 m. Why the previous attempt failed: it took flight 14 for a corridor-to-platform flight and then the platform-level piece 2 as the way to the north platform; read as corridor-to-hall, with flight 16 to the north platform, every readable flight runs at 28-29 deg."
+}

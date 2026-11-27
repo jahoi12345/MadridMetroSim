@@ -1,0 +1,209 @@
+{
+ "station": "los-espartales",
+ "drawing_config": "scripts/drawings/los-espartales.json",
+ "note": "Authored from Albert's 2D drawing 'Los Espartales' (2024); no 3D model. Line 12 (MetroSur) with two side platforms and one vestibule at their west end: an unpaid hall (piece 0) where the Avenida de Rigoberta Menchú stairs (piece 6) and the street lift come down, the ticket barriers, then a paid hall that bridges the tracks (piece 1). From the bridge, flights run down along the track: one to the north platform (7; a second one behind the bridge is hidden and left out), two to the south platform (8 onto a landing, 9), and a lift to each. Depths from the drawing (hall -6.6 m, platforms -11.8 m); none is published.",
+ "real_depths": {
+  "hall": {
+   "m": -6.6,
+   "source": "From the drawing, not published: 48 px below the street (the street lift's 83 px less its ~35 px kiosk; the cut-short Rigoberta Menchú flight already rises 48 px at 30 deg) at 7.32 depth px per m, the scale the three platform flights give at 30 deg"
+  },
+  "plat": {
+   "m": -11.8,
+   "source": "From the drawing, not published: 38 px below the hall (see scripts/drawings/los-espartales.json, front shaft) at 7.32 depth px per m: 5.2 m, which clears the trains with little room to spare"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, barriers, and the paid hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; towards El Bercial, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     169,
+     204
+    ],
+    [
+     729,
+     413
+    ],
+    [
+     719,
+     426
+    ],
+    [
+     519,
+     351
+    ],
+    [
+     504,
+     371
+    ],
+    [
+     486,
+     364
+    ],
+    [
+     501,
+     345
+    ],
+    [
+     451,
+     326
+    ],
+    [
+     438,
+     344
+    ],
+    [
+     359,
+     314
+    ],
+    [
+     372,
+     297
+    ],
+    [
+     159,
+     217
+    ]
+   ],
+   "note": "the drawn platform (pieces 2, 4, 5, split where the front shaft and its flights are drawn in front) as one outline: track edge 3.2 m from the track axis, 3.8 m wide, with its two stair landings; 116 m between its drawn ends"
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; towards El Casar, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     184,
+     184
+    ],
+    [
+     748,
+     394
+    ],
+    [
+     757,
+     382
+    ],
+    [
+     563,
+     310
+    ],
+    [
+     577,
+     291
+    ],
+    [
+     549,
+     281
+    ],
+    [
+     535,
+     299
+    ],
+    [
+     193,
+     172
+    ]
+   ],
+   "note": "the drawn platform (piece 3, track edge 2.8 m from the track axis, 3.6 m wide, with its stair landing), run on west under the hall to the south platform's drawn end: 117 m. Its west part is hidden under the hall."
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     326,
+     245
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the bridge's south-west corner (drawn at 307-327 px), to the south platform: placed at its east edge, where the bridge above and the platform below both reach it"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     379,
+     203
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the bridge's north edge, to the north platform's part under the hall; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Rigoberta Menchú",
+   "to": {
+    "floor": "hall",
+    "px": [
+     171,
+     138
+    ]
+   },
+   "note": "piece 6, the flight labelled Accés; its foot on the unpaid hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     270,
+     166
+    ]
+   },
+   "note": "the street lift labelled Accés; its foot lands 0.9 m from CRTM's Ascensor"
+  }
+ ]
+}

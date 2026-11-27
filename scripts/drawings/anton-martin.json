@@ -1,0 +1,172 @@
+{
+ "station_file": "frontend/lab/anton-martin.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/anton_martin.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   660,
+   200,
+   700,
+   240
+  ],
+  [
+   142,
+   210,
+   160,
+   228
+  ],
+  [
+   990,
+   474,
+   1007,
+   492
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Magdalena",
+   "px": [
+    62,
+    48
+   ],
+   "note": "west Accés: top of flight 9. Placed at OSM's Magdalena node (614122995), 17 m east of CRTM's point: with CRTM's the fit put Amor de Dios 8 m off its drawn Accés and the platforms came out 102-106 m; with OSM's every Accés fits within a few px and the platforms come out 95-99 m",
+   "crtm": [
+    -0.9,
+    0.7
+   ]
+  },
+  {
+   "name": "Amor de Dios",
+   "px": [
+    402,
+    88
+   ],
+   "note": "north Accés: top of flight 10"
+  },
+  {
+   "name": "Atocha, impares",
+   "px": [
+    1015,
+    368
+   ],
+   "note": "east upper Accés: top of its first flight"
+  },
+  {
+   "name": "Atocha, pares",
+   "px": [
+    982,
+    428
+   ],
+   "note": "east lower Accés: top of its first flight"
+  }
+ ],
+ "entrances_note": "North points up. Magdalena and Amor de Dios at the west vestibule, the two Atocha Accés at the east one (the lower, more southerly one is pares). CRTM's and OSM's points agree within 8 m except Magdalena (17 m), which uses OSM's point.",
+ "street_px": {
+  "entrance": "Amor de Dios",
+  "y_px": 88,
+  "note": "top of flight 10"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corr": {
+   "name": "Magdalena corridor"
+  },
+  "hall": {
+   "name": "West vestibule (Antón Martín)"
+  },
+  "land": {
+   "name": "Landing over the tracks on the way to the south platform"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  },
+  "ehall": {
+   "name": "East vestibule (Atocha), over the tracks"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "corr"
+  },
+  {
+   "comp": 11,
+   "top": "corr",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     402,
+     88
+    ],
+    [
+     300,
+     147
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "Amor de Dios Accés, flight 10, a landing and a short flight, as one"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 14,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "ehall",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     827,
+     403
+    ],
+    [
+     776,
+     435
+    ]
+   ],
+   "top": "ehall",
+   "bottom": "plat",
+   "note": "the flight up from the south platform's east end (cut by the watermark, not a piece)"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/anton-martin.json (real_depths): platforms 10 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

@@ -1,0 +1,591 @@
+{
+ "station": "atocha",
+ "drawing_config": "scripts/drawings/atocha.json",
+ "note": "Authored from Albert's 2D drawing 'Atocha Renfe / Atocha Cercanías' (no 3D model). Depths from the BOE of 8 May 2008 (Atocha complex environmental statement): street +628, Metro hall +624, Line 1 platforms and the Cercanías vestibule +619, Cercanías footbridges +617, Cercanías platforms +611. The Cercanías platforms are included (line C) so the Metro-Cercanías walk exists; the high-speed (Puerta de Atocha) side is not modelled beyond the vestibule.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Metro and interchange hall (+624)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "vest",
+   "name": "Cercanías and high-speed vestibule (+619)",
+   "level": "plat",
+   "pieces": [
+    8,
+    9,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "pas",
+   "name": "Cercanías west footbridge (+617)",
+   "level": "pas",
+   "pieces": [
+    15
+   ]
+  },
+  {
+   "id": "C-A",
+   "name": "Cercanías platform (northernmost)",
+   "level": "cplat",
+   "line": "C",
+   "px": [
+    [
+     645,
+     673
+    ],
+    [
+     1393,
+     881
+    ],
+    [
+     1393,
+     889
+    ],
+    [
+     645,
+     681
+    ]
+   ],
+   "note": "outline along the platform's drawn pieces (line fitted to them), from its drawn west end (mostly hidden under stairs) to its east end"
+  },
+  {
+   "id": "C-B",
+   "name": "Cercanías platform (2nd from north)",
+   "level": "cplat",
+   "line": "C",
+   "px": [
+    [
+     603,
+     694
+    ],
+    [
+     1353,
+     902
+    ],
+    [
+     1353,
+     910
+    ],
+    [
+     603,
+     702
+    ]
+   ],
+   "note": "outline along the platform's drawn pieces (line fitted to them), from its drawn west end (mostly hidden under stairs) to its east end"
+  },
+  {
+   "id": "C-C",
+   "name": "Cercanías platform (middle)",
+   "level": "cplat",
+   "line": "C",
+   "px": [
+    [
+     563,
+     715
+    ],
+    [
+     1313,
+     924
+    ],
+    [
+     1313,
+     932
+    ],
+    [
+     563,
+     723
+    ]
+   ],
+   "note": "outline along the platform's drawn pieces (line fitted to them), from its drawn west end (mostly hidden under stairs) to its east end"
+  },
+  {
+   "id": "C-D",
+   "name": "Cercanías platform (2nd from south)",
+   "level": "cplat",
+   "line": "C",
+   "px": [
+    [
+     523,
+     736
+    ],
+    [
+     1273,
+     945
+    ],
+    [
+     1273,
+     954
+    ],
+    [
+     523,
+     745
+    ]
+   ],
+   "note": "outline along the platform's drawn pieces (line fitted to them), from its drawn west end (mostly hidden under stairs) to its east end"
+  },
+  {
+   "id": "C-E",
+   "name": "Cercanías platform (southernmost)",
+   "level": "cplat",
+   "line": "C",
+   "px": [
+    [
+     483,
+     758
+    ],
+    [
+     1233,
+     967
+    ],
+    [
+     1233,
+     975
+    ],
+    [
+     483,
+     767
+    ]
+   ],
+   "note": "outline along the platform's drawn pieces (line fitted to them), from its drawn west end (mostly hidden under stairs) to its east end"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    3,
+    5,
+    6,
+    7
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 37,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-low"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     645,
+     236
+    ]
+   },
+   "to": {
+    "floor": "L1-low"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     606,
+     256
+    ]
+   },
+   "to": {
+    "floor": "L1-high",
+    "px": [
+     565,
+     344
+    ]
+   },
+   "width": 2.5,
+   "note": "dark flight (underside, not a piece) from the paid hall's south landing down to the south platform's west end. Ends placed so the flight is about 14 m long in plan: Albert draws the platforms far wider than the 5 m strips, so his landing and foot sit ~30 m south of the strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     628,
+     258
+    ]
+   },
+   "to": {
+    "floor": "L1-high"
+   },
+   "note": "the inclined lift beside that flight (drawn light blue, diagonal); modelled as a lift from its top"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L1-high",
+    "px": [
+     540,
+     340
+    ]
+   },
+   "to": {
+    "floor": "vest",
+    "px": [
+     532,
+     398
+    ]
+   },
+   "width": 4,
+   "note": "level, through the Metro ticket barriers at the platform's west end into the vestibule (BOE: the Metro is reached from the +619 vestibule 'a cota de los andenes')"
+  },
+  {
+   "kind": "stairs",
+   "piece": 38,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "vest"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 43,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "vest"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 40,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "vest"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 49,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "pas"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 64,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "C-D"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 67,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "C-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     650,
+     449
+    ]
+   },
+   "to": {
+    "floor": "C-A",
+    "px": [
+     650,
+     677
+    ]
+   },
+   "note": "escalator pair 59 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     681,
+     492
+    ]
+   },
+   "to": {
+    "floor": "C-B",
+    "px": [
+     681,
+     719
+    ]
+   },
+   "note": "escalator pair 60 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     641,
+     513
+    ]
+   },
+   "to": {
+    "floor": "C-C",
+    "px": [
+     641,
+     740
+    ]
+   },
+   "note": "escalator pair 57 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     600,
+     533
+    ]
+   },
+   "to": {
+    "floor": "C-D",
+    "px": [
+     600,
+     760
+    ]
+   },
+   "note": "escalator pair 54 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     560,
+     554
+    ]
+   },
+   "to": {
+    "floor": "C-E",
+    "px": [
+     560,
+     781
+    ]
+   },
+   "note": "escalator pair 52 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1038,
+     556
+    ]
+   },
+   "to": {
+    "floor": "C-A",
+    "px": [
+     1038,
+     783
+    ]
+   },
+   "note": "escalator pair 78 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     996,
+     576
+    ]
+   },
+   "to": {
+    "floor": "C-B",
+    "px": [
+     996,
+     804
+    ]
+   },
+   "note": "escalator pair 77 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     956,
+     597
+    ]
+   },
+   "to": {
+    "floor": "C-C",
+    "px": [
+     956,
+     824
+    ]
+   },
+   "note": "escalator pair 75 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     915,
+     617
+    ]
+   },
+   "to": {
+    "floor": "C-D",
+    "px": [
+     915,
+     844
+    ]
+   },
+   "note": "escalator pair 72 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     873,
+     637
+    ]
+   },
+   "to": {
+    "floor": "C-E",
+    "px": [
+     873,
+     865
+    ]
+   },
+   "note": "escalator pair 70 (drawn as a long flight from the frame's edge): its foot on the platform, its top on the vestibule frame about 14 m north in plan. As a 'piece' the drawn top is unprojected far from the foot, since Albert stretches the Cercanías rows apart (a 50-120 m 'stair')"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1303,
+     652
+    ]
+   },
+   "to": {
+    "floor": "C-A"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1262,
+     674
+    ]
+   },
+   "to": {
+    "floor": "C-B"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1221,
+     695
+    ]
+   },
+   "to": {
+    "floor": "C-C"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1180,
+     716
+    ]
+   },
+   "to": {
+    "floor": "C-D"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1139,
+     738
+    ]
+   },
+   "to": {
+    "floor": "C-E"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Alfonso XII",
+   "to": {
+    "floor": "hall",
+    "px": [
+     437,
+     192
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     462,
+     194
+    ]
+   }
+  },
+  {
+   "name": "Paseo Infanta Isabel",
+   "to": {
+    "floor": "hall",
+    "px": [
+     795,
+     244
+    ]
+   }
+  }
+ ]
+}

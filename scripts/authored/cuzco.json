@@ -1,0 +1,39 @@
+{
+ "station": "cuzco",
+ "drawing_config": "scripts/drawings/cuzco.json",
+ "note": "Authored from Albert's 2D drawing 'Cuzco' (2024; no 3D model). North points down and left; the line runs under the Castellana. Two side platforms. One vestibule south of the platforms, under the Castellana, with an Accés each side of the road; past the gates, one flight down to a landing over the tracks at the platforms' south end, then a flight down to each platform. No lifts.",
+ "real_depths": {
+  "hall": {"m": -4.73, "source": "Drawing fit -4.41 m scaled by 1.073, the factor that puts the platforms at the published depth (below)."},
+  "land": {"m": -13.66, "source": "Drawing fit -12.73 m scaled by 1.073; 8.3 m over the platforms, which it bridges."},
+  "plat": {"m": -22.0, "source": "Line 10 platforms 22 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes en estaciones de la Línea 10 (incluye ampliación)' (read off the bar by pixel, 22.4 m; about ±1 m). Drawing alone: -20.50 m"}
+ },
+ "floors": [
+  {"id": "hall", "name": "Vestibule under the Castellana (both Accés)", "level": "hall", "pieces": [0, 1],
+   "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"},
+  {"id": "land", "name": "Landing over the tracks at the platforms' south end", "level": "land", "pieces": [2]},
+  {"id": "L10-PUERTA-DEL-SUR", "name": "Line 10 platform, Sentido Puerta del Sur (side, east)", "level": "plat", "line": "10", "pieces": [3],
+   "clip_px": [[160, 671], [760, 441], [760, 500], [160, 730]],
+   "note_clip": "clipped below the platform's drawn back edge (y = 489 - 0.383 (x - 630)); the arm to flight 7, drawn in the same piece, is its own floor"},
+  {"id": "arm-e", "name": "Corridor from the east platform to flight 7", "level": "plat", "pieces": [3],
+   "clip_px": [[570, 440], [645, 440], [645, 483], [570, 512]]},
+  {"id": "L10-TRES-OLIVOS", "name": "Line 10 platform, Sentido Tres Olivos (side, west)", "level": "plat", "line": "10", "pieces": [4],
+   "clip_px": [[190, 660], [790, 430], [790, 490], [190, 720]],
+   "note_clip": "clipped above the platform's drawn outer edge (y = 537 - 0.383 (x - 671)); the arm to flight 9 is its own floor"},
+  {"id": "arm-w", "name": "Corridor from the west platform to flight 9", "level": "plat", "pieces": [4],
+   "clip_px": [[640, 551], [760, 505], [760, 620], [640, 620]]}
+ ],
+ "platform_sets": [
+  {"line": "10", "level": "plat", "pieces": [3, 4], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 8, "from": {"floor": "hall"}, "to": {"floor": "land"}},
+  {"kind": "stairs", "piece": 7, "from": {"floor": "land"}, "to": {"floor": "arm-e"}},
+  {"kind": "stairs", "piece": 9, "from": {"floor": "land"}, "to": {"floor": "arm-w"}},
+  {"kind": "passage", "from": {"floor": "arm-e", "px": [605, 493]}, "to": {"floor": "L10-PUERTA-DEL-SUR", "px": [605, 506]}, "note": "where the corridor meets the east platform"},
+  {"kind": "passage", "from": {"floor": "arm-w", "px": [660, 548]}, "to": {"floor": "L10-TRES-OLIVOS", "px": [660, 534]}, "note": "where the corridor meets the west platform"}
+ ],
+ "entrances": [
+  {"name": "Paseo Castellana, pares", "crtm": [3.5, 5.8], "crtm_m": 17.3, "to": {"floor": "hall", "px": [1026, 147]}, "note": "east Accés, flight 5's foot; top at OSM's node 2937870467"},
+  {"name": "Paseo Castellana, impares", "crtm": [-43.4, 4.7], "crtm_m": 9.9, "to": {"floor": "hall", "px": [1160, 300]}, "note": "west Accés, flight 6's foot; top at OSM's node 2937870466"}
+ ]
+}

@@ -1,0 +1,266 @@
+{
+  "station_file": "scripts/drawings/el-casar.station.json",
+  "station_file_note": "frontend/lab/el-casar.json plus OSM's Cercanías tracks as line key '2' (see that file's note)",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_casar.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "12",
+    "2"
+  ],
+  "fit_tracks_note": "Line 12 (CRTM's track is within ~2 m of OSM's) and the Cercanías C-3 rails from OSM (key '2'). Line 3 is left out: CRTM's track for the 2025 extension leans the other way to OSM's and the drawn rails, and with OSM's Line 3 added the fitter settles on a degenerate 86-degree tilt",
+  "track_colours": {
+    "12": [
+      175,
+      159,
+      0
+    ],
+    "2": [
+      212,
+      0,
+      0
+    ]
+  },
+  "blank": [
+    [
+      328,
+      462,
+      348,
+      480
+    ],
+    [
+      562,
+      660,
+      642,
+      700
+    ],
+    [
+      598,
+      869,
+      616,
+      887
+    ],
+    [
+      1196,
+      479,
+      1214,
+      497
+    ]
+  ],
+  "blank_note": "line badges (3, 12) beside the tunnel arrows and under the title",
+  "entrances_px": [
+    {
+      "name": "C. Gitanilla",
+      "px": [
+        968,
+        130
+      ],
+      "note": "top of the right-hand street flight (piece 17) labelled Accés"
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        50.69,
+        47.49
+      ],
+      "px": [
+        937,
+        163
+      ],
+      "note": "the tall street lift beside the Gitanilla flights"
+    },
+    {
+      "name": "Avda. del Casar",
+      "px": [
+        840,
+        486
+      ],
+      "note": "top of the flight labelled Accés at the lower left (piece 22)"
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        -16.56,
+        23.5
+      ],
+      "px": [
+        1007,
+        428
+      ],
+      "note": "the street lift whose top the lower-right Accés label points to"
+    },
+    {
+      "name": "control point: Cercanías east platform, north end of its widening",
+      "crtm": [
+        23.0,
+        -20.0
+      ],
+      "px": [
+        700,
+        392
+      ],
+      "note": "not an entrance. OSM way 432334557 (east Cercanías platform) widens between (23.0, 20.0 N) and (29.8, -42.9 N); the drawn platform (piece 0) widens between x = 700 and 945 px. Only the horizontal pixel is used"
+    },
+    {
+      "name": "control point: Cercanías east platform, south end of its widening",
+      "crtm": [
+        29.8,
+        42.9
+      ],
+      "px": [
+        945,
+        288
+      ],
+      "note": "as above, the widening's south outer corner"
+    }
+  ],
+  "entrances_note": "North points down-left: Line 3 (east of the Cercanías) is drawn upper left, Line 12 (west) lower right. The two top flights (pieces 17, 18) and the tall lift are C. Gitanilla and its Ascensor (CRTM 51 m east, 48 m south); the lower-left flight (piece 22) is Avda. del Casar and the lower-right Accés lift the west Ascensor, matching OSM's Avenida El Casar escalator and street lift on the west side of the underpass. CRTM's 'RENFE' (level -1, 100 m west) is the internal link to the Cercanías, which are modelled here, so it is not used as a street entrance",
+  "street_px": {
+    "crtm": [
+      50.69,
+      47.49
+    ],
+    "y_px": 163,
+    "note": "top of the Gitanilla street lift"
+  },
+  "depth_mode": "remap",
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "cerc": {
+      "name": "Cercanías C-3 platforms (at grade)",
+      "track": "2"
+    },
+    "hall": {
+      "name": "Halls and the underpass under the Cercanías"
+    },
+    "p3": {
+      "name": "Line 3 platforms and the L3/L12 interchange passage",
+      "track": "3"
+    },
+    "p12": {
+      "name": "Line 12 platforms and the interchange corridor",
+      "track": "12"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "p3"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        925,
+        948
+      ],
+      "top_px": 163,
+      "bottom_px": 258,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "Gitanilla street lift"
+    },
+    {
+      "x_px": [
+        996,
+        1018
+      ],
+      "top_px": 426,
+      "bottom_px": 520,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "west street lift (Accés)"
+    },
+    {
+      "x_px": [
+        996,
+        1019
+      ],
+      "top_px": 329,
+      "bottom_px": 419,
+      "top": "cerc",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "west Cercanías platform to the hall"
+    },
+    {
+      "x_px": [
+        788,
+        810
+      ],
+      "top_px": 255,
+      "bottom_px": 340,
+      "top": "hall",
+      "bottom": "p3",
+      "weight": 1,
+      "note": "Line 3 hall to the west Line 3 platform"
+    },
+    {
+      "x_px": [
+        1072,
+        1094
+      ],
+      "top_px": 560,
+      "bottom_px": 648,
+      "top": "hall",
+      "bottom": "p12",
+      "weight": 0.5,
+      "note": "Line 12 hall to the west Line 12 platform (my reading)"
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "cerc",
+      "m": -0.5,
+      "weight": 1,
+      "source": "OSM: the Cercanías platforms' lifts and escalators (nodes 11821340894, 11821340896; ways 1272984592, 1272984594) are tagged level 0;-1, i.e. the C-3 platforms are at street level, with the 2017 underpass below (CRTM, 3 Mar 2017: 'acceso peatonal subterráneo que evita las vías de la C-3'). Set 0.5 m below the street, as at Príncipe Pío and Méndez Álvaro, so the builder does not treat the platforms as street"
+    },
+    {
+      "level": "p3",
+      "m": -14.0,
+      "weight": 1,
+      "source": "Comunidad de Madrid press release on the Line 3 extension (comunidad.madrid/node/62374): 'El vestíbulo y los niveles de andenes serán de 90 metros con 4,5 metros de anchura y 14 de profundidad a nivel de calle'. The wording is ambiguous (it may be the box's depth rather than the platform's); the drawing alone gives -15.0 m for the Line 3 platforms, so the two agree to about 1 m"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 17,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 22,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 19,
+      "top": "hall",
+      "bottom": "p3"
+    },
+    {
+      "comp": 20,
+      "top": "hall",
+      "bottom": "p3"
+    },
+    {
+      "comp": 21,
+      "top": "cerc",
+      "bottom": "hall"
+    },
+    {
+      "comp": 23,
+      "top": "hall",
+      "bottom": "p12"
+    },
+    {
+      "comp": 24,
+      "top": "hall",
+      "bottom": "p12"
+    }
+  ],
+  "exits": [],
+  "depth_note": "Drawing alone (lifts, the Line 12 and Cercanías rails, stair slopes): Cercanías -1.5, halls -7.9, Line 12 -11.4, Line 3 -15.0 m. Remapped through the two anchors: Cercanías -0.5 and Line 3 -14 m; the halls and Line 12 follow by interpolation. No published depth for the halls or Line 12 was found (BOE, CRTM PDFs, Comunidad de Madrid)"
+}

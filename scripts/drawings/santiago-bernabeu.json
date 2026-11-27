@@ -1,0 +1,43 @@
+{
+ "station_file": "frontend/lab/santiago-bernabeu.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/santiago_bernabeu.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["10"],
+ "track_colours": {"10": [1, 83, 150]},
+ "blank": [[674, 553, 713, 592], [1271, 488, 1291, 507], [393, 829, 412, 848]],
+ "blank_note": "line 10 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "Paseo Castellana, impares", "crtm": [-31.3, -284.3], "px": [1598, 50], "note": "north-east end, the Accés up and left of hall 0: top of flight 10"},
+  {"name": "Paseo Castellana, pares", "crtm": [10.06, -245.25], "px": [1564, 253], "note": "north-east end, the short Accés at the end of the corridor down and right of hall 0"},
+  {"name": "Plaza de Lima", "px": [108, 625], "note": "south-west end, top of corridor 6 (up and left of hall 9)"},
+  {"name": "Paseo Castellana, pares", "crtm": [-1.22, 15.78], "px": [350, 803], "note": "south-west end, top of flight 18"}
+ ],
+ "entrances_note": "North points up and right (the drawing's arrow); the line runs under the Castellana, north (Tres Olivos) up and right. Two Accés at each end. The west ones (up and left in the drawing) are Plaza de Lima (south) and Castellana impares (north); the east ones Castellana pares.",
+ "street_px": {"entrance": "Paseo Castellana, impares", "crtm": [-31.3, -284.3], "y_px": 50, "note": "top of flight 10, at OSM's door (node 11837233994; CRTM's point is 37 m south, see entrances_note)"},
+ "levels": {
+  "street": {"name": "Street"},
+  "hall_ne": {"name": "North-east vestibule"},
+  "l2": {"name": "North-east landing (between flights 11 and 12)"},
+  "l3": {"name": "North-east landing over the platforms' end (flights 13 and 14)"},
+  "hall_sw": {"name": "South-west vestibule"},
+  "l8": {"name": "South-west landing and passage over the tracks"},
+  "plat": {"name": "Line 10 platforms", "track": "10"}
+ },
+ "crtm_levels": {"-1": "hall_ne", "-2": "plat"},
+ "lifts": [],
+ "stairs": [
+  {"comp": 10, "top": "street", "bottom": "hall_ne"},
+  {"comp": 11, "top": "hall_ne", "bottom": "l2"},
+  {"comp": 12, "top": "l2", "bottom": "l3"},
+  {"comp": 13, "top": "l3", "bottom": "plat"},
+  {"comp": 14, "top": "l3", "bottom": "plat"},
+  {"comp": 18, "top": "street", "bottom": "hall_sw"},
+  {"comp": 15, "top": "hall_sw", "bottom": "l8"},
+  {"comp": 16, "top": "l8", "bottom": "plat"},
+  {"comp": 17, "top": "l8", "bottom": "plat"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/santiago-bernabeu.json (real_depths): platforms 22 m below the street from the COAM Urbanismo no. 33 Line 10 chart (bar 'Lima', the station's name until 1997); the drawing only places the pieces.",
+ "floors": {},
+ "exits": []
+}

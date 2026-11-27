@@ -1,0 +1,197 @@
+{
+ "station": "alonso-cano",
+ "drawing_config": "scripts/drawings/alonso-cano.json",
+ "note": "Authored from Albert's 2D drawing (Alonso Cano 2024; no 3D model). North points up-left. Two side platforms. One level holds the vestibule (piece 2, unpaid) and, beyond the barriers, the mezzanine over the tracks (4). The street lift comes down into the vestibule; the Ponzano stair and the passage from the Alonso Cano entrance (piece 0, with flight 11) meet on a landing above flight 12 down to the vestibule. From the mezzanine: a stair at its west end (13) and a lift to the north platform; a stair (14), an escalator (the thin flight with the green arrow, too small to be a piece) and a lift to the south platform. Left out: a short flight at the mezzanine's back edge, beside a stairwell (it may be a second way down to the north platform; its ends can't be read). Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "corr",
+   "name": "Passage from the Alonso Cano entrance",
+   "level": "corr",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and mezzanine",
+   "level": "hall",
+   "pieces": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "n-wide",
+   "name": "North platform, wide part as drawn",
+   "level": "l7",
+   "pieces": [
+    1,
+    5,
+    7
+   ],
+   "join_gap_px": 80
+  },
+  {
+   "id": "s-wide",
+   "name": "South platform, wide part as drawn",
+   "level": "l7",
+   "pieces": [
+    3,
+    6,
+    8,
+    9
+   ],
+   "join_gap_px": 80
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "corr",
+    "px": [
+     612,
+     147
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     497,
+     258
+    ]
+   },
+   "note": "flights 11 and 12, with the landing where the Ponzano stair comes in"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "n-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     296,
+     356
+    ]
+   },
+   "to": {
+    "floor": "s-wide",
+    "px": [
+     352,
+     377
+    ]
+   },
+   "note": "thin flight with the green arrow, from the mezzanine's front edge down to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     394,
+     312
+    ]
+   },
+   "to": {
+    "floor": "s-wide"
+   },
+   "note": "front shaft, mezzanine to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     309,
+     300
+    ]
+   },
+   "to": {
+    "floor": "L7-high"
+   },
+   "note": "back shaft, mezzanine to the north platform; its foot is hidden, so the shaft is placed where it stands over the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "José Abascal - Alonso Cano",
+   "to": {
+    "floor": "corr",
+    "px": [
+     726,
+     128
+    ]
+   },
+   "crtm": [
+    70.4,
+    8.6
+   ],
+   "note": "street point from OSM (subway_entrance node); CRTM's is 19 m east"
+  },
+  {
+   "name": "José Abascal - Ponzano",
+   "to": {
+    "floor": "hall",
+    "px": [
+     497,
+     258
+    ]
+   },
+   "crtm": [
+    40.9,
+    6.5
+   ],
+   "note": "street point from OSM; CRTM's is 10 m west"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     506,
+     288
+    ]
+   },
+   "crtm": [
+    20.4,
+    4.4
+   ],
+   "note": "street lift at OSM's position; CRTM's is 17 m west"
+  }
+ ]
+}

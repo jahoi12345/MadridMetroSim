@@ -1,0 +1,258 @@
+{
+ "station_file": "frontend/lab/bilbao.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/bilbao.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1",
+  "4"
+ ],
+ "track_colours": {
+  "4": [
+   168,
+   80,
+   24
+  ]
+ },
+ "blank": [
+  [
+   85,
+   468,
+   100,
+   486
+  ],
+  [
+   182,
+   488,
+   199,
+   506
+  ],
+  [
+   662,
+   609,
+   680,
+   627
+  ],
+  [
+   750,
+   512,
+   790,
+   548
+  ],
+  [
+   1158,
+   262,
+   1174,
+   278
+  ],
+  [
+   790,
+   512,
+   828,
+   548
+  ]
+ ],
+ "blank_note": "line badges (1 and 4) beside the tunnel arrows and in the title",
+ "entrances_px": [
+  {
+   "name": "Fuencarral",
+   "px": [
+    258,
+    255
+   ]
+  },
+  {
+   "name": "Manuela Malasaña",
+   "px": [
+    50,
+    376
+   ]
+  },
+  {
+   "name": "Luchana - Ascensor",
+   "px": [
+    302,
+    294
+   ]
+  },
+  {
+   "name": "Luchana, impares",
+   "px": [
+    1712,
+    45
+   ],
+   "note": "far stair (piece 21); OSM names this point 'Trafalgar'"
+  },
+  {
+   "name": "Trafalgar",
+   "px": [
+    1360,
+    100
+   ],
+   "note": "upper stair (piece 22); OSM names this point 'Luchana Impares'"
+  },
+  {
+   "name": "Francisco de Rojas",
+   "px": [
+    1336,
+    172
+   ]
+  }
+ ],
+ "entrances_note": "Matched by position: the north-west stair (piece 26) is Fuencarral, the long side-on stair at the far left is Manuela Malasaña, the shaft labelled Accés is the street lift. The swapped Trafalgar/Francisco de Rojas reading fits worse (entrances 2.7 m vs 2.2 m).",
+ "street_px": {
+  "entrance": "Luchana - Ascensor",
+  "y_px": 294,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Central hall (Glorieta de Bilbao)"
+  },
+  "l4": {
+   "name": "Line 4 platforms",
+   "track": "4"
+  },
+  "l1": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  },
+  "mid": {
+   "name": "Lift distributor corridor under line 4"
+  },
+  "luch": {
+   "name": "Luchana vestibule"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l1"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    296,
+    309
+   ],
+   "top_px": 294,
+   "bottom_px": 385,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Luchana - Ascensor)"
+  },
+  {
+   "x_px": [
+    425,
+    445
+   ],
+   "top_px": 335,
+   "bottom_px": 462,
+   "top": "hall",
+   "bottom": "mid",
+   "weight": 1,
+   "note": "two distributor lifts side by side, hall to the corridor under line 4"
+  },
+  {
+   "x_px": [
+    635,
+    650
+   ],
+   "top_px": 342,
+   "bottom_px": 417,
+   "top": "l1",
+   "bottom": "mid",
+   "weight": 1,
+   "note": "line 1 near platform to the distributor corridor"
+  },
+  {
+   "x_px": [
+    421,
+    435
+   ],
+   "top_px": 531,
+   "bottom_px": 614,
+   "top": "l4",
+   "bottom": "mid",
+   "weight": 1,
+   "note": "line 4 near platform to the distributor corridor (shaft hidden behind the platform in the middle)"
+  },
+  {
+   "x_px": [
+    363,
+    376
+   ],
+   "top_px": 462,
+   "bottom_px": 552,
+   "top": "l4",
+   "bottom": "mid",
+   "weight": 1,
+   "note": "line 4 far platform to the distributor corridor (lower part visible below the near platform)"
+  },
+  {
+   "x_px": [
+    618,
+    630
+   ],
+   "top_px": 273,
+   "bottom_px": 318,
+   "top": "hall",
+   "bottom": "l1",
+   "weight": 0,
+   "note": "line 1 far platform lift: its top level is unclear (the loop corridor behind the platform), so unweighted"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth found (CRTM Plan de Intercambiadores and the other PDFs only name Bilbao; Comunidad de Madrid's 2017-2019 releases on its 7 lifts give no depths). Depths come from the drawing: the street lift, four further lift shafts, both lines' rails and stair slopes, which agree to about 1 m. The press release's 7 lifts (1 street, 2 distributors, 4 to platforms) match the shafts drawn.",
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 26,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 30,
+   "top": "hall",
+   "bottom": "l4"
+  },
+  {
+   "comp": 29,
+   "top": "l1",
+   "bottom": "mid"
+  },
+  {
+   "comp": 24,
+   "top": "luch",
+   "bottom": "l1"
+  },
+  {
+   "comp": 25,
+   "top": "luch",
+   "bottom": "l1"
+  },
+  {
+   "comp": 21,
+   "top": "street",
+   "bottom": "luch"
+  },
+  {
+   "comp": 22,
+   "top": "street",
+   "bottom": "luch"
+  },
+  {
+   "comp": 23,
+   "top": "street",
+   "bottom": "luch"
+  },
+  {
+   "comp": 31,
+   "top": "hall",
+   "bottom": "l4"
+  }
+ ],
+ "exits": []
+}

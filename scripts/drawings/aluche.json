@@ -1,0 +1,158 @@
+{
+ "station_file": "frontend/lab/aluche.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aluche.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "5"
+ ],
+ "track_colours": {
+  "5": [
+   113,
+   200,
+   55
+  ]
+ },
+ "blank": [],
+ "entrances_px": [
+  {
+   "name": "Maqueda",
+   "crtm": [
+    -6.06,
+    -37.92
+   ],
+   "px": [
+    1375,
+    108
+   ]
+  },
+  {
+   "name": "Terminal Autobuses",
+   "crtm": [
+    31.85,
+    18.67
+   ],
+   "px": [
+    1690,
+    272
+   ]
+  },
+  {
+   "name": "Terminal Autobuses",
+   "crtm": [
+    31.69,
+    36.38
+   ],
+   "px": [
+    1650,
+    352
+   ]
+  },
+  {
+   "name": "Avda. Poblados",
+   "crtm": [
+    11.63,
+    27.38
+   ],
+   "px": [
+    1470,
+    368
+   ]
+  },
+  {
+   "name": "control point: C-5 escalator foot, north-west platform",
+   "crtm": [
+    -77.6,
+    -10.3
+   ],
+   "px": [
+    745,
+    293
+   ],
+   "note": "not an entrance: OSM escalator 1153739923's foot on the north-west C-5 platform (OSM way 1153739935), at the foot of stair piece 10; only its horizontal position is used"
+  },
+  {
+   "name": "control point: C-5 escalator foot, south-east platform",
+   "crtm": [
+    -68.7,
+    0.5
+   ],
+   "px": [
+    872,
+    363
+   ],
+   "note": "not an entrance: OSM escalator 1153739924's foot on the south-east C-5 platform (OSM way 1153739936), at the foot of stair piece 13; only its horizontal position is used"
+  }
+ ],
+ "street_px": {
+  "entrance": "Avda. Poblados",
+  "crtm": [
+   11.63,
+   27.38
+  ],
+  "y_px": 365
+ },
+ "levels": {
+  "street": {
+   "name": "Street (Plaza de Aluche, Avenida de los Poblados)"
+  },
+  "plat": {
+   "name": "Line 5 island platform (on the viaduct)",
+   "track": "5"
+  },
+  "hall": {
+   "name": "Metro vestibules under the viaduct"
+  },
+  "renfe": {
+   "name": "Renfe vestibule and Cercanias hall"
+  },
+  "cplat": {
+   "name": "C-5 Cercanias platforms"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-1": "renfe",
+  "1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1600,
+    1620
+   ],
+   "top_px": 320,
+   "bottom_px": 378,
+   "top": "plat",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "lift at the platform's south-east end (cube on the platform), shaft down to the Avenida de los Poblados vestibule"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "renfe",
+   "bottom": "cplat"
+  },
+  {
+   "comp": 13,
+   "top": "renfe",
+   "bottom": "cplat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "renfe"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "renfe"
+  }
+ ],
+ "exits": [],
+ "entrances_note": "North arrow up; Line 5 (viaduct) runs north-west to south-east, the C-5 (underground) at right angles to it. Matched by horizontal position after a first fit: Maqueda (both CRTM rows, same point) = the Accés on the platform's north-east side at the north-west end; Terminal Autobuses (31.85, 18.67) = the north-east Accés at the south-east end; Terminal Autobuses (31.69, 36.38) and Avda. Poblados (hall 147) = the Accés of the south-east vestibule; Avda. Poblados (hall 146) = the Accés beside the Renfe vestibule; Acceso RENFE = the Accés at the end of the underground corridor. The two control points are OSM's C-5 escalator feet (ways 1153739923/1153739924), matched to the feet of stairs 10 and 13: without them the straight Line 5 rails leave the tilt free (it ran to 86 degrees).",
+ "depth_note": "No published depths found (CRTM book PDFs, plan_int.pdf has Aluche's history but no levels, Wikipedia). All levels are from the drawing: the Line 5 rails, the south-east lift (58 px) and the stair slopes; the street is set at the south-east vestibule's Accés (that vestibule is at grade under the viaduct). Result: platform +8.9 m (on the viaduct), vestibules -0.7 m, Renfe corridor -8.3 m, C-5 platforms -15.7 m."
+}

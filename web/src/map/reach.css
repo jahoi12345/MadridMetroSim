@@ -1,0 +1,127 @@
+/* Travel-time map (reach.js, ReachCard.jsx), drawn like a topographic map: filled "within N min" bands with a line
+   at every step. One sequential ramp, near = strong, far = pale and fading into the map (dark mode: near = bright,
+   far = dim), turning from teal through green to gold (dark: yellow through green and teal to violet) so steps next to each other differ in hue as well as
+   lightness. Teal, not blue, at the near end: the EMT bus lines under it are blue. The ramp is interpolated in
+   OKLab through these anchors to the map's number of steps (reachContours.ramp). Unreached: no fill, the bare map.
+   --reach-alpha is the whole fill pane's opacity, so streets, lines and stations still read through it. */
+:root {
+  --reach-ramp: #0c4a5e #1b8189 #4aae86 #a9d26a #f0c94a;
+  --reach-alpha: .62;
+  --reach-line: rgba(18, 40, 48, .42); --reach-line-major: rgba(12, 34, 42, .8);
+  --reach-label: #12303a; --reach-label-bg: rgba(255, 255, 255, .9);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --reach-ramp: #fde96b #a6d96a #4cbc8c #2e9bb0 #4f73c9 #7d5bc0;
+    --reach-alpha: .6;
+    --reach-line: rgba(225, 240, 235, .36); --reach-line-major: rgba(235, 248, 242, .8);
+    --reach-label: #eaf5f0; --reach-label-bg: rgba(18, 24, 28, .88);
+  }
+}
+:root[data-theme="dark"] {
+  --reach-ramp: #fde96b #a6d96a #4cbc8c #2e9bb0 #4f73c9 #7d5bc0;
+  --reach-alpha: .6;
+  --reach-line: rgba(225, 240, 235, .36); --reach-line-major: rgba(235, 248, 242, .8);
+  --reach-label: #eaf5f0; --reach-label-bg: rgba(18, 24, 28, .88);
+}
+
+.leaflet-reach-pane { opacity: var(--reach-alpha); }
+/* While the map is open the base map goes grey, so the only colour under the network is the travel time. */
+#map.reach-on .base-tiles { filter: grayscale(1) contrast(.88) brightness(1.05); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #map.reach-on .base-tiles { filter: invert(1) grayscale(1) brightness(.82) contrast(.9); }
+}
+:root[data-theme="dark"] #map.reach-on .base-tiles { filter: invert(1) grayscale(1) brightness(.82) contrast(.9); }
+.reach-label { pointer-events: none; }
+.reach-label span {
+  position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 11px; font-weight: 650; line-height: 1;
+  font-variant-numeric: tabular-nums; color: var(--reach-label); background: var(--reach-label-bg);
+  padding: 2px 5px; border-radius: 8px; box-shadow: 0 0 0 1px var(--reach-line);
+}
+
+.reach-origin {
+  border-radius: 50%; background: var(--accent); border: 3px solid var(--surface);
+  box-shadow: 0 0 0 1.5px var(--ink), var(--shadow);
+}
+
+.reach-popup .leaflet-popup-content-wrapper { border-radius: 10px; background: var(--surface); color: var(--ink); box-shadow: var(--shadow); padding: 0; }
+.reach-popup .leaflet-popup-content { margin: 4px; }
+.reach-popup .leaflet-popup-tip { background: var(--surface); }
+.reach-start {
+  border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; font-size: 13px;
+  padding: 8px 10px; border-radius: 7px; cursor: pointer; white-space: nowrap;
+}
+@media (hover: hover) and (pointer: fine) { .reach-start:hover { background: var(--surface-2); } }
+
+.reach-card {
+  position: absolute; top: 12px; left: 12px; z-index: 640; width: 300px;
+  background: var(--surface); color: var(--ink); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px;
+}
+.reach-head { display: flex; align-items: flex-start; gap: 8px; }
+.reach-title { min-width: 0; flex: 1; }
+.reach-title h3 { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reach-title .meta { font-size: 12px; color: var(--ink-3); }
+.reach-x {
+  flex: none; width: 28px; height: 28px; margin: -4px -6px 0 0; display: grid; place-items: center; border: 0; border-radius: 8px;
+  background: none; color: var(--ink-2); cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) { .reach-x:hover { background: var(--surface-2); color: var(--ink); } }
+.reach-seg label { padding: 0 8px; }
+.reach-explain { margin: -2px 0 0; font-size: 11.5px; color: var(--ink-3); }
+
+.reach-legend { display: flex; flex-direction: column; gap: 4px; }
+.reach-scale { display: flex; flex-direction: column; gap: 3px; }
+.reach-bar {
+  display: grid; grid-template-columns: repeat(var(--n), 1fr); height: 12px; border-radius: 3px; overflow: hidden;
+  box-shadow: inset 0 0 0 1px var(--reach-line-major);
+}
+.reach-bar i { position: relative; opacity: var(--reach-alpha); }
+.reach-bar i + i { box-shadow: -1px 0 0 var(--reach-line); }
+.reach-bar i.on { opacity: 1; box-shadow: inset 0 0 0 2px var(--ink); }
+.reach-ticks { position: relative; height: 13px; font-size: 10.5px; color: var(--ink-2); }
+.reach-ticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.reach-ticks span:first-child { transform: none; }
+.reach-ticks span:last-child { transform: translateX(-100%); }
+.reach-ticks .major { color: var(--ink); font-weight: 650; }
+.reach-beyond { display: flex; align-items: center; gap: 6px; font-size: 11px; }
+.reach-beyond i {
+  flex: none; width: 22px; height: 10px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--reach-line-major);
+  background: var(--surface-2);
+}
+.reach-beyond.on i { box-shadow: inset 0 0 0 2px var(--ink); }
+.reach-beyond .meta { color: var(--ink-3); white-space: nowrap; }
+.reach-readout { margin: 0; font-size: 12.5px; min-height: 18px; }
+.reach-readout .meta, .reach-readout.meta { color: var(--ink-3); }
+
+.reach-opts { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; }
+.reach-opts label { display: inline-flex; align-items: center; gap: 4px; }
+.reach-opts .meta { color: var(--ink-3); }
+.reach-opts input, .reach-opts select {
+  font: inherit; font-size: 12px; color: var(--ink); background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 6px; padding: 3px 5px; min-width: 0;
+}
+.reach-when input { width: 150px; }
+.reach-now { font: inherit; font-size: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+.reach-status { margin: 0; font-size: 12px; display: flex; align-items: center; gap: 6px; }
+.reach-spin {
+  width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--border); border-top-color: var(--accent);
+  animation: reach-spin .8s linear infinite; flex: none;
+}
+@keyframes reach-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .reach-spin { animation: none; } }
+
+.btn-reach {
+  display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0; padding: 6px 12px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) { .btn-reach:hover { background: var(--surface-2); } }
+.btn-reach .ico { color: var(--accent); }
+
+/* Phones: under the playback button, clear of the map's buttons on the right. */
+@media (max-width: 700px) {
+  .reach-card { top: 58px; left: 12px; right: 60px; width: auto; padding: 8px 10px 10px; gap: 6px; }
+  .reach-explain { display: none; }
+  .reach-when { flex: 1 1 100%; }
+  .reach-when input { flex: 1; width: auto; }
+}

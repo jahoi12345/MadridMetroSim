@@ -1,0 +1,202 @@
+{
+ "station_file": "frontend/lab/colonia-jardin.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/colonia_jardin.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   0,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   143,
+   138,
+   184,
+   178
+  ],
+  [
+   708,
+   355,
+   732,
+   379
+  ],
+  [
+   76,
+   506,
+   100,
+   530
+  ]
+ ],
+ "blank_note": "line 10 badges (navy, the same colour as the rails) in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Crta. Carabanchel - Aravaca",
+   "px": [
+    322,
+    182
+   ],
+   "note": "top of the long pink stair (piece 12), upper-left Accés"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    562,
+    130
+   ],
+   "note": "the tall shaft labelled Accés: the street lift"
+  },
+  {
+   "name": "Sedano",
+   "px": [
+    612,
+    244
+   ],
+   "note": "Sedano: where the stub of its stair leaves the hall's east corner (its flight is not drawn). x=612 gives a view (yaw ~12 deg, tilt ~16 deg) that matches the drawn lift-shaft tops, whose square faces put line 10 and its perpendicular at +-15 deg; the stub's tip (x=632) tips the fit to yaw ~27, tilt ~9 deg"
+  }
+ ],
+ "entrances_note": "North is up. Matched by position: the west stair (piece 12) is Crta. Carabanchel - Aravaca, the tall shaft the street lift, the east stub Sedano. CRTM's 'Metro Ligero' entrance (level -2) is the Metro/Metro Ligero junction inside the station, not a street entrance, so it is left out. No control point from the Metro Ligero: OSM's ML2/ML3 tunnel ways are 2-node lines, and their ends ((-12.6, 8.0), (-15.0, 9.9)) sit ~10 m east of where the drawn hairpin ends in this view; with them the fit ran to a 77 deg tilt that the shaft tops rule out",
+ "street_px": {
+  "entrance": "Crta. Carabanchel - Aravaca",
+  "y_px": 182,
+  "note": "top of the west stair (piece 12). The street lift's shaft is drawn rising ~22 px (about 2 m) above the street plane this gives at its position, as a kiosk"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "ml": {
+   "name": "Metro Ligero platforms (ML2, ML3) and the intermediate vestibule"
+  },
+  "l10": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "ml",
+  "-3": "l10"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    550,
+    575
+   ],
+   "top_px": 152,
+   "bottom_px": 262,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (CRTM 'Ascensor'); top_px is the street plane at the shaft (the shaft is drawn 22 px taller, a kiosk)"
+  },
+  {
+   "x_px": [
+    318,
+    343
+   ],
+   "top_px": 296,
+   "bottom_px": 388,
+   "top": "hall",
+   "bottom": "ml",
+   "weight": 1,
+   "note": "hall's west wing down to the Metro Ligero level (the shaft is drawn rising ~25 px above the hall: housing)"
+  },
+  {
+   "x_px": [
+    503,
+    527
+   ],
+   "top_px": 258,
+   "bottom_px": 398,
+   "top": "hall",
+   "bottom": "l10",
+   "weight": 0.5,
+   "note": "hall (behind the gates) to line 10's north platform; where it passes the hall floor is estimated"
+  },
+  {
+   "x_px": [
+    590,
+    615
+   ],
+   "top_px": 270,
+   "bottom_px": 438,
+   "top": "hall",
+   "bottom": "l10",
+   "weight": 0.5,
+   "note": "hall (behind the east gates) to line 10's south platform"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l10",
+   "m": -22.0,
+   "weight": 1,
+   "source": "ASSUMED, not published. The drawing alone fits 5.84 depth px/m, about Albert's plan scale (5.03 px/m), and puts the hall at -16.9 m below a single street flight and line 10 at -39.5 m: his tall lift shafts dominate. Albert's drawings usually stretch depth about 2.08x the plan scale (as assumed at Manuel Becerra); that stretch (10.46 px/m) puts line 10's platforms at -39.52 x 5.84 / 10.46 = -22.1 m. The stair slopes alone, at that stretch, agree to within a few metres (street to hall about 7 m, each flight from the intermediate level to line 10 3-6 m). The other levels follow linearly from the drawing."
+  }
+ ],
+ "depth_note": "No published depth found (nothing in the CRTM Plan de Intercambiadores or the other local PDFs; the Comunidad de Madrid's Metro Ligero Oeste pages say only that the ML platforms are reached from below the existing vestibule by one escalator flight, which the drawing shows; no BOE figure found). Real depths are remapped from the drawing with one ASSUMED anchor (line 10 at -22 m from Albert's usual 2.08x depth stretch; see depth_anchors).",
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 12,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     503,
+     268
+    ],
+    [
+     443,
+     357
+    ]
+   ],
+   "top": "hall",
+   "bottom": "ml",
+   "note": "the pink escalator flight (piece 14) from the opening in the hall (its top, piece 13, shows through the opening) down to the intermediate level"
+  },
+  {
+   "px": [
+    [
+     430,
+     386
+    ],
+    [
+     468,
+     413
+    ]
+   ],
+   "top": "ml",
+   "bottom": "l10",
+   "note": "dark flight down to line 10's north platform"
+  },
+  {
+   "px": [
+    [
+     505,
+     380
+    ],
+    [
+     560,
+     440
+    ]
+   ],
+   "top": "ml",
+   "bottom": "l10",
+   "note": "dark flight over the track down to line 10's south platform"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap"
+}

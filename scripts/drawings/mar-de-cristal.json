@@ -1,0 +1,245 @@
+{
+ "station_file": "frontend/lab/mar-de-cristal.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mar_de_cristal.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "4",
+  "8"
+ ],
+ "track_colours": {
+  "4": [
+   168,
+   80,
+   24
+  ],
+  "8": [
+   252,
+   84,
+   220
+  ]
+ },
+ "blank": [
+  [
+   18,
+   258,
+   40,
+   282
+  ],
+  [
+   750,
+   160,
+   772,
+   184
+  ],
+  [
+   412,
+   32,
+   432,
+   54
+  ],
+  [
+   102,
+   486,
+   124,
+   508
+  ],
+  [
+   598,
+   355,
+   690,
+   400
+  ]
+ ],
+ "blank_note": "line badges beside the tunnel arrows and in the title",
+ "entrances_px": [
+  {
+   "name": "Mar Adriático",
+   "px": [
+    122,
+    46
+   ],
+   "note": "top of stair 15 at the end of the long north corridor (piece 1)"
+  },
+  {
+   "name": "Gta. Mar de Cristal",
+   "px": [
+    522,
+    168
+   ],
+   "note": "top of stair 17, labelled Accés"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    641,
+    130
+   ],
+   "note": "top of the shaft standing on the hall's west arm (piece 0)"
+  },
+  {
+   "name": "Arequipa",
+   "px": [
+    921,
+    95
+   ],
+   "note": "dark stair at the end of the south corridor (piece 0's east arm)"
+  }
+ ],
+ "entrances_note": "Matched by position: CRTM's Mar Adriático lies ~87 m north (left in the drawing, N arrow points left), Arequipa ~54 m south (right), Gta. Mar de Cristal and its lift ~48 m west of the station point.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 130,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule (top level)"
+  },
+  "l4": {
+   "name": "Line 4 platforms",
+   "track": "4"
+  },
+  "l8": {
+   "name": "Line 8 platform level",
+   "track": "8"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l4",
+  "-3": "l8"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    634,
+    648
+   ],
+   "top_px": 130,
+   "bottom_px": 211,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift onto the hall's west arm (piece 0)"
+  },
+  {
+   "x_px": [
+    612,
+    628
+   ],
+   "top_px": 77,
+   "bottom_px": 187,
+   "top": "hall",
+   "bottom": "l4",
+   "weight": 1,
+   "note": "hall to line 4 far (east) platform"
+  },
+  {
+   "x_px": [
+    550,
+    564
+   ],
+   "top_px": 143,
+   "bottom_px": 254,
+   "top": "hall",
+   "bottom": "l4",
+   "weight": 1,
+   "note": "hall to line 4 near (west) platform"
+  },
+  {
+   "x_px": [
+    397,
+    411
+   ],
+   "top_px": 155,
+   "bottom_px": 261,
+   "top": "l4",
+   "bottom": "l8",
+   "weight": 1,
+   "note": "line 4 far platform down to line 8 level"
+  },
+  {
+   "x_px": [
+    216,
+    232
+   ],
+   "top_px": 193,
+   "bottom_px": 306,
+   "top": "l4",
+   "bottom": "l8",
+   "weight": 1,
+   "note": "line 4 far platform (north end) down to line 8 level"
+  },
+  {
+   "x_px": [
+    311,
+    327
+   ],
+   "top_px": 260,
+   "bottom_px": 372,
+   "top": "l4",
+   "bottom": "l8",
+   "weight": 1,
+   "note": "line 4 near platform to line 8 south platform"
+  },
+  {
+   "x_px": [
+    167,
+    181
+   ],
+   "top_px": 238,
+   "bottom_px": 290,
+   "top": "l4",
+   "bottom": "l8",
+   "weight": 0,
+   "note": "line 4 near platform north end to line 8 north platform; foot hidden behind stair 20, so unweighted"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l8",
+   "m": -20.2,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Chamartín, Plaza Elíptica and Manuel Becerra). The plan scale here is 5.64 px/m, so 11.7 px per real metre; Line 8 is drawn ~237 px below the street, giving -20.2 m, inside the UPM thesis's 18-25 m range for 1945-1995 stations (this one opened 1998). The drawing's own fit puts Line 8 at -47.8 m, which contradicts Comunidad de Madrid's 'estación muy superficial'."
+  }
+ ],
+ "depth_note": "No published depth found (CRTM PDFs, Comunidad de Madrid's L4 Esperanza-Mar de Cristal and L8 Mar de Cristal-Campo de las Naciones pages, which only say the station is very shallow, with three levels: vestibule on top, line 4 platform, line 8 platform lowest). The drawing alone gives hall -10, L4 -29, L8 -48 m, too deep for 'muy superficial', so all depths are remapped from one ASSUMED anchor (Line 8, see depth_anchors).",
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 17,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 16,
+   "top": "hall",
+   "bottom": "l4"
+  },
+  {
+   "comp": 18,
+   "top": "hall",
+   "bottom": "l4"
+  },
+  {
+   "comp": 20,
+   "top": "l4",
+   "bottom": "l8"
+  },
+  {
+   "comp": 19,
+   "top": "l4",
+   "bottom": "l8"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap"
+}

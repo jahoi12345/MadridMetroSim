@@ -1,0 +1,519 @@
+{
+ "station": "casa-del-reloj",
+ "drawing_config": "scripts/drawings/casa-del-reloj.json",
+ "note": "Authored from Albert's 2D drawing 'Casa del Reloj' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule over their middle and east part: the unpaid hall (pieces 0, 1) with the Avda. de Gibraltar impares (piece 9) and Casa del Reloj (piece 10) flights and the street lift, and a large paid hall (piece 2) past the barriers with a void over the tracks. Two flights from the paid hall down to each platform (north: piece 11 and a flight seen through the void, south: pieces 12, 13), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -7.0,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 86 px, 7.0 m at 12.25 depth px/m, the scale a free fit of the five flights at 30 degrees with the two whole lift shafts gives (2.22x the plan scale)"
+  },
+  "plat": {
+   "m": -14.0,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 86 px, 7.0 m below the hall at 12.25 px/m"
+  }
+ },
+ "depth_note": "No published depth: hall -7.0 m and platforms -14.0 m are from the drawn lifts at the depth scale of a free fit of the flights (2.22x the plan scale). The hall slab is 7 m above the platforms, clear of the trains.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north-west; northbound towards Julián Besteiro)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     175,
+     474
+    ],
+    [
+     162,
+     461
+    ],
+    [
+     163,
+     458
+    ],
+    [
+     308,
+     404
+    ],
+    [
+     314,
+     398
+    ],
+    [
+     322,
+     377
+    ],
+    [
+     335,
+     370
+    ],
+    [
+     344,
+     368
+    ],
+    [
+     353,
+     378
+    ],
+    [
+     395,
+     360
+    ],
+    [
+     399,
+     362
+    ],
+    [
+     403,
+     358
+    ],
+    [
+     406,
+     360
+    ],
+    [
+     420,
+     349
+    ],
+    [
+     413,
+     340
+    ],
+    [
+     439,
+     330
+    ],
+    [
+     442,
+     330
+    ],
+    [
+     451,
+     340
+    ],
+    [
+     461,
+     336
+    ],
+    [
+     469,
+     344
+    ],
+    [
+     705,
+     256
+    ],
+    [
+     718,
+     272
+    ]
+   ],
+   "note": "piece 5 (with its widenings where its two flights land) and piece 3, joined under the paid hall to the drawn east end"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south-east; southbound towards Hospital Severo Ochoa)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     204,
+     508
+    ],
+    [
+     193,
+     494
+    ],
+    [
+     751,
+     278
+    ],
+    [
+     754,
+     278
+    ],
+    [
+     766,
+     292
+    ],
+    [
+     626,
+     346
+    ],
+    [
+     620,
+     350
+    ],
+    [
+     620,
+     356
+    ],
+    [
+     606,
+     354
+    ],
+    [
+     577,
+     364
+    ],
+    [
+     574,
+     368
+    ],
+    [
+     577,
+     374
+    ],
+    [
+     544,
+     386
+    ],
+    [
+     542,
+     386
+    ],
+    [
+     546,
+     382
+    ],
+    [
+     541,
+     378
+    ],
+    [
+     517,
+     388
+    ],
+    [
+     504,
+     402
+    ],
+    [
+     512,
+     411
+    ],
+    [
+     492,
+     420
+    ],
+    [
+     484,
+     422
+    ],
+    [
+     474,
+     412
+    ],
+    [
+     445,
+     424
+    ],
+    [
+     444,
+     424
+    ],
+    [
+     448,
+     419
+    ],
+    [
+     444,
+     416
+    ],
+    [
+     421,
+     424
+    ],
+    [
+     406,
+     439
+    ],
+    [
+     414,
+     449
+    ],
+    [
+     409,
+     452
+    ],
+    [
+     393,
+     458
+    ],
+    [
+     353,
+     450
+    ]
+   ],
+   "note": "pieces 8, 7, 6 and 4 (hidden in places by flights 12, 13 and the front shaft), with the widenings where flights 12 and 13 land"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    5,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     516,
+     241
+    ]
+   },
+   "to": {
+    "floor": "L12-N",
+    "px": [
+     448,
+     325
+    ]
+   },
+   "note": "the flight from the paid hall's north edge down under the hall, seen through the void and below the hall's front edge; not a piece of its own"
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     633,
+     273
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south-east edge, to the south platform. Its foot is drawn about 30 px in front of the platform's front edge (some 7 m south in plan); placed 2.6 m further north, at the platform's outer edge"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     569,
+     228
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Gibraltar, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     754,
+     152
+    ]
+   },
+   "note": "piece 9"
+  },
+  {
+   "name": "Casa del Reloj",
+   "to": {
+    "floor": "hall",
+    "px": [
+     821,
+     229
+    ]
+   },
+   "note": "piece 10, into the unpaid hall's east arm (piece 1)"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     731,
+     257
+    ]
+   },
+   "note": "the street lift at the unpaid hall's front edge"
+  }
+ ],
+ "authored_path": "scripts/authored/casa-del-reloj.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/casa_del_reloj.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -7.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -14.0
+  }
+ ],
+ "entrance_names": [
+  "Casa del Reloj",
+  "Avda. de Gibraltar, impares",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-N) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (hall -> L12-N) start",
+   0.2
+  ],
+  [
+   "link 1 end",
+   2.0
+  ],
+  [
+   "link 2 (hall -> L12-S) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   0.8
+  ],
+  [
+   "link 3 (hall -> L12-S) start",
+   0.7
+  ],
+  [
+   "link 3 end",
+   1.2
+  ],
+  [
+   "link 4 (hall -> L12-S) start",
+   0.3
+  ],
+  [
+   "link 4 lift foot",
+   2.2
+  ],
+  [
+   "link 5 (hall -> L12-N) start",
+   1.5
+  ],
+  [
+   "link 5 lift foot",
+   0.0
+  ],
+  [
+   "entrance Avda. de Gibraltar, impares",
+   1.3
+  ],
+  [
+   "entrance Casa del Reloj",
+   1.0
+  ],
+  [
+   "entrance Ascensor",
+   2.5
+  ]
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "station_file": "frontend/lab/san-bernardo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_bernardo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "2",
+  "4"
+ ],
+ "track_colours": {
+  "4": [
+   168,
+   80,
+   24
+  ]
+ },
+ "blank": [
+  [
+   565,
+   237,
+   580,
+   251
+  ],
+  [
+   156,
+   247,
+   191,
+   281
+  ],
+  [
+   72,
+   546,
+   86,
+   560
+  ],
+  [
+   153,
+   64,
+   167,
+   78
+  ],
+  [
+   975,
+   222,
+   989,
+   236
+  ],
+  [
+   196,
+   247,
+   231,
+   281
+  ]
+ ],
+ "blank_note": "line badges (red 2, brown 4) in the title and beside the tunnel arrows",
+ "entrances_px": {
+  "Carranza": [
+   312,
+   47
+  ],
+  "Alberto Aguilera": [
+   800,
+   238
+  ]
+ },
+ "street_px": {
+  "entrance": "Carranza",
+  "y_px": 47
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "vestE": {
+   "name": "Carranza vestibule and east galleries (over line 4)"
+  },
+  "vestW": {
+   "name": "Alberto Aguilera vestibule (over line 4's west end)"
+  },
+  "l4": {
+   "name": "Line 4 platforms",
+   "track": "4"
+  },
+  "corr": {
+   "name": "Corridor to line 2"
+  },
+  "l2": {
+   "name": "Line 2 platforms",
+   "track": "2"
+  }
+ },
+ "crtm_levels": {
+  "-1": "vestE",
+  "-2": "l2",
+  "-3": "l4"
+ },
+ "lifts": [],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "vestE"
+  },
+  {
+   "comp": 12,
+   "top": "vestE",
+   "bottom": "l4"
+  },
+  {
+   "comp": 13,
+   "top": "vestE",
+   "bottom": "l4"
+  },
+  {
+   "comp": 14,
+   "top": "vestE",
+   "bottom": "corr"
+  },
+  {
+   "comp": 16,
+   "top": "vestW",
+   "bottom": "corr"
+  },
+  {
+   "comp": 17,
+   "top": "corr",
+   "bottom": "l2"
+  },
+  {
+   "comp": 18,
+   "top": "corr",
+   "bottom": "l2"
+  },
+  {
+   "px": [
+    [
+     820,
+     147
+    ],
+    [
+     786,
+     175
+    ]
+   ],
+   "top": "vestW",
+   "bottom": "l4",
+   "width": 2,
+   "note": "thin flight from the west vestibule's bridge arm down to line 4's far platform (too small to be a piece)"
+  },
+  {
+   "px": [
+    [
+     784,
+     193
+    ],
+    [
+     751,
+     221
+    ]
+   ],
+   "top": "vestW",
+   "bottom": "l4",
+   "width": 2,
+   "note": "thin flight from the west vestibule down to line 4's near platform (too small to be a piece)"
+  },
+  {
+   "px": [
+    [
+     800,
+     238
+    ],
+    [
+     856,
+     276
+    ]
+   ],
+   "top": "street",
+   "bottom": "vestW",
+   "width": 3,
+   "note": "Alberto Aguilera entrance stair, dark side (not a piece)"
+  }
+ ],
+ "exits": [],
+ "entrances_note": "North is lower-left. Line 4 runs left (east, Pinar de Chamartín) to right (west, Argüelles). The upper-left Accés (stair piece 11, onto the east vestibule with barriers) is Carranza; the right Accés (dark flight, not a piece, up from the west vestibule) is Alberto Aguilera, matching CRTM's east/west positions and Wikipedia's two vestibules.",
+ "depth_note": "No published depth found (CRTM Plan de Intercambiadores and the other PDFs only name the station; Wikipedia ES gives none but says line 4 is the shallower line here, which the drawing agrees with; CRTM's level numbers put line 4 below line 2). Depths come from the drawing: both lines' rails and stair slopes; no lift shafts are drawn."
+}

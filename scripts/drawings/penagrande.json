@@ -1,0 +1,197 @@
+{
+ "station_file": "frontend/lab/penagrande.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/penagrande.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   30,
+   146,
+   50,
+   166
+  ],
+  [
+   539,
+   155,
+   579,
+   195
+  ],
+  [
+   785,
+   402,
+   805,
+   422
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    282,
+    162
+   ],
+   "note": "the tall shaft labelled Accés in front of the hall"
+  },
+  {
+   "name": "Vereda de Ganapanes, pares",
+   "px": [
+    251,
+    43
+   ],
+   "note": "top of the flight labelled Accés at the top (piece 8)"
+  },
+  {
+   "name": "Vereda de Ganapanes, impares",
+   "px": [
+    186,
+    118
+   ],
+   "note": "top of the flight labelled Accés on the left (piece 11)"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -9.85,
+    -27.59
+   ],
+   "px": [
+    186.0,
+    162.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    16.32,
+    84.39
+   ],
+   "px": [
+    754.0,
+    380.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -21.54,
+    -24.86
+   ],
+   "px": [
+    157.0,
+    202.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    4.63,
+    87.12
+   ],
+   "px": [
+    725.0,
+    419.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 162,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks, at the platforms' west end"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    273,
+    292
+   ],
+   "top_px": 162,
+   "bottom_px": 220,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor); it runs on down to the near platform (foot at 250 px)"
+  },
+  {
+   "x_px": [
+    143,
+    160
+   ],
+   "top_px": 175,
+   "bottom_px": 248,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall's west end to the near platform's west end (unweighted: where its top meets the hall is unclear)"
+  },
+  {
+   "x_px": [
+    227,
+    245
+   ],
+   "top_px": 120,
+   "bottom_px": 190,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "the shaft at the back of the paid hall, taken as the far platform's lift (foot hidden)"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -15.23,
+   "weight": 1,
+   "source": "ASSUMED: Albert's usual depth stretch (2.08 x the plan scale, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). The fit's depth scale is 12.47 px/m against a plan scale of 4.09, which would put Line 7 at -10.4 m; at 2.08 x the plan scale it is -15.23 m, and the other levels scale with it"
+  }
+ ],
+ "depth_mode": "remap"
+}

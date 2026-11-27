@@ -1,0 +1,29 @@
+/* ---------- route preferences (RoutePrefs.jsx): a chip like When's, opening a panel ---------- */
+.rt-prefs-chip { max-width: 100%; min-width: 0; }
+.rt-prefs-chip .rt-prefs-sum { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.rt-prefs-chip.on { border-color: var(--ink-3); }
+.rt-prefs { gap: 10px; }
+.rt-prefs-h { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+.rt-prefs-speed { display: grid; gap: 6px; }
+.rt-prefs-slider { display: flex; align-items: center; gap: 10px; }
+.rt-prefs-slider input[type="range"] { flex: 1; min-width: 0; accent-color: var(--ink); }
+.rt-prefs-slider output { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rt-prefs-toggles { display: grid; gap: 2px; }
+.rt-prefs-toggle { display: flex; align-items: flex-start; gap: 8px; padding: 6px 4px; border-radius: 8px; cursor: pointer; }
+.rt-prefs-toggle input { margin: 2px 0 0; width: 16px; height: 16px; flex: none; accent-color: var(--ink); }
+.rt-prefs-toggle span { display: grid; gap: 1px; min-width: 0; }
+.rt-prefs-toggle b { font-size: 13px; font-weight: 600; color: var(--ink); }
+.rt-prefs-toggle small { font-size: 12px; color: var(--ink-3); }
+@media (hover: hover) and (pointer: fine) { .rt-prefs-toggle:hover { background: var(--surface); } }
+.rt-prefs-reset { justify-self: start; border: 0; background: none; padding: 2px 0; color: var(--ink-2); font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; }
+
+/* step-free evidence on a leg, and the card's summary */
+.rt-sf { display: block; margin-top: 3px; font-size: 12px; color: var(--ink-2); }
+.rt-sf i { font-style: normal; font-weight: 600; font-size: 11px; margin-right: 6px; padding: 1px 6px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.rt-sf.model i, .rt-sf.official i { color: var(--good); }
+.rt-sf.partial i, .rt-sf.unverified i { color: var(--warn); }
+.rt-sf.no i { color: var(--bad); }
+.rt-sf-sum { font-size: 12px; margin-top: 4px; }
+.rt-sf-sum.ok { color: var(--good); }
+.rt-sf-sum.warn { color: var(--warn); }
+.rt-pref-why { font-size: 12px; margin-top: 2px; }

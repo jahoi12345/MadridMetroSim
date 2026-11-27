@@ -1,0 +1,159 @@
+{
+ "station_file": "frontend/lab/simancas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/simancas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   172,
+   379,
+   186,
+   393
+  ],
+  [
+   739,
+   392,
+   773,
+   426
+  ],
+  [
+   1055,
+   686,
+   1069,
+   700
+  ]
+ ],
+ "blank_note": "line badges (orange 7) under the title and beside the tunnel arrows",
+ "entrances_px": {
+  "Zaratán": [
+   183,
+   47
+  ],
+  "Castillo de Uclés": [
+   45,
+   300
+  ],
+  "Amposta": [
+   1413,
+   424
+  ]
+ },
+ "entrances_note": "North points up. West (Pitis) end: the upper Accés (flight 10, at the end of a long corridor running north) is Zaratán and the left one (flight 12, beside the vestibule) is Castillo de Uclés, as CRTM's points lie (Zaratán 62 m north of Castillo de Uclés). The east Accés (flight 15) is Amposta. No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Zaratán",
+  "y_px": 47,
+  "note": "top of the Zaratán flight (piece 10) as drawn"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corrZ": {
+   "name": "Zaratán corridor",
+   "fixed_m": -5.5,
+   "fixed_note": "Pinned by hand: with the stair slopes alone the fit is free to trade the Zaratán corridor's step (flight 11) against the long flight 13. These depths put the feet of both west entrance flights (Zaratán, flight 10; Castillo de Uclés, flight 12) at a standard 30 degree run from CRTM's street points (scan of the drawn feet against depth)."
+  },
+  "hallW": {
+   "name": "Castillo de Uclés vestibule",
+   "fixed_m": -7.0,
+   "fixed_note": "Pinned by hand: with the stair slopes alone the fit is free to trade the Zaratán corridor's step (flight 11) against the long flight 13. These depths put the feet of both west entrance flights (Zaratán, flight 10; Castillo de Uclés, flight 12) at a standard 30 degree run from CRTM's street points (scan of the drawn feet against depth)."
+  },
+  "bridgeW": {
+   "name": "West corridor over the tracks"
+  },
+  "hallE": {
+   "name": "Amposta vestibule"
+  },
+  "landE": {
+   "name": "Landing between the Amposta flights"
+  },
+  "bridgeE": {
+   "name": "East corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallW",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "corrZ"
+  },
+  {
+   "comp": 11,
+   "top": "corrZ",
+   "bottom": "hallW"
+  },
+  {
+   "comp": 13,
+   "top": "hallW",
+   "bottom": "bridgeW"
+  },
+  {
+   "comp": 14,
+   "top": "bridgeW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "bridgeW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "hallE"
+  },
+  {
+   "comp": 17,
+   "top": "hallE",
+   "bottom": "landE"
+  },
+  {
+   "comp": 18,
+   "top": "landE",
+   "bottom": "bridgeE"
+  },
+  {
+   "comp": 19,
+   "top": "bridgeE",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     942,
+     670
+    ],
+    [
+     900,
+     695
+    ]
+   ],
+   "top": "bridgeE",
+   "bottom": "plat",
+   "width": 3,
+   "note": "thin flight from the east corridor down to the south platform's east end (not extracted)"
+  }
+ ],
+ "exits": [],
+ "stairs_note": "Flight 12 (Castillo de Uclés) is left out of the fit: it is drawn cut short, nearly level, so its slope says nothing about the vestibule's depth."
+}

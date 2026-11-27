@@ -1,0 +1,218 @@
+{
+ "station_file": "scripts/drawings/paco-de-lucia.station.json",
+ "station_file_note": "frontend/lab/paco-de-lucia.json plus OSM's Cercanías tracks as line key '2', and CRTM's Line 9 tracks carried 60 m east and densified (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/paco_de_lucia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9",
+  "2"
+ ],
+ "track_colours": {
+  "9": [
+   128,
+   0,
+   128
+  ],
+  "2": [
+   212,
+   0,
+   0
+  ]
+ },
+ "blank": [
+  [
+   1259,
+   87,
+   1277,
+   105
+  ],
+  [
+   543,
+   147,
+   581,
+   186
+  ],
+  [
+   47,
+   429,
+   65,
+   447
+  ],
+  [
+   483,
+   147,
+   522,
+   186
+  ],
+  [
+   425,
+   561,
+   443,
+   580
+  ]
+ ],
+ "blank_note": "line 9 badges and Cercanías logos in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -83.06,
+    85.15
+   ],
+   "px": [
+    846.2,
+    0
+   ]
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -134.42,
+    71.0
+   ],
+   "px": [
+    609.6,
+    0
+   ]
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -31.7,
+    19.3
+   ],
+   "px": [
+    1082.8,
+    0
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Costa Brava",
+  "y_px": 222,
+  "crtm": [
+   10.15,
+   4.75
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall0": {
+   "name": "Street hall and the passage under the Cercanías tracks",
+   "fixed_m": -0.5
+  },
+  "cerc": {
+   "name": "Cercanías platforms",
+   "track": "2",
+   "fixed_m": 5.9
+  },
+  "mhall": {
+   "name": "Metro hall",
+   "fixed_m": -12.44
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -18.83
+  }
+ },
+ "crtm_levels": {
+  "0": "hall0",
+  "-1": "mhall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1169,
+    1187
+   ],
+   "top_px": 253,
+   "bottom_px": 337,
+   "top": "hall0",
+   "bottom": "mhall",
+   "weight": 1,
+   "note": "shaft beside the street hall (Ascensor Exterior) down to the Metro hall: 104 px from its top face's front corner, less the 20 px its cabin stands above the floor (as the back shaft on the Metro hall)"
+  },
+  {
+   "x_px": [
+    1000,
+    1018
+   ],
+   "top_px": 410,
+   "bottom_px": 455,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: Metro paid hall to the near (south) platform, 65 px less its 20 px cabin"
+  },
+  {
+   "x_px": [
+    955,
+    973
+   ],
+   "top_px": 364,
+   "bottom_px": 390,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft on the Metro paid hall, to the far (north) platform; only its 20 px cabin shows"
+  },
+  {
+   "x_px": [
+    1153,
+    1171
+   ],
+   "top_px": 155,
+   "bottom_px": 200,
+   "top": "cerc",
+   "bottom": "hall0",
+   "weight": 1,
+   "note": "shaft from the near Cercanías platform down to the passage, 65 px less its 20 px cabin"
+  },
+  {
+   "x_px": [
+    1105,
+    1123
+   ],
+   "top_px": 105,
+   "bottom_px": 130,
+   "top": "cerc",
+   "bottom": "hall0",
+   "weight": 0,
+   "note": "shaft on the far Cercanías platform, down to the passage; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 14,
+   "top": "hall0",
+   "bottom": "mhall"
+  },
+  {
+   "comp": 15,
+   "top": "mhall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "mhall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "cerc",
+   "bottom": "hall0"
+  },
+  {
+   "comp": 12,
+   "top": "cerc",
+   "bottom": "hall0"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_note": "Levels fixed from a fit of the drawing's lifts and five flights alone (rails left out), with the street hall ASSUMED at -0.5 m (its way in from the street is drawn level): 6.98 depth px per m. Shaft heights exclude the 20 px cabins drawn above their floors. street_px.crtm puts the street level consistent with the Line 9 rails at these heights; the Cercanías rails then sit within 0.2 px of their own fitted offset, so the drawing reads as one parallel view. The view: yaw from the north arrow and the front shaft's square top (358-2 deg), and the near Line 9 platform's ends for 115 m centred on CRTM's point; the Costa Brava entrance is left out of the fit (11 m off)."
+}

@@ -1,0 +1,366 @@
+{
+ "station_file": "frontend/lab/guzman-el-bueno.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/guzman_el_bueno.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "6",
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   102,
+   0
+  ]
+ },
+ "blank": [
+  [
+   1194,
+   291,
+   1233,
+   330
+  ],
+  [
+   1234,
+   291,
+   1274,
+   330
+  ],
+  [
+   506,
+   705,
+   524,
+   724
+  ],
+  [
+   1324,
+   517,
+   1344,
+   537
+  ],
+  [
+   1709,
+   239,
+   1729,
+   258
+  ],
+  [
+   1440,
+   690,
+   1460,
+   710
+  ]
+ ],
+ "blank_note": "line badges (grey 6, orange 7) in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "General Rodrigo",
+   "px": [
+    1785,
+    63
+   ]
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    1609,
+    66
+   ]
+  },
+  {
+   "name": "Reina Victoria, impares - G. el Bueno",
+   "px": [
+    1392,
+    157
+   ]
+  },
+  {
+   "name": "Los Vascos",
+   "px": [
+    184,
+    541
+   ]
+  },
+  {
+   "name": "Reina Victoria, pares",
+   "px": [
+    80,
+    565
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 66,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "grh": {
+   "name": "General Rodrigo hall"
+  },
+  "gr0": {
+   "name": "General Rodrigo stair landing"
+  },
+  "gri": {
+   "name": "Reina Victoria impares stair landing"
+  },
+  "ga": {
+   "name": "Landing between the hall's flights (west)"
+  },
+  "gb": {
+   "name": "Landing between the hall's flights (east)"
+  },
+  "mid": {
+   "name": "Line 6 distributor and corridor to Line 7"
+  },
+  "l6": {
+   "name": "Line 6 platforms",
+   "track": "6"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  },
+  "br7": {
+   "name": "Passage over Line 7"
+  },
+  "rvh": {
+   "name": "Reina Victoria hall"
+  },
+  "rv1": {
+   "name": "Reina Victoria entrance landing"
+  },
+  "rv2": {
+   "name": "Reina Victoria stair landing"
+  },
+  "rv3": {
+   "name": "Landing below the Reina Victoria hall"
+  }
+ },
+ "crtm_levels": {
+  "-1": "grh",
+  "-4": "l6"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1601,
+    1617
+   ],
+   "top_px": 66,
+   "bottom_px": 190,
+   "top": "street",
+   "bottom": "grh",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    1235,
+    1251
+   ],
+   "top_px": 452,
+   "bottom_px": 545,
+   "top": "mid",
+   "bottom": "l6",
+   "weight": 0,
+   "note": "distributor to line 6 far platform; foot hidden (OSM elevator at -36, 7)"
+  },
+  {
+   "x_px": [
+    1267,
+    1283
+   ],
+   "top_px": 470,
+   "bottom_px": 592,
+   "top": "mid",
+   "bottom": "l6",
+   "weight": 1,
+   "note": "distributor to line 6 near platform (OSM elevator at -31, 19)"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l6",
+   "m": -46,
+   "weight": 1,
+   "source": "La ampliación del Metro de Madrid (Comunidad de Madrid, 1994), p. 60: 'Guzmán el Bueno (a - 46 metros)' for line 6, among the deepest stations"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 20,
+   "top": "street",
+   "bottom": "gr0"
+  },
+  {
+   "comp": 21,
+   "top": "gr0",
+   "bottom": "grh"
+  },
+  {
+   "px": [
+    [
+     1392,
+     157
+    ],
+    [
+     1438,
+     178
+    ]
+   ],
+   "top": "street",
+   "bottom": "gri",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "px": [
+    [
+     1470,
+     180
+    ],
+    [
+     1535,
+     222
+    ]
+   ],
+   "top": "gri",
+   "bottom": "grh",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "comp": 22,
+   "top": "grh",
+   "bottom": "ga"
+  },
+  {
+   "comp": 24,
+   "top": "ga",
+   "bottom": "gb"
+  },
+  {
+   "comp": 27,
+   "top": "gb",
+   "bottom": "mid"
+  },
+  {
+   "comp": 28,
+   "top": "mid",
+   "bottom": "l6"
+  },
+  {
+   "comp": 29,
+   "top": "mid",
+   "bottom": "l6"
+  },
+  {
+   "comp": 23,
+   "top": "grh",
+   "bottom": "br7"
+  },
+  {
+   "comp": 25,
+   "top": "br7",
+   "bottom": "l7"
+  },
+  {
+   "comp": 26,
+   "top": "br7",
+   "bottom": "l7"
+  },
+  {
+   "comp": 30,
+   "top": "street",
+   "bottom": "rv1"
+  },
+  {
+   "px": [
+    [
+     80,
+     565
+    ],
+    [
+     100,
+     575
+    ]
+   ],
+   "top": "street",
+   "bottom": "rv1",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "px": [
+    [
+     145,
+     585
+    ],
+    [
+     195,
+     598
+    ]
+   ],
+   "top": "rv1",
+   "bottom": "rv2",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "px": [
+    [
+     232,
+     594
+    ],
+    [
+     292,
+     620
+    ]
+   ],
+   "top": "rv2",
+   "bottom": "rvh",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "px": [
+    [
+     412,
+     600
+    ],
+    [
+     475,
+     632
+    ]
+   ],
+   "top": "rvh",
+   "bottom": "rv3",
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "px": [
+    [
+     508,
+     630
+    ],
+    [
+     560,
+     645
+    ]
+   ],
+   "top": "rv3",
+   "bottom": "l6",
+   "width": 3,
+   "note": "dark side-on flight"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_note": "Line 6 anchored at -46 m (Comunidad de Madrid 1994, p. 60). Every other level is scaled linearly from the drawing (lift, rails and stair slopes), street at 0. No published depth for line 7; the drawing puts it above the line 6 corridor, as OSM does (L7 layer -3, moving-walkway corridor -4, L6 -5) and as the Comunidad's L7 Canal-Valdezarza page says (L7 ramps up to pass over L6's tunnel)."
+}

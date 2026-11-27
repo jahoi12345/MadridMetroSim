@@ -1,0 +1,127 @@
+{
+ "station_file": "frontend/lab/rivas-vaciamadrid.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_vaciamadrid.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   331,
+   128,
+   373,
+   170
+  ],
+  [
+   834,
+   136,
+   857,
+   158
+  ],
+  [
+   37,
+   404,
+   59,
+   426
+  ]
+ ],
+ "blank_note": "9b line badges beside the arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    45.48,
+    2.76
+   ],
+   "px": [
+    513.7,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the near (Sentido Arganda del Rey) platform's middle along the direction the drawing shows as vertical, at the platform's mid pixel. It pins the view's yaw near 277 deg, solved from the drawn track direction (0.930, -0.368) and the four drawn platform end edges (0.668, 0.744), which cross the track at right angles (tilt then about 40 deg). The same solve makes the platforms 4.8 m wide at 115 m long."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    29.26,
+    50.57
+   ],
+   "px": [
+    231.4,
+    0
+   ],
+   "note": "not an entrance: the near (east-north-east, Sentido Arganda del Rey) platform's drawn south-south-east end (middle of its end edge), on a centre line 3.65 m beyond CRTM's platform point, 57.5 m from it, for a 115 m platform (Comunidad de Madrid: the 1999 extension's platforms are 115 m). With the other end it sets the plan scale, which one entrance and a straight track leave free."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -17.76,
+    -54.39
+   ],
+   "px": [
+    796.0,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn north-north-west end, 57.5 m the other way"
+  }
+ ],
+ "street_px": {
+  "entrance": "Wenceslao Garcia",
+  "crtm": [
+   0,
+   0
+  ],
+  "y_px": 342.0,
+  "note": "set from the rails (scripts: the street level v0 that puts the platform level, 1.05 m above the fitted rails, at its free-fit height): crtm [0,0] at v 342"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall at street level",
+   "fixed_m": 0.0,
+   "source": "street level: CRTM's vestibule NIVEL 0, the Accés level with the street"
+  },
+  "plat": {
+   "name": "Line 9 platforms (on the viaduct)",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    313,
+    337
+   ],
+   "top_px": 387,
+   "bottom_px": 460,
+   "top": "plat",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "the front shaft, from the hall (its foot, v 460 at its front-left edge) up to the near platform (the platform floor at that edge, about v 387)"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "plat",
+   "bottom": "hall"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up-right. One Accés (CRTM 'Wenceslao Garcia', step-free), at street level in front of the hall under the viaduct. Not a fit point: CRTM's entrance is 38 m south-south-east of the drawn Accés (OSM's 'main' entrance node is 8 m from it).",
+ "depth_note": "Elevated (Comunidad de Madrid: 'en superficie'; Albert: 'elevada'; CRTM platforms NIVEL 1). Heights from the drawing alone, self-consistent: the rails, the front lift (73 px) and the near flight at 30 deg give the platforms 6.9 m ABOVE the street hall. Depth scale 10.5 px per m, 1.84x the plan scale. No published figure."
+}

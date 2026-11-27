@@ -1,0 +1,226 @@
+{
+ "station": "islas-filipinas",
+ "drawing_config": "scripts/drawings/islas-filipinas.json",
+ "note": "Authored from Albert's 2D drawing (Islas Filipinas 2024; no 3D model). North points up-right. Two side platforms under one paid mezzanine (piece 5) that spans the tracks at the west end. West (Cristo Rey) vestibule: pieces 3, 4, 6, reached by the two Gaztambide entrance stairs (18, 21) and the street lift, with barriers into the mezzanine. East (Islas Filipinas) vestibule: 8 (unpaid) and 10 (paid), a little higher, joined to the mezzanine by one flight (25). From the mezzanine a stair (26) and an escalator (28) go down to the south platform, a stair (22, its foot hidden under the mezzanine) and an escalator (27) to the north platform, and a lift to each. Depths are remapped from an ASSUMED Line 7 depth. Depth validation 2026-11 follow-up: the assumed depths are overridden in real_depths: Line 7 -22.5 m, between the two published figures (COAM 1998 chart 20 m; Urbanismo 33 text 25 m on the fifth level), halls scaled with it.",
+ "floors": [
+  {
+   "id": "whall",
+   "name": "Cristo Rey vestibule and mezzanine",
+   "level": "whall",
+   "pieces": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ehall",
+   "name": "Islas Filipinas vestibule",
+   "level": "ehall",
+   "pieces": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "s-wide",
+   "name": "South platform, wide part as drawn",
+   "level": "l7",
+   "pieces": [
+    9,
+    12,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "n-wide",
+   "name": "North platform, wide part as drawn",
+   "level": "l7",
+   "pieces": [
+    11,
+    13
+   ],
+   "join_gap_px": 80
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    9,
+    11,
+    12,
+    13,
+    14,
+    16
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "ehall"
+   },
+   "to": {
+    "floor": "whall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "whall",
+    "px": [
+     500,
+     297
+    ]
+   },
+   "to": {
+    "floor": "n-wide",
+    "px": [
+     575,
+     388
+    ]
+   },
+   "note": "piece 22: its foot is hidden under the mezzanine; continued in the drawn direction to the north platform"
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "whall",
+    "px": [
+     608,
+     374
+    ]
+   },
+   "to": {
+    "floor": "n-wide",
+    "px": [
+     672,
+     408
+    ]
+   },
+   "note": "piece 27: its top is hidden under flight 25, so it is placed at the mezzanine's east end, beside 25's foot"
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "escalator",
+   "piece": 28,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "whall",
+    "px": [
+     371,
+     332
+    ]
+   },
+   "to": {
+    "floor": "s-wide"
+   },
+   "note": "front shaft, mezzanine to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "whall",
+    "px": [
+     438,
+     296
+    ]
+   },
+   "to": {
+    "floor": "n-wide"
+   },
+   "note": "back shaft, mezzanine to the north platform. Its foot is hidden behind the mezzanine and the drawn shaft top doesn't fit the fitted heights, so it is placed on the north platform's line (moved ~20 px down the drawing from where the shaft disappears behind the mezzanine)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Cea Bermúdez, pares - Gaztambide",
+   "to": {
+    "floor": "whall",
+    "px": [
+     300,
+     215
+    ]
+   }
+  },
+  {
+   "name": "Cea Bermúdez, impares - Gaztambide",
+   "to": {
+    "floor": "whall",
+    "px": [
+     285,
+     308
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "whall",
+    "px": [
+     355,
+     340
+    ]
+   }
+  },
+  {
+   "name": "Cea Bermúdez - Guzmán el Bueno",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     812,
+     368
+    ]
+   }
+  },
+  {
+   "name": "Cea Bermúdez, impares - Guzmán el Bueno",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     756,
+     432
+    ]
+   }
+  }
+ ],
+ "real_depths": {
+  "whall": {
+   "m": -14.99,
+   "source": "Depth validation 2026-11 follow-up: -10.66 m rescaled to -14.99 m (factor 1.41). The old 16 m Line 7 depth was ASSUMED (UPM thesis average). Two published figures, both deeper: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) gives 20 m; J. Alonso, Urbanismo no. 33 pp. 38-47, describes the station's five levels (road underpass and access, vestibule and parking, parking and substation, parking and a second vestibule) with the platforms on the fifth 'a una profundidad media de veinticinco metros con respecto a la calle'. Set midway, 22.5 m (±2.5 m). Comunidad de Madrid's 1999 Canal-Valdezarza brochure confirms the three parking floors and the Cristo Rey road underpass through the station. Before: from the drawing config (scripts/drawings/islas-filipinas.json)"
+  },
+  "ehall": {
+   "m": -4.35,
+   "source": "Depth validation 2026-11 follow-up: -3.09 m rescaled to -4.35 m (factor 1.41). The old 16 m Line 7 depth was ASSUMED (UPM thesis average). Two published figures, both deeper: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) gives 20 m; J. Alonso, Urbanismo no. 33 pp. 38-47, describes the station's five levels (road underpass and access, vestibule and parking, parking and substation, parking and a second vestibule) with the platforms on the fifth 'a una profundidad media de veinticinco metros con respecto a la calle'. Set midway, 22.5 m (±2.5 m). Comunidad de Madrid's 1999 Canal-Valdezarza brochure confirms the three parking floors and the Cristo Rey road underpass through the station. Before: from the drawing config (scripts/drawings/islas-filipinas.json)"
+  },
+  "l7": {
+   "m": -22.5,
+   "source": "Depth validation 2026-11 follow-up: -16.00 m rescaled to -22.50 m (factor 1.41). The old 16 m Line 7 depth was ASSUMED (UPM thesis average). Two published figures, both deeper: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) gives 20 m; J. Alonso, Urbanismo no. 33 pp. 38-47, describes the station's five levels (road underpass and access, vestibule and parking, parking and substation, parking and a second vestibule) with the platforms on the fifth 'a una profundidad media de veinticinco metros con respecto a la calle'. Set midway, 22.5 m (±2.5 m). Comunidad de Madrid's 1999 Canal-Valdezarza brochure confirms the three parking floors and the Cristo Rey road underpass through the station. Before: from the drawing config (scripts/drawings/islas-filipinas.json)"
+  }
+ }
+}

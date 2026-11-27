@@ -1,0 +1,243 @@
+{
+ "station": "barrio-del-pilar",
+ "drawing_config": "scripts/drawings/barrio-del-pilar.json",
+ "note": "Authored from Albert's 2D drawing 'Barrio del Pilar' (2024); no 3D model, and no lifts. Line 9 runs north-south here, with two side platforms and a vestibule at each end, laid out like Herrera Oria. North: the two Ginzo de Limia flights (10: impares; 9: pares) come down into the unpaid vestibule (piece 0), past the barriers (1), then one long flight (11) down to a bridge over the tracks beyond the platforms' north end (2), and a flight from it to each platform (east, towards Puerta de Arganda: 12; west, towards Paco de Lucía: 14). South: a bridge over the tracks at the platforms' south end (6) is reached by a short flight from each platform (15, 19); two long flights (18, 17) with a landing (8) climb from it to the south vestibule (paid 7, unpaid 5), where the Melchor Fernández Almagro (16) and south Ginzo de Limia (13) flights come down. Depths from the drawing's stair slopes; none is published. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "nh": {
+   "m": -10.91,
+   "source": "Depth validation 2026-11: -19.49 m rescaled to -10.91 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  },
+  "nb": {
+   "m": -13.0,
+   "source": "Depth validation 2026-11: -27.15 m rescaled to -13.00 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  },
+  "plat": {
+   "m": -18.0,
+   "source": "Depth validation 2026-11: -32.17 m rescaled to -18.00 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  },
+  "sb": {
+   "m": -13.0,
+   "source": "Depth validation 2026-11: -26.43 m rescaled to -13.00 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  },
+  "sl": {
+   "m": -8.65,
+   "source": "Depth validation 2026-11: -15.46 m rescaled to -8.65 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  },
+  "sh": {
+   "m": -2.49,
+   "source": "Depth validation 2026-11: -4.45 m rescaled to -2.49 m. Line 9 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: From the drawing, not published (none found): the station has no lifts, so its depths come from its eleven flights' slopes alone, which give 7.98 depth px per m (1.48x the plan scale): north vestibule -19.5 m, north bridge -27.2 m, platforms -32.2 m, south bridge -26.4 m, south landing -15.5 m, south vestibule -4.5 m. The north vestibule's depth is the least certain: it rests on its two short street flights alone (9 and 10), drawn like the south's 4.5 m flights but read here as 19.5 m ones; CRTM puts the north vestibule about 85 m north of the platforms, a distance the drawing shortens, so the real climb may be spread along a passage. Albert tags the station 'profunda'."
+  }
+ },
+ "floors": [
+  {
+   "id": "north-hall",
+   "name": "North vestibule (Ginzo de Limia; unpaid and paid)",
+   "level": "nh",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "north-bridge",
+   "name": "North bridge over the tracks",
+   "level": "nb",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L9-E",
+   "name": "Line 9 platform (side, east; towards Puerta de Arganda)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3
+   ],
+   "note": "the drawn platform, 114 m"
+  },
+  {
+   "id": "L9-W",
+   "name": "Line 9 platform (side, west; towards Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ],
+   "note": "the drawn platform, 113 m"
+  },
+  {
+   "id": "south-bridge",
+   "name": "South bridge over the tracks",
+   "level": "sb",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "south-landing",
+   "name": "South stairs landing",
+   "level": "sl",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "south-hall",
+   "name": "South vestibule (Melchor Fernández Almagro; unpaid and paid)",
+   "level": "sh",
+   "pieces": [
+    5,
+    7
+   ],
+   "join_gap_px": 45
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn too close to split, so the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "north-hall"
+   },
+   "to": {
+    "floor": "north-bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "north-bridge"
+   },
+   "to": {
+    "floor": "L9-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "north-bridge"
+   },
+   "to": {
+    "floor": "L9-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "south-bridge",
+    "px": [
+     1080,
+     514
+    ]
+   },
+   "to": {
+    "floor": "L9-E",
+    "px": [
+     1030,
+     518
+    ]
+   },
+   "note": "piece 15; its top reaches the bridge at a small corner landing (too small to be a piece), so it is placed on the bridge just below it"
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "south-bridge"
+   },
+   "to": {
+    "floor": "L9-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "south-landing"
+   },
+   "to": {
+    "floor": "south-bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "south-hall"
+   },
+   "to": {
+    "floor": "south-landing"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ginzo de Limia, impares",
+   "to": {
+    "floor": "north-hall",
+    "px": [
+     129,
+     236
+    ]
+   },
+   "note": "piece 10, the left flight labelled Accés"
+  },
+  {
+   "name": "Ginzo de Limia, pares",
+   "crtm": [
+    -32.0,
+    -130.68
+   ],
+   "to": {
+    "floor": "north-hall",
+    "px": [
+     247,
+     99
+    ]
+   },
+   "note": "piece 9, the top flight labelled Accés (CRTM's north 'Ginzo de Limia, pares')"
+  },
+  {
+   "name": "Melchor Fernández Almagro",
+   "to": {
+    "floor": "south-hall",
+    "px": [
+     1133,
+     547
+    ]
+   },
+   "note": "piece 16, the flight labelled Accés at the south vestibule's west corner"
+  },
+  {
+   "name": "Ginzo de Limia, pares",
+   "crtm": [
+    19.12,
+    62.68
+   ],
+   "to": {
+    "floor": "south-hall",
+    "px": [
+     1235,
+     429
+    ]
+   },
+   "note": "piece 13, the flight labelled Accés at the south vestibule's east end (CRTM's south 'Ginzo de Limia, pares')"
+  }
+ ]
+}

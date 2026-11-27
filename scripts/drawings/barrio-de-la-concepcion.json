@@ -1,0 +1,182 @@
+{
+ "station_file": "frontend/lab/barrio-de-la-concepcion.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_de_la_concepcion.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   336,
+   245,
+   373,
+   282
+  ],
+  [
+   930,
+   196,
+   947,
+   213
+  ],
+  [
+   64,
+   517,
+   81,
+   534
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    852,
+    117
+   ]
+  },
+  {
+   "name": "Martínez Villergas",
+   "px": [
+    966,
+    267
+   ],
+   "crtm": [
+    10.1,
+    -15.3
+   ],
+   "note": "OSM's position (subway_entrance node); CRTM's is 13 m east, off the drawn stair"
+  },
+  {
+   "name": "Virgen del Romero",
+   "px": [
+    1052,
+    590
+   ]
+  },
+  {
+   "name": "control point: south platform, Pitis (west) end",
+   "crtm": [
+    -130.3,
+    0.9
+   ],
+   "px": [
+    170,
+    520
+   ],
+   "note": "not an entrance: the plan scale from the three entrances alone made the platforms ~190 m long. This puts the south (Pitis) platform's drawn ends at CRTM's platform point (its middle, as at Alonso Cano where OSM maps the platforms) +/- 57.5 m along CRTM's direction, i.e. an ASSUMED 115 m platform (Line 7's 6-car trains are ~108 m); only its horizontal position is used"
+  },
+  {
+   "name": "control point: south platform, east end",
+   "crtm": [
+    -33.0,
+    -60.3
+   ],
+   "px": [
+    735,
+    312
+   ],
+   "note": "not an entrance: the plan scale from the three entrances alone made the platforms ~190 m long. This puts the south (Pitis) platform's drawn ends at CRTM's platform point (its middle, as at Alonso Cano where OSM maps the platforms) +/- 57.5 m along CRTM's direction, i.e. an ASSUMED 115 m platform (Line 7's 6-car trains are ~108 m); only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés at the top is the street lift (CRTM's separate 'Ascensor' hall, the northernmost point); the Accés stair at the right (piece 9) is Martínez Villergas; the Accés at the end of the long corridor (pieces 6, 7) is Virgen del Romero, the southernmost point (its short top flight is too small to be a piece).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 117,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and corridor to Virgen del Romero",
+   "fixed_m": -28.5,
+   "source": "set by hand (drawn metres) just above the mezzanine: the two flights between them (11, 12) are short steps in the drawing, but the slope rule alone put the vestibule ~90 px above the mezzanine. The street lift's height (146 px) then makes the Martínez Villergas flight (9) one long flight, which fits its drawn length if it runs north as it descends."
+  },
+  "step": {
+   "name": "Landing between the two short flights",
+   "fixed_m": -29.5,
+   "source": "set by hand (drawn metres) just above the mezzanine: the two flights between them (11, 12) are short steps in the drawing, but the slope rule alone put the vestibule ~90 px above the mezzanine. The street lift's height (146 px) then makes the Martínez Villergas flight (9) one long flight, which fits its drawn length if it runs north as it descends."
+  },
+  "mezz": {
+   "name": "Mezzanine at the platforms' east end"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    842,
+    862
+   ],
+   "top_px": 117,
+   "bottom_px": 263,
+   "top": "street",
+   "bottom": "mezz",
+   "weight": 1,
+   "note": "street lift (Ascensor), down to the unpaid landing beside the mezzanine"
+  },
+  {
+   "x_px": [
+    704,
+    724
+   ],
+   "top_px": 211,
+   "bottom_px": 277,
+   "top": "mezz",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "back shaft: mezzanine to the north platform"
+  },
+  {
+   "x_px": [
+    737,
+    757
+   ],
+   "top_px": 249,
+   "bottom_px": 310,
+   "top": "mezz",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "front shaft: mezzanine to the south platform"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "mezz",
+   "bottom": "l7"
+  },
+  {
+   "comp": 10,
+   "top": "mezz",
+   "bottom": "l7"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -23.1,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Manuel Becerra, Mar de Cristal, Colonia Jardín). The plan scale here is 3.97 px/m, so 8.26 px per real metre; Line 7 is drawn ~191 px below the street, giving -23.1 m (the drawing's own fit gives -43.4 m). Close to Pueblo Nuevo's Line 7 (-27.6 m from its drawing), the next station on the same 1975 section."
+  }
+ ],
+ "depth_note": "No published depth found. The drawing (three lift shafts, the rails, the platform flights) places the pieces; the vestibule and the landing between the short flights are pinned by hand just above the mezzanine (see their levels). Real depths are remapped from one ASSUMED anchor (see depth_anchors)."
+}

@@ -1,0 +1,150 @@
+{
+ "station_file": "scripts/drawings/congosto.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/congosto.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   472,
+   98,
+   510,
+   136
+  ],
+  [
+   28,
+   196,
+   46,
+   214
+  ],
+  [
+   684,
+   391,
+   702,
+   409
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Plaza de Congosto",
+   "px": [
+    632,
+    145
+   ],
+   "note": "upper Accés: top of flight 11"
+  },
+  {
+   "name": "Congosto",
+   "px": [
+    792,
+    277
+   ],
+   "note": "east Accés: top of flight 17"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    638,
+    182
+   ],
+   "note": "street lift, top of its shaft"
+  }
+ ],
+ "street_px": {
+  "entrance": "Plaza de Congosto",
+  "y_px": 145,
+  "note": "top of flight 11"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "l2": {
+   "name": "Plaza de Congosto Accés landing"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    628,
+    648
+   ],
+   "top_px": 182,
+   "bottom_px": 290,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift to the unpaid hall"
+  },
+  {
+   "x_px": [
+    510,
+    528
+   ],
+   "top_px": 292,
+   "bottom_px": 388,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift from the paid hall's front edge to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "l2"
+  },
+  {
+   "comp": 14,
+   "top": "l2",
+   "bottom": "hall"
+  },
+  {
+   "comp": 17,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/congosto.json (real_depths): platforms 11 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": [],
+ "fit_tracks_note": "CRTM's Line 1 track here has only one point within 220 m of the station (a chord to La Gavia), so the rails weren't fitted; the station file adds OSM's two Línea 1 ways, cut to their straight part through the station.",
+ "entrances_note": "North points up, but the view fit turns it (yaw 44°): the line here runs south-south-east. Plaza de Congosto is flight 11 (two flights via landing 2), Congosto flight 17, and the Ascensor the street lift; all three fit within 0.1 m in plan (CRTM and OSM within 5 m). The fit is steep (tilt 69°); Albert's usual 30° leaves Plaza de Congosto 44 px off."
+}

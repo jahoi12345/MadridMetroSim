@@ -1,0 +1,331 @@
+{
+ "station": "alto-del-arenal",
+ "drawing_config": "scripts/drawings/alto-del-arenal.json",
+ "note": "Authored from Albert's 2D drawing 'Alto del Arenal' (2024; no 3D model). Two side platforms under Avenida de la Albufera with one large vestibule over their west half. Albufera impares Accés: a flight, a landing and a flight into the vestibule; Albufera pares Accés (taken to be flight 13) down to the vestibule's west landing; a street lift (at CRTM's point, in the vestibule). Past the gates a long flight down to a landing over the tracks, and a flight down from it to each platform; a lift from the vestibule to each platform (CRTM: vestibule and platforms step-free by lift; it lists one street lift).",
+ "real_depths": {
+  "plat": {
+   "m": -20.0,
+   "source": "Line 1 platforms 20 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart of 'desnivel entre calle y andenes' for the 1993-98 extensions, bar 'Alto del Arenal' (ends on the 20 m line, about ±1 m). Drawing alone: -26.33 m"
+  },
+  "hall": {
+   "m": -6.48,
+   "source": "Drawing fit -8.53 m scaled by 0.760, the factor that puts the platforms at the published depth."
+  },
+  "ring": {
+   "m": -12.49,
+   "source": "Drawing fit -16.44 m scaled by 0.760; 7.5 m above the platforms over the tracks."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    1,
+    2,
+    3
+   ],
+   "note_join": "1 is the unpaid hall, 2 the paid hall past the gates, 3 the west landing at the foot of the pares Accés and the drawn street lift"
+  },
+  {
+   "id": "ring",
+   "name": "Landing over the tracks",
+   "level": "ring",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    5,
+    6,
+    9
+   ],
+   "note_join": "split by the lift shafts and flight 14 drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    7,
+    8,
+    10
+   ],
+   "note_join": "split by the south lift's shaft and flight 17 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    5,
+    6,
+    9,
+    7,
+    8,
+    10
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "ring"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ring",
+    "px": [
+     437,
+     250
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     356,
+     291
+    ]
+   },
+   "note": "flight 15, partly hidden behind flight 14"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ring",
+    "px": [
+     372,
+     322
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR",
+    "px": [
+     300,
+     357
+    ]
+   },
+   "note": "flights 16 and 17: one flight cut by the watermark"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     309,
+     133
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   },
+   "note": "lift from the paid hall to the north platform: placed over its drawn foot (309, 262); the shaft is drawn rising ~5 m above the hall's back edge"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     244,
+     213
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   },
+   "note": "lift from the hall to the south platform: placed over its drawn foot (244, 344) (its top is hidden behind the hall's front edge)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Albufera, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     232,
+     110
+    ]
+   },
+   "note": "flights 11 and 12; the foot on hall 1"
+  },
+  {
+   "name": "Albufera, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     128,
+     206
+    ]
+   },
+   "note": "flight 13; the foot on landing 3"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     221,
+     191
+    ]
+   },
+   "note": "street lift at CRTM's point, which falls in the vestibule's west part; Albert draws the shaft at the vestibule's west corner (u 148), about 12 m further west"
+  }
+ ],
+ "authored_path": "scripts/authored/alto-del-arenal.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alto_del_arenal.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -6.48
+  },
+  {
+   "id": "ring",
+   "name": "Landing over the tracks",
+   "m": -12.49
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -20.0
+  }
+ ],
+ "entrance_names": [
+  "Albufera, impares",
+  "Albufera, pares",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> ring) start",
+   1.2
+  ],
+  [
+   "link 0 end",
+   1.0
+  ],
+  [
+   "link 1 (ring -> L1-VALDECARROS) start",
+   0.1
+  ],
+  [
+   "link 1 end",
+   1.4
+  ],
+  [
+   "link 2 (ring -> L1-PINAR) start",
+   0.9
+  ],
+  [
+   "link 2 end",
+   0.4
+  ],
+  [
+   "link 3 (hall -> L1-VALDECARROS) start",
+   2.4
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "link 4 (hall -> L1-PINAR) start",
+   1.2
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "entrance Albufera, impares",
+   0.5
+  ],
+  [
+   "entrance Albufera, pares",
+   0.4
+  ],
+  [
+   "entrance Ascensor",
+   0.6
+  ]
+ ]
+}

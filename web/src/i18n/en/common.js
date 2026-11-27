@@ -1,0 +1,26 @@
+// English texts shared across the UI. Area files add their own keys; these are the common words.
+export default {
+  lang: { label: "Language", es: "Español", en: "English", switchTo: "Switch the language to {name}" },
+  mode: { metro: "Metro", metro_ligero: "Metro Ligero", cercanias: "Cercanías", emt: "Bus", emtLong: "Bus (EMT)", walk: "Walk" },
+  vehicle: { metro: "train", metro_ligero: "train", cercanias: "train", emt: "bus", other: "vehicle" },
+  min: "{n} min",
+  sec: "{n} s",
+  stops: { one: "{n} stop", other: "{n} stops" },
+  changes: { one: "{n} change", other: "{n} changes" },
+  days: { one: "{n} day", other: "{n} days" },
+  hours: { one: "{n} hour", other: "{n} hours" },
+  ago: { never: "never", s: "{n}s ago", min: "{n} min ago", h: "{n} h ago", days: "{n} days ago" },
+  bytes: { kb: "{n} KB", mb: "{n} MB", gb: "{n} GB" },
+  close: "Close",
+  remove: "Remove",
+  clear: "Clear",
+  loading: "Loading…",
+  retry: "Try again",
+  none: "–",
+  dismiss: "Dismiss",
+  lineTitle: "Line {line}",
+  hoursUnknown: "hours unknown",
+  // A station exit's access (the API's access_code; its English label is the fallback).
+  exitAccess: { S: "step-free", A: "step-free (lift)", R: "restricted access", N: "not step-free", unknown: "unknown" },
+  dayType: { weekday: "weekday", friday: "Friday", saturday: "Saturday", sunday: "Sunday / holiday" },
+};

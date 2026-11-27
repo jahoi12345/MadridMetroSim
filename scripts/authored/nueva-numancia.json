@@ -1,0 +1,37 @@
+{
+ "station": "nueva-numancia",
+ "drawing_config": "scripts/drawings/nueva-numancia.json",
+ "note": "Authored from Albert's 2D drawing 'Nueva Numancia' (2024; no 3D model). North points up. Two side platforms under Avenida de la Albufera. North-west vestibule (Norte) over the tracks with both Norte Accés; past the gates a flight down to each platform. South-east vestibule (Sur), north of the tracks, with both Sur Accés; past the gates two short flights down to a landing over the tracks, and a flight down from it to each platform's east end. No lifts.",
+ "real_depths": {
+  "plat": {"m": -7.0, "source": "Line 1 platforms 7 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -10.71 m"},
+  "whall": {"m": -3.8, "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear this vestibule over the tracks; the drawing fit (-5.40 m) scaled by 0.654 (the factor that puts the platforms at the published depth) would give -3.53 m."},
+  "ebr": {"m": -3.8, "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear this landing over the tracks; the drawing fit (-8.05 m) scaled by 0.654 would give -5.26 m, only 1.7 m above the platforms."},
+  "ehall": {"m": -2.9, "source": "Kept above the landing (flights 12 and 15 go down to it), about 1 m; the drawing fit (-5.08 m) scaled by 0.654 would give -3.32 m, below where the landing over the tracks can be."}
+ },
+ "floors": [
+  {"id": "whall", "name": "North-west vestibule (Norte), over the tracks", "level": "whall", "pieces": [0, 1],
+   "note_join": "0 is the unpaid hall with both Accés, 1 the paid hall past the gates"},
+  {"id": "ehall", "name": "South-east vestibule (Sur)", "level": "ehall", "pieces": [6, 4],
+   "note_join": "6 is the unpaid hall with both Accés, 4 the paid hall past the gates"},
+  {"id": "ebr", "name": "Landing over the tracks", "level": "ebr", "pieces": [5]},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, north)", "level": "plat", "line": "1", "pieces": [2]},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)", "level": "plat", "line": "1", "pieces": [3]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [2, 3], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 9, "from": {"floor": "whall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 10, "from": {"floor": "whall"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 12, "from": {"floor": "ehall"}, "to": {"floor": "ebr"}},
+  {"kind": "stairs", "piece": 15, "from": {"floor": "ehall"}, "to": {"floor": "ebr"}},
+  {"kind": "stairs", "piece": 13, "from": {"floor": "ebr"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 16, "from": {"floor": "ebr"}, "to": {"floor": "L1-PINAR"}}
+ ],
+ "entrances": [
+  {"name": "Avenida de la Albufera, impares (N)", "to": {"floor": "whall", "px": [245, 92]}, "note": "flight 7; its foot on hall 0"},
+  {"name": "Avenida de la Albufera, pares (N)", "to": {"floor": "whall", "px": [206, 136]}, "note": "flight 8; its foot on hall 0"},
+  {"name": "Avenida de la Albufera, impares (S)", "to": {"floor": "ehall", "px": [1035, 365]}, "note": "flight 11; its foot on hall 6"},
+  {"name": "Avenida de la Albufera, pares (S)", "to": {"floor": "ehall", "px": [995, 410]}, "note": "flight 14; its foot on hall 6"}
+ ]
+}

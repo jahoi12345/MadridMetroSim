@@ -1,0 +1,431 @@
+{
+ "station": "julian-besteiro",
+ "drawing_config": "scripts/drawings/julian-besteiro.json",
+ "note": "Authored from Albert's 2D drawing 'Julián Besteiro' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at their east end: the unpaid hall (piece 0), a corridor across the tracks with the Avda. Rey Juan Carlos I flights at its north (pieces 9 and 8) and south-east (piece 10) ends and the street lift, and the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (north: piece 11, south: piece 12), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "hall": {
+   "m": -10.53,
+   "source": "Depth validation 2026-11: -7.80 m rescaled to -10.53 m. Line 12 platforms 21.33 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: the street lift (top to the hall) is drawn 85 px, 7.8 m at 10.87 depth px/m, the scale a free fit of the three whole flights at 30 degrees with the two whole lift shafts gives (1.92x the plan scale)"
+  },
+  "plat": {
+   "m": -21.33,
+   "source": "Depth validation 2026-11: -15.80 m rescaled to -21.33 m. Line 12 platforms 21.33 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 86.6 px, 8.0 m below the hall at 10.87 px/m"
+  }
+ },
+ "depth_note": "No published depth: hall -7.8 m and platforms -15.8 m are from the drawn lifts at the depth scale of a free fit of the flights (1.92x the plan scale, a little under the 2.1-2.4x usual). The hall slab is 8 m above the platforms, clear of the trains.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards El Carrascal)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     155,
+     426
+    ],
+    [
+     142,
+     410
+    ],
+    [
+     360,
+     326
+    ],
+    [
+     364,
+     322
+    ],
+    [
+     362,
+     320
+    ],
+    [
+     346,
+     301
+    ],
+    [
+     351,
+     298
+    ],
+    [
+     387,
+     284
+    ],
+    [
+     405,
+     302
+    ],
+    [
+     442,
+     286
+    ],
+    [
+     446,
+     288
+    ],
+    [
+     456,
+     282
+    ],
+    [
+     459,
+     282
+    ],
+    [
+     463,
+     278
+    ],
+    [
+     494,
+     266
+    ],
+    [
+     501,
+     270
+    ],
+    [
+     703,
+     190
+    ],
+    [
+     720,
+     209
+    ]
+   ],
+   "note": "pieces 4 and 2 (with the widening where flight 11 lands), joined under the paid hall as one 115 m strip"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Casa del Reloj)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     186,
+     462
+    ],
+    [
+     173,
+     446
+    ],
+    [
+     733,
+     230
+    ],
+    [
+     736,
+     230
+    ],
+    [
+     748,
+     245
+    ],
+    [
+     681,
+     270
+    ],
+    [
+     672,
+     278
+    ],
+    [
+     633,
+     294
+    ],
+    [
+     625,
+     296
+    ],
+    [
+     622,
+     294
+    ],
+    [
+     603,
+     300
+    ],
+    [
+     599,
+     306
+    ],
+    [
+     553,
+     324
+    ],
+    [
+     550,
+     327
+    ],
+    [
+     551,
+     330
+    ],
+    [
+     526,
+     340
+    ],
+    [
+     524,
+     340
+    ],
+    [
+     530,
+     334
+    ],
+    [
+     525,
+     330
+    ],
+    [
+     474,
+     350
+    ],
+    [
+     458,
+     366
+    ],
+    [
+     474,
+     384
+    ],
+    [
+     466,
+     388
+    ],
+    [
+     432,
+     400
+    ],
+    [
+     416,
+     381
+    ],
+    [
+     408,
+     376
+    ]
+   ],
+   "note": "pieces 7, 6, 5 and 3 (hidden in places by flight 12, the front shaft and flight 10), with the widening where flight 12 lands"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    4,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     612,
+     229
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south-east corner, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     554,
+     184
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. Rey Juan Carlos I, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     632,
+     142
+    ]
+   },
+   "note": "pieces 8 and 9, into the unpaid corridor's north end"
+  },
+  {
+   "name": "Avda. Rey Juan Carlos I, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     735,
+     255
+    ]
+   },
+   "note": "piece 10, into the unpaid corridor's south-east end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     668,
+     178
+    ]
+   },
+   "note": "the street lift beside the north flight"
+  }
+ ],
+ "authored_path": "scripts/authored/julian-besteiro.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/julian_besteiro.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -10.53
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -21.33
+  }
+ ],
+ "entrance_names": [
+  "Avda. Rey Juan Carlos I, pares",
+  "Avda. Rey Juan Carlos I, impares",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-N) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   1.1
+  ],
+  [
+   "link 1 (hall -> L12-S) start",
+   1.8
+  ],
+  [
+   "link 1 end",
+   0.9
+  ],
+  [
+   "link 2 (hall -> L12-S) start",
+   1.6
+  ],
+  [
+   "link 2 lift foot",
+   2.0
+  ],
+  [
+   "link 3 (hall -> L12-N) start",
+   1.6
+  ],
+  [
+   "link 3 lift foot",
+   1.0
+  ],
+  [
+   "entrance Avda. Rey Juan Carlos I, impares",
+   1.4
+  ],
+  [
+   "entrance Avda. Rey Juan Carlos I, pares",
+   0.9
+  ],
+  [
+   "entrance Ascensor",
+   1.1
+  ]
+ ]
+}

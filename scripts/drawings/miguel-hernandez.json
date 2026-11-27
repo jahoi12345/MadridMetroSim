@@ -1,0 +1,154 @@
+{
+ "station_file": "frontend/lab/miguel-hernandez.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/miguel_hernandez.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   680,
+   155,
+   716,
+   192
+  ],
+  [
+   33,
+   160,
+   53,
+   180
+  ],
+  [
+   903,
+   412,
+   923,
+   432
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Rafael Alberti - Ambulatorio",
+   "px": [
+    215,
+    42
+   ],
+   "note": "north-west Accés: top of flight 7"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    309,
+    98
+   ],
+   "note": "street lift A, top of its shaft"
+  },
+  {
+   "name": "Albufera, pares",
+   "px": [
+    462,
+    323
+   ],
+   "note": "south Accés: top of flight 13"
+  }
+ ],
+ "street_px": {
+  "entrance": "Rafael Alberti - Ambulatorio",
+  "y_px": 42,
+  "note": "top of flight 7"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corr": {
+   "name": "Unpaid corridor round the west end (to the south Accés and the car park)"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 1 platforms (Spanish solution: two side platforms and a central one)",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    300,
+    318
+   ],
+   "top_px": 98,
+   "bottom_px": 193,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift A to the unpaid hall"
+  },
+  {
+   "x_px": [
+    394,
+    410
+   ],
+   "top_px": 222,
+   "bottom_px": 297,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift C from the hall's front edge to the central platform's west end"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "corr"
+  },
+  {
+   "px": [
+    [
+     462,
+     323
+    ],
+    [
+     415,
+     346
+    ]
+   ],
+   "top": "street",
+   "bottom": "corr",
+   "note": "south Accés, flight 13"
+  },
+  {
+   "comp": 8,
+   "top": "corr",
+   "bottom": "hall"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/miguel-hernandez.json (real_depths): platforms 15 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up. Rafael Alberti - Ambulatorio is flight 7 (north-west), the Ascensor is street lift A (its CRTM point and OSM's unnamed entrance node agree within 1 m), Albufera pares is flight 13 at the end of corridor 0. The 'Accés P+R' opening into corridor 0 is CRTM's Aparcamiento; it is left out of the fit (no street-level top to place). OSM names the entrance at CRTM's pares point 'Aparcamiento'. The fit comes out steep (tilt 67°) but puts the platforms at 96 m and the three fitted entrances within 0.9 m; fits held at Albert's usual 30° tilt leave Rafael Alberti 80 px off and the platforms too long."
+}

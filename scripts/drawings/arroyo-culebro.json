@@ -1,0 +1,166 @@
+{
+ "station_file": "frontend/lab/arroyo-culebro.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arroyo_culebro.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   85,
+   303,
+   103,
+   321
+  ],
+  [
+   656,
+   328,
+   694,
+   366
+  ],
+  [
+   829,
+   547,
+   847,
+   565
+  ],
+  [
+   222,
+   268,
+   262,
+   312
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    88,
+    190
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    36.37,
+    46.51
+   ],
+   "px": [
+    88,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 311.6 deg, solved from the platforms' end edges (13.4, -14.8 px) against their long edges (slope 0.3846) with CRTM's track bearing (tilt 40.7 deg). With one straight track the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    28.48,
+    12.01
+   ],
+   "px": [
+    203.5,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (piece 4), on the platform's centre line 3.65 m south of CRTM's south point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    137.92,
+    -23.33
+   ],
+   "px": [
+    760.1,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (piece 5), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The north platform's west end is hidden under the hall."
+  }
+ ],
+ "entrances_note": "North points right. The tall shaft labelled Accés at the unpaid hall's west end is the street lift (CRTM Ascensor); the flights labelled Accés rising from the hall's north-west corner (piece 7, a landing, piece 0, then piece 6) are Las Ciencias, drawn cut short, so they are left out of the fit. Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 190,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "landing": {
+   "name": "Landing between the Las Ciencias flights",
+   "fixed_m": -2.7,
+   "note": "half the hall's drawn height; it only places the landing piece in plan"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    76,
+    100
+   ],
+   "top_px": 190,
+   "bottom_px": 275,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corners of its top face and its foot on the unpaid hall, 85 px. Unweighted: it is tied to CRTM's lift position across the track"
+  },
+  {
+   "x_px": [
+    219,
+    243
+   ],
+   "top_px": 326,
+   "bottom_px": 392.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: hall's south edge to the south platform, front corners of its top face and its foot, 66.5 px"
+  },
+  {
+   "x_px": [
+    282,
+    306
+   ],
+   "top_px": 253,
+   "bottom_px": 274.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its top stub above the hall is drawn"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 8, 9) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -12.1,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/arroyo-culebro.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 66.5 px above the platforms). Real depths are set in scripts/authored/arroyo-culebro.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (12.6 px/m, 2.24x the plan scale)."
+}

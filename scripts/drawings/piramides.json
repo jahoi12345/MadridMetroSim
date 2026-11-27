@@ -1,0 +1,295 @@
+{
+ "station_file": "frontend/lab/piramides.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/piramides.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "5"
+ ],
+ "track_colours": {
+  "5": [
+   113,
+   200,
+   55
+  ]
+ },
+ "blank": [
+  [
+   360,
+   140,
+   445,
+   185
+  ],
+  [
+   790,
+   212,
+   815,
+   236
+  ],
+  [
+   30,
+   368,
+   56,
+   392
+  ],
+  [
+   30,
+   312,
+   56,
+   336
+  ],
+  [
+   1180,
+   556,
+   1204,
+   580
+  ],
+  [
+   60,
+   330,
+   175,
+   375
+  ]
+ ],
+ "blank_note": "line badges and the Cercanías logos beside the title and tunnel arrows; the tunnel stubs and arrows at the east (left) end",
+ "entrances_px": [
+  {
+   "name": "Pº de las Acacias, impares",
+   "px": [
+    952,
+    63
+   ]
+  },
+  {
+   "name": "Pº de las Acacias, pares",
+   "px": [
+    988,
+    108
+   ]
+  },
+  {
+   "name": "control point: stair 21 top (OSM escalator to the south platform)",
+   "crtm": [
+    8.0,
+    27.0
+   ],
+   "px": [
+    273,
+    258
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858180); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 21 foot",
+   "crtm": [
+    -4.9,
+    37.2
+   ],
+   "px": [
+    348,
+    280
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858180); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 23 top (OSM escalator to the north platform)",
+   "crtm": [
+    -1.2,
+    16.1
+   ],
+   "px": [
+    314,
+    307
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858208); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 23 foot",
+   "crtm": [
+    -14.4,
+    26.3
+   ],
+   "px": [
+    389,
+    330
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858208); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 18 top (OSM steps to the south platform's west end)",
+   "crtm": [
+    -85.9,
+    101.3
+   ],
+   "px": [
+    742,
+    177
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858191); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 18 foot",
+   "crtm": [
+    -81.3,
+    97.4
+   ],
+   "px": [
+    700,
+    221
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858191); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 19-20 top (OSM steps to the north platform's west end)",
+   "crtm": [
+    -94.8,
+    90.8
+   ],
+   "px": [
+    764,
+    203
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858192); only its horizontal position is used"
+  },
+  {
+   "name": "control point: stair 19-20 foot",
+   "crtm": [
+    -90.8,
+    87.8
+   ],
+   "px": [
+    721,
+    250
+   ],
+   "note": "not an entrance: the Line 5 rails are one straight line, which leaves the view's tilt free (it ran to 83 degrees). OSM maps this flight (way 1031858192); only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North arrow points down, so the drawing's right is west. The two Accés at the top right (stairs 15 and 16) are Paseo de las Acacias: the upper one (further south) is 'impares', the right one (further west) 'pares'. The Accés by the title is the RENFE side: stair 22, read as the two escalators that climb 5.10 m from the Metro vestibule to RENFE's general vestibule, which isn't drawn. Acceso RENFE and Ascensor exterior RENFE come down into that vestibule; Correspondencia RENFE is internal (level -1) and left out",
+ "street_px": {
+  "entrance": "Pº de las Acacias, impares",
+  "y_px": 63,
+  "note": "top of stair 15"
+ },
+ "depth_mode": "remap",
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "renfe": {
+   "name": "RENFE general vestibule (not drawn)"
+  },
+  "hall": {
+   "name": "Metro vestibule, gallery and Cercanías footbridges"
+  },
+  "cplat": {
+   "name": "Cercanías platforms (Pasillo Verde)"
+  },
+  "plat": {
+   "name": "Line 5 platforms",
+   "track": "5"
+  },
+  "acac": {
+   "name": "Paseo de las Acacias vestibule"
+  },
+  "land": {
+   "name": "Acacias landing above the platforms"
+  }
+ },
+ "crtm_levels": {
+  "-1": "acac",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -21,
+   "weight": 1,
+   "source": "Comunidad de Madrid, 'Cañones de comunicación entre la Línea 5 y Pasillo Verde Ferroviario en Pirámides' (comunidad.madrid/node/73057, works opened August 1999): 'La estación de Metro se sitúa a 21 metros de profundidad'"
+  },
+  {
+   "level": "hall",
+   "m": -11,
+   "weight": 1,
+   "source": "same page: the two parallel 30-degree tunnels (stairs 21 and 23) 'salvan un desnivel de 10 metros' from the gallery holding the Metro vestibule down to the platforms: -21 + 10"
+  },
+  {
+   "level": "renfe",
+   "m": -5.9,
+   "weight": 1,
+   "source": "same page: from the RENFE access 'se baja 5,10 m por una escalera mecánica' to the Metro vestibule; two escalators 'salvan el desnivel de 5,10 metros' between RENFE's general vestibule and it: -11 + 5.1"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "acac"
+  },
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "acac"
+  },
+  {
+   "comp": 17,
+   "top": "acac",
+   "bottom": "land"
+  },
+  {
+   "comp": 18,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     764,
+     203
+    ],
+    [
+     721,
+     250
+    ]
+   ],
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 21,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 23,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 22,
+   "top": "renfe",
+   "bottom": "hall"
+  },
+  {
+   "comp": 24,
+   "top": "hall",
+   "bottom": "cplat"
+  },
+  {
+   "px": [
+    [
+     273,
+     372
+    ],
+    [
+     240,
+     382
+    ]
+   ],
+   "top": "hall",
+   "bottom": "cplat"
+  }
+ ],
+ "stair_notes": "px stairs: stair pieces 19 and 20 are one flight split by the rails drawn across it; the flight from footbridge 9's foot down to the north Cercanías platform",
+ "exits": []
+}

@@ -1,0 +1,209 @@
+{
+  "station_file": "frontend/lab/atocha.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/atocha_renfe.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "1"
+  ],
+  "depth_mode": "remap",
+  "blank": [
+    [
+      260,
+      280,
+      284,
+      304
+    ],
+    [
+      886,
+      394,
+      912,
+      420
+    ],
+    [
+      986,
+      486,
+      1032,
+      532
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Alfonso XII",
+      "px": [
+        402,
+        100
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "px": [
+        462,
+        86
+      ]
+    },
+    {
+      "name": "Paseo Infanta Isabel",
+      "px": [
+        855,
+        165
+      ]
+    },
+    {
+      "name": "control point: Cercanías platform (vías 9 y 10) west end",
+      "crtm": [
+        23.5,
+        80.6
+      ],
+      "px": [
+        483,
+        765
+      ],
+      "note": "not an entrance: the line 1 rails are one straight line, which leaves the view's tilt free (it ran to 86 degrees). This fixes it with OSM way 255246522's west end (Atocha - Vías 9 y 10), matched to the south-west Cercanías platform's west end in the drawing; only its horizontal position is used"
+    }
+  ],
+  "street_px": {
+    "entrance": "Ascensor",
+    "y_px": 86
+  },
+  "levels": {
+    "street": {
+      "name": "Street (Avenida Ciudad de Barcelona, +628)"
+    },
+    "hall": {
+      "name": "Metro and interchange hall (+624)"
+    },
+    "plat": {
+      "name": "Line 1 platforms and the Cercanías vestibule (+619)",
+      "track": "1"
+    },
+    "cplat": {
+      "name": "Cercanías platforms (+611)"
+    },
+    "pas": {
+      "name": "Cercanías west footbridge (+617)"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "plat"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        456,
+        469
+      ],
+      "top_px": 86,
+      "bottom_px": 190,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 2,
+      "note": "the street lift (CRTM 'Ascensor') down to the hall"
+    },
+    {
+      "x_px": [
+        639,
+        652
+      ],
+      "top_px": 232,
+      "bottom_px": 340,
+      "top": "hall",
+      "bottom": "plat",
+      "weight": 2,
+      "note": "paid hall down to the north platform"
+    },
+    {
+      "x_px": [
+        1295,
+        1311
+      ],
+      "top_px": 652,
+      "bottom_px": 861,
+      "top": "plat",
+      "bottom": "cplat",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1132,
+        1147
+      ],
+      "top_px": 738,
+      "bottom_px": 948,
+      "top": "plat",
+      "bottom": "cplat",
+      "weight": 1
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "hall",
+      "m": -4,
+      "source": "BOE 8 May 2008 (A22903-22910), Atocha complex: street/intercambiador access at cota 628, vestíbulo below at cota 624 with access to the Metro station"
+    },
+    {
+      "level": "plat",
+      "m": -9,
+      "source": "BOE 8 May 2008: cota 619 holds the Cercanías vestibules 'y conexión entre ellos, estación de Metro'; from the 619 vestibule 'se da acceso a la estación de Metro a cota de los andenes'; the Cercanías vestibule is at the same cota 619, so it shares this level"
+    },
+    {
+      "level": "cplat",
+      "m": -17,
+      "source": "BOE 8 May 2008: cota 611, andenes de la estación de Cercanías"
+    },
+    {
+      "level": "pas",
+      "m": -11,
+      "source": "BOE 8 May 2008: cota 617, pasarelas de la estación de Cercanías"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 36,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 37,
+      "top": "hall",
+      "bottom": "plat"
+    },
+    {
+      "comp": 38,
+      "top": "hall",
+      "bottom": "plat"
+    },
+    {
+      "comp": 43,
+      "top": "hall",
+      "bottom": "plat"
+    },
+    {
+      "comp": 49,
+      "top": "plat",
+      "bottom": "pas"
+    },
+    {
+      "comp": 64,
+      "top": "pas",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 52,
+      "top": "plat",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 70,
+      "top": "plat",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 75,
+      "top": "plat",
+      "bottom": "cplat"
+    }
+  ],
+  "exits": []
+}

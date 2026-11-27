@@ -1,0 +1,172 @@
+{
+ "station_file": "frontend/lab/coslada-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/coslada_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   102,
+   0
+  ]
+ },
+ "blank": [
+  [
+   503,
+   214,
+   541,
+   252
+  ],
+  [
+   1274,
+   491,
+   1292,
+   509
+  ],
+  [
+   621,
+   667,
+   639,
+   685
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    1142,
+    400
+   ],
+   "note": "top of the tall street lift labelled Accés over the Metro's unpaid hall"
+  },
+  {
+   "name": "control point: Metro platforms' NNE end (towards Hospital del Henares)",
+   "crtm": [
+    -17.43,
+    -32.98
+   ],
+   "px": [
+    785,
+    640
+   ],
+   "note": "45 m from the mean of CRTM's two platform points along CRTM's track; the drawn platforms' lower-left ends"
+  },
+  {
+   "name": "control point: Metro platforms' SSW end (towards Estadio Metropolitano)",
+   "crtm": [
+    -69.82,
+    40.2
+   ],
+   "px": [
+    1225,
+    545
+   ],
+   "note": "45 m the other way; the drawn platforms' right ends"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 400,
+  "note": "top of the Metro street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías platforms (at grade)"
+  },
+  "hall": {
+   "name": "Metro vestibule and the Renfe connection"
+  },
+  "mezz": {
+   "name": "Mezzanine over the Metro tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1133,
+    1152
+   ],
+   "top_px": 400,
+   "bottom_px": 527,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "Metro street lift (Ascensor) down to the access landing (piece 7); unweighted, as at the other MetroEste stations"
+  },
+  {
+   "x_px": [
+    1117,
+    1136
+   ],
+   "top_px": 524,
+   "bottom_px": 608,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: from the access landing down to the west platform (piece 11)"
+  },
+  {
+   "x_px": [
+    1066,
+    1078
+   ],
+   "top_px": 429,
+   "bottom_px": 450,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "short shaft at the paid hall's far edge, to the east platform; its foot is hidden"
+  },
+  {
+   "x_px": [
+    1047,
+    1067
+   ],
+   "top_px": 292,
+   "bottom_px": 374,
+   "top": "cerc",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "Renfe shaft at the corner of the Cercanías platform's hall slab, down to the Renfe paid area (piece 3) at Metro-hall level"
+  },
+  {
+   "x_px": [
+    0,
+    0
+   ],
+   "top_px": 0,
+   "bottom_px": 50,
+   "top": "mezz",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "NOT a shaft: a height constraint for the mezzanine (piece 8), which no lift reaches. A free fit of its three flights (pieces 16, 19, 20) at 30 degrees puts it 41% of the way down from the hall to the platforms, i.e. 50 of the front shaft's 84 px above the platforms"
+  }
+ ],
+ "stairs": [],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -11.2,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/coslada-central.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "entrances_note": "North points down. The tall shaft labelled Accés over the Metro's unpaid hall is the Metro street lift (CRTM Ascensor); the flight rising from the access landing (piece 7) to the Accés label on its left (piece 18) is taken as Doctor Fleming (not used in the fit: its drawn top is cut short). The stair and tall lift labelled Accés at the Cercanías' far platform (piece 14 and the shaft at 869-889 px) match CRTM's 'Acceso RENFE' and 'Ascensor RENFE' pair, which serve the Renfe station and are not modelled. With the two Metro entrances alone the fit is weak, so the Metro platforms' ends are control points (MetroEste platforms are 90 m, es.wikipedia; CRTM's platform points sit near the middle of their platforms at the other authored stations). Fit: yaw 154 deg, tilt 35 deg, 6.7 px/m, rails within 3.1 px, control points within 2 m.",
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them), the front shaft (access landing 84 px above the platforms), the Renfe shaft (Cercanías slab 82 px above the Renfe paid area at Metro-hall level) and the mezzanine height constraint. A free fit of the flights gives an implausible 6.3 depth px/m (0.93x the plan scale), so the real depths (scripts/authored/coslada-central.json) use the 2.3x stretch fitted at the other MetroEste stations (15.5 px/m), hung from the Cercanías platforms at grade (OSM tags their lifts and escalators level 0;1, i.e. platforms at street level with a footbridge)."
+}

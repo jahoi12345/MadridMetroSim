@@ -1,0 +1,162 @@
+{
+ "station_file": "frontend/lab/la-granja.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_granja.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   560,
+   155,
+   598,
+   190
+  ],
+  [
+   28,
+   258,
+   46,
+   275
+  ],
+  [
+   709,
+   452,
+   727,
+   470
+  ],
+  [
+   455,
+   300,
+   760,
+   480
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels); and the rails towards Tres Olivos beyond the platforms' middle, because CRTM's track pieces here stop at its platform points (only the pieces towards Hospital Infanta Sofía are in the layer), so the drawn rails beyond would have nothing to fit",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -54.1,
+    35.1
+   ],
+   "px": [
+    669,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    5.9,
+    -32.0
+   ],
+   "px": [
+    214,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    14.86,
+    10.55
+   ],
+   "px": [
+    441,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 441) in the direction the view draws straight down the page (yaw 103 deg): the hall's sides drawn square to the track (track 1 : 0.369, hall edge 1 : -1.23) give a 42.3 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "North points left. A stair Accés (La Granja) and a street lift come down to the vestibule beside the platforms' north-east part; past the gates, a flight down to an intermediate level that bridges the tracks, then a flight to each platform; a lift from the paid hall to each platform. The view is fitted to the platforms (90 m end controls), a yaw control and the entrances. CRTM's entrance points are addresses (Sepúlveda 1 and Granja 14) and are left out of the fit; the drawn Accés lands 30 m from the stair's point and 9 m from the lift's.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -24.1,
+   1.55
+  ],
+  "y_px": 161,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 363 there; published depth 26 m (rails 24.95 m down) at the lifts' scale (85 + 125 px for 26 m, 8.08 px/m) puts the street 202 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule",
+   "fixed_m": -10.5,
+   "note": "the street lift (85 px) and the hall-to-platform lifts (125 px) split the 26 m 40:60"
+  },
+  "inter": {
+   "name": "Intermediate level over the tracks",
+   "fixed_m": -20.5,
+   "note": "assumed 5.5 m over the platforms (it bridges the tracks); the brochure gives three levels but no figure for this one"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -26.0,
+   "note": "published, Comunidad de Madrid 2007 brochure"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    256,
+    269
+   ],
+   "top_px": 59,
+   "bottom_px": 144,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    295,
+    305
+   ],
+   "top_px": 247,
+   "bottom_px": 372,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "paid hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "inter"
+  },
+  {
+   "comp": 12,
+   "top": "inter",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 26 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), La Granja page: 'La profundidad de esta estación es de 26 metros' (three levels: vestíbulo, nivel intermedio y andén).",
+ "floors": {},
+ "exits": []
+}

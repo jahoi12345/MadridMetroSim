@@ -1,0 +1,208 @@
+{
+ "station_file": "frontend/lab/valdezarza.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdezarza.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   499,
+   227,
+   539,
+   267
+  ],
+  [
+   45,
+   304,
+   65,
+   324
+  ],
+  [
+   759,
+   546,
+   779,
+   566
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    125,
+    102
+   ],
+   "note": "the shaft labelled Accés at the west vestibule"
+  },
+  {
+   "name": "San Restituto",
+   "px": [
+    73,
+    37
+   ],
+   "note": "top of the flight labelled Accés at the top left (piece 19)"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -47.36,
+    -14.36
+   ],
+   "px": [
+    154.0,
+    304.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    64.85,
+    10.84
+   ],
+   "px": [
+    723.0,
+    523.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -49.99,
+    -2.65
+   ],
+   "px": [
+    124.0,
+    340.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    62.22,
+    22.55
+   ],
+   "px": [
+    691.0,
+    559.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up. West vestibule (CRTM 'Valdezarza'): the San Restituto flights and the street lift. East vestibule (CRTM 'Virgen de la Paloma'): the north-east flight is Emerenciana Zurilla, the long corridor east to Armenteros. Only the west vestibule's two entrances are in the view fit: with the east ones too the fit runs to a degenerate tilt (Albert draws every Line 7 station's rails at the same slope, steeper than Valdezarza's near east-west track allows).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 102,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "wv": {
+   "name": "West vestibule (Valdezarza)"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks"
+  },
+  "ev": {
+   "name": "East vestibule (Virgen de la Paloma) and its corridors",
+   "fixed_m": -8.8,
+   "fixed_note": "ASSUMED at the west vestibule's drawn height (both vestibules one flight above the hall): held only by stair slopes, the fit ran away"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    117,
+    133
+   ],
+   "top_px": 102,
+   "bottom_px": 170,
+   "top": "street",
+   "bottom": "wv",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    186,
+    205
+   ],
+   "top_px": 255,
+   "bottom_px": 395,
+   "top": "wv",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "west vestibule to the near platform (unweighted: where its top meets the vestibule is unclear)"
+  },
+  {
+   "x_px": [
+    240,
+    258
+   ],
+   "top_px": 200,
+   "bottom_px": 330,
+   "top": "wv",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "west vestibule to the far platform (unweighted, as above)"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 22,
+   "top": "wv",
+   "bottom": "hall"
+  },
+  {
+   "comp": 25,
+   "top": "ev",
+   "bottom": "hall"
+  },
+  {
+   "comp": 27,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 29,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 30,
+   "top": "ev",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -26.74,
+   "weight": 1,
+   "source": "ASSUMED: Albert's usual depth stretch (2.08 x the plan scale, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). The fit's depth scale is 9.30 px/m against a plan scale of 3.22, which would put Line 7 at -19.2 m; at 2.08 x the plan scale it is -26.74 m, and the other levels scale with it"
+  }
+ ],
+ "depth_mode": "remap"
+}

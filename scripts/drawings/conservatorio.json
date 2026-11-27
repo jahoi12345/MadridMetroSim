@@ -1,0 +1,180 @@
+{
+ "station_file": "scripts/drawings/conservatorio.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/conservatorio.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   294,
+   224,
+   332,
+   260
+  ],
+  [
+   758,
+   230,
+   779,
+   250
+  ],
+  [
+   27,
+   485,
+   48,
+   506
+  ],
+  [
+   636,
+   208,
+   676,
+   247
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    666,
+    89
+   ],
+   "note": "the street lift labelled Accés (shaft x 658-674)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    12.22,
+    22.3
+   ],
+   "px": [
+    666,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 332 deg, solved from the bridge's two edge directions, along the track (442,-170 px) and across it (-85,-102 px), taking the track's plan direction from CRTM (yaw 331.9, tilt 42.8 deg; the platforms' west-end edges give 332.2 / 42.1). The free fit's tilt then agrees (42.9 deg)."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    -49.44,
+    92.48
+   ],
+   "px": [
+    173,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (mid-point of its end edge), placed in plan on the platform's centre line where the drawing puts it relative to the Ascensor (u 173 vs 666), for a 115 m platform (MetroSur platforms are 115 m). With the east end it sets the plan scale (5.64 px/m), which nothing else here fixes."
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    12.16,
+    -4.63
+   ],
+   "px": [
+    737,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (mid-point of piece 2's end edge, beyond the front lift shaft), 115 m on from the west end along CRTM's track"
+  }
+ ],
+ "entrances_note": "North is up-right (yaw 332 deg), not up as the drawing's arrow suggests: that is what the bridge's right angles give. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the long flight (piece 6, labelled Accés) rising north-west from the unpaid hall is Senda de Mafalda, drawn cut short, so it is left out of the fit. Three made-up control points (see their notes) pin the yaw and the plan scale; along the track, the platforms are placed where the drawing puts them relative to the Ascensor, which leaves CRTM's two platform points 30 m from the platforms' west ends (26% along), not mid-platform. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 89,
+  "note": "top of the street lift shaft (its kiosk roof, about 35 px above the street; that only matters for real depths, set in scripts/authored/conservatorio.json)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "fixed_m": -18.37,
+   "note": "held by hand, not fitted to the rails: 123.8 px below the street plane at 6.74 depth px/m, which puts the two drawn platforms symmetrically either side of CRTM's track axis (their track edges at -3.5 and +3.5 m). Albert draws the rails only ~2.5 px below the middle of the gap between the platforms, not 1.05 m below them, so fitting the platform level to the rails put both platforms (and the hall) 2.8 m south of CRTM's tracks."
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    658,
+    674
+   ],
+   "top_px": 89,
+   "bottom_px": 174,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): 85 px drawn, of which about 35 px is its kiosk above the street; unweighted"
+  },
+  {
+   "x_px": [
+    658,
+    674
+   ],
+   "top_px": 287,
+   "bottom_px": 334,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft, hall to the south platform. Drawn 250-334 px, but its top stands about 37 px above the hall floor, as the back shaft's does (32 px above the hall's back edge) and the street lift's above the street: the hall-to-platform drop is taken as 47 px. That drop is the one that makes the two platform flights (drawn parallel) both run along the track onto their platforms' outer landings, centres the bridge over the two platforms, and puts the street lift's foot 1.6 m from CRTM's Ascensor; the full 84 px would send the flights diagonally across the track and leave the bridge 16 m beyond the south platform."
+  },
+  {
+   "x_px": [
+    595,
+    611
+   ],
+   "top_px": 177,
+   "bottom_px": 209,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the bridge's north edge, hall to the north platform; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "hall",
+   "m": -7.4,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/conservatorio.json (from the drawing, not published)"
+  },
+  {
+   "level": "plat",
+   "m": -14.4,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/conservatorio.json (from the drawing, not published)"
+  }
+ ],
+ "depth_mode": "remap",
+ "stairs_note": "The two platform flights (pieces 7, 8) are slope constraints (30 deg). With the 47 px hall-to-platform drop they give 6.74 depth px per m, 1.19x the plan scale: lower than Albert's usual ~2.1-2.4x, but the 47 px drop is pinned by the drawing's own geometry (see the front shaft's note).",
+ "depth_note": "No published depth found. In remap mode the drawn heights (fitted from the front shaft and the two flights) place the pieces in plan, and the real depths are mapped from the anchors. Real depths from the drawing at 6.74 depth px/m: street to hall 50 px (the street lift's 85 px less its ~35 px kiosk; the cut-short Senda de Mafalda flight already rises 52 px, 7.8 m at 30 deg, so the street is at least about that high) = 7.4 m; hall to platforms 47 px = 7.0 m. Platforms -14.4 m."
+}

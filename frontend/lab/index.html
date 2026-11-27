@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station Models</title>
+  <style>
+    :root {
+      --bg: #0f1217; --surface: #171b22; --surface-2: #1f2430; --border: #2a303b;
+      --ink: #e8eaee; --ink-2: #b3b9c4; --ink-3: #7c8492;
+      --albert: #5fa8ff; --authored: #ff9f43;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, sans-serif; }
+    main { max-width: 1100px; margin: 0 auto; padding: 28px 16px 48px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    .lede { color: var(--ink-2); margin: 0 0 18px; max-width: 70ch; }
+    .legend { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 20px; color: var(--ink-2); font-size: 13px; }
+    .filters { display: flex; gap: 8px; margin: 0 0 18px; flex-wrap: wrap; }
+    .filters button { font: inherit; color: var(--ink-2); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+    .filters button.on { color: var(--ink); border-color: var(--ink-3); background: var(--surface-2); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .card[data-source="albert"] { border-top: 3px solid var(--albert); }
+    .card[data-source="authored"] { border-top: 3px solid var(--authored); }
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .name { font-size: 16px; font-weight: 650; }
+    .badge { font-size: 11px; font-weight: 650; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    .badge.albert { background: color-mix(in srgb, var(--albert) 18%, transparent); color: var(--albert); }
+    .badge.authored { background: color-mix(in srgb, var(--authored) 18%, transparent); color: var(--authored); }
+    .chips { display: flex; gap: 5px; flex-wrap: wrap; }
+    .chip { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; font-weight: 700; font-size: 12px; border: 1px solid rgba(255,255,255,.12); }
+    .facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; color: var(--ink-2); }
+    .facts dt { color: var(--ink-3); }
+    .facts dd { margin: 0; }
+    .note { font-size: 12px; color: var(--ink-3); margin: 0; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+    .actions a { text-decoration: none; font-size: 13px; color: var(--ink); background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; }
+    .actions a.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+    .actions a:hover { border-color: var(--ink-3); }
+    footer { margin-top: 28px; color: var(--ink-3); font-size: 12px; max-width: 80ch; }
+    footer a { color: var(--ink-2); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Station models</h1>
+    <p class="lede">Every Metro station modelled as a walking graph. Open one to see it in 3D and time any walk between its platforms and street exits.</p>
+    <div class="legend">
+      <span><span class="badge albert">Albert's glTF</span> &nbsp;from Albert Guillaumes's published 3D model</span>
+      <span><span class="badge authored">Hand-authored</span> &nbsp;hand-authored from Albert's 2D drawing</span>
+    </div>
+    <div class="filters" id="filters">
+      <button data-f="all" class="on">All</button>
+      <button data-f="albert">Albert's glTF</button>
+      <button data-f="authored">Hand-authored</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <footer>
+      Times are walking estimates (stairs and escalators; lifts optional in the 3D view) at the graph's assumed speeds, not yet calibrated.
+      3D models and drawings by Albert Guillaumes Marcer, <a href="https://albertguillaumes.cat/estacions" target="_blank" rel="noopener">albertguillaumes.cat/estacions</a>, used with permission.
+      Station data: CRTM. Streets © OpenStreetMap contributors.
+    </footer>
+  </main>
+  <script type="module">
+    const { stations } = await fetch("./stations.json").then((r) => r.json());
+    const grid = document.querySelector("#grid");
+    const lineLabel = (l) => (l === "C" ? "Cercanías" : l);
+    const label = { albert: "Albert's glTF", authored: "Hand-authored" };
+    stations.sort((a, b) => a.name.localeCompare(b.name) || (a.source === "albert" ? -1 : 1));
+    for (const s of stations) {
+      const card = document.createElement("article");
+      card.className = "card";
+      card.dataset.source = s.source;
+      const chips = s.lines.map((l) => {
+        const c = s.line_colours[l] || {};
+        return `<span class="chip" style="background:${c.color || "#555"};color:${c.text_color || "#fff"}">${l}</span>`;
+      }).join("");
+      const plats = Object.entries(s.platforms).sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
+        .map(([l, n]) => `${lineLabel(l)} ×${n}`).join(", ");
+      const view = `./station3d.html?station=${s.slug}&model=${s.source}`;
+      const links = [`<a class="primary" href="${view}">Open 3D + walking times</a>`];
+      if (s.source === "authored") {
+        links.push(`<a href="./author.html?station=${s.slug}">Editor</a>`);
+        links.push(`<a href="${s.drawing}" target="_blank" rel="noopener">Albert's drawing</a>`);
+      }
+      card.innerHTML = `
+        <div class="head">
+          <div><div class="name"></div><div class="chips">${chips}</div></div>
+          <span class="badge ${s.source}">${label[s.source]}</span>
+        </div>
+        <dl class="facts">
+          <dt>Platforms</dt><dd>${plats}</dd>
+          <dt>Named exits</dt><dd>${s.entrances}</dd>
+          <dt>Connected</dt><dd>${Math.round(s.connected * 100)}%</dd>
+        </dl>
+        ${s.note ? `<p class="note"></p>` : ""}
+        <div class="actions">${links.join("")}</div>`;
+      card.querySelector(".name").textContent = s.name;
+      if (s.note) card.querySelector(".note").textContent = s.note;
+      grid.append(card);
+    }
+    for (const b of document.querySelectorAll("#filters button")) {
+      b.onclick = () => {
+        for (const o of document.querySelectorAll("#filters button")) o.classList.toggle("on", o === b);
+        for (const c of grid.children) c.hidden = b.dataset.f !== "all" && c.dataset.source !== b.dataset.f;
+      };
+    }
+  </script>
+</body>
+</html>

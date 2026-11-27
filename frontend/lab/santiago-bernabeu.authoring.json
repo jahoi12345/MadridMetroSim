@@ -1,0 +1,662 @@
+{
+ "station": "santiago-bernabeu",
+ "drawing_config": "scripts/drawings/santiago-bernabeu.json",
+ "note": "Authored from Albert's 2D drawing 'Santiago Bernabéu' (2024; no 3D model). North points up and right; the line runs under the Castellana. Two side platforms, deep, with a vestibule well beyond each end. North-east: the vestibule (Castellana impares and pares Accés, gates) is three flights above a landing over the platforms' north end (flights 11, 12, then 13 down to the west platform and 14 to the east one). South-west: the vestibule (Plaza de Lima and Castellana pares Accés, gates) is one flight above a passage that crosses over the tracks beyond the platforms' end; a flight from it down to each platform. No lifts.",
+ "real_depths": {
+  "hall_ne": {
+   "m": -4.7,
+   "source": "Drawing fit -5.89 m scaled by 0.798, the factor that puts the platforms at the published depth (below)."
+  },
+  "l2": {
+   "m": -10.51,
+   "source": "Drawing fit -13.17 m scaled by 0.798."
+  },
+  "l3": {
+   "m": -16.31,
+   "source": "Drawing fit -20.44 m scaled by 0.798; 5.7 m over the platforms, enough for a wide-profile train under the landing."
+  },
+  "hall_sw": {
+   "m": -10.64,
+   "source": "Drawing fit -13.33 m scaled by 0.798."
+  },
+  "l8": {
+   "m": -16.52,
+   "source": "Drawing fit -20.70 m scaled by 0.798; 5.5 m over the platforms where the passage crosses the tracks."
+  },
+  "plat": {
+   "m": -22.0,
+   "source": "Line 10 platforms 22 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes en estaciones de la Línea 10 (incluye ampliación)', bar 'Lima' (the station's name until 1997; read off the bar by pixel, 22.2 m, about ±1 m). Drawing alone: -27.56 m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall-ne",
+   "name": "North-east vestibule (Castellana impares and pares)",
+   "level": "hall_ne",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall with both Accés (the pares one at the end of a corridor), 1 the paid hall past the gates"
+  },
+  {
+   "id": "land2",
+   "name": "North-east landing between flights 11 and 12",
+   "level": "l2",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "land3",
+   "name": "North-east landing over the platforms' end",
+   "level": "l3",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hall-sw",
+   "name": "South-west vestibule (Plaza de Lima, Castellana pares)",
+   "level": "hall_sw",
+   "pieces": [
+    9,
+    7
+   ],
+   "note_join": "9 is the unpaid hall (Plaza de Lima Accés at its north-west corner, Castellana pares at the end of its long arm), 7 the paid hall past the gates"
+  },
+  {
+   "id": "land8",
+   "name": "South-west landing and passage over the tracks",
+   "level": "l8",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L10-TRES-OLIVOS",
+   "name": "Line 10 platform, Sentido Tres Olivos (side, west)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    4
+   ],
+   "clip_px": [
+    [
+     470,
+     783
+    ],
+    [
+     1110,
+     534
+    ],
+    [
+     1110,
+     620
+    ],
+    [
+     470,
+     870
+    ]
+   ],
+   "note_clip": "clipped below the platform's drawn back edge (y = 572 - 0.389 (x - 1003)); the arms to flights 13 and 16, drawn in the same piece, are their own floors"
+  },
+  {
+   "id": "arm-ne-w",
+   "name": "Corridor from the west platform's north end to flight 13",
+   "level": "plat",
+   "pieces": [
+    4
+   ],
+   "clip_px": [
+    [
+     935,
+     480
+    ],
+    [
+     1040,
+     480
+    ],
+    [
+     1040,
+     557
+    ],
+    [
+     935,
+     598
+    ]
+   ]
+  },
+  {
+   "id": "arm-sw-w",
+   "name": "Corridor from the west platform's south end to flight 16",
+   "level": "plat",
+   "pieces": [
+    4
+   ],
+   "clip_px": [
+    [
+     480,
+     650
+    ],
+    [
+     615,
+     650
+    ],
+    [
+     615,
+     722
+    ],
+    [
+     480,
+     775
+    ]
+   ]
+  },
+  {
+   "id": "L10-PUERTA-DEL-SUR",
+   "name": "Line 10 platform, Sentido Puerta del Sur (side, east)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    5
+   ],
+   "clip_px": [
+    [
+     470,
+     760
+    ],
+    [
+     1130,
+     503
+    ],
+    [
+     1130,
+     587
+    ],
+    [
+     470,
+     844
+    ]
+   ],
+   "note_clip": "clipped above the platform's drawn outer edge (y = 618 - 0.389 (x - 1047)); the arms to flights 14 and 17 are their own floors"
+  },
+  {
+   "id": "arm-ne-e",
+   "name": "Corridor from the east platform's north end to flight 14",
+   "level": "plat",
+   "pieces": [
+    5
+   ],
+   "clip_px": [
+    [
+     1030,
+     627
+    ],
+    [
+     1130,
+     588
+    ],
+    [
+     1130,
+     670
+    ],
+    [
+     1030,
+     670
+    ]
+   ]
+  },
+  {
+   "id": "arm-sw-e",
+   "name": "Corridor from the east platform's south end to flight 17",
+   "level": "plat",
+   "pieces": [
+    5
+   ],
+   "clip_px": [
+    [
+     560,
+     812
+    ],
+    [
+     680,
+     765
+    ],
+    [
+     680,
+     845
+    ],
+    [
+     560,
+     845
+    ]
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall-ne"
+   },
+   "to": {
+    "floor": "land2"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "land2"
+   },
+   "to": {
+    "floor": "land3"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "land3"
+   },
+   "to": {
+    "floor": "arm-ne-w"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "land3"
+   },
+   "to": {
+    "floor": "arm-ne-e"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "arm-ne-w",
+    "px": [
+     1015,
+     560
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS",
+    "px": [
+     1015,
+     575
+    ]
+   },
+   "note": "where the corridor meets the west platform, near its north end"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "arm-ne-e",
+    "px": [
+     1060,
+     625
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR",
+    "px": [
+     1060,
+     605
+    ]
+   },
+   "note": "where the corridor meets the east platform, near its north end"
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hall-sw"
+   },
+   "to": {
+    "floor": "land8"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "land8"
+   },
+   "to": {
+    "floor": "arm-sw-w"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "land8"
+   },
+   "to": {
+    "floor": "arm-sw-e"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "arm-sw-w",
+    "px": [
+     585,
+     728
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS",
+    "px": [
+     585,
+     740
+    ]
+   },
+   "note": "where the corridor meets the west platform, near its south end"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "arm-sw-e",
+    "px": [
+     645,
+     790
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR",
+    "px": [
+     645,
+     768
+    ]
+   },
+   "note": "where the corridor meets the east platform, near its south end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Paseo Castellana, impares",
+   "crtm": [
+    -31.3,
+    -284.3
+   ],
+   "crtm_m": 37.1,
+   "to": {
+    "floor": "hall-ne",
+    "px": [
+     1548,
+     116
+    ]
+   },
+   "note": "north-east, flight 10's foot. Its top is OSM's door (node 11837233994), where the drawing has it; CRTM's point (the address, portal 101, which it also gives Plaza de Lima) is 37 m south, so network.EXIT_COORDS moves it"
+  },
+  {
+   "name": "Paseo Castellana, pares",
+   "crtm": [
+    10.06,
+    -245.25
+   ],
+   "to": {
+    "floor": "hall-ne",
+    "px": [
+     1612,
+     275
+    ]
+   },
+   "note": "north-east, the short Accés at the end of hall 0's corridor; its foot"
+  },
+  {
+   "name": "Plaza de Lima",
+   "to": {
+    "floor": "hall-sw",
+    "px": [
+     113,
+     690
+    ]
+   },
+   "note": "south-west, corridor 6 and the short flight below it, as one; where it meets hall 9"
+  },
+  {
+   "name": "Paseo Castellana, pares",
+   "crtm": [
+    -1.22,
+    15.78
+   ],
+   "to": {
+    "floor": "hall-sw",
+    "px": [
+     301,
+     862
+    ]
+   },
+   "note": "south-west, flight 18's foot"
+  }
+ ],
+ "authored_path": "scripts/authored/santiago-bernabeu.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/santiago_bernabeu.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall_ne",
+   "name": "North-east vestibule",
+   "m": -4.7
+  },
+  {
+   "id": "l2",
+   "name": "North-east landing (between flights 11 and 12)",
+   "m": -10.51
+  },
+  {
+   "id": "l3",
+   "name": "North-east landing over the platforms' end (flights 13 and 14)",
+   "m": -16.31
+  },
+  {
+   "id": "hall_sw",
+   "name": "South-west vestibule",
+   "m": -10.64
+  },
+  {
+   "id": "l8",
+   "name": "South-west landing and passage over the tracks",
+   "m": -16.52
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -22.0
+  }
+ ],
+ "entrance_names": [
+  "Plaza de Lima",
+  "Paseo Castellana, pares",
+  "Paseo Castellana, impares",
+  "Paseo Castellana, pares"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall-ne -> land2) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (land2 -> land3) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (land3 -> arm-ne-w) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   1.1
+  ],
+  [
+   "link 3 (land3 -> arm-ne-e) start",
+   1.0
+  ],
+  [
+   "link 3 end",
+   1.4
+  ],
+  [
+   "link 4 (arm-ne-w -> L10-TRES-OLIVOS) start",
+   0.5
+  ],
+  [
+   "link 4 end",
+   0.4
+  ],
+  [
+   "link 5 (arm-ne-e -> L10-PUERTA-DEL-SUR) start",
+   0.3
+  ],
+  [
+   "link 5 end",
+   0.5
+  ],
+  [
+   "link 6 (hall-sw -> land8) start",
+   0.8
+  ],
+  [
+   "link 6 end",
+   0.9
+  ],
+  [
+   "link 7 (land8 -> arm-sw-w) start",
+   0.7
+  ],
+  [
+   "link 7 end",
+   0.3
+  ],
+  [
+   "link 8 (land8 -> arm-sw-e) start",
+   0.7
+  ],
+  [
+   "link 8 end",
+   1.0
+  ],
+  [
+   "link 9 (arm-sw-w -> L10-TRES-OLIVOS) start",
+   0.3
+  ],
+  [
+   "link 9 end",
+   0.5
+  ],
+  [
+   "link 10 (arm-sw-e -> L10-PUERTA-DEL-SUR) start",
+   0.3
+  ],
+  [
+   "link 10 end",
+   0.7
+  ],
+  [
+   "entrance Paseo Castellana, impares",
+   0.0
+  ],
+  [
+   "entrance Paseo Castellana, pares",
+   0.4
+  ],
+  [
+   "entrance Plaza de Lima",
+   0.4
+  ],
+  [
+   "entrance Paseo Castellana, pares",
+   0.2
+  ]
+ ]
+}

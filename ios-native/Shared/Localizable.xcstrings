@@ -1,0 +1,3397 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "shouldTranslate": false
+    },
+    "  option %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  opción %lld"
+          }
+        }
+      }
+    },
+    " min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " min"
+          }
+        }
+      }
+    },
+    "%@": {
+      "shouldTranslate": false
+    },
+    "%@ %@": {
+      "shouldTranslate": false
+    },
+    "%@ %@, anticlockwise": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@, sentido antihorario"
+          }
+        }
+      }
+    },
+    "%@ %@, clockwise": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@, sentido horario"
+          }
+        }
+      }
+    },
+    "%@ chance of a long wait for the %@ at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ de probabilidad de una espera larga para el %2$@ en %3$@"
+          }
+        }
+      }
+    },
+    "%@ chance of missing the %@ at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ de probabilidad de perder el %2$@ en %3$@"
+          }
+        }
+      }
+    },
+    "%@ from %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ desde %2$@"
+          }
+        }
+      }
+    },
+    "%@ km from you": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a %@ km de ti"
+          }
+        }
+      }
+    },
+    "%@ on time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ a tiempo"
+          }
+        }
+      }
+    },
+    "%@ station, lines %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estación %1$@, líneas %2$@"
+          }
+        }
+      }
+    },
+    "%@ to %@ at %@: about 1 min.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ a %2$@ en %3$@: en 1 min aprox."
+          }
+        }
+      }
+    },
+    "%@ towards %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ dirección %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "shouldTranslate": false
+    },
+    "%@ · off at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · bajas a las %2$@"
+          }
+        }
+      }
+    },
+    "%@ → %@": {
+      "shouldTranslate": false
+    },
+    "%@, anticlockwise": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, sentido antihorario"
+          }
+        }
+      }
+    },
+    "%@, clockwise": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, sentido horario"
+          }
+        }
+      }
+    },
+    "%@: no information": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: sin información"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld m from you": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a %lld m de ti"
+          }
+        }
+      }
+    },
+    "%lld m inside %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld m dentro de %2$@"
+          }
+        }
+      }
+    },
+    "%lld min": {
+      "shouldTranslate": false
+    },
+    "%lld minutes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld minutos"
+          }
+        }
+      }
+    },
+    "%lld s": {
+      "shouldTranslate": false
+    },
+    "%lld stops to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld paradas hasta %2$@"
+          }
+        }
+      }
+    },
+    "%lld stops · %lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld paradas · %2$lld min"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "shouldTranslate": false
+    },
+    "%lld′": {
+      "shouldTranslate": false
+    },
+    "(car %lld of %lld)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(coche %1$lld de %2$lld)"
+          }
+        }
+      }
+    },
+    "(wait %lld min)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(espera %lld min)"
+          }
+        }
+      }
+    },
+    "1 in 10": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 de cada 10"
+          }
+        }
+      }
+    },
+    "1 stop to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 parada hasta %@"
+          }
+        }
+      }
+    },
+    "1 stop · %lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 parada · %lld min"
+          }
+        }
+      }
+    },
+    "9 in 10": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "9 de cada 10"
+          }
+        }
+      }
+    },
+    "9 in 10 times": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "9 de cada 10 veces"
+          }
+        }
+      }
+    },
+    "A loop: the last station joins back to the first.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Circular: la última estación enlaza con la primera."
+          }
+        }
+      }
+    },
+    "Add to your stations": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir a tus estaciones"
+          }
+        }
+      }
+    },
+    "Address": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección"
+          }
+        }
+      }
+    },
+    "Andén %@": {
+      "shouldTranslate": false
+    },
+    "Anyone with the link sees this trip on a map, where you probably are and when you should arrive.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quien tenga el enlace verá este viaje en un mapa, dónde estás probablemente y cuándo deberías llegar."
+          }
+        }
+      }
+    },
+    "Arrival": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegada"
+          }
+        }
+      }
+    },
+    "Arrive": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegada"
+          }
+        }
+      }
+    },
+    "Arrive %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegada %@"
+          }
+        }
+      }
+    },
+    "Arrive by": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegar a las"
+          }
+        }
+      }
+    },
+    "Arrive by…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegar a las…"
+          }
+        }
+      }
+    },
+    "Arrive ~%@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegada ~%@"
+          }
+        }
+      }
+    },
+    "At %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A las %@"
+          }
+        }
+      }
+    },
+    "Avoid Cercanías": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar Cercanías"
+          }
+        }
+      }
+    },
+    "Avoid buses": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar autobuses"
+          }
+        }
+      }
+    },
+    "Back to your trip to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a tu viaje a %@"
+          }
+        }
+      }
+    },
+    "BiciMAD bike to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bici de BiciMAD hasta %@"
+          }
+        }
+      }
+    },
+    "BiciMAD bike, %lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bici de BiciMAD, %lld min"
+          }
+        }
+      }
+    },
+    "BiciMAD · %@ km · dock by %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiciMAD · %1$@ km · ancla antes de las %2$@"
+          }
+        }
+      }
+    },
+    "Board %@ %@ to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sube al %1$@ %2$@ dirección %3$@"
+          }
+        }
+      }
+    },
+    "Board %@ %@ · %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sube al %1$@ %2$@ · %3$@"
+          }
+        }
+      }
+    },
+    "Board near %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sube cerca de %@"
+          }
+        }
+      }
+    },
+    "Bus": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bus"
+          }
+        }
+      }
+    },
+    "Can't reach the server.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede conectar con el servidor."
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Chance": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probabilidad"
+          }
+        }
+      }
+    },
+    "Chance of arriving by %@, by the time you leave.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probabilidad de llegar antes de las %@, según la hora a la que salgas."
+          }
+        }
+      }
+    },
+    "Change": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar"
+          }
+        }
+      }
+    },
+    "Change at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transbordo en %@"
+          }
+        }
+      }
+    },
+    "Change lines inside the station": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia de línea dentro de la estación"
+          }
+        }
+      }
+    },
+    "Change to %@ %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transbordo al %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Change trains at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambio de tren en %@"
+          }
+        }
+      }
+    },
+    "Change trains here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambio de tren aquí"
+          }
+        }
+      }
+    },
+    "Check the BiciMAD app for bikes and docks · incl. 1 min to unlock, 1 min to dock": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta la app de BiciMAD para ver bicis y anclajes · incl. 1 min para desanclar y 1 min para anclar"
+          }
+        }
+      }
+    },
+    "Choose a start and a destination.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige un origen y un destino."
+          }
+        }
+      }
+    },
+    "Choose destination": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige destino"
+          }
+        }
+      }
+    },
+    "Closest to %@. The front is the end the train is heading towards.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo más cerca de %@. La cabeza es el extremo hacia el que va el tren."
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar"
+          }
+        }
+      }
+    },
+    "Couldn't load the map. It needs the server: check that Tailscale is on.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido cargar el mapa. Necesita el servidor: comprueba que Tailscale está activado."
+          }
+        }
+      }
+    },
+    "Couldn't load your commutes. They need the server: check that Tailscale is on.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se han podido cargar tus trayectos. Necesitan el servidor: comprueba que Tailscale está activado."
+          }
+        }
+      }
+    },
+    "Couldn't make a link. Check the connection and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo crear el enlace. Revisa la conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Couldn't plan the trip. Planning needs the server: check that Tailscale is on.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido planificar el viaje. Planificar necesita el servidor: comprueba que Tailscale está activado."
+          }
+        }
+      }
+    },
+    "Cycle to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En bici hasta %@"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día"
+          }
+        }
+      }
+    },
+    "Depart at": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir a las"
+          }
+        }
+      }
+    },
+    "Depart at…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir a las…"
+          }
+        }
+      }
+    },
+    "Directions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo llegar"
+          }
+        }
+      }
+    },
+    "Directions home": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo llegar a casa"
+          }
+        }
+      }
+    },
+    "Directions to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo llegar a %@"
+          }
+        }
+      }
+    },
+    "Directions to work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo llegar al trabajo"
+          }
+        }
+      }
+    },
+    "Displays say %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los indicadores dicen %@"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hecho"
+          }
+        }
+      }
+    },
+    "Down the list": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacia abajo"
+          }
+        }
+      }
+    },
+    "ETA": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegada"
+          }
+        }
+      }
+    },
+    "Each change counts as 5 extra minutes when ranking": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada transbordo cuenta como 5 minutos más al ordenar"
+          }
+        }
+      }
+    },
+    "Each minute walked counts double; also looks for stops close by": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada minuto andando cuenta doble; también busca paradas cercanas"
+          }
+        }
+      }
+    },
+    "End trip": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminar viaje"
+          }
+        }
+      }
+    },
+    "Estimated for %@ from where the station's street exits are on the map, not checked on the platform yet. The front is the end the train is heading towards.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimado para %@ según dónde están las salidas de la estación en el mapa, aún sin comprobar en el andén. La cabeza es el extremo hacia el que va el tren."
+          }
+        }
+      }
+    },
+    "Every %lld min from %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %1$lld min desde %2$@"
+          }
+        }
+      }
+    },
+    "Exits (%lld)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salidas (%lld)"
+          }
+        }
+      }
+    },
+    "Fast": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rápido"
+          }
+        }
+      }
+    },
+    "Fewer changes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menos transbordos"
+          }
+        }
+      }
+    },
+    "Finding the best ways…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando las mejores rutas…"
+          }
+        }
+      }
+    },
+    "Finding where you are…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando dónde estás…"
+          }
+        }
+      }
+    },
+    "From": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde"
+          }
+        }
+      }
+    },
+    "From %@, leaving now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde %@, saliendo ahora"
+          }
+        }
+      }
+    },
+    "From %lld simulated trips.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A partir de %lld viajes simulados."
+          }
+        }
+      }
+    },
+    "Get off there to change.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bájate ahí para hacer transbordo."
+          }
+        }
+      }
+    },
+    "Get ready to get off.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepárate para bajar."
+          }
+        }
+      }
+    },
+    "Go": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ir"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casa"
+          }
+        }
+      }
+    },
+    "How far from here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasta dónde desde aquí"
+          }
+        }
+      }
+    },
+    "How far in %lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasta dónde en %lld min"
+          }
+        }
+      }
+    },
+    "How far in 30 min?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Hasta dónde en 30 min?"
+          }
+        }
+      }
+    },
+    "Hurry at %@: %@ → %@ if you walk fast": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date prisa en %1$@: %2$@ → %3$@ si andas rápido"
+          }
+        }
+      }
+    },
+    "If you miss the %@ at %@ (%@ of trips)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si pierdes el de las %1$@ en %2$@ (%3$@ de los viajes)"
+          }
+        }
+      }
+    },
+    "In %lld min from %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En %1$lld min desde %2$@"
+          }
+        }
+      }
+    },
+    "Include BiciMAD": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir BiciMAD"
+          }
+        }
+      }
+    },
+    "Instead: %@, arriving ~%@, %lld min sooner than waiting.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En su lugar: %1$@, llegando ~%2$@, %3$lld min antes que esperando."
+          }
+        }
+      }
+    },
+    "Intro": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intro"
+          }
+        }
+      }
+    },
+    "Late": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarde"
+          }
+        }
+      }
+    },
+    "Leave": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida"
+          }
+        }
+      }
+    },
+    "Leave %@ · arrive ~%@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal %1$@ · llegada ~%2$@"
+          }
+        }
+      }
+    },
+    "Leave at": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir a las"
+          }
+        }
+      }
+    },
+    "Leave at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal a las %@"
+          }
+        }
+      }
+    },
+    "Leave by %@ for %lld%%": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal antes de las %1$@ para un %2$lld%%"
+          }
+        }
+      }
+    },
+    "Leave now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal ya"
+          }
+        }
+      }
+    },
+    "Leave now, your train is coming and your stop is next. Off uses the iOS alert sound. Both follow the ring/silent switch.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal ya, tu tren llega y tu parada es la siguiente. Desactivado usa el sonido de aviso de iOS. Ambos respetan el modo silencio."
+          }
+        }
+      }
+    },
+    "Leaves %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sale %@"
+          }
+        }
+      }
+    },
+    "Leaves at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sale a las %@"
+          }
+        }
+      }
+    },
+    "Leaving now from %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sale ahora desde %@"
+          }
+        }
+      }
+    },
+    "Less walking": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andar menos"
+          }
+        }
+      }
+    },
+    "Line %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Línea %@"
+          }
+        }
+      }
+    },
+    "Line %@ to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Línea %1$@ a %2$@"
+          }
+        }
+      }
+    },
+    "Line %@ → %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Línea %1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "Lines": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Líneas"
+          }
+        }
+      }
+    },
+    "Live times": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempos en directo"
+          }
+        }
+      }
+    },
+    "Live times as of %@, updated every minute.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempos en directo de las %@, se actualizan cada minuto."
+          }
+        }
+      }
+    },
+    "Live times from Metro de Madrid's platform displays and EMT's bus estimates, planned on the Madrid Metro Sim server. Exits and station data: CRTM. Station drawings: Albert Guillaumes.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempos en directo de los teleindicadores de Metro de Madrid y las estimaciones de EMT, planificados en el servidor de Madrid Metro Sim. Salidas y datos de estaciones: CRTM. Dibujos de estaciones: Albert Guillaumes."
+          }
+        }
+      }
+    },
+    "Llegando": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegando"
+          }
+        }
+      }
+    },
+    "Loading live times…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando tiempos en directo…"
+          }
+        }
+      }
+    },
+    "Loading the line…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando la línea…"
+          }
+        }
+      }
+    },
+    "Loading your commutes…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando tus trayectos…"
+          }
+        }
+      }
+    },
+    "Making a link…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creando el enlace…"
+          }
+        }
+      }
+    },
+    "Map": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa"
+          }
+        }
+      }
+    },
+    "Map of the change (PDF)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa del cambio (PDF)"
+          }
+        }
+      }
+    },
+    "Missed it": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo he perdido"
+          }
+        }
+      }
+    },
+    "My arrival time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi hora de llegada"
+          }
+        }
+      }
+    },
+    "My location": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi ubicación"
+          }
+        }
+      }
+    },
+    "Nearby": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca"
+          }
+        }
+      }
+    },
+    "Next stop: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima parada: %@"
+          }
+        }
+      }
+    },
+    "Next: %@ · %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima: %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "No EMT buses": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin autobuses de EMT"
+          }
+        }
+      }
+    },
+    "No Metro station within 1.5 km.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ninguna estación de Metro a menos de 1,5 km."
+          }
+        }
+      }
+    },
+    "No Renfe Cercanías trains": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin trenes de Cercanías Renfe"
+          }
+        }
+      }
+    },
+    "No connection at this time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay conexión a esta hora"
+          }
+        }
+      }
+    },
+    "No journey found within walking range. Try points closer to a station or stop.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ningún viaje a distancia andando. Prueba con puntos más cerca de una estación o parada."
+          }
+        }
+      }
+    },
+    "No live displays for this station right now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no hay teleindicadores en directo para esta estación."
+          }
+        }
+      }
+    },
+    "No live times right now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no hay tiempos en directo."
+          }
+        }
+      }
+    },
+    "No option reaches %lld%% from these times": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguna opción llega al %lld%% con estos horarios"
+          }
+        }
+      }
+    },
+    "No trains on the displays right now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no hay trenes en los teleindicadores."
+          }
+        }
+      }
+    },
+    "No trip in progress.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ningún viaje en curso."
+          }
+        }
+      }
+    },
+    "No trips to show yet.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay viajes que mostrar."
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno"
+          }
+        }
+      }
+    },
+    "Normal": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "Not reached": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión"
+          }
+        }
+      }
+    },
+    "Notice · %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aviso · %@"
+          }
+        }
+      }
+    },
+    "Now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya"
+          }
+        }
+      }
+    },
+    "Now %lld bikes there, %lld free docks at the end · incl. 1 min to unlock, 1 min to dock": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora hay %1$lld bicis, y %2$lld anclajes libres al final · incl. 1 min para desanclar y 1 min para anclar"
+          }
+        }
+      }
+    },
+    "Now at %@ from %@. Arrive ~%@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora a las %1$@ desde %2$@. Llegada ~%3$@."
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No"
+          }
+        }
+      }
+    },
+    "Offline": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión"
+          }
+        }
+      }
+    },
+    "Offline · times aren't live": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión · tiempos no en directo"
+          }
+        }
+      }
+    },
+    "Offline: no live times.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión: sin tiempos en directo."
+          }
+        }
+      }
+    },
+    "Offline: the plan saved at %@. Times aren't live.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión: el plan guardado el %@. Los tiempos no son en directo."
+          }
+        }
+      }
+    },
+    "On my way to %@, arriving about %@ (%@).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De camino a %1$@, llego sobre las %2$@ (%3$@)."
+          }
+        }
+      }
+    },
+    "On my way to %@, arriving about %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De camino a %1$@, llego hacia las %2$@."
+          }
+        }
+      }
+    },
+    "On time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tiempo"
+          }
+        }
+      }
+    },
+    "Only lifts, ramps and level routes: no stairs or escalators": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo ascensores, rampas y recorridos a nivel: sin escaleras ni escaleras mecánicas"
+          }
+        }
+      }
+    },
+    "Only one %@ every %lld min: if there's no %@ by %@ (%@ of trips), it may have just gone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo un %1$@ cada %2$lld min: si no hay %3$@ a las %4$@ (%5$@ de los viajes), puede que acabe de pasar"
+          }
+        }
+      }
+    },
+    "Only people on your Tailscale network (tailnet) can open this link for now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por ahora solo pueden abrir este enlace las personas de tu red de Tailscale (tailnet)."
+          }
+        }
+      }
+    },
+    "Option": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opción"
+          }
+        }
+      }
+    },
+    "Options": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciones"
+          }
+        }
+      }
+    },
+    "Options on": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciones activas"
+          }
+        }
+      }
+    },
+    "Piano chimes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melodías de piano"
+          }
+        }
+      }
+    },
+    "Plan for %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planificar para las %@"
+          }
+        }
+      }
+    },
+    "Plans the trip home from where you are, leaving now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planifica el viaje a casa desde donde estás, saliendo ya."
+          }
+        }
+      }
+    },
+    "Plans the trip to work from where you are, leaving now.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planifica el viaje al trabajo desde donde estás, saliendo ya."
+          }
+        }
+      }
+    },
+    "Platform displays as of %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teleindicadores de las %@"
+          }
+        }
+      }
+    },
+    "Platforms %lld floors below the street": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andenes %lld plantas bajo la calle"
+          }
+        }
+      }
+    },
+    "Platforms %lld–%lld floors below the street": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andenes %1$lld–%2$lld plantas bajo la calle"
+          }
+        }
+      }
+    },
+    "Platforms above the street": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andenes sobre la calle"
+          }
+        }
+      }
+    },
+    "Platforms at street level": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andenes a nivel de calle"
+          }
+        }
+      }
+    },
+    "Play the full intro": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver la intro completa"
+          }
+        }
+      }
+    },
+    "Probably near %@ (estimated)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probablemente cerca de %@ (estimado)"
+          }
+        }
+      }
+    },
+    "Public bikes: all the way, or to and from the train (live bikes and docks when leaving now)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bici pública: todo el trayecto, o hasta el tren y desde él (bicis y anclajes en directo al salir ahora)"
+          }
+        }
+      }
+    },
+    "Ranked as if %lld min slower for your options (%@)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordenada como si tardara %1$lld min más por tus opciones (%2$@)"
+          }
+        }
+      }
+    },
+    "Recent": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recientes"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar"
+          }
+        }
+      }
+    },
+    "Remove from your stations": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de tus estaciones"
+          }
+        }
+      }
+    },
+    "Reset to defaults": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        }
+      }
+    },
+    "Roadworks on the way%@: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obras en el recorrido%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "Routes with live trains arrive in the next update.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las rutas con trenes en directo llegan en la próxima versión."
+          }
+        }
+      }
+    },
+    "Save as %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar como %@"
+          }
+        }
+      }
+    },
+    "Save destination as %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar destino como %@"
+          }
+        }
+      }
+    },
+    "Saved as %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardado como %@"
+          }
+        }
+      }
+    },
+    "Search a station, street or place": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca una estación, calle o lugar"
+          }
+        }
+      }
+    },
+    "Search needs the server. Showing stations only.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La búsqueda necesita el servidor. Solo se muestran estaciones."
+          }
+        }
+      }
+    },
+    "Send link": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar enlace"
+          }
+        }
+      }
+    },
+    "Server": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor"
+          }
+        }
+      }
+    },
+    "Set": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fijar"
+          }
+        }
+      }
+    },
+    "Set Home": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fijar casa"
+          }
+        }
+      }
+    },
+    "Set Home and Work to see how your commute does each day.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fija Casa y Trabajo para ver cómo va tu trayecto cada día."
+          }
+        }
+      }
+    },
+    "Set Work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fijar trabajo"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Share ETA": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir llegada"
+          }
+        }
+      }
+    },
+    "Share live ETA": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir llegada en directo"
+          }
+        }
+      }
+    },
+    "Short": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corta"
+          }
+        }
+      }
+    },
+    "Show my location": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar mi ubicación"
+          }
+        }
+      }
+    },
+    "Show on map": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver en el mapa"
+          }
+        }
+      }
+    },
+    "Show the whole network": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver toda la red"
+          }
+        }
+      }
+    },
+    "Shows the line diagram": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra el esquema de la línea"
+          }
+        }
+      }
+    },
+    "Signed %@ on the platform": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el andén, dirección %@"
+          }
+        }
+      }
+    },
+    "Siguiente": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente"
+          }
+        }
+      }
+    },
+    "Sin información": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin información"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saltar"
+          }
+        }
+      }
+    },
+    "Slow": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lento"
+          }
+        }
+      }
+    },
+    "Start from": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir desde"
+          }
+        }
+      }
+    },
+    "Station": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estación"
+          }
+        }
+      }
+    },
+    "Station departures": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salidas de una estación"
+          }
+        }
+      }
+    },
+    "Stations nearby": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estaciones cercanas"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Step-free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin escalones"
+          }
+        }
+      }
+    },
+    "Step-free, but %lld station steps not verified": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin escalones, pero %lld tramos de estación sin verificar"
+          }
+        }
+      }
+    },
+    "Step-free: every station step is backed by a station model or an operator's flag": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin escalones: cada tramo de estación está respaldado por un modelo de la estación o por el operador"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dejar"
+          }
+        }
+      }
+    },
+    "Swap start and destination": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intercambiar origen y destino"
+          }
+        }
+      }
+    },
+    "Take me home with ${applicationName}": {
+      "shouldTranslate": false
+    },
+    "Take me to work with ${applicationName}": {
+      "shouldTranslate": false
+    },
+    "Target": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetivo"
+          }
+        }
+      }
+    },
+    "The Metro is closed until %@. Night buses (búhos) run; Directions plans with them.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Metro está cerrado hasta las %@. Circulan los búhos; Cómo llegar los tiene en cuenta."
+          }
+        }
+      }
+    },
+    "The full intro plays the first time; after that the short one, unless it's off.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La intro completa se ve la primera vez; después, la corta, salvo que esté desactivada."
+          }
+        }
+      }
+    },
+    "The last departure that still got you there tonight was %@ (%@, arriving %@).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La última salida que aún te llevaba esta noche era a las %1$@ (%2$@, llegando a las %3$@)."
+          }
+        }
+      }
+    },
+    "The link stops working at %@. It shows the trip only: the first %lld m of your walk are left off the map.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El enlace deja de funcionar a las %1$@. Solo muestra el viaje: los primeros %2$lld m de tu trayecto a pie no salen en el mapa."
+          }
+        }
+      }
+    },
+    "The next one leaves at %@ (%@), arriving %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La siguiente sale a las %1$@ (%2$@) y llega a las %3$@."
+          }
+        }
+      }
+    },
+    "The next trains at a station, from the platform displays.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los próximos trenes de una estación, según los teleindicadores."
+          }
+        }
+      }
+    },
+    "This line isn't in Metro's live display feed, so no trains can be shown.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta línea no está en los datos de teleindicadores de Metro, así que no se pueden mostrar trenes."
+          }
+        }
+      }
+    },
+    "Tight change at %@: walk fast": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transbordo justo en %@: anda rápido"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora"
+          }
+        }
+      }
+    },
+    "To": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A"
+          }
+        }
+      }
+    },
+    "To %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A %@"
+          }
+        }
+      }
+    },
+    "Tonight you can get as far as %@ (%@, arriving %@); no night bus beyond there, about %lld km left in a straight line: a taxi from there.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta noche puedes llegar hasta %1$@ (%2$@, llegando a las %3$@); desde ahí no hay autobús nocturno, quedan unos %4$lld km en línea recta: un taxi desde ahí."
+          }
+        }
+      }
+    },
+    "Took": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tardó"
+          }
+        }
+      }
+    },
+    "Track daily": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir cada día"
+          }
+        }
+      }
+    },
+    "Tracked daily: %@ %@, %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguido cada día: %1$@ %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "Trains on the map": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trenes en el mapa"
+          }
+        }
+      }
+    },
+    "Trips": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viajes"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
+          }
+        }
+      }
+    },
+    "Turn on location for Madrid Metro in Settings to see the stations near you.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa la ubicación para Madrid Metro en Ajustes para ver las estaciones cercanas."
+          }
+        }
+      }
+    },
+    "Up the list": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacia arriba"
+          }
+        }
+      }
+    },
+    "Usual": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habitual"
+          }
+        }
+      }
+    },
+    "Usual time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora habitual"
+          }
+        }
+      }
+    },
+    "Usually": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normalmente"
+          }
+        }
+      }
+    },
+    "Usually %@ · 9 in 10 by %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normalmente %1$@ · 9 de cada 10 antes de las %2$@"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión"
+          }
+        }
+      }
+    },
+    "Wait at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera en %@"
+          }
+        }
+      }
+    },
+    "Waiting for your location…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando tu ubicación…"
+          }
+        }
+      }
+    },
+    "Walk": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andando"
+          }
+        }
+      }
+    },
+    "Walk %lld m": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andar %lld m"
+          }
+        }
+      }
+    },
+    "Walk to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda hasta %@"
+          }
+        }
+      }
+    },
+    "Walk to %@ for your trip to %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda hasta %1$@ para tu viaje a %2$@."
+          }
+        }
+      }
+    },
+    "Walking speed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad al andar"
+          }
+        }
+      }
+    },
+    "We said (1 in 10 – 9 in 10)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo previsto (1 de 10 – 9 de 10)"
+          }
+        }
+      }
+    },
+    "Weaker advice: %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consejo menos fiable: %@."
+          }
+        }
+      }
+    },
+    "When should I leave?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Cuándo debo salir?"
+          }
+        }
+      }
+    },
+    "Where to?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Adónde?"
+          }
+        }
+      }
+    },
+    "Within": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En"
+          }
+        }
+      }
+    },
+    "Work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trabajo"
+          }
+        }
+      }
+    },
+    "Working out how far you can get…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculando hasta dónde puedes llegar…"
+          }
+        }
+      }
+    },
+    "You've arrived": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Has llegado"
+          }
+        }
+      }
+    },
+    "Your %@ is %lld min earlier": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu %1$@ llega %2$lld min antes"
+          }
+        }
+      }
+    },
+    "Your %@ is %lld min later": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu %1$@ llega %2$lld min más tarde"
+          }
+        }
+      }
+    },
+    "Your commutes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus trayectos"
+          }
+        }
+      }
+    },
+    "Your stations": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus estaciones"
+          }
+        }
+      }
+    },
+    "Your train is coming": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu tren llega"
+          }
+        }
+      }
+    },
+    "access unknown": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "acceso desconocido"
+          }
+        }
+      }
+    },
+    "and you'd arrive about %lld min later": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "y llegarías unos %lld min más tarde"
+          }
+        }
+      }
+    },
+    "arrive by": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "llegar a las"
+          }
+        }
+      }
+    },
+    "arriving": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "llegando"
+          }
+        }
+      }
+    },
+    "arriving now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "llegando ya"
+          }
+        }
+      }
+    },
+    "at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en %@"
+          }
+        }
+      }
+    },
+    "board in the middle": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sube por el centro"
+          }
+        }
+      }
+    },
+    "board near %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sube cerca de %@"
+          }
+        }
+      }
+    },
+    "board near the front": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sube cerca de la cabeza"
+          }
+        }
+      }
+    },
+    "board near the rear": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sube cerca de la cola"
+          }
+        }
+      }
+    },
+    "bus": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "autobús"
+          }
+        }
+      }
+    },
+    "departs %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sale %@"
+          }
+        }
+      }
+    },
+    "destination": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "destino"
+          }
+        }
+      }
+    },
+    "displays say %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "los indicadores dicen %@"
+          }
+        }
+      }
+    },
+    "estimate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "estimación"
+          }
+        }
+      }
+    },
+    "every %lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cada %lld min"
+          }
+        }
+      }
+    },
+    "every day": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "todos los días"
+          }
+        }
+      }
+    },
+    "exit %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "salida %@"
+          }
+        }
+      }
+    },
+    "expected wait ~%lld min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "espera prevista ~%lld min"
+          }
+        }
+      }
+    },
+    "from %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desde %@"
+          }
+        }
+      }
+    },
+    "from %@ until %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desde %1$@ hasta %2$@"
+          }
+        }
+      }
+    },
+    "from the station model": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "según el modelo de la estación"
+          }
+        }
+      }
+    },
+    "here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aquí"
+          }
+        }
+      }
+    },
+    "hours unknown": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "horario desconocido"
+          }
+        }
+      }
+    },
+    "incl. ~%lld min in the station": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "incl. ~%lld min dentro de la estación"
+          }
+        }
+      }
+    },
+    "leave at": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "salir a las"
+          }
+        }
+      }
+    },
+    "live": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en directo"
+          }
+        }
+      }
+    },
+    "live times unavailable right now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiempos en directo no disponibles ahora"
+          }
+        }
+      }
+    },
+    "min": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min"
+          }
+        }
+      }
+    },
+    "next %@ in ~%lld min (live)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "próximo %1$@ en ~%2$lld min (en directo)"
+          }
+        }
+      }
+    },
+    "no live display for this line here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin teleindicador en directo para esta línea aquí"
+          }
+        }
+      }
+    },
+    "no live estimates at this stop": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin estimaciones en directo en esta parada"
+          }
+        }
+      }
+    },
+    "no time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin hora"
+          }
+        }
+      }
+    },
+    "not step-free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "con escalones"
+          }
+        }
+      }
+    },
+    "now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ya"
+          }
+        }
+      }
+    },
+    "official minimum": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mínimo oficial"
+          }
+        }
+      }
+    },
+    "on the street": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "por la calle"
+          }
+        }
+      }
+    },
+    "on time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a tiempo"
+          }
+        }
+      }
+    },
+    "or any %@ train": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o cualquier tren %@"
+          }
+        }
+      }
+    },
+    "restricted access": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "acceso restringido"
+          }
+        }
+      }
+    },
+    "saves ~%lld s at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ahorra ~%1$lld s en %2$@"
+          }
+        }
+      }
+    },
+    "signed %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en el andén: %@"
+          }
+        }
+      }
+    },
+    "step-free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin escalones"
+          }
+        }
+      }
+    },
+    "step-free (lift)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin escalones (ascensor)"
+          }
+        }
+      }
+    },
+    "the %@ exit": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la salida %@"
+          }
+        }
+      }
+    },
+    "the change to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "el transbordo a %@"
+          }
+        }
+      }
+    },
+    "the front": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la cabeza"
+          }
+        }
+      }
+    },
+    "the live times don't reach that far ahead": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "los tiempos en directo no llegan tan lejos"
+          }
+        }
+      }
+    },
+    "the middle": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "el centro"
+          }
+        }
+      }
+    },
+    "the next is %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "el siguiente es a las %@"
+          }
+        }
+      }
+    },
+    "the rear": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la cola"
+          }
+        }
+      }
+    },
+    "then %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "luego %lld"
+          }
+        }
+      }
+    },
+    "timetable, no live times for this line": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "horario, sin tiempos en directo para esta línea"
+          }
+        }
+      }
+    },
+    "towards %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dirección %@"
+          }
+        }
+      }
+    },
+    "towards %@ · off at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dirección %1$@ · bajas a las %2$@"
+          }
+        }
+      }
+    },
+    "train": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tren"
+          }
+        }
+      }
+    },
+    "train %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tren %@"
+          }
+        }
+      }
+    },
+    "until %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hasta %@"
+          }
+        }
+      }
+    },
+    "until further notice": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hasta nuevo aviso"
+          }
+        }
+      }
+    },
+    "vehicle": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vehículo"
+          }
+        }
+      }
+    },
+    "weekdays": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "laborables"
+          }
+        }
+      }
+    },
+    "your location": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tu ubicación"
+          }
+        }
+      }
+    },
+    "~%@": {
+      "shouldTranslate": false
+    },
+    "~%lld min · %@": {
+      "shouldTranslate": false
+    },
+    "~%lld min · %@ km · take a bike at %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~%1$lld min · %2$@ km · coge una bici en %3$@"
+          }
+        }
+      }
+    },
+    "~%lld min · %lld m · %@": {
+      "shouldTranslate": false
+    },
+    "–": {
+      "shouldTranslate": false
+    }
+  },
+  "version": "1.0"
+}

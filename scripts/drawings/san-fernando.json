@@ -1,0 +1,133 @@
+{
+ "station_file": "frontend/lab/san-fernando.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_fernando.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   634,
+   129,
+   672,
+   167
+  ],
+  [
+   38,
+   203,
+   56,
+   221
+  ],
+  [
+   718,
+   394,
+   736,
+   412
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": {
+  "Ascensor": [
+   227,
+   60
+  ],
+  "Gonzalo de Córdoba": [
+   455,
+   163
+  ]
+ },
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 60,
+  "note": "top of the street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mezz": {
+   "name": "Mezzanine over the tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    218,
+    236
+   ],
+   "top_px": 60,
+   "bottom_px": 211,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor), at the unpaid hall's west corner: 151 px"
+  },
+  {
+   "x_px": [
+    355,
+    373
+   ],
+   "top_px": 211,
+   "bottom_px": 339,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform (piece 7)"
+  },
+  {
+   "x_px": [
+    430,
+    447
+   ],
+   "top_px": 98,
+   "bottom_px": 253,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the north platform (piece 6); its top stands above the hall's back edge"
+  },
+  {
+   "x_px": [
+    0,
+    0
+   ],
+   "top_px": 0,
+   "bottom_px": 74,
+   "top": "mezz",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "NOT a shaft: a height constraint for the mezzanine (piece 4), which no lift reaches. A free fit of its three flights (pieces 11, 13, 14) at 30 degrees puts it 42% of the way down from the hall to the platforms, i.e. 74 of the front shaft's 128 px above the platforms"
+  }
+ ],
+ "stairs": [],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up. The tall shaft labelled Accés at the unpaid hall's west corner is the street lift (CRTM Ascensor; OSM's elevator node is 0.6 m from CRTM's point); the flights rising from the unpaid hall over a small landing (pieces 12 and 10) to the Accés label are the Gonzalo de Córdoba stairs (San Fernando's traditional metro mouth), their drawn top used for the fit. Fit: yaw 317 deg, rails within 3.0 px, entrances within 0.1 m. Neither 90 m platforms centred on CRTM's platform points nor OSM's west end of the steps fits the drawing together with the street lift (the fitter runs to tilts of 8-12 deg), so the drawing's own scale is kept and the platforms come out short (see the authored note).",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -15.2,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/san-fernando.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth (MetroEste, opened May 2007). Placement comes from the rails (platform level 1.05 m above them), the front shaft (hall 128 px above the platforms) and the mezzanine height constraint. A free fit of the flights here gives an implausible 7.1 depth px/m (0.89x the plan scale: the drawing's flights are short for their rise), so the real depths (scripts/authored/san-fernando.json) use the 2.3x stretch fitted at Barrio del Puerto (2.27x) and La Rambla (2.31x): 18.4 px/m."
+}

@@ -1,0 +1,1318 @@
+{
+ "station_file": "scripts/drawings/la-gavia.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_gavia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "fit_tracks_note": "OSM's Línea 1 ways (in the station file): CRTM's station here is about 100 m off OSM's and the drawing's.",
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   490,
+   190,
+   528,
+   228
+  ],
+  [
+   8,
+   240,
+   28,
+   260
+  ],
+  [
+   622,
+   425,
+   642,
+   445
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "crtm": [
+    83.6,
+    105.5
+   ],
+   "px": [
+    146,
+    48
+   ],
+   "note": "the Accés: top of flight 8. At OSM's entrance node 6468749037 (CRTM's point is about 135 m north-west, with the rest of CRTM's station)"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    68.2,
+    111.1
+   ],
+   "px": [
+    205,
+    33
+   ],
+   "note": "street lift, top of its shaft; at OSM's elevator node 10809131854"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    82.0,
+    99.0
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 140 between the two platforms' ends, 45 m along OSM's track from a 90 m platform centred 45 m west of OSM's entrance"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -7.94,
+    102.24
+   ],
+   "px": [
+    585,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  }
+ ],
+ "entrances_note": "North points down. One Accés and a street lift side by side, into the unpaid hall. Both are fitted at OSM's points (see the station file's note).",
+ "street_px": {
+  "entrance": "Avda. Ensanche de Vallecas",
+  "crtm": [
+   83.6,
+   105.5
+  ],
+  "y_px": 48,
+  "note": "top of flight 8"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    195,
+    215
+   ],
+   "top_px": 33,
+   "bottom_px": 118,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift to the unpaid hall"
+  },
+  {
+   "x_px": [
+    253,
+    270
+   ],
+   "top_px": 255,
+   "bottom_px": 350,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift from the paid hall's front edge to the near (Valdecarros) platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth found (see the authored file); depths are the drawing's.",
+ "floors": {},
+ "exits": [],
+ "fit_weight_note": "fit_view's robust loss treats a few entrance points as outliers against ~200 rail samples, so each entrance and control point is listed 25 times in entrances_px to carry weight. The fit then comes out at a steep 86° tilt (the bound): the OSM entrance and lift positions across the track ask for it. At a pinned 30° tilt they are 1-5 m off. Plan placement checks out: 90 m platforms on OSM's track."
+}

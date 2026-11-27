@@ -1,0 +1,498 @@
+{
+ "station": "valdezarza",
+ "drawing_config": "scripts/drawings/valdezarza.json",
+ "note": "Authored from Albert's 2D drawing 'Valdezarza' (2024); no 3D model. Two side platforms under a hall that bridges the tracks; a vestibule at each end of it. West vestibule (CRTM 'Valdezarza'): the San Restituto flights, the street lift and a lift down to each platform, with a long flight down to the hall. East vestibule (CRTM 'Virgen de la Paloma'): the Emerenciana Zurilla flight and a long corridor with short flights east to Armenteros; a flight down to the hall and two down to the far platform. From the hall, two flights run down to the near platform. Depths ASSUMED (Albert's usual depth stretch): west vestibule -10.2, east vestibule -12.2, hall -20.9, Line 7 -26.7 m.",
+ "floors": [
+  {
+   "id": "wv",
+   "name": "West vestibule (Valdezarza)",
+   "level": "wv",
+   "pieces": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks",
+   "level": "hall",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "ev",
+   "name": "East vestibule (Virgen de la Paloma) and its corridors to Emerenciana Zurilla and Armenteros",
+   "level": "ev",
+   "pieces": [
+    10,
+    11,
+    9,
+    15,
+    17
+   ],
+   "join_gap_px": 60,
+   "note": "the corridors' short flights (pieces 24, 32, 33) are taken as level"
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     160,
+     296
+    ],
+    [
+     729,
+     515
+    ],
+    [
+     717,
+     531
+    ],
+    [
+     148,
+     312
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 5, 7 and 14): it runs on under the hall"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     130,
+     332
+    ],
+    [
+     697,
+     551
+    ],
+    [
+     685,
+     567
+    ],
+    [
+     118,
+     348
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 8, 12, 13, 16 and 18): it runs on under the hall"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    7,
+    14,
+    13,
+    18
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are traced outlines"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "wv"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "ev"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     357,
+     384
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     436,
+     460
+    ]
+   },
+   "note": "pieces 27 and 31: one flight, drawn in two parts either side of the far platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     418,
+     408
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     498,
+     484
+    ]
+   },
+   "note": "pieces 29 and 34: one flight, as above"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ev",
+    "px": [
+     530,
+     400
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     552,
+     449
+    ]
+   },
+   "note": "piece 30"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ev",
+    "px": [
+     521,
+     392
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     520,
+     440
+    ]
+   },
+   "note": "piece 28: its foot is hidden"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "wv",
+    "px": [
+     196,
+     258
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the tall shaft at the west vestibule's front"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "wv",
+    "px": [
+     249,
+     205
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the shaft at the west vestibule's back"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "wv",
+    "px": [
+     125,
+     172
+    ]
+   }
+  },
+  {
+   "name": "San Restituto",
+   "to": {
+    "floor": "wv",
+    "px": [
+     100,
+     158
+    ]
+   },
+   "note": "pieces 19, 20 and 21, the flights labelled Accés at the top left, over two small landings"
+  },
+  {
+   "name": "Emerenciana Zurilla",
+   "to": {
+    "floor": "ev",
+    "px": [
+     776,
+     345
+    ]
+   },
+   "note": "piece 23, the flight labelled Accés at the north-east"
+  },
+  {
+   "name": "Armenteros",
+   "to": {
+    "floor": "ev",
+    "px": [
+     958,
+     488
+    ]
+   },
+   "note": "piece 35, the flight labelled Accés at the east end of the long corridor"
+  }
+ ],
+ "authored_path": "scripts/authored/valdezarza.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdezarza.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "wv",
+   "name": "West vestibule (Valdezarza)",
+   "m": -10.18
+  },
+  {
+   "id": "hall",
+   "name": "Hall over Line 7's tracks",
+   "m": -20.86
+  },
+  {
+   "id": "ev",
+   "name": "East vestibule (Virgen de la Paloma) and its corridors",
+   "m": -12.24
+  },
+  {
+   "id": "p7",
+   "name": "Line 7 platforms",
+   "m": -26.74
+  }
+ ],
+ "entrance_names": [
+  "San Restituto",
+  "Ascensor",
+  "Emerenciana Zurilla",
+  "Armenteros"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (wv -> hall) start",
+   0.7
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (ev -> hall) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   1.1
+  ],
+  [
+   "link 2 (hall -> L7-near) start",
+   2.0
+  ],
+  [
+   "link 2 end",
+   0.1
+  ],
+  [
+   "link 3 (hall -> L7-near) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.4
+  ],
+  [
+   "link 4 (ev -> L7-far) start",
+   1.4
+  ],
+  [
+   "link 4 end",
+   0.2
+  ],
+  [
+   "link 5 (ev -> L7-far) start",
+   0.4
+  ],
+  [
+   "link 5 end",
+   0.2
+  ],
+  [
+   "link 6 (wv -> L7-near) start",
+   1.8
+  ],
+  [
+   "link 6 lift foot",
+   0.0
+  ],
+  [
+   "link 7 (wv -> L7-far) start",
+   3.0
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "entrance Ascensor",
+   0.8
+  ],
+  [
+   "entrance San Restituto",
+   0.2
+  ],
+  [
+   "entrance Emerenciana Zurilla",
+   0.9
+  ],
+  [
+   "entrance Armenteros",
+   0.4
+  ]
+ ]
+}

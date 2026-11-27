@@ -1,0 +1,215 @@
+{
+ "station": "barrio-de-la-concepcion",
+ "drawing_config": "scripts/drawings/barrio-de-la-concepcion.json",
+ "note": "Authored from Albert's 2D drawing (Barrio de la Concepción 2024; no 3D model). North points up. Two side platforms with everything at their east end. A paid mezzanine (piece 0) over the tracks' east end is reached from each platform by a flight (8 from the north platform, 10 from the south one) and a lift. The street lift (CRTM's separate 'Ascensor' hall) comes down to an unpaid landing (1) with barriers into the mezzanine. Two short flights (11, 12) lead east to a paid landing (4) and, past the barriers, the vestibule (6) with the Martínez Villergas stair (9) and a long corridor (6, 7) to Virgen del Romero. The vestibule is pinned just above the mezzanine, which makes the Martínez Villergas stair one long flight. The platforms widen at their east end where the flights land, so they are also kept as drawn floors beside the generated strips. Placement uses two ASSUMED control points (the south platform's ends, 115 m apart around CRTM's platform point). Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "mezz",
+   "name": "Mezzanine and street-lift landing",
+   "level": "mezz",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "step",
+   "name": "Landing between the short flights",
+   "level": "step",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and corridor to Virgen del Romero",
+   "level": "hall",
+   "pieces": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "n-wide",
+   "name": "North platform with its widened east end, as drawn",
+   "level": "l7",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "s-wide",
+   "name": "South platform with its widened east end, as drawn",
+   "level": "l7",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "n-liftfoot",
+   "name": "North platform's east end at the lift (hidden behind the shaft)",
+   "level": "l7",
+   "px": [
+    [
+     680,
+     260
+    ],
+    [
+     730,
+     260
+    ],
+    [
+     730,
+     300
+    ],
+    [
+     680,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "s-liftfoot",
+   "name": "South platform's east end at the lift (hidden behind the shaft)",
+   "level": "l7",
+   "px": [
+    [
+     715,
+     292
+    ],
+    [
+     764,
+     292
+    ],
+    [
+     764,
+     330
+    ],
+    [
+     715,
+     330
+    ]
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    2,
+    5
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "n-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "step"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "step"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     714,
+     213
+    ]
+   },
+   "to": {
+    "floor": "n-liftfoot"
+   },
+   "note": "back shaft, mezzanine to the north platform; it stands just past the platform's drawn east end, so a small landing there (hidden behind the shaft) is drawn by hand"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     750,
+     251
+    ]
+   },
+   "to": {
+    "floor": "s-liftfoot"
+   },
+   "note": "front shaft, mezzanine to the south platform; as for the back shaft"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "mezz",
+    "px": [
+     850,
+     260
+    ]
+   }
+  },
+  {
+   "name": "Martínez Villergas",
+   "to": {
+    "floor": "hall",
+    "px": [
+     985,
+     327
+    ]
+   },
+   "crtm": [
+    10.1,
+    -15.3
+   ],
+   "note": "street point from OSM (subway_entrance node); CRTM's is 13 m east, off the drawn stair"
+  },
+  {
+   "name": "Virgen del Romero",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1043,
+     582
+    ]
+   }
+  }
+ ]
+}

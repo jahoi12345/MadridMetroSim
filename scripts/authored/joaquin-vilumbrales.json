@@ -1,0 +1,25 @@
+{
+ "station": "joaquin-vilumbrales",
+ "drawing_config": "scripts/drawings/joaquin-vilumbrales.json",
+ "note": "Authored from Albert's 2D drawing 'Joaquín Vilumbrales' (2024; no 3D model). One island platform. A vestibule at its south-west end with two stair Accés (Avenida de la Libertad, impares and pares) and a street lift; past the gates, one flight and a lift down to the island.",
+ "real_depths": {
+  "hall": {"m": -7.6, "source": "No published depth. Set by the drawing's flight slopes at 30 degrees (both Accés flights need 7.55 m). The lift shafts would give -14.5 m."},
+  "plat": {"m": -15.1, "source": "No published depth (es.wikipedia: two levels, island platform). Hall -7.6 m plus the platform flight at 30 degrees (7.6 m). The lift shafts would give -28.8 m. CRTM: hall level -1, platform -2. Low confidence."}
+ },
+ "floors": [
+  {"id": "hall", "name": "Vestibule", "level": "hall", "pieces": [0, 1], "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"},
+  {"id": "L10-ISLAND", "name": "Line 10 island platform (both directions)", "level": "plat", "line": "10", "pieces": [2]}
+ ],
+ "platform_sets": [
+  {"line": "10", "level": "plat", "pieces": [2], "sides": [], "note": "rails only: the platform is the drawn piece as a floor"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 5, "from": {"floor": "hall"}, "to": {"floor": "L10-ISLAND"}},
+  {"kind": "lift", "from": {"floor": "hall", "px": [350, 245]}, "to": {"floor": "L10-ISLAND"}}
+ ],
+ "entrances": [
+  {"name": "Avenida de la Libertad, impares", "to": {"floor": "hall", "px": [314, 166]}, "note": "flight 3's foot"},
+  {"name": "Avenida de la Libertad, pares", "to": {"floor": "hall", "px": [214, 281]}, "note": "flight 4's foot"},
+  {"name": "Ascensor", "kind": "lift", "to": {"floor": "hall", "px": [366, 214]}, "note": "street lift"}
+ ]
+}

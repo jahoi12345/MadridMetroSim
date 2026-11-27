@@ -1,0 +1,43 @@
+{
+ "station_file": "frontend/lab/puente-de-vallecas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puente_de_vallecas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["1"],
+ "track_colours": {"1": [43, 182, 230]},
+ "blank": [[688, 160, 726, 194], [30, 125, 50, 145], [930, 410, 950, 430]],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "Peña Prieta", "px": [463, 76], "note": "north-west Accés: top of the two short flights up from hall 2 to the covered landing (piece 0)"},
+  {"name": "Albufera, impares", "px": [915, 319], "note": "east upper Accés: top of its flight"},
+  {"name": "Albufera, pares", "px": [887, 383], "note": "east lower Accés: top of its flight"}
+ ],
+ "entrances_note": "North points up. Peña Prieta at the north-west vestibule; the two Albufera Accés at the south-east one (the upper, more northerly one is impares). CRTM's points match them by position.",
+ "street_px": {"entrance": "Albufera, impares", "y_px": 319, "note": "top of the east upper Accés flight"},
+ "levels": {
+  "street": {"name": "Street"},
+  "hall": {"name": "North-west vestibule (Peña Prieta)"},
+  "corr": {"name": "Corridor round to the west crossing"},
+  "wbr": {"name": "West crossing over the tracks"},
+  "plat": {"name": "Line 1 platforms", "track": "1"},
+  "ehall": {"name": "South-east vestibule (Albufera)"},
+  "ecorr": {"name": "East crossing over the tracks"}
+ },
+ "crtm_levels": {"-1": "hall", "-2": "plat"},
+ "lifts": [],
+ "stairs": [
+  {"px": [[463, 76], [427, 88]], "top": "street", "bottom": "hall", "note": "Peña Prieta Accés, two short flights as one"},
+  {"comp": 12, "top": "corr", "bottom": "hall"},
+  {"comp": 13, "top": "corr", "bottom": "wbr"},
+  {"comp": 15, "top": "wbr", "bottom": "plat"},
+  {"comp": 14, "top": "hall", "bottom": "plat"},
+  {"px": [[915, 319], [868, 343]], "top": "street", "bottom": "ehall", "note": "Albufera impares Accés"},
+  {"px": [[887, 383], [843, 407]], "top": "street", "bottom": "ehall", "note": "Albufera pares Accés"},
+  {"comp": 18, "top": "ehall", "bottom": "plat"},
+  {"comp": 17, "top": "ecorr", "bottom": "ehall"},
+  {"comp": 16, "top": "ecorr", "bottom": "plat"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/puente-de-vallecas.json (real_depths): platforms 6 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

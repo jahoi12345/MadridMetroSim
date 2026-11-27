@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madrid Metro Sim</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">M</span>
+      <div>
+        <h1>Madrid Metro Sim</h1>
+        <p class="sub">Live network · logger health · observed train gaps</p>
+      </div>
+    </div>
+    <div class="live-pill" id="live-pill" title="Live data source">
+      <span class="dot"></span><span id="live-text">Connecting…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="map-wrap">
+      <div class="map-area">
+        <div id="map" aria-label="Map of the Metro network"></div>
+        <div class="map-legend" id="map-legend" title="Click a line for its diagram"></div>
+        <button class="settings-btn" id="settings-btn" aria-label="Map settings" aria-expanded="false" title="Map settings">⚙</button>
+        <div class="settings" id="settings" hidden>
+          <h3>Map layers</h3>
+          <label><input type="checkbox" id="show-trains" data-setting="trains" checked> Trains</label>
+          <label><input type="checkbox" id="show-stations" data-setting="stations" checked> Station dots</label>
+          <label><input type="checkbox" id="show-links" data-setting="links" checked> Interchange links</label>
+          <label><input type="checkbox" id="show-exits" data-setting="exits"> Station exits</label>
+          <span class="meta" id="exits-hint" hidden>Exits appear when zoomed in</span>
+          <label><input type="checkbox" id="show-legend" data-setting="legend" checked> Line legend</label>
+        </div>
+      </div>
+      <div class="diagram" id="diagram" hidden></div>
+      <div class="timebar" id="timebar">
+        <button class="tb-live" id="tb-live" aria-pressed="true" title="Back to live"><span class="dot"></span>Live</button>
+        <select id="tb-day" aria-label="Service day"></select>
+        <button class="tb-btn" id="tb-play" aria-label="Play">▶</button>
+        <select id="tb-speed" aria-label="Playback speed">
+          <option value="1">1×</option><option value="10">10×</option>
+          <option value="60" selected>60×</option><option value="300">300×</option>
+        </select>
+        <div class="tb-track" id="tb-track">
+          <div class="tb-intervals" id="tb-intervals"></div>
+          <input type="range" id="tb-slider" min="0" max="1" step="1" value="1" aria-label="Time">
+        </div>
+        <span class="tb-time num" id="tb-time">--:--</span>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="route" aria-selected="true">Route</button>
+        <button role="tab" data-tab="station" aria-selected="false">Station</button>
+        <button role="tab" data-tab="logger" aria-selected="false">Logger</button>
+        <button role="tab" data-tab="gaps" aria-selected="false">Train gaps</button>
+        <span class="tab-ink" aria-hidden="true"></span>
+      </nav>
+
+      <div class="tab-body" id="tab-route">
+        <div class="rt-form">
+          <div class="rt-field">
+            <span class="rt-pin a">A</span>
+            <input id="rt-from" type="search" placeholder="From: station or address" autocomplete="off">
+            <button class="rt-pick" data-pick="from" title="Pick the start on the map">⌖</button>
+          </div>
+          <button class="rt-swap" id="rt-swap" title="Swap start and destination" aria-label="Swap">⇅</button>
+          <div class="rt-field">
+            <span class="rt-pin b">B</span>
+            <input id="rt-to" type="search" placeholder="To: station or address" autocomplete="off">
+            <button class="rt-pick" data-pick="to" title="Pick the destination on the map">⌖</button>
+          </div>
+          <div class="rt-suggest" id="rt-suggest" hidden></div>
+          <div class="rt-when">
+            <select id="rt-mode" aria-label="When">
+              <option value="now">Leave now</option>
+              <option value="depart">Depart at</option>
+              <option value="arrive">Arrive by</option>
+            </select>
+            <input type="datetime-local" id="rt-time" hidden>
+            <button class="rt-go" id="rt-go">Plan</button>
+          </div>
+          <p class="meta" id="rt-hint">Type a place and press Enter, or use ⌖ and click the map.</p>
+        </div>
+        <div id="rt-results"></div>
+        <details class="rt-custom" id="rt-custom">
+          <summary>Test your own route</summary>
+          <p class="meta">Choose the rides in order. The walk to the first stop, any changes between rides and the walk at the end are added automatically, and it's timed and simulated the same way as the planner's options.</p>
+          <div id="rt-rides"></div>
+          <div class="rt-custom-actions">
+            <button class="rt-add" id="rt-add-ride">+ Add a ride</button>
+            <button class="rt-go" id="rt-eval">Test route</button>
+          </div>
+          <div id="rt-custom-result"></div>
+        </details>
+      </div>
+
+      <div class="tab-body" id="tab-station" hidden>
+        <div class="search">
+          <input id="station-search" type="search" placeholder="Search a station…" list="station-list" autocomplete="off">
+          <datalist id="station-list"></datalist>
+        </div>
+        <div id="station-detail" class="empty">Click a station on the map to see its next trains.</div>
+      </div>
+
+      <div class="tab-body" id="tab-logger" hidden>
+        <div id="logger-detail" class="empty">Loading…</div>
+      </div>
+
+      <div class="tab-body" id="tab-gaps" hidden>
+        <div class="controls">
+          <label>Window
+            <select id="gap-hours">
+              <option value="6">Last 6 hours</option>
+              <option value="24" selected>Last 24 hours</option>
+              <option value="168">Last 7 days</option>
+              <option value="720">Last 30 days</option>
+            </select>
+          </label>
+        </div>
+        <div id="gaps-detail" class="empty">Loading…</div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <!-- Three.js is mapped here but downloads only when a module script imports "three" (no 3D features yet). -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+      }
+    }
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/4.5.0/anime.umd.min.js"></script>
+  <script src="/static/motion.js"></script>
+  <script src="/static/app.js"></script>
+  <script src="/static/trains.js"></script>
+  <script src="/static/route.js"></script>
+</body>
+</html>

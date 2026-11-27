@@ -1,0 +1,189 @@
+{
+ "station_file": "frontend/lab/ventas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ventas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "2",
+  "5"
+ ],
+ "track_colours": {
+  "5": [
+   112,
+   200,
+   52
+  ]
+ },
+ "blank": [
+  [
+   686,
+   118,
+   704,
+   136
+  ],
+  [
+   569,
+   248,
+   647,
+   286
+  ],
+  [
+   985,
+   298,
+   1003,
+   316
+  ],
+  [
+   225,
+   82,
+   244,
+   100
+  ],
+  [
+   40,
+   473,
+   58,
+   491
+  ]
+ ],
+ "blank_note": "line badges (red 2, green 5) beside the tunnel arrows and in the title",
+ "entrances_px": [
+  {
+   "name": "Plaza de Toros",
+   "crtm": [
+    19.42,
+    -34.95
+   ],
+   "px": [
+    381,
+    64
+   ],
+   "note": "west 'Accés' stair (piece 11), top as drawn"
+  },
+  {
+   "name": "Plaza de Toros",
+   "crtm": [
+    27.13,
+    -17.23
+   ],
+   "px": [
+    468,
+    37
+   ],
+   "note": "east 'Accés' stair (piece 10), top as drawn"
+  }
+ ],
+ "entrances_note": "CRTM names both entrances 'Plaza de Toros'. Matched by position: the swapped reading (piece 11 = the CRTM entrance at [27.1, -17.2]) fits the entrances 20 m worse and puts CRTM's platform points off the platforms. OSM has both entrances 7-8 m west of CRTM's.",
+ "street_px": {
+  "crtm": [
+   27.13,
+   -17.23
+  ],
+  "y_px": 37,
+  "note": "top of the east 'Accés' stair as drawn (no street lift is drawn)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall (Plaza de Toros), with the bridge over Line 5"
+  },
+  "corr": {
+   "name": "Long ramped passage between the lines"
+  },
+  "l5": {
+   "name": "Line 5 platforms",
+   "track": "5"
+  },
+  "l2": {
+   "name": "Line 2 platforms",
+   "track": "2"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l2"
+ },
+ "lifts": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l2",
+   "m": -9.0,
+   "weight": 1,
+   "note": "ASSUMED: no published depth. Line 2 reached Ventas in 1924; -9 m is the UPM thesis average for 1919-44 stations. The drawing alone puts it at about -22 m, which the short flights (pieces 12, 13) from the passage don't allow."
+  }
+ ],
+ "assumed_depths": {
+  "hall": -5.0,
+  "corr": -6.5,
+  "l5": -11.0
+ },
+ "depth_note": "No depth source found (CRTM/UPM PDFs, BOE search, Wikipedia, Comunidad de Madrid remodelling page: only that the 1989 vestibule was built cut-and-cover 'dada su escasa profundidad' and has a ramp). The view fits with a low tilt (23 deg) and a depth scale below the plan scale, and puts Line 2 17 m below Line 5, against the drawing's short flights; so every depth is ASSUMED. Hall -5 m: the street stairs' fit (-3.8 to -5.5 m) and the shallow cut-and-cover vestibule. Line 5 -11 m: the hall's bridge (piece 6) crosses over Line 5's tracks (about 6 m of clearance below the hall) and the long passage runs level into Line 5's platform as a ramp; the 1945-95 era average (18-25 m) was rejected because such a ramp could not reach it. Passage -6.5 m: just below the hall's short flights and above Line 2. Line 2 -9 m: see its anchor.",
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "l5"
+  },
+  {
+   "comp": 15,
+   "top": "hall",
+   "bottom": "l5"
+  },
+  {
+   "comp": 12,
+   "top": "corr",
+   "bottom": "l2"
+  },
+  {
+   "comp": 13,
+   "top": "corr",
+   "bottom": "l2"
+  },
+  {
+   "px": [
+    [
+     458,
+     150
+    ],
+    [
+     463,
+     164
+    ]
+   ],
+   "top": "hall",
+   "bottom": "corr",
+   "width": 3,
+   "note": "one of the short flights (too small to be pieces) from the paid hall down to the passage"
+  },
+  {
+   "px": [
+    [
+     500,
+     131
+    ],
+    [
+     505,
+     145
+    ]
+   ],
+   "top": "hall",
+   "bottom": "corr",
+   "width": 3,
+   "note": "another short flight"
+  }
+ ],
+ "exits": []
+}

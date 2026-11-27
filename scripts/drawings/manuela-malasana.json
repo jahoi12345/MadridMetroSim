@@ -1,0 +1,161 @@
+{
+ "station_file": "frontend/lab/manuela-malasana.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuela_malasana.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   589,
+   199,
+   627,
+   237
+  ],
+  [
+   50,
+   205,
+   68,
+   224
+  ],
+  [
+   893,
+   487,
+   911,
+   505
+  ],
+  [
+   186,
+   150,
+   226,
+   196
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    167,
+    63
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -42.55,
+    24.73
+   ],
+   "px": [
+    167,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 337.1 deg, solved from the north platform's east end edge (14 px, -16 px) against the rails (715, 265 px) with CRTM's track bearing (tilt 40.6 deg); the hall's barrier line (-47, 54 px) and the street lift's top face agree. With one straight track the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -31.4,
+    -9.52
+   ],
+   "px": [
+    298.8,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end (piece 2, beside the north lift shaft), on the platform's centre line 3.65 m north of CRTM's north point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    82.71,
+    4.79
+   ],
+   "px": [
+    854.8,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn east end, 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The south platform comes out the same length: its west end, hidden behind stair 6, is where its lift shaft stands, level with the north one's."
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the long flight from the unpaid hall's west end (piece 4, labelled Accés) is Plaza del Sol, drawn cut short, so it is left out of the fit (with the Ascensor it would make the platforms under 92 m). Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 63,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    157,
+    177
+   ],
+   "top_px": 63,
+   "bottom_px": 145.5,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corners of its top face and its foot at the hall's back edge, 82.5 px. Unweighted: it is tied to CRTM's lift position across the track, which the platforms' rails need not agree with"
+  },
+  {
+   "x_px": [
+    298,
+    318
+   ],
+   "top_px": 167,
+   "bottom_px": 247.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "north shaft: hall to the north platform, front corners of its top face and its foot, 80.5 px"
+  },
+  {
+   "x_px": [
+    253,
+    274
+   ],
+   "top_px": 218.5,
+   "bottom_px": 298.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "south shaft: hall to the south platform, 80 px (its middle is hidden behind stair 6)"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 5, 6) are not slope constraints here: placement needs only the pixel offsets between levels (rails, lift shafts). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.6,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/manuela-malasana.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them) and the two platform lift shafts (hall 80 px above the platforms). Real depths are set in scripts/authored/manuela-malasana.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (12.0 px/m, 2.21x the plan scale)."
+}

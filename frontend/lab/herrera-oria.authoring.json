@@ -1,0 +1,408 @@
+{
+ "station": "herrera-oria",
+ "drawing_config": "scripts/drawings/herrera-oria.json",
+ "note": "Authored from Albert's 2D drawing 'Herrera Oria' (2024); no 3D model, and no lifts. Line 9 with two side platforms and a vestibule at each end. West: the Cardenal Herrera Oria way in comes down a short flight into the unpaid vestibule (piece 0), past the barriers (1), then three long flights (10, 11, 12) with two landings down to a bridge over the tracks beyond the platforms' west end (4), and one flight from it to each platform (north-east, towards Puerta de Arganda: 13; south-west, towards Paco de Lucía: 14). East: a bridge over the tracks at the platforms' east end (7) is reached by a short flight from each platform (15, 17); one long flight (16) climbs from it to the east vestibule (paid 8, unpaid 9) and another (18) to the Ginzo de Limia way in. Depths from the drawing's stair slopes; none is published.",
+ "real_depths": {
+  "h0": {
+   "m": -2.05,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "l2": {
+   "m": -9.69,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "l3": {
+   "m": -17.4,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "mz": {
+   "m": -25.11,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "plat": {
+   "m": -30.3,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "emz": {
+   "m": -25.06,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  },
+  "eh": {
+   "m": -11.56,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from the ten flights' slopes alone (8 west, 2 east), which give 7.37 depth px per m (1.37x the plan scale): west vestibule -2.1 m, landings -9.7 and -17.4 m, the bridges over the tracks -25.1 m, platforms -30.3 m, east vestibule -11.6 m. Every flight is taken at 30 degrees. Albert tags the station 'profunda'."
+  }
+ },
+ "floors": [
+  {
+   "id": "west-hall",
+   "name": "West vestibule (Cardenal Herrera Oria; unpaid and paid)",
+   "level": "h0",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "west-landing-1",
+   "name": "West stairs, upper landing",
+   "level": "l2",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "west-landing-2",
+   "name": "West stairs, lower landing",
+   "level": "l3",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "west-bridge",
+   "name": "West bridge over the tracks",
+   "level": "mz",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L9-NE",
+   "name": "Line 9 platform (side, north-east; towards Puerta de Arganda)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5
+   ],
+   "note": "the drawn platform, 114 m"
+  },
+  {
+   "id": "L9-SW",
+   "name": "Line 9 platform (side, south-west; towards Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    6
+   ],
+   "note": "the drawn platform, 112 m"
+  },
+  {
+   "id": "east-bridge",
+   "name": "East bridge over the tracks",
+   "level": "emz",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "east-hall",
+   "name": "East vestibule (Ginzo de Limia; paid and unpaid)",
+   "level": "eh",
+   "pieces": [
+    8,
+    9
+   ],
+   "join_gap_px": 45
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn too close to split, so the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "west-hall"
+   },
+   "to": {
+    "floor": "west-landing-1"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "west-landing-1"
+   },
+   "to": {
+    "floor": "west-landing-2"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "west-landing-2"
+   },
+   "to": {
+    "floor": "west-bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "west-bridge"
+   },
+   "to": {
+    "floor": "L9-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "west-bridge"
+   },
+   "to": {
+    "floor": "L9-SW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "east-bridge"
+   },
+   "to": {
+    "floor": "L9-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "east-bridge"
+   },
+   "to": {
+    "floor": "L9-SW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "east-hall"
+   },
+   "to": {
+    "floor": "east-bridge"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Cardenal Herrera Oria",
+   "to": {
+    "floor": "west-hall",
+    "px": [
+     296,
+     110
+    ]
+   },
+   "note": "the short flight labelled Accés at the west vestibule's north-east end"
+  },
+  {
+   "name": "Ginzo de Limia",
+   "to": {
+    "floor": "east-hall",
+    "px": [
+     1264,
+     769
+    ]
+   },
+   "note": "piece 18, the flight labelled Accés"
+  }
+ ],
+ "authored_path": "scripts/authored/herrera-oria.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/herrera_oria.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "h0",
+   "name": "West vestibule (Cardenal Herrera Oria)",
+   "m": -2.05
+  },
+  {
+   "id": "l2",
+   "name": "West stairs, upper landing",
+   "m": -9.69
+  },
+  {
+   "id": "l3",
+   "name": "West stairs, lower landing",
+   "m": -17.4
+  },
+  {
+   "id": "mz",
+   "name": "West bridge over the tracks",
+   "m": -25.11
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -30.3
+  },
+  {
+   "id": "emz",
+   "name": "East bridge over the tracks",
+   "m": -25.06
+  },
+  {
+   "id": "eh",
+   "name": "East vestibule (Ginzo de Limia)",
+   "m": -11.56
+  }
+ ],
+ "entrance_names": [
+  "Ginzo de Limia",
+  "Cardenal Herrera Oria"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (west-hall -> west-landing-1) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (west-landing-1 -> west-landing-2) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   1.3
+  ],
+  [
+   "link 2 (west-landing-2 -> west-bridge) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   1.2
+  ],
+  [
+   "link 3 (west-bridge -> L9-NE) start",
+   0.7
+  ],
+  [
+   "link 3 end",
+   1.1
+  ],
+  [
+   "link 4 (west-bridge -> L9-SW) start",
+   1.2
+  ],
+  [
+   "link 4 end",
+   0.7
+  ],
+  [
+   "link 5 (east-bridge -> L9-NE) start",
+   0.8
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (east-bridge -> L9-SW) start",
+   0.4
+  ],
+  [
+   "link 6 end",
+   0.5
+  ],
+  [
+   "link 7 (east-hall -> east-bridge) start",
+   0.7
+  ],
+  [
+   "link 7 end",
+   0.9
+  ],
+  [
+   "entrance Cardenal Herrera Oria",
+   1.3
+  ],
+  [
+   "entrance Ginzo de Limia",
+   0.4
+  ]
+ ]
+}

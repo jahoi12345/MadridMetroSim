@@ -1,0 +1,308 @@
+{
+ "station": "pio-xii",
+ "drawing_config": "scripts/drawings/pio-xii.json",
+ "note": "Authored from Albert's 2D drawing 'Pío XII' (2024; no 3D model). North points up-left. Two side platforms with a vestibule beyond each end. At each end an Accés flight comes down to a vestibule with the gates, a flight goes down to a corridor crossing over the tracks beyond the platform ends, and from its two ends a flight runs down along the track to each platform's end. No lift is drawn or listed (CRTM: not step-free). Depths from the drawing, no published figure: rails and stair slopes agree (platforms -21.5 m with the rails, -21.1 m from the flights alone); vestibules -5.0 and -6.6 m, corridors over the tracks -13.2 and -12.7 m. The view's yaw is pinned by a control point (see the drawing config): a single straight track left it free.",
+ "floors": [
+  {
+   "id": "hallN",
+   "name": "North vestibule",
+   "level": "hallN",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "ringN",
+   "name": "North corridor over the tracks",
+   "level": "ringN",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "hallS",
+   "name": "South vestibule",
+   "level": "hallS",
+   "pieces": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "ringS",
+   "name": "South corridor over the tracks",
+   "level": "ringS",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, east)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, west)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors. Piece 3 is the far (east) platform, Sentido Puerta de Arganda; piece 4 the near (west) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hallN"
+   },
+   "to": {
+    "floor": "ringN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hallS"
+   },
+   "to": {
+    "floor": "ringS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Pío XII",
+   "crtm": [
+    23.17,
+    -222.24
+   ],
+   "to": {
+    "floor": "hallN",
+    "px": [
+     128,
+     106
+    ]
+   },
+   "note": "north Accés, flight 8; its foot"
+  },
+  {
+   "name": "Avda. de Pío XII",
+   "crtm": [
+    -14.76,
+    42.62
+   ],
+   "to": {
+    "floor": "hallS",
+    "px": [
+     1418,
+     612
+    ]
+   },
+   "note": "south Accés, a thin flight drawn edge-on; its foot"
+  }
+ ],
+ "authored_path": "scripts/authored/pio-xii.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pio_xii.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallN",
+   "name": "North vestibule (Manuel Montilla end)",
+   "m": -5.0
+  },
+  {
+   "id": "ringN",
+   "name": "North distributor over the tracks",
+   "m": -13.22
+  },
+  {
+   "id": "hallS",
+   "name": "South vestibule",
+   "m": -6.6
+  },
+  {
+   "id": "ringS",
+   "name": "South distributor over the tracks",
+   "m": -12.72
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -21.49
+  }
+ ],
+ "entrance_names": [
+  "Avda. de Pío XII",
+  "Avda. de Pío XII"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallN -> ringN) start",
+   0.7
+  ],
+  [
+   "link 0 end",
+   1.2
+  ],
+  [
+   "link 1 (ringN -> L9-ARGANDA) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   1.2
+  ],
+  [
+   "link 2 (ringN -> L9-PACO) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   0.9
+  ],
+  [
+   "link 3 (hallS -> ringS) start",
+   0.8
+  ],
+  [
+   "link 3 end",
+   0.8
+  ],
+  [
+   "link 4 (ringS -> L9-ARGANDA) start",
+   0.8
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (ringS -> L9-PACO) start",
+   0.5
+  ],
+  [
+   "link 5 end",
+   0.8
+  ],
+  [
+   "entrance Avda. de Pío XII",
+   0.3
+  ],
+  [
+   "entrance Avda. de Pío XII",
+   0.3
+  ]
+ ]
+}

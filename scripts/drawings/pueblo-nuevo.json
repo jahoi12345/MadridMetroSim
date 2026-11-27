@@ -1,0 +1,309 @@
+{
+ "station_file": "frontend/lab/pueblo-nuevo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pueblo_nuevo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "5",
+  "7"
+ ],
+ "track_colours": {
+  "5": [
+   112,
+   200,
+   52
+  ],
+  "7": [
+   252,
+   100,
+   0
+  ]
+ },
+ "blank": [
+  [
+   959,
+   178,
+   977,
+   196
+  ],
+  [
+   1204,
+   272,
+   1222,
+   290
+  ],
+  [
+   1057,
+   416,
+   1135,
+   454
+  ],
+  [
+   2088,
+   495,
+   2107,
+   513
+  ],
+  [
+   205,
+   505,
+   223,
+   523
+  ]
+ ],
+ "blank_note": "line badges (green 5, orange 7) beside the tunnel arrows and under the title",
+ "entrances_px": {
+  "Emilio Ferrari": [
+   958,
+   56
+  ],
+  "Hnos. de Pablo": [
+   995,
+   98
+  ],
+  "Ascensor exterior": [
+   823,
+   88
+  ],
+  "Vicente Espinel": [
+   26,
+   437
+  ],
+  "Campuzano": [
+   160,
+   385
+  ],
+  "Doctor Vallejo": [
+   220,
+   422
+  ]
+ },
+ "street_px": {
+  "entrance": "Ascensor exterior",
+  "y_px": 88,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "landA": {
+   "name": "Landing between the Emilio Ferrari flights"
+  },
+  "landB": {
+   "name": "Landing between the Hnos. de Pablo flights"
+  },
+  "hall": {
+   "name": "Emilio Ferrari hall"
+  },
+  "landW": {
+   "name": "Landing at the hall's west arm"
+  },
+  "landE": {
+   "name": "Landing on the Campuzano stairs"
+  },
+  "vestE": {
+   "name": "Vicente Espinel vestibule"
+  },
+  "l5": {
+   "name": "Line 5 platforms",
+   "track": "5"
+  },
+  "c524": {
+   "name": "Upper corridor (Line 7 towards the hall)"
+  },
+  "pas": {
+   "name": "Lower corridor and Line 7 distributor"
+  },
+  "land7": {
+   "name": "Landing on the far Line 7 platform stairs"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l5",
+  "-3": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    812,
+    836
+   ],
+   "top_px": 88,
+   "bottom_px": 192,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor exterior)"
+  },
+  {
+   "x_px": [
+    1477,
+    1498
+   ],
+   "top_px": 256,
+   "bottom_px": 338,
+   "top": "pas",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "Line 7 distributor to the central platform"
+  },
+  {
+   "x_px": [
+    663,
+    688
+   ],
+   "top_px": 197,
+   "bottom_px": 270,
+   "top": "hall",
+   "bottom": "l5",
+   "weight": 0,
+   "note": "hall to Line 5's south platform (piece 8); its top sticks up above the hall's west arm, so unweighted"
+  },
+  {
+   "x_px": [
+    792,
+    813
+   ],
+   "top_px": 218,
+   "bottom_px": 327,
+   "top": "hall",
+   "bottom": "l5",
+   "weight": 0,
+   "note": "hall to Line 5's north platform end (piece 14, via the landing); top unclear, unweighted"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 21,
+   "top": "street",
+   "bottom": "landA"
+  },
+  {
+   "comp": 23,
+   "top": "landA",
+   "bottom": "hall"
+  },
+  {
+   "comp": 22,
+   "top": "street",
+   "bottom": "landB"
+  },
+  {
+   "px": [
+    [
+     935,
+     172
+    ],
+    [
+     918,
+     194
+    ]
+   ],
+   "top": "landB",
+   "bottom": "hall",
+   "width": 3,
+   "note": "dark flight from the Hnos. de Pablo landing (piece 1) down to the hall"
+  },
+  {
+   "comp": 26,
+   "top": "hall",
+   "bottom": "l5"
+  },
+  {
+   "comp": 27,
+   "top": "landW",
+   "bottom": "l5"
+  },
+  {
+   "comp": 31,
+   "top": "street",
+   "bottom": "landE"
+  },
+  {
+   "comp": 33,
+   "top": "landE",
+   "bottom": "vestE"
+  },
+  {
+   "comp": 32,
+   "top": "street",
+   "bottom": "vestE"
+  },
+  {
+   "comp": 24,
+   "top": "c524",
+   "bottom": "pas"
+  },
+  {
+   "comp": 25,
+   "top": "pas",
+   "bottom": "land7"
+  },
+  {
+   "comp": 28,
+   "top": "land7",
+   "bottom": "l7"
+  },
+  {
+   "comp": 29,
+   "top": "pas",
+   "bottom": "l7"
+  },
+  {
+   "px": [
+    [
+     905,
+     205
+    ],
+    [
+     960,
+     258
+    ]
+   ],
+   "top": "hall",
+   "bottom": "c524",
+   "width": 3,
+   "note": "dark flight from the hall's east end down to the upper corridor (piece 5)"
+  },
+  {
+   "px": [
+    [
+     822,
+     238
+    ],
+    [
+     887,
+     287
+    ]
+   ],
+   "top": "hall",
+   "bottom": "pas",
+   "width": 3,
+   "note": "dark flight from the hall down to the lower corridor (piece 9)"
+  },
+  {
+   "px": [
+    [
+     292,
+     462
+    ],
+    [
+     322,
+     500
+    ]
+   ],
+   "top": "vestE",
+   "bottom": "l5",
+   "width": 3,
+   "note": "dark flight from the Vicente Espinel paid hall down to Line 5's north platform (piece 14)"
+  }
+ ],
+ "exits": []
+}

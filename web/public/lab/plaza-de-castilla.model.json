@@ -1,0 +1,33 @@
+{
+ "file": "models/pl_castilla.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 354.78,
+ "offset": [
+  -63.93,
+  55.6
+ ],
+ "fit": {
+  "points": [
+   "L9 track",
+   "L10 track",
+   "L1 track"
+  ],
+  "residuals_m": [
+   1.6,
+   1.5,
+   6.1
+  ]
+ },
+ "street_y": 6.0,
+ "level_y": {
+  "-2": -3.9999998807907104,
+  "-3": -23.99999988079071
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "2386b8": "1",
+  "570741": "9",
+  "001d65": "10"
+ }
+}

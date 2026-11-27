@@ -1,0 +1,6 @@
+/* Fares on the route card (Fare.jsx) and the results' order toggle. */
+.rt-fare-abono { font-size: 12px; margin-top: 2px; }
+.rt-fare-tickets { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 12px; margin: 6px 0 0; }
+.rt-fare-tickets > span:first-child { color: var(--ink-2); font-weight: 600; }
+.rt-sort { width: auto; flex: none; }
+#rt-results .rt-head .rt-sort-row { display: flex; align-items: center; gap: 8px; width: 100%; }

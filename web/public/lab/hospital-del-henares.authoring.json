@@ -1,0 +1,300 @@
+{
+ "station": "hospital-del-henares",
+ "drawing_config": "scripts/drawings/hospital-del-henares.json",
+ "note": "Authored from Albert's 2D drawing 'Hospital del Henares' (2026); no 3D model. Terminus of Line 7 (MetroEste, 7b): two side platforms, but only the south track (orange) is in regular service; the north one is drawn white ('via sense servei habitual'), so its platform (L7-N) is modelled but normally unused. One vestibule over the platforms' east end: the paid hall (piece 1) with a flight down to each platform (pieces 7 and 8) and a lift to each, and the unpaid hall (piece 3) with the street lift ('Ascensor exterior') and the Hospital del Henares stairs (two flights over a landing). Placement is weak: CRTM's stairs entrance is 55 m from its lift, against ~25 m drawn, so the fit misses the entrances by ~14 m; see the drawing config. Depths: no published figure; from the drawing at an assumed depth stretch (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -8.6,
+   "source": "From the drawing, not published: the street lift is drawn 127 px, 8.6 m at 14.7 depth px/m (ASSUMED: the 2.3x plan-scale stretch fitted at Barrio del Puerto, La Rambla, Jarama and Henares; this drawing's flights alone give 1.72x)"
+  },
+  "plat": {
+   "m": -15.1,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 96 px, 6.5 m at 14.7 px/m (ASSUMED stretch, as for the hall)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north; towards Estadio Metropolitano; its track is drawn white, 'via sense servei habitual')",
+   "level": "plat",
+   "line": "7",
+   "note": "piece 0 (its visible west part, with the landing of stair 7) and, hidden under the hall, its continuation east to below the back shaft: the convex hull of the piece and the strip's east end at x=465 px, where the back shaft's foot lands",
+   "px": [
+    [
+     72,
+     203
+    ],
+    [
+     78,
+     196
+    ],
+    [
+     83,
+     191
+    ],
+    [
+     85,
+     191
+    ],
+    [
+     264,
+     227
+    ],
+    [
+     267,
+     228
+    ],
+    [
+     275,
+     231
+    ],
+    [
+     301,
+     241
+    ],
+    [
+     311,
+     245
+    ],
+    [
+     465,
+     322
+    ],
+    [
+     465,
+     336
+    ],
+    [
+     311,
+     295
+    ],
+    [
+     303,
+     292
+    ],
+    [
+     178,
+     244
+    ],
+    [
+     74,
+     204
+    ]
+   ]
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south; towards Estadio Metropolitano; the track in regular service)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    2,
+    4,
+    6
+   ],
+   "join_gap_px": 60,
+   "note": "visible parts joined across the gaps where its flight and the front shaft are drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     406,
+     293
+    ]
+   },
+   "to": {
+    "floor": "L7-S"
+   },
+   "note": "front shaft, paid hall to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     440,
+     250
+    ]
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "back shaft at the paid hall's far edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Hospital del Henares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     470,
+     366
+    ]
+   },
+   "note": "pieces 11, 10 and 9 over the landing (piece 5), from the unpaid hall's front edge"
+  },
+  {
+   "name": "Ascensor exterior",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     496,
+     340
+    ]
+   },
+   "note": "the street lift beside the stairs"
+  }
+ ],
+ "authored_path": "scripts/authored/hospital-del-henares.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_del_henares.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -8.6
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -15.1
+  }
+ ],
+ "entrance_names": [
+  "Hospital del Henares",
+  "Ascensor exterior"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L7-N) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (hall -> L7-S) start",
+   0.6
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L7-S) start",
+   0.5
+  ],
+  [
+   "link 2 lift foot",
+   1.4
+  ],
+  [
+   "link 3 (hall -> L7-N) start",
+   2.3
+  ],
+  [
+   "link 3 lift foot",
+   5.0
+  ],
+  [
+   "entrance Hospital del Henares",
+   0.5
+  ],
+  [
+   "entrance Ascensor exterior",
+   0.8
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Madrid Metro</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f6f6f4; --fg: #1b1b1a; --muted: #6b6b66; --accent: #e2001a; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #141413; --fg: #f1f1ee; --muted: #9a9a94; } }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
+           font: 16px/1.45 -apple-system, system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
+    main { max-width: 320px; text-align: center; }
+    .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); margin: 0 auto 18px; }
+    h1 { font-size: 20px; margin: 0 0 8px; }
+    p { margin: 0 0 20px; color: var(--muted); }
+    button { font: inherit; font-weight: 600; border: 0; border-radius: 12px; padding: 12px 22px; background: var(--accent); color: #fff; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="dot"></div>
+    <h1>Can't reach the server</h1>
+    <p>Check that Tailscale is on and you have signal, then try again.</p>
+    <button onclick="location.href = window.Capacitor?.getServerUrl?.() || '/'">Try again</button>
+  </main>
+</body>
+</html>

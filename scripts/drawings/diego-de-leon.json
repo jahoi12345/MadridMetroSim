@@ -1,0 +1,268 @@
+{
+  "station_file": "frontend/lab/diego-de-leon.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/diego_de_leon.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "4"
+  ],
+  "track_colours": {
+    "4": [
+      168,
+      82,
+      25
+    ],
+    "5": [
+      113,
+      200,
+      55
+    ],
+    "6": [
+      128,
+      128,
+      128
+    ]
+  },
+  "blank": [
+    [
+      45,
+      150,
+      70,
+      170
+    ],
+    [
+      475,
+      562,
+      495,
+      580
+    ],
+    [
+      955,
+      497,
+      1080,
+      535
+    ],
+    [
+      1065,
+      585,
+      1085,
+      602
+    ],
+    [
+      1485,
+      730,
+      1505,
+      746
+    ],
+    [
+      1775,
+      722,
+      1795,
+      740
+    ],
+    [
+      840,
+      865,
+      860,
+      882
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Diego de León",
+      "px": [
+        150,
+        170
+      ]
+    },
+    {
+      "name": "Francisco Silvela, impares",
+      "px": [
+        257,
+        60
+      ]
+    },
+    {
+      "name": "Francisco Silvela, pares",
+      "crtm": [
+        36.94,
+        -35.03
+      ],
+      "px": [
+        403,
+        70
+      ]
+    },
+    {
+      "name": "Juan Bravo - Conde Peñalver",
+      "px": [
+        935,
+        635
+      ]
+    },
+    {
+      "name": "Juan Bravo - Alcántara",
+      "px": [
+        1447,
+        529
+      ]
+    },
+    {
+      "name": "Alcántara",
+      "px": [
+        1266,
+        368
+      ]
+    },
+    {
+      "name": "Francisco Silvela, pares",
+      "crtm": [
+        178.82,
+        164.6
+      ],
+      "px": [
+        1440,
+        318
+      ]
+    },
+    {
+      "name": "Francisco Silvela, pares",
+      "crtm": [
+        218.98,
+        228.29
+      ],
+      "px": [
+        1797,
+        398
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Diego de León",
+    "y_px": 170
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hallW": {
+      "name": "Diego de León hall (Line 4)"
+    },
+    "l4": {
+      "name": "Line 4 platforms",
+      "track": "4"
+    },
+    "pas": {
+      "name": "Line 4 to Line 5 passage"
+    },
+    "l5": {
+      "name": "Line 5 platforms",
+      "track": "5"
+    },
+    "hall6": {
+      "name": "Alcántara hall (Line 6)"
+    },
+    "mid6": {
+      "name": "Juan Bravo hall and Line 6 mezzanine"
+    },
+    "l6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hallW",
+    "-2": "l4"
+  },
+  "lifts": [],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 26,
+      "top": "street",
+      "bottom": "hallW"
+    },
+    {
+      "comp": 27,
+      "top": "hallW",
+      "bottom": "l4"
+    },
+    {
+      "comp": 28,
+      "top": "hallW",
+      "bottom": "l4"
+    },
+    {
+      "comp": 31,
+      "top": "l4",
+      "bottom": "pas"
+    },
+    {
+      "comp": 32,
+      "top": "l4",
+      "bottom": "pas"
+    },
+    {
+      "comp": 38,
+      "top": "pas",
+      "bottom": "l5"
+    },
+    {
+      "px": [
+        [
+          1122,
+          675
+        ],
+        [
+          1165,
+          745
+        ]
+      ],
+      "top": "mid6",
+      "bottom": "pas",
+      "note": "drawn side-on"
+    },
+    {
+      "px": [
+        [
+          1500,
+          432
+        ],
+        [
+          1422,
+          492
+        ]
+      ],
+      "top": "hall6",
+      "bottom": "mid6",
+      "note": "drawn side-on"
+    },
+    {
+      "comp": 30,
+      "top": "street",
+      "bottom": "hall6"
+    },
+    {
+      "comp": 29,
+      "top": "street",
+      "bottom": "hall6"
+    },
+    {
+      "comp": 33,
+      "top": "mid6",
+      "bottom": "l6"
+    },
+    {
+      "comp": 35,
+      "top": "mid6",
+      "bottom": "l6"
+    },
+    {
+      "comp": 37,
+      "top": "mid6",
+      "bottom": "l6"
+    }
+  ],
+  "exits": [],
+  "fit_tracks_note": "Only Line 4: Albert draws the Line 5 and 6 areas enlarged relative to the whole station, so their tracks pull the shared scale away from the entrances (fitting all three put the eastern entrances 40-90 m off)."
+}

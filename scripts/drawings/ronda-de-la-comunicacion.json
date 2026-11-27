@@ -1,0 +1,146 @@
+{
+ "station_file": "frontend/lab/ronda-de-la-comunicacion.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ronda_de_la_comunicacion.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   300,
+   112,
+   336,
+   146
+  ],
+  [
+   62,
+   406,
+   80,
+   423
+  ],
+  [
+   726,
+   202,
+   744,
+   218
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    21.7,
+    55.0
+   ],
+   "px": [
+    705,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    61.8,
+    -25.5
+   ],
+   "px": [
+    240,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    55.75,
+    52.24
+   ],
+   "px": [
+    472,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 472) in the direction the view draws straight down the page (yaw 159.5 deg). The straight track left the tilt free; pinned at 25-50 deg the rails fit best at 25-30 deg (5.9-6.2 px against 6.9-8.2), and this is the 30 deg solution"
+  }
+ ],
+ "entrances_note": "The drawing's north arrow points down. A stair Accés and a street lift side by side beside the vestibule at the platforms' Tres Olivos end; past the gates a paid hall over the tracks, a flight and a lift to each platform. CRTM's entrance points are addresses (both Comunicación 20) and are left out of the fit; the view comes from the platforms (90 m end controls on CRTM's track) and a yaw control.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   41.75,
+   14.76
+  ],
+  "y_px": 171,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 312 there; depth 14.3 m (rails 13.25 m down; see depth_note) at 10.65 px/m puts the street 141 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and hall over the tracks",
+   "fixed_m": -6.3,
+   "note": "the street lift's 67 px at 10.65 px/m"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -14.3,
+   "note": "the two lifts' 67 + 85 px at 10.65 px/m (see depth_note)"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    681,
+    691
+   ],
+   "top_px": 85,
+   "bottom_px": 152,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    591,
+    600
+   ],
+   "top_px": 234,
+   "bottom_px": 319,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (the Comunidad de Madrid 2007 brochure gives two levels, vestíbulo y andén, and no figure). Estimated from the drawn lift shafts (67 + 85 px) at 10.65 px/m, the median drawn lift scale of the six Metronorte drawings with published depths (8.1-14.3 px/m): 14.3 m, about ±4 m. Low confidence.",
+ "floors": {},
+ "exits": []
+}

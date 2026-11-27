@@ -1,0 +1,250 @@
+{
+ "station": "reyes-catolicos",
+ "drawing_config": "scripts/drawings/reyes-catolicos.json",
+ "note": "Authored from Albert's 2D drawing 'Reyes Católicos' (2024; no 3D model). North points up and left. Two side platforms. A short stair Accés and a street lift beside the vestibule at the platforms' Hospital end; past the gates a paid hall over the tracks, with a flight and a lift to each platform. The doors are placed from the fitted drawing (network.EXIT_COORDS); low-medium confidence.",
+ "real_depths": {
+  "hall": {
+   "m": -6.1,
+   "source": "The street lift (70 px) and the hall-to-platform lift (81 px) split the published 14.5 m 46:54 (drawing)."
+  },
+  "plat": {
+   "m": -14.5,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Reyes Católicos page: 'y una profundidad de 14,5 metros'."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule and paid hall over the tracks",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"
+  },
+  {
+   "id": "plat-u",
+   "name": "Line 10 platform (side, drawn behind the tracks)",
+   "level": "plat",
+   "line": "10",
+   "px": [
+    [
+     145,
+     426
+    ],
+    [
+     600,
+     251
+    ],
+    [
+     600,
+     270
+    ],
+    [
+     145,
+     445
+    ]
+   ],
+   "note": "its eastern part is hidden under the paid hall; outlined along the visible part's edges (piece 3: back edge y = 386 - 0.386 (x - 250), 19 px deep)"
+  },
+  {
+   "id": "plat-l",
+   "name": "Line 10 platform (side, drawn in front of the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    5,
+    4,
+    2
+   ],
+   "join_gap_px": 60
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    3,
+    5,
+    4,
+    2
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     426,
+     238
+    ]
+   },
+   "to": {
+    "floor": "plat-u",
+    "px": [
+     352,
+     352
+    ]
+   },
+   "note": "flight 6, placed by hand (its foot lands on the platform's back edge)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     486,
+     222
+    ]
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     547,
+     282
+    ]
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. Plaza de Toros",
+   "to": {
+    "floor": "hall",
+    "px": [
+     670,
+     310
+    ]
+   },
+   "note": "the short Accés flight at the unpaid hall's corner; its top at the door placed from the fitted drawing (network.EXIT_COORDS), 44 m from CRTM's address point; low-medium confidence"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     683,
+     305
+    ]
+   },
+   "note": "street lift, at the door placed from the fitted drawing (network.EXIT_COORDS), 39 m from CRTM's address point"
+  }
+ ],
+ "authored_path": "scripts/authored/reyes-catolicos.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/reyes_catolicos.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and hall over the tracks",
+   "m": -6.1
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -14.5
+  }
+ ],
+ "entrance_names": [
+  "Avda. Plaza de Toros",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> plat-u) start",
+   0.3
+  ],
+  [
+   "link 0 end",
+   0.5
+  ],
+  [
+   "link 1 (hall -> plat-l) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   1.0
+  ],
+  [
+   "link 2 (hall -> plat-u) start",
+   2.9
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> plat-l) start",
+   2.0
+  ],
+  [
+   "link 3 lift foot",
+   4.0
+  ],
+  [
+   "entrance Avda. Plaza de Toros",
+   0.7
+  ],
+  [
+   "entrance Ascensor",
+   1.9
+  ]
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "station_file": "frontend/lab/iglesia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/iglesia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   695,
+   193,
+   735,
+   232
+  ],
+  [
+   35,
+   140,
+   52,
+   158
+  ],
+  [
+   777,
+   365,
+   795,
+   383
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "General Martínez Campos",
+   "px": [
+    574,
+    38
+   ],
+   "note": "north-east Accés: top of flight 15"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    44.39,
+    -16.11
+   ],
+   "px": [
+    529,
+    90
+   ],
+   "note": "north-east street lift: top of its shaft"
+  },
+  {
+   "name": "Santa Engracia",
+   "px": [
+    552,
+    206
+   ],
+   "note": "north-east lower Accés, drawn from below (dark): its top"
+  },
+  {
+   "name": "Eloy Gonzalo, impares",
+   "px": [
+    226,
+    328
+   ],
+   "note": "south-west left Accés: top of its first flight"
+  },
+  {
+   "name": "Eloy Gonzalo, pares",
+   "px": [
+    330,
+    374
+   ],
+   "note": "south-west lower Accés: top of its flight"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    1.41,
+    15.22
+   ],
+   "px": [
+    415,
+    266
+   ],
+   "note": "south-west street lift: top of its shaft"
+  },
+  {
+   "name": "Sagunto",
+   "px": [
+    1018,
+    470
+   ],
+   "note": "south-east Accés at the end of the long corridor: top of flight 21"
+  }
+ ],
+ "entrances_note": "North points up and left. Matched by position: the north-east group (General Martínez Campos furthest east, the Ascensor at 44,-16, Santa Engracia furthest south), the south-west group (Eloy Gonzalo impares further north, pares, the Ascensor at 1,15) and Sagunto at the end of the long south-east corridor. CRTM's and OSM's points agree within 8 m.",
+ "street_px": {
+  "crtm": [
+   44.39,
+   -16.11
+  ],
+  "entrance": "Ascensor",
+  "y_px": 87,
+  "note": "top of the north-east street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "ne": {
+   "name": "North-east vestibule (Martínez Campos)"
+  },
+  "sw": {
+   "name": "South-west vestibule (Eloy Gonzalo)"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  },
+  "se": {
+   "name": "South-east vestibule (Sagunto) and passage under the tracks"
+  }
+ },
+ "crtm_levels": {
+  "-1": "ne",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    521,
+    538
+   ],
+   "top_px": 87,
+   "bottom_px": 168,
+   "top": "street",
+   "bottom": "ne",
+   "weight": 1,
+   "note": "north-east street lift"
+  },
+  {
+   "x_px": [
+    407,
+    422
+   ],
+   "top_px": 264,
+   "bottom_px": 346,
+   "top": "street",
+   "bottom": "sw",
+   "weight": 1,
+   "note": "south-west street lift"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "ne"
+  },
+  {
+   "comp": 17,
+   "top": "ne",
+   "bottom": "sw"
+  },
+  {
+   "comp": 16,
+   "top": "ne",
+   "bottom": "plat"
+  },
+  {
+   "comp": 18,
+   "top": "plat",
+   "bottom": "se"
+  },
+  {
+   "comp": 20,
+   "top": "plat",
+   "bottom": "se"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/iglesia.json (real_depths): platforms 7 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

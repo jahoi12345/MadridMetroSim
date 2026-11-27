@@ -1,0 +1,585 @@
+{
+  "station": "moncloa",
+  "drawing_config": "scripts/drawings/moncloa.json",
+  "note": "Authored from Albert's 2D drawing (no 3D model of Moncloa exists). Depths from the CRTM Plan de Intercambiadores (2009), p. 400.",
+  "real_depths": {
+    "bus": {
+      "m": -6.0,
+      "source": "CRTM (2009) p. 400: bus station level -1 at +651, street +657"
+    },
+    "hall": {
+      "m": -11.0,
+      "source": "CRTM (2009) p. 400: metro and connection hall level -2 at +646"
+    },
+    "plat": {
+      "m": -16.0,
+      "source": "CRTM (2009) p. 400: L6 platforms +641; p. 399: the new L3 station is at the same level as L6"
+    },
+    "arc_bus": {
+      "m": 0.0,
+      "source": "North terminal's upper slab: street-level bays (its access stairs go down from it)"
+    },
+    "arc_mid": {
+      "m": -6.0,
+      "source": "North terminal's lower slab: the bus station level, CRTM (2009) p. 400"
+    }
+  },
+  "floors": [
+    {
+      "id": "bus_south",
+      "name": "Bus station (bays 01-11)",
+      "level": "bus",
+      "pieces": [
+        7
+      ]
+    },
+    {
+      "id": "north_surface",
+      "name": "North terminal, street-level bays (20, 21, 28, 29)",
+      "level": "arc_bus",
+      "pieces": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "north_bus",
+      "name": "North terminal, bus level (bays 22-39)",
+      "level": "arc_mid",
+      "pieces": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "princesa",
+      "name": "Princesa entrance landing",
+      "level": "princesa",
+      "pieces": [
+        10
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Metro hall and connection hall",
+      "level": "hall",
+      "pieces": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "arc_hall",
+      "name": "Arcipreste de Hita hall",
+      "level": "hall",
+      "pieces": [
+        16,
+        18,
+        27
+      ]
+    }
+  ],
+  "platform_sets": [
+    {
+      "line": "6",
+      "level": "plat",
+      "pieces": [
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        31,
+        32,
+        24,
+        29
+      ],
+      "max_width": 5
+    },
+    {
+      "line": "3",
+      "level": "plat",
+      "pieces": [
+        24,
+        29,
+        30,
+        33,
+        34,
+        35
+      ],
+      "max_width": 5
+    }
+  ],
+  "links": [
+    {
+      "kind": "stairs",
+      "piece": 38,
+      "from": {
+        "floor": "bus_south"
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 41,
+      "from": {
+        "floor": "bus_south"
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 39,
+      "from": {
+        "floor": "bus_south"
+      },
+      "to": {
+        "floor": "arc_hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 42,
+      "from": {
+        "floor": "princesa"
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 40,
+      "from": {
+        "floor": "north_bus"
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 43,
+      "from": {
+        "floor": "north_bus"
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "north_surface",
+        "px": [
+          1395,
+          152
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1473,
+          253
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "north_surface",
+        "px": [
+          1592,
+          197
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1648,
+          298
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "piece": 44,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:6"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 45,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:6"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 46,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:3"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 47,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:3"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "arc_hall",
+        "px": [
+          470,
+          545
+        ]
+      },
+      "to": {
+        "floor": "line:6",
+        "px": [
+          445,
+          590
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "arc_hall",
+        "px": [
+          525,
+          575
+        ]
+      },
+      "to": {
+        "floor": "line:3",
+        "px": [
+          585,
+          680
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on, over the line 6 tracks"
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "hall",
+        "px": [
+          946,
+          410
+        ]
+      },
+      "to": {
+        "floor": "line:6"
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "north_surface",
+        "px": [
+          1356,
+          138
+        ]
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "north_surface",
+        "px": [
+          1501,
+          178
+        ]
+      },
+      "to": {
+        "floor": "hall"
+      }
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "hall",
+        "px": [
+          628,
+          376
+        ]
+      },
+      "to": {
+        "floor": "hall",
+        "px": [
+          654,
+          388
+        ]
+      },
+      "width": 3,
+      "note": "unpaid hall: across a drawn gap (pieces 14 to 13)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "hall",
+        "px": [
+          676,
+          364
+        ]
+      },
+      "to": {
+        "floor": "hall",
+        "px": [
+          684,
+          360
+        ]
+      },
+      "width": 3,
+      "note": "unpaid hall: pieces 13 to 12"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "hall",
+        "px": [
+          919,
+          355
+        ]
+      },
+      "to": {
+        "floor": "hall",
+        "px": [
+          932,
+          378
+        ]
+      },
+      "width": 3,
+      "note": "unpaid hall into the connection hall (pieces 12 to 11)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "hall",
+        "px": [
+          919,
+          355
+        ]
+      },
+      "to": {
+        "floor": "hall",
+        "px": [
+          922,
+          380
+        ]
+      },
+      "width": 3,
+      "note": "ticket gates into the paid hall (pieces 12 to 15)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "arc_hall",
+        "px": [
+          136,
+          581
+        ]
+      },
+      "to": {
+        "floor": "arc_hall",
+        "px": [
+          173,
+          583
+        ]
+      },
+      "width": 3,
+      "note": "Arcipreste: foot of the entrance stairs into its hall (pieces 27 to 16)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "north_bus",
+        "px": [
+          1354,
+          322
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1368,
+          314
+        ]
+      },
+      "width": 3,
+      "note": "north bus level: pieces 9 to 8"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "north_bus",
+        "px": [
+          1440,
+          276
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1489,
+          360
+        ]
+      },
+      "width": 3,
+      "note": "north bus level: pieces 8 to 3, behind a lift shaft and stairs (uncertain)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "north_bus",
+        "px": [
+          1520,
+          233
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1569,
+          317
+        ]
+      },
+      "width": 3,
+      "note": "north bus level: pieces 6 to 3 (uncertain)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "north_bus",
+        "px": [
+          1481,
+          254
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1530,
+          338
+        ]
+      },
+      "width": 3,
+      "note": "north bus level: pieces 5 to 3 (uncertain)"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "north_bus",
+        "px": [
+          1886,
+          185
+        ]
+      },
+      "to": {
+        "floor": "north_bus",
+        "px": [
+          1874,
+          192
+        ]
+      },
+      "width": 3,
+      "note": "north bus level: pieces 4 to 3"
+    }
+  ],
+  "entrances": [
+    {
+      "name": "Arcipreste de Hita",
+      "to": {
+        "floor": "arc_hall",
+        "px": [
+          115,
+          625
+        ]
+      }
+    },
+    {
+      "name": "Acceso Intercambiador Ejercito del Aire",
+      "to": {
+        "floor": "bus_south",
+        "px": [
+          873,
+          238
+        ]
+      }
+    },
+    {
+      "name": "Ascensor exterior intercambiador",
+      "kind": "lift",
+      "to": {
+        "floor": "hall",
+        "px": [
+          935,
+          372
+        ]
+      }
+    },
+    {
+      "name": "Princesa",
+      "to": {
+        "floor": "princesa",
+        "px": [
+          1030,
+          330
+        ]
+      }
+    },
+    {
+      "name": "Edificio de acceso intercambiador",
+      "to": {
+        "floor": "north_surface",
+        "px": [
+          1330,
+          140
+        ]
+      }
+    }
+  ]
+}

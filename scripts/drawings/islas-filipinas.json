@@ -1,0 +1,166 @@
+{
+ "station_file": "frontend/lab/islas-filipinas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/islas_filipinas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   574,
+   180,
+   613,
+   218
+  ],
+  [
+   139,
+   269,
+   156,
+   286
+  ],
+  [
+   205,
+   278,
+   268,
+   310
+  ],
+  [
+   955,
+   549,
+   974,
+   568
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title, and the orange arrow towards Pitis",
+ "entrances_px": {
+  "Cea Bermúdez, pares - Gaztambide": [
+   132,
+   50
+  ],
+  "Cea Bermúdez, impares - Gaztambide": [
+   58,
+   131
+  ],
+  "Ascensor": [
+   355,
+   222
+  ],
+  "Cea Bermúdez - Guzmán el Bueno": [
+   1000,
+   334
+  ],
+  "Cea Bermúdez, impares - Guzmán el Bueno": [
+   924,
+   417
+  ]
+ },
+ "entrances_note": "North points up-right. At the west end the upper Accés stair (piece 17) is Cea Bermúdez pares - Gaztambide, the lower one (19) impares; the tall shaft labelled Accés is the street lift (Cristo Rey vestibule). At the east end the upper-right Accés is Cea Bermúdez - Guzmán el Bueno (CRTM's more northerly point), the lower-right one (piece 30) impares.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 222,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "whall": {
+   "name": "Cristo Rey vestibule and mezzanine over the tracks"
+  },
+  "ehall": {
+   "name": "Islas Filipinas vestibule"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "whall",
+  "-2": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    348,
+    363
+   ],
+   "top_px": 222,
+   "bottom_px": 348,
+   "top": "street",
+   "bottom": "whall",
+   "weight": 1,
+   "note": "street lift (Ascensor), Cristo Rey vestibule"
+  },
+  {
+   "x_px": [
+    363,
+    379
+   ],
+   "top_px": 328,
+   "bottom_px": 399,
+   "top": "whall",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "front shaft: mezzanine to the south (near) platform"
+  },
+  {
+   "x_px": [
+    430,
+    447
+   ],
+   "top_px": 250,
+   "bottom_px": 330,
+   "top": "whall",
+   "bottom": "l7",
+   "weight": 0,
+   "note": "back shaft: mezzanine to the north (far) platform; its foot is hidden"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 18,
+   "top": "street",
+   "bottom": "whall"
+  },
+  {
+   "comp": 21,
+   "top": "street",
+   "bottom": "whall"
+  },
+  {
+   "comp": 29,
+   "top": "street",
+   "bottom": "ehall"
+  },
+  {
+   "comp": 24,
+   "top": "street",
+   "bottom": "ehall"
+  },
+  {
+   "comp": 25,
+   "top": "ehall",
+   "bottom": "whall"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -16.0,
+   "weight": 1,
+   "source": "ASSUMED, not published: the UPM thesis's ~16 m average for Madrid stations built after 1995 (as at Gregorio Marañón; Islas Filipinas opened in 1999). Line 7 is drawn ~164 px below the street and the mezzanine over the tracks ~54 px above the platforms, so this leaves the mezzanine ~5.3 m above the platform, enough to clear the trains; Albert's usual 2.08x depth stretch would give -12.4 m and only ~4.1 m. The drawing's own fit gives -26.9 m."
+  }
+ ],
+ "depth_note": "No published depth found. The drawing (street lift, the front platform lift, the rails, stair slopes) places the pieces; real depths are remapped from one ASSUMED anchor (see depth_anchors). The stair slopes from the mezzanine down to the south platform (pieces 26, 28) are left out of the fit: they'd make the drawing even deeper and disagree with the lift shafts."
+}

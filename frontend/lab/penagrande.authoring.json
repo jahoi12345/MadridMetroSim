@@ -1,0 +1,404 @@
+{
+ "station": "penagrande",
+ "drawing_config": "scripts/drawings/penagrande.json",
+ "note": "Authored from Albert's 2D drawing 'Peñagrande' (2024); no 3D model. Two side platforms, with the hall over their west end: three flights in openings of the hall go down to the far platform, one flight to the near one, and lifts at the hall's west and back corners. Both Vereda de Ganapanes flights come straight down into the hall; the street lift runs from the street past the hall to the near platform. Depths ASSUMED (Albert's usual depth stretch): hall -6.7, Line 7 -14.8 m.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall over the platforms' west end (free and paid sides)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     192,
+     154
+    ],
+    [
+     760,
+     372
+    ],
+    [
+     748,
+     388
+    ],
+    [
+     180,
+     170
+    ]
+   ],
+   "note": "outline traced from piece 5's east end, run on west under the hall as far as the near platform goes (its west end is hidden)"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     163,
+     193
+    ],
+    [
+     731,
+     411
+    ],
+    [
+     719,
+     428
+    ],
+    [
+     151,
+     210
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 6 and 7)"
+  },
+  {
+   "id": "near-west",
+   "name": "Wider west end of the near platform, at the west lift",
+   "level": "p7",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    5,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are traced outlines"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     270,
+     106
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     322,
+     222
+    ]
+   },
+   "note": "piece 9, in an opening of the paid hall; its foot is hidden"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     331,
+     114
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     348,
+     228
+    ]
+   },
+   "note": "piece 10, in an opening of the free hall; its foot is hidden"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     266,
+     187
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     272,
+     199
+    ]
+   },
+   "note": "piece 13, in the opening at the hall's front; only its lower end shows"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     199,
+     187
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     263,
+     246
+    ]
+   },
+   "note": "piece 12"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     282,
+     180
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the street lift's shaft runs on below the hall to the near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     160,
+     166
+    ]
+   },
+   "to": {
+    "floor": "near-west"
+   },
+   "note": "the shaft at the hall's west corner"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     236,
+     130
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the shaft at the back of the paid hall, taken as the far platform's lift (my reading; its foot is hidden)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "near-west",
+    "px": [
+     190,
+     215
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     195,
+     212
+    ]
+   },
+   "note": "the near platform's widened west end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     282,
+     215
+    ]
+   }
+  },
+  {
+   "name": "Vereda de Ganapanes, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     287,
+     98
+    ]
+   },
+   "note": "piece 8, the flight labelled Accés at the top"
+  },
+  {
+   "name": "Vereda de Ganapanes, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     221,
+     172
+    ]
+   },
+   "note": "piece 11, the flight labelled Accés on the left"
+  }
+ ],
+ "authored_path": "scripts/authored/penagrande.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/penagrande.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Hall over Line 7's tracks, at the platforms' west end",
+   "m": -6.82
+  },
+  {
+   "id": "p7",
+   "name": "Line 7 platforms",
+   "m": -15.23
+  }
+ ],
+ "entrance_names": [
+  "Vereda de Ganapanes, impares",
+  "Vereda de Ganapanes, pares",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L7-far) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (hall -> L7-far) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L7-far) start",
+   0.5
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (hall -> L7-near) start",
+   1.1
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (hall -> L7-near) start",
+   1.5
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "link 5 (hall -> near-west) start",
+   1.1
+  ],
+  [
+   "link 5 lift foot",
+   0.0
+  ],
+  [
+   "link 6 (hall -> L7-far) start",
+   0.5
+  ],
+  [
+   "link 6 lift foot",
+   2.0
+  ],
+  [
+   "link 7 (near-west -> L7-near) start",
+   0.5
+  ],
+  [
+   "link 7 end",
+   0.5
+  ],
+  [
+   "entrance Ascensor",
+   1.7
+  ],
+  [
+   "entrance Vereda de Ganapanes, pares",
+   0.8
+  ],
+  [
+   "entrance Vereda de Ganapanes, impares",
+   0.6
+  ]
+ ]
+}

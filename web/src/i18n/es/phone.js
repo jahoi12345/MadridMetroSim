@@ -1,0 +1,21 @@
+// Textos en español: la hoja de inicio y los ajustes de la app de iOS (phone/).
+export default {
+  whereTo: "¿A dónde vas?",
+  setPlace: "Guardar {label}",
+  saveHint: "Planifica un viaje allí y pulsa Guardar {label}",
+  nearby: "Cerca de ti",
+  finding: "Buscando tu ubicación…",
+  locationOff: "Activa la ubicación para ver las salidas cerca de ti.",
+  retry: "Reintentar",
+  noneNear: "No hay ninguna estación de Metro a menos de 1,5 km.",
+  noLive: "Sin horarios en directo ahora",
+  walk: "{n} min a pie",
+  now: "Ya",
+  back: "Volver",
+  settings: "Ajustes",
+  intro: "Animación de inicio",
+  introShort: "Corta",
+  introOff: "Desactivada",
+  introFull: "Ver la completa",
+  trains: "Trenes en el mapa",
+};

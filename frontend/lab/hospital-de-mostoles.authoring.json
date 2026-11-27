@@ -1,0 +1,255 @@
+{
+ "station": "hospital-de-mostoles",
+ "drawing_config": "scripts/drawings/hospital-de-mostoles.json",
+ "note": "Authored from Albert's 2D drawing 'Hospital de Mostoles' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at the south-west end (unpaid piece 0, paid piece 2 past the barriers). The Río Ebro - Río Sella stairs (piece 7) and the street lift come into the unpaid part; from the paid hall one flight goes down to each platform (north-west: 8, south-east: 9), and a lift to each. Depths from the drawing's lifts and stair slopes (hall -5.8 m, platforms -12.5 m); none is published.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    2
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-SE",
+   "name": "Line 12 platform (side, south-east; towards Manuela Malasaña, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     182,
+     237
+    ],
+    [
+     724,
+     445
+    ],
+    [
+     711,
+     457
+    ],
+    [
+     169,
+     249
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide) along the drawn platform's track edge (pieces 3, 5, 6), 115 m; Albert draws it about 9 m wide"
+  },
+  {
+   "id": "L12-NW",
+   "name": "Line 12 platform (side, north-west; towards Pradillo, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     200,
+     212
+    ],
+    [
+     742,
+     420
+    ],
+    [
+     755,
+     408
+    ],
+    [
+     214,
+     200
+    ]
+   ],
+   "note": "a 4.3 m strip along the drawn platform's track edge (pieces 1, 4; its middle is hidden under the hall), 115 m"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     521,
+     246
+    ]
+   },
+   "to": {
+    "floor": "L12-NW",
+    "px": [
+     580,
+     345
+    ]
+   },
+   "note": "piece 8, its foot moved 28 px onto the 4.3 m platform strip"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     448,
+     330
+    ]
+   },
+   "to": {
+    "floor": "L12-SE",
+    "px": [
+     507,
+     376
+    ]
+   },
+   "note": "piece 9, its foot moved 26 px onto the 4.3 m platform strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     380,
+     249
+    ]
+   },
+   "to": {
+    "floor": "L12-SE"
+   },
+   "note": "front shaft at the hall's south-east edge, to the south-east platform; placed over the platform strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     443,
+     223
+    ]
+   },
+   "to": {
+    "floor": "L12-NW"
+   },
+   "note": "back shaft on the paid hall, to the north-west platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Río Ebro - Río Sella",
+   "to": {
+    "floor": "hall",
+    "px": [
+     340,
+     176
+    ]
+   },
+   "note": "piece 7"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     336,
+     188
+    ]
+   },
+   "note": "the street lift labelled Accés"
+  }
+ ],
+ "authored_path": "scripts/authored/hospital-de-mostoles.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_de_mostoles.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -5.8
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -12.5
+  }
+ ],
+ "entrance_names": [
+  "Río Ebro - Río Sella",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-NW) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (hall -> L12-SE) start",
+   1.2
+  ],
+  [
+   "link 1 end",
+   0.2
+  ],
+  [
+   "link 2 (hall -> L12-SE) start",
+   0.4
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L12-NW) start",
+   1.5
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Río Ebro - Río Sella",
+   0.9
+  ],
+  [
+   "entrance Ascensor",
+   0.7
+  ]
+ ]
+}

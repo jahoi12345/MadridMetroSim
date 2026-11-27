@@ -1,0 +1,146 @@
+{
+ "station_file": "frontend/lab/la-moraleja.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_moraleja.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   468,
+   320,
+   505,
+   357
+  ],
+  [
+   26,
+   440,
+   44,
+   457
+  ],
+  [
+   709,
+   637,
+   727,
+   654
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -55.8,
+    39.0
+   ],
+   "px": [
+    665,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    21.8,
+    -6.5
+   ],
+   "px": [
+    205,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    22.53,
+    22.38
+   ],
+   "px": [
+    435,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 435) in the direction the view draws straight down the page (yaw 98.8 deg). The straight track left the tilt free; pinned at 25-50 deg the rails fit best at 25-30 deg (5.6 px), and this is the 30 deg solution"
+  }
+ ],
+ "entrances_note": "North points left. A stair Accés and a street lift side by side at the far end of a long unpaid corridor from the vestibule at the platforms' Hospital end; past the gates a paid hall over the tracks, a flight and a lift to each platform. CRTM's entrance points are addresses (both Ermita 5) and are left out of the fit; the view comes from the platforms (90 m end controls on CRTM's track).",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -17.0,
+   16.26
+  ],
+  "y_px": 377,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 543 there; published depth 23 m (rails 21.95 m down) at the lifts' scale (88 + 86 px for 23 m, 7.57 px/m) puts the street 166 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Corridor, vestibule and hall over the tracks",
+   "fixed_m": -11.6,
+   "note": "the street lift (88 px) and the hall-to-platform lift (86 px) split the published 23 m about evenly"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -23.0,
+   "note": "published, Comunidad de Madrid 2007 brochure ('cercana a los 23 metros')"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    174,
+    194
+   ],
+   "top_px": 79,
+   "bottom_px": 165,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    274,
+    290
+   ],
+   "top_px": 448,
+   "bottom_px": 534,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms about 23 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), La Moraleja page: 'una profundidad cercana a los 23 metros'.",
+ "floors": {},
+ "exits": []
+}

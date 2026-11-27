@@ -1,0 +1,161 @@
+{
+ "station_file": "frontend/lab/hospital-de-fuenlabrada.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_de_fuenlabrada.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   766,
+   36,
+   784,
+   54
+  ],
+  [
+   34,
+   292,
+   52,
+   310
+  ],
+  [
+   645,
+   372,
+   683,
+   410
+  ],
+  [
+   338,
+   108,
+   375,
+   152
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    345.5,
+    156.5
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -44.51,
+    35.12
+   ],
+   "px": [
+    345.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 34.2 deg, solved from the platforms' end edges (14.5, 15.5 px) against their long edges (slope -0.3845) with CRTM's track bearing (tilt 39.9 deg). With one straight track the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -44.56,
+    -27.25
+   ],
+   "px": [
+    151.6,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end (piece 6), on the platform's centre line 3.65 m north of CRTM's north point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    69.87,
+    -15.86
+   ],
+   "px": [
+    709.8,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn east end (piece 0), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The south platform is drawn the same length (597 px)."
+  }
+ ],
+ "entrances_note": "North points up-left. The shaft labelled Accés beside the barriers is the street lift (CRTM Ascensor); the flight labelled Accés rising from the unpaid hall's north end (pieces 12 and 10, split by the lift shaft) is Cº del Molino - Hospital, and the flight at the far end of the long unpaid corridor (piece 13) is Cº del Molino - Universidad. Both flights are drawn cut short, so they are left out of the fit. Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 156.5,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule, corridor and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    335,
+    356
+   ],
+   "top_px": 156.5,
+   "bottom_px": 238,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corners of its top face and its foot at the unpaid hall's south edge, 81.5 px. Unweighted: it is tied to CRTM's lift position across the track, which the rails need not agree with"
+  },
+  {
+   "x_px": [
+    421,
+    441
+   ],
+   "top_px": 144,
+   "bottom_px": 230.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform, front corners of its top face and its foot, 86.5 px"
+  },
+  {
+   "x_px": [
+    365,
+    385
+   ],
+   "top_px": 79.5,
+   "bottom_px": 101.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its top stub above the hall is drawn"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 9, 11) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.2,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/hospital-de-fuenlabrada.json (assumed, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 86.5 px above the platforms). A free fit with the two platform flights gives only 7.5 px/m (1.36x the plan scale; both flights are drawn short where the hall hides their tops), so real depths in scripts/authored/hospital-de-fuenlabrada.json assume 2.3x the plan scale (12.7 px/m), the stretch the neighbouring MetroSur drawings give."
+}

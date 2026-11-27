@@ -1,0 +1,157 @@
+{
+ "station": "ventilla",
+ "drawing_config": "scripts/drawings/ventilla.json",
+ "note": "Authored from Albert's 2D drawing 'Ventilla' (2024); no 3D model, and no lifts. Line 9 with two side platforms and one vestibule at their east end. The two Avda. Asturias flights (6: impares; 8: pares) come down into an entrance hall (piece 0), one flight (7) down to the vestibule (unpaid 1, paid 3 past the barriers). From the paid hall one flight (9) goes down to a bridge over the tracks beyond the platforms' east end (2) and another (10) on to the north-east platform (towards Puerta de Arganda). The south-west platform (towards Paco de Lucía) is reached by a flight from the paid hall that the drawing hides under the hall (only its top shows, at the barriers): modelled as running 22 m west along the platform, an assumption. Depths from the drawing's stair slopes; none is published.",
+ "real_depths": {
+  "h0": {
+   "m": -3.85,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from its five drawn flights' slopes alone, which give 4.87 depth px per m (0.78x the plan scale; lower than Albert's usual stretch): entrance hall -3.9 m, vestibule -8.5 m, bridge over the tracks -15.7 m, platforms -21.8 m. Albert tags the station 'profunda'."
+  },
+  "hall": {
+   "m": -8.49,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from its five drawn flights' slopes alone, which give 4.87 depth px per m (0.78x the plan scale; lower than Albert's usual stretch): entrance hall -3.9 m, vestibule -8.5 m, bridge over the tracks -15.7 m, platforms -21.8 m. Albert tags the station 'profunda'."
+  },
+  "br": {
+   "m": -15.67,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from its five drawn flights' slopes alone, which give 4.87 depth px per m (0.78x the plan scale; lower than Albert's usual stretch): entrance hall -3.9 m, vestibule -8.5 m, bridge over the tracks -15.7 m, platforms -21.8 m. Albert tags the station 'profunda'."
+  },
+  "plat": {
+   "m": -21.83,
+   "source": "From the drawing, not published (none found): the station has no lifts, so its depths come from its five drawn flights' slopes alone, which give 4.87 depth px per m (0.78x the plan scale; lower than Albert's usual stretch): entrance hall -3.9 m, vestibule -8.5 m, bridge over the tracks -15.7 m, platforms -21.8 m. Albert tags the station 'profunda'."
+  }
+ },
+ "floors": [
+  {
+   "id": "entrance-hall",
+   "name": "Entrance hall (Avda. Asturias)",
+   "level": "h0",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    1,
+    3
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge over the tracks",
+   "level": "br",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L9-NE",
+   "name": "Line 9 platform (side, north-east; towards Puerta de Arganda)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5
+   ],
+   "note": "the drawn platform, 116 m"
+  },
+  {
+   "id": "L9-SW",
+   "name": "Line 9 platform (side, south-west; towards Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ],
+   "note": "the drawn platform, 111 m; its east end runs under the vestibule"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn too close to split, so the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "entrance-hall"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "L9-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     390,
+     238
+    ]
+   },
+   "to": {
+    "floor": "L9-SW",
+    "px": [
+     520,
+     337
+    ]
+   },
+   "note": "ASSUMED: the flight whose top shows under the barriers, hidden below the paid hall; taken as running 22 m west along the platform (13.3 m down at 30 degrees)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. Asturias, impares",
+   "to": {
+    "floor": "entrance-hall",
+    "px": [
+     272,
+     74
+    ]
+   },
+   "note": "piece 6, the top flight labelled Accés"
+  },
+  {
+   "name": "Avda. Asturias, pares",
+   "to": {
+    "floor": "entrance-hall",
+    "px": [
+     192,
+     153
+    ]
+   },
+   "note": "piece 8, the left flight labelled Accés"
+  }
+ ]
+}

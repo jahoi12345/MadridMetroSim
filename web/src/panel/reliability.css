@@ -1,0 +1,170 @@
+/* Reliability tab. Colour lives only on the data (bars, lines, band); everything else is ink on
+   surface tokens so both themes come from styles.css. */
+
+/* The sentence that leads the all-lines view. */
+.rel-lead { font-size: 13.5px; color: var(--ink); margin: 10px 0 12px; line-height: 1.45; }
+
+/* Summary table: just the numbers, one row per line. */
+.rel-table th, .rel-table td { white-space: nowrap; }
+.rel-table td:first-child { white-space: normal; }
+/* On a phone the column heads may wrap (the Spanish ones are longer); the figures stay on one line. */
+@media (max-width: 480px) { .rel-table th { white-space: normal; vertical-align: bottom; } }
+.rel-lines th:first-child { width: 40px; }
+.rel-table tr.rel-row { cursor: pointer; }
+.rel-table tr.rel-row td { padding-block: 9px; }
+@media (hover: hover) and (pointer: fine) { .rel-table tr.rel-row:hover td { background: var(--surface-2); } }
+.rel-dash { color: var(--ink-3); }
+
+/* Charts: full width at real pixel size. */
+.rel-chart { width: 100%; min-width: 0; }
+.rel-chart .chart { width: 100%; }
+.rel-hover { fill: var(--surface-2); }
+.rel-ref line { stroke: var(--ink-2); stroke-width: 1; }
+.chart .rel-ref text { fill: var(--ink-2); }
+.chart .rel-none { fill: var(--ink-3); font-size: 12px; }
+.rel-sched { fill: none; stroke: var(--ink-3); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chart .rel-sched-label { fill: var(--ink-3); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.rel-now line { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 2 3; opacity: .7; }
+.rel-cross { stroke: var(--ink-3); stroke-width: 1; }
+.rel-chart svg * { transition: none; animation: none; }
+/* The band swatch matches the chart's 14% tint. */
+.rel-legend .swatch.band { opacity: .14; }
+
+/* Mode switch (Metro | Cercanías | Buses) above the Window control. */
+.rel-mode { margin-bottom: 10px; }
+
+/* Notes about the data: partial bus coverage, how much has been logged, and the stops under a bus chip. */
+.rel-note { font-size: 12.5px; color: var(--ink-2); margin: 10px 0; line-height: 1.45; }
+.rel-tag { display: inline-block; margin-right: 2px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--ink); font-size: 11.5px; font-weight: 600; }
+.rel-stops { margin-top: 3px; font-size: 11.5px; white-space: nowrap; }
+
+/* Best and worst times to travel (gaps/Regularity.jsx): the coverage grid's layout and --seq ramp, darker is worse.
+   A cell with too few samples is hatched; an hour with nothing logged is an empty outline. */
+.rx-metric { margin: 4px 0 2px; }
+.rx-grid { margin-top: 8px; }
+.rx-label { display: flex; flex-direction: column; line-height: 1.15; }
+.rx-label small { font-size: 10px; color: var(--ink-3); }
+.rx-cell { height: 26px; }
+.rx-none { background: transparent; box-shadow: inset 0 0 0 1px var(--grid); }
+.rx-thin { background: repeating-linear-gradient(135deg, var(--surface-2) 0 3px, var(--border) 3px 5px); }
+@media (max-width: 860px) { .rx-cell { height: 30px; } }
+
+/* Scorecard (gaps/Scorecard.jsx): the planner's predictions against what happened. The four-way mode switch
+   squeezes its labels on a phone. */
+@media (max-width: 420px) { .rel-mode label { padding: 0 6px; font-size: 12px; } }
+.sc-diagram { margin: 6px 0 4px; }
+.sc-ideal { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 4 3; }
+.sc-line { fill: none; stroke: var(--seq-3); stroke-width: 1.5; }
+.sc-dot-c { fill: var(--seq-3); fill-opacity: .85; stroke: var(--surface); stroke-width: 1.5; }
+.chart .sc-axis-label { fill: var(--ink-2); }
+.sc-mix td, .sc-mix th { text-align: right; }
+.sc-mix td:first-child, .sc-mix th:first-child { text-align: left; }
+.sc-trips { list-style: none; margin: 0; padding: 0; }
+.sc-trip { padding: 9px 0; border-bottom: 1px solid var(--border); }
+.sc-trip:last-child { border-bottom: 0; }
+.sc-trip-top { display: flex; gap: 10px; align-items: baseline; min-width: 0; }
+.sc-when { color: var(--ink-3); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sc-route { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.sc-trip-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; margin-top: 3px; font-size: 12.5px; color: var(--ink-2); }
+.sc-tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; white-space: nowrap;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--ink-2); }
+.sc-tag.good { color: var(--good); border-color: color-mix(in srgb, var(--good) 35%, transparent); background: color-mix(in srgb, var(--good) 10%, transparent); }
+.sc-tag.bad { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 35%, transparent); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.sc-tag.na { white-space: normal; }
+
+/* Scorecard › Your trips (Scorecard.jsx; the form and cards borrow Your commute's cm-* styles) */
+.sc-intro { margin-top: 4px; text-wrap: pretty; }
+.sc-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sc-yours { margin-bottom: 14px; }
+.sc-card .cm-headline b { font-variant-numeric: tabular-nums; }
+.sc-progress { margin: 6px 0 2px; color: var(--ink-2); }
+.sc-quick { display: flex; flex-wrap: wrap; gap: 6px; }
+.sc-chip {
+  min-height: 30px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface);
+  color: var(--ink); font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; text-align: left; max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.sc-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.sc-chip[aria-pressed="true"] .meta { color: inherit; opacity: .75; }
+.sc-chip:focus-visible, .sc-usual input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sc-place { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 4px 8px; align-items: center; min-width: 0; }
+.sc-place.chosen { grid-template-columns: 48px minmax(0, 1fr) auto; }
+.sc-place.chosen b { min-width: 0; overflow-wrap: anywhere; font-size: 13px; }
+.sc-place-label { font-size: 12px; color: var(--ink-3); font-weight: 600; }
+.sc-place input[type="search"] {
+  height: 32px; padding: 0 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 13px; min-width: 0; width: 100%;
+}
+.sc-saved { grid-column: 2; display: flex; gap: 12px; flex-wrap: wrap; }
+.sc-suggest { grid-column: 1 / -1; }
+.sc-usual { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); cursor: pointer; }
+.sc-days { list-style: none; margin: 8px 0 2px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.sc-days .sc-tag { font-weight: 600; font-variant-numeric: tabular-nums; cursor: default; }
+.sc-days .sc-tag.served { border-style: dashed; }
+.sc-left { margin: 6px 0 10px; padding: 0 0 0 16px; font-size: 12.5px; color: var(--ink-2); }
+.sc-left li { margin: 2px 0; }
+.sc-source { margin: 6px 0 10px; }
+
+/* Scorecard, your trips only: the overall line, each trip's colour (green / amber / red, grey until 5 days), its
+   days, its routes and yours, and the Details. The tone is set on the block (.good .warn .bad .na) and picked up by
+   its dot, pill and left edge. */
+.sc { --tone: var(--ink-3); }
+.sc .good { --tone: var(--good); }
+.sc .warn { --tone: var(--warn); }
+.sc .bad { --tone: var(--bad); }
+.sc .na { --tone: var(--ink-3); }
+.sc-dot { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--tone); margin-right: 8px;
+  vertical-align: 1px; }
+.sc-grade { margin: 6px 0 4px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
+  border-left: 4px solid var(--tone); background: color-mix(in srgb, var(--tone) 7%, var(--surface)); }
+.sc-grade .meta { margin: 4px 0 0; }
+.sc-grade-lead { display: flex; align-items: baseline; margin: 0; font-size: 15px; line-height: 1.4; color: var(--ink); text-wrap: pretty; }
+.sc-grade-lead .sc-dot { width: 12px; height: 12px; transform: translateY(1px); }
+.sc-grade-lead b { font-variant-numeric: tabular-nums; }
+.sc-promise { margin: 6px 2px 12px; text-wrap: pretty; }
+.sc-card { border-left: 4px solid var(--tone); }
+.sc-card .cm-head > b { display: inline-flex; align-items: baseline; }
+.sc-verdict { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 6px; }
+.sc-verdict .cm-headline { margin: 0; line-height: 1.45; }
+.sc-pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 650; white-space: nowrap;
+  color: var(--tone); border: 1px solid color-mix(in srgb, var(--tone) 40%, transparent); background: color-mix(in srgb, var(--tone) 11%, transparent); }
+.sc-pill.na { color: var(--ink-2); }
+.sc-strip { list-style: none; margin: 8px 0 2px; padding: 0; display: flex; flex-wrap: wrap; gap: 3px; }
+.sc-strip li { width: 12px; height: 12px; border-radius: 3px; background: var(--tone); cursor: default; }
+.sc-strip li.na { background: transparent; box-shadow: inset 0 0 0 1.5px var(--grid); }
+.sc-routes { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.sc-routes h3, .sc-try h4, .sc-vs h4 { margin: 0 0 2px; font-size: 12.5px; font-weight: 650; color: var(--ink); }
+.sc-routes > .meta { margin: 0 0 4px; }
+.sc-routes ul { list-style: none; margin: 0; padding: 0; }
+.sc-route { padding: 6px 0; border-bottom: 1px dashed var(--border); min-width: 0; font-weight: 400; }
+.sc-route:last-child { border-bottom: 0; }
+.sc-route-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.sc-route-x { margin-left: auto; }
+.sc-route-rec { margin-top: 2px; font-size: 12.5px; font-weight: 400; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.sc-chips { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px; min-width: 0; }
+.sc-chip-wrap { display: inline-flex; align-items: center; gap: 2px; }
+.sc-sep { color: var(--ink-3); font-size: 12px; margin: 0 1px; }
+.sc-route-name { font-weight: 600; font-size: 13px; }
+.sc-tag-sm { display: inline-block; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 650; line-height: 18px;
+  border: 1px solid var(--border); color: var(--ink-2); background: var(--surface-2); white-space: nowrap; }
+.sc-tag-sm.mine { color: var(--surface); border-color: var(--ink); background: var(--ink); }
+.sc-vs { margin: 6px 0 2px; padding: 8px 10px; font-weight: 400; border-radius: 10px; background: var(--surface-2); font-size: 12.5px; color: var(--ink); }
+.sc-vs p { margin: 2px 0 0; line-height: 1.45; text-wrap: pretty; }
+.sc-try { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); display: grid; gap: 4px; justify-items: start; }
+.sc-try .meta { margin: 0; text-wrap: pretty; }
+.sc-try .cm-btn { margin-top: 2px; }
+.sc-details { margin: 14px 0 6px; border: 1px solid var(--border); border-radius: 12px; padding: 0 12px; background: var(--surface); }
+.sc-details > summary { cursor: pointer; padding: 10px 0; font-weight: 650; font-size: 13px; color: var(--ink); list-style: none;
+  display: flex; align-items: center; justify-content: space-between; }
+.sc-details > summary::-webkit-details-marker { display: none; }
+.sc-details > summary::after { content: "›"; color: var(--ink-3); transform: rotate(90deg); transition: transform var(--dur-fast) var(--ease-out); }
+.sc-details[open] > summary::after { transform: rotate(-90deg); }
+.sc-details[open] { padding-bottom: 10px; }
+.sc-details h3 { font-size: 12.5px; margin: 12px 0 2px; }
+.sc-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.sc-facts { margin: 6px 0; padding: 0 0 0 16px; font-size: 12.5px; color: var(--ink-2); line-height: 1.45; }
+.sc-facts li { margin: 3px 0; }
+.sc-facts b { color: var(--ink); font-variant-numeric: tabular-nums; }
+/* "I'd take this one" in the Route tab: the same quiet link as "Edit as my own route"; ticked once it's yours. */
+.sc-pin.on { color: var(--good); text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { .sc-details > summary::after { transition: none; } }

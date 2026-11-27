@@ -1,0 +1,204 @@
+{
+  "station_file": "frontend/lab/gran-via.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/sol_gran_via.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "1",
+    "5"
+  ],
+  "track_colours": {
+    "5": [
+      112,
+      200,
+      52
+    ]
+  },
+  "depth_mode": "remap",
+  "blank": [
+    [
+      1250,
+      0,
+      3144,
+      1044
+    ],
+    [
+      540,
+      470,
+      760,
+      590
+    ],
+    [
+      60,
+      840,
+      200,
+      870
+    ],
+    [
+      60,
+      905,
+      140,
+      940
+    ],
+    [
+      690,
+      960,
+      860,
+      1000
+    ],
+    [
+      880,
+      640,
+      990,
+      690
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Montera - Ascensor",
+      "px": [
+        509,
+        478
+      ]
+    },
+    {
+      "name": "Montera",
+      "px": [
+        270,
+        510
+      ]
+    },
+    {
+      "name": "Fuencarral",
+      "px": [
+        460,
+        560
+      ]
+    },
+    {
+      "name": "Gran Vía",
+      "px": [
+        545,
+        517
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Montera - Ascensor",
+    "y_px": 478
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hall": {
+      "name": "Ticket hall"
+    },
+    "mezz": {
+      "name": "Mezzanine"
+    },
+    "l1": {
+      "name": "Line 1 platforms",
+      "track": "1"
+    },
+    "l5": {
+      "name": "Line 5 platforms",
+      "track": "5"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l1",
+    "-3": "l5",
+    "-4": "mezz"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        497,
+        536
+      ],
+      "top_px": 478,
+      "bottom_px": 841,
+      "top": "street",
+      "bottom": "l1",
+      "weight": 2
+    },
+    {
+      "x_px": [
+        430,
+        454
+      ],
+      "top_px": 642,
+      "bottom_px": 894,
+      "top": "hall",
+      "bottom": "l5",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        269,
+        293
+      ],
+      "top_px": 824,
+      "bottom_px": 936,
+      "top": "l1",
+      "bottom": "l5",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        497,
+        521
+      ],
+      "top_px": 478,
+      "bottom_px": 647,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "tall lift down to where the hall crosses in front of it (624-671)"
+    },
+    {
+      "x_px": [
+        430,
+        454
+      ],
+      "top_px": 642,
+      "bottom_px": 692,
+      "top": "hall",
+      "bottom": "mezz",
+      "weight": 1,
+      "note": "hall lift down to where the mezzanine crosses in front of it (679-704)"
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "l1",
+      "m": -20,
+      "source": "Comunidad de Madrid fact sheet on Gran Vía (ficha_2_gran_via.pdf): the original station lay about 20 m below the street, hence its lift kiosk"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 99,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 97,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 105,
+      "top": "mezz",
+      "bottom": "l1"
+    },
+    {
+      "comp": 108,
+      "top": "mezz",
+      "bottom": "l1"
+    }
+  ],
+  "exits": []
+}

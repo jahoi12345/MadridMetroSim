@@ -1,0 +1,311 @@
+{
+ "station": "gregorio-maranon",
+ "drawing_config": "scripts/drawings/gregorio-maranon.json",
+ "note": "Authored from Albert's 2D drawing (Gregorio Marañón 2020); no 3D model. Depths ASSUMED: the drawing's level proportions scaled to line 7 at -16 m (post-1995 average); line 10 -12.2 m, hall -6.7 m. Ticket hall under José Abascal with the street lift; Miguel Angel stair via a landing and a short flight; José Abascal stair to a landing above line 10, which a stair through the hall floor also reaches. Line 10 (upper) runs north-south and crosses over line 7 (lower) at the station's north end; stairs from line 10's platforms drop over line 7's tracks.",
+ "floors": [
+  {
+   "id": "land2",
+   "name": "Landing below the Miguel Angel stair",
+   "level": "land2",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Ticket hall and paid corridor",
+   "level": "hall",
+   "pieces": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "nland",
+   "name": "José Abascal landing",
+   "level": "nland",
+   "pieces": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "L10-far",
+   "name": "Line 10 platform (side, far)",
+   "level": "l10",
+   "line": "10",
+   "pieces": [
+    0,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "L10-near",
+   "name": "Line 10 platform (side, near)",
+   "level": "l10",
+   "line": "10",
+   "pieces": [
+    1,
+    11
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, far) and its west corridor",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "join_gap_px": 60,
+   "join_note": "the stair over line 7 (piece 21) splits the platform by ~45 px in the drawing"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, near) and the stair foot area",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    8,
+    16
+   ],
+   "join_gap_px": 60,
+   "join_note": "the stair over line 7 (piece 21) splits the platform by ~45 px in the drawing"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "l10",
+   "pieces": [
+    0,
+    1
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    7,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "land2",
+    "px": [
+     842,
+     192
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     895,
+     222
+    ]
+   },
+   "note": "dark flight from the landing into the ticket hall (foot hidden behind the José Abascal stair)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "nland"
+   },
+   "note": "ASSUMED: the flight seen through the opening in the hall floor, read as hall down to the José Abascal landing"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "nland"
+   },
+   "to": {
+    "floor": "L10-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     620,
+     306
+    ]
+   },
+   "to": {
+    "floor": "L10-near",
+    "px": [
+     580,
+     398
+    ]
+   },
+   "note": "dark flight from the hall corridor's west end over line 10 to its near platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L10-near",
+    "px": [
+     630,
+     402
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     548,
+     492
+    ]
+   },
+   "note": "dark flight from line 10's near platform down to line 7's west corridor"
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "L10-near"
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "over line 7's tracks"
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "L10-far"
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "over line 7's tracks"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     747,
+     261
+    ]
+   },
+   "to": {
+    "floor": "L10-far",
+    "px": [
+     747,
+     363
+    ]
+   },
+   "note": "east shaft"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L10-far",
+    "px": [
+     747,
+     363
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     747,
+     461
+    ]
+   },
+   "note": "east shaft"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     728,
+     296
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     728,
+     521
+    ]
+   },
+   "note": "west shaft; its top floor is unclear (read as the hall)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Miguel Angel",
+   "to": {
+    "floor": "land2",
+    "px": [
+     737,
+     197
+    ]
+   }
+  },
+  {
+   "name": "José Abascal",
+   "to": {
+    "floor": "nland",
+    "px": [
+     888,
+     270
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     917,
+     191
+    ]
+   }
+  }
+ ],
+ "real_depths": {
+  "land2": {
+   "m": -5.0,
+   "source": "ASSUMED: drawn height x 16/33.46, i.e. the drawing's level proportions scaled so line 7 sits at -16 m, the UPM thesis's average depth for Madrid stations built from 1995 (both lines here opened 1998). Consistent with Comunidad de Madrid's line 8/10 page (line 10's platforms set as close to the surface as possible, cut-and-cover). No published depth found."
+  },
+  "hall": {
+   "m": -6.69,
+   "source": "ASSUMED: drawn height x 16/33.46, i.e. the drawing's level proportions scaled so line 7 sits at -16 m, the UPM thesis's average depth for Madrid stations built from 1995 (both lines here opened 1998). Consistent with Comunidad de Madrid's line 8/10 page (line 10's platforms set as close to the surface as possible, cut-and-cover). No published depth found."
+  },
+  "nland": {
+   "m": -7.5,
+   "source": "ASSUMED: drawn height x 16/33.46, i.e. the drawing's level proportions scaled so line 7 sits at -16 m, the UPM thesis's average depth for Madrid stations built from 1995 (both lines here opened 1998). Consistent with Comunidad de Madrid's line 8/10 page (line 10's platforms set as close to the surface as possible, cut-and-cover). No published depth found."
+  },
+  "l10": {
+   "m": -12.19,
+   "source": "ASSUMED: drawn height x 16/33.46, i.e. the drawing's level proportions scaled so line 7 sits at -16 m, the UPM thesis's average depth for Madrid stations built from 1995 (both lines here opened 1998). Consistent with Comunidad de Madrid's line 8/10 page (line 10's platforms set as close to the surface as possible, cut-and-cover). No published depth found."
+  },
+  "l7": {
+   "m": -16.0,
+   "source": "ASSUMED: drawn height x 16/33.46, i.e. the drawing's level proportions scaled so line 7 sits at -16 m, the UPM thesis's average depth for Madrid stations built from 1995 (both lines here opened 1998). Consistent with Comunidad de Madrid's line 8/10 page (line 10's platforms set as close to the surface as possible, cut-and-cover). No published depth found."
+  }
+ }
+}

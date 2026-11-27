@@ -1,0 +1,481 @@
+{
+ "station": "getafe-central",
+ "drawing_config": "scripts/drawings/getafe-central.json",
+ "note": "Authored from Albert's 2D drawing 'Getafe Central' (2021); no 3D model. Metro Line 12 (MetroSur) with two side platforms, plus the Renfe link: the station building's concourse at about street level (piece 0, two street doors labelled Accés and the street lift), two flights with a landing (hidden flight, piece 1, flight 13) down to the Renfe hall (pieces 3, 2), whose ticket barriers lead onto the Cercanías C-4 island platform (piece 4); from the hall's east end one long flight (14, 15) down to the Metro unpaid hall (piece 5), the Metro barriers, and the paid hall bridging the Line 12 tracks (piece 7), with a flight (17 north, 16 south) and a lift down to each platform. No lift is drawn between the Renfe hall and the Metro hall. Depths from the drawing (30-degree flights): Renfe hall -19.0 m, Metro hall -27.5 m, platforms -36.4 m; none is published, and they are deep (see the drawing config). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "conc": {
+   "m": -0.5,
+   "source": "the station building's concourse: OSM tags its corridor between the two street doors level 0, and the street lift's foot-to-top shows it at the lift's top stop; -0.5 m so it is not counted as street (only the listed entrances are)"
+  },
+  "land": {
+   "m": -5.3,
+   "source": "Depth validation 2026-11: -9.70 m rescaled to -5.30 m. Line 12 platforms 19.9 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing: midway between the concourse and the Renfe hall (the upper flight is hidden behind the concourse)"
+  },
+  "renfe": {
+   "m": -10.39,
+   "source": "Depth validation 2026-11: -19.00 m rescaled to -10.39 m. Line 12 platforms 19.9 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: 120 px below the concourse (the street lift's 152 px less the ~30 px it stands above the concourse; two flights of about 60 px each) at 6.5 depth px per m, the scale the 30-degree flights give"
+  },
+  "hall": {
+   "m": -14.9,
+   "source": "Depth validation 2026-11: -27.50 m rescaled to -14.90 m. Line 12 platforms 19.9 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: 55 px below the Renfe hall (flight 14-15, drawn the same as flight 13, which runs along the Cercanías at that drop) at 6.5 depth px per m"
+  },
+  "plat": {
+   "m": -19.9,
+   "source": "Depth validation 2026-11: -36.40 m rescaled to -19.90 m. Line 12 platforms 19.9 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: 58 px below the Metro hall (the drop that makes both platform flights run along the track; the front shaft's top stands ~38 px above the hall, as at the other MetroSur drawings) at 6.5 depth px per m: 8.9 m, which clears the trains"
+  }
+ },
+ "floors": [
+  {
+   "id": "conc",
+   "name": "Station building concourse (street doors and street lift)",
+   "level": "conc",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Landing between the concourse and the Renfe hall",
+   "level": "land",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "renfe",
+   "name": "Renfe hall (towards the Metro)",
+   "level": "renfe",
+   "pieces": [
+    3,
+    2
+   ],
+   "join_gap_px": 60,
+   "note": "pieces 3 and 2 are one floor, split where flight 13 is drawn in front"
+  },
+  {
+   "id": "C",
+   "name": "Cercanías C-4 platform (island)",
+   "level": "renfe",
+   "line": "C",
+   "pieces": [
+    4
+   ],
+   "note": "the island between the two C-4 tracks, reached through the Renfe barriers; its plan position rests on the Metro calibration only (see the drawing config)"
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule (unpaid hall, barriers, and the paid hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; towards Juan de la Cierva, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     1168,
+     305
+    ],
+    [
+     1610,
+     525
+    ],
+    [
+     1597,
+     532
+    ],
+    [
+     1474,
+     471
+    ],
+    [
+     1450,
+     483
+    ],
+    [
+     1423,
+     469
+    ],
+    [
+     1447,
+     457
+    ],
+    [
+     1155,
+     312
+    ]
+   ],
+   "note": "the drawn platform (pieces 8, 10, 11, split where the front shaft and its flight are drawn in front) as one outline: track edge 3.9 m north of the track axis, 3.5 m wide, with its stair landing; 115 m between its drawn ends"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; towards Alonso de Mendoza, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     1193,
+     291
+    ],
+    [
+     1636,
+     512
+    ],
+    [
+     1651,
+     504
+    ],
+    [
+     1525,
+     442
+    ],
+    [
+     1550,
+     429
+    ],
+    [
+     1524,
+     416
+    ],
+    [
+     1499,
+     428
+    ],
+    [
+     1208,
+     284
+    ]
+   ],
+   "note": "the drawn platform (pieces 6 and 9, split where the bridge is drawn over it) as one outline: track edge 3.0 m south of the track axis, 3.9 m wide, with its stair landing; 115 m"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "conc",
+    "px": [
+     1330,
+     82
+    ]
+   },
+   "to": {
+    "floor": "land",
+    "px": [
+     1398,
+     118
+    ]
+   },
+   "note": "the flight from the concourse's back down to the landing, hidden behind the concourse but for two slivers (piece 12 and its top beside the concourse's back edge)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "renfe"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     1182,
+     236
+    ]
+   },
+   "to": {
+    "floor": "C",
+    "px": [
+     1132,
+     250
+    ]
+   },
+   "note": "through the Renfe ticket barriers onto the Cercanías island"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     1411,
+     199
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     1332,
+     273
+    ]
+   },
+   "note": "pieces 14 and 15, one flight drawn split by the Cercanías rail in front of it"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1335,
+     343
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "front shaft at the bridge's west corner (drawn at 1310-1335 px), to the north platform: placed at the shaft's east edge, where the bridge above and the platform below both reach it"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1390,
+     320
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "back shaft at the bridge's south edge, to the south platform; its middle is hidden by the bridge"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ramon y Cajal",
+   "to": {
+    "floor": "conc",
+    "px": [
+     1140,
+     112
+    ]
+   },
+   "note": "the concourse's west door labelled Accés (drawn faded): it lands 4-6 m from OSM's two doors there, 13 m from CRTM's point"
+  },
+  {
+   "name": "Paseo del Ferrocarril",
+   "to": {
+    "floor": "conc",
+    "px": [
+     1300,
+     128
+    ]
+   },
+   "note": "the door in the concourse's front notch labelled Accés: 7 m from CRTM's point"
+  },
+  {
+   "name": "Ascensor exterior RENFE 1",
+   "kind": "lift",
+   "to": {
+    "floor": "renfe",
+    "px": [
+     1244,
+     209
+    ]
+   },
+   "note": "the tall street lift through the concourse down to the Renfe hall; its top lands 0.4 m from CRTM's point"
+  }
+ ],
+ "authored_path": "scripts/authored/getafe-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/getafe_central.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "conc",
+   "name": "Station building concourse (about street level)",
+   "m": -0.5
+  },
+  {
+   "id": "land",
+   "name": "Landing between the concourse and the Renfe hall",
+   "m": -5.3
+  },
+  {
+   "id": "renfe",
+   "name": "Renfe hall and Cercanías C-4 platform",
+   "m": -10.39
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule and bridge over the tracks",
+   "m": -14.9
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -19.9
+  }
+ ],
+ "entrance_names": [
+  "Correspondencia RENFE",
+  "Paseo del Ferrocarril",
+  "Ramon y Cajal",
+  "Ascensor exterior RENFE 1"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (conc -> land) start",
+   0.5
+  ],
+  [
+   "link 0 end",
+   0.1
+  ],
+  [
+   "link 1 (land -> renfe) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   1.2
+  ],
+  [
+   "link 2 (renfe -> C) start",
+   0.4
+  ],
+  [
+   "link 2 end",
+   0.2
+  ],
+  [
+   "link 3 (renfe -> hall) start",
+   1.0
+  ],
+  [
+   "link 3 end",
+   0.7
+  ],
+  [
+   "link 4 (hall -> L12-N) start",
+   1.4
+  ],
+  [
+   "link 4 end",
+   1.8
+  ],
+  [
+   "link 5 (hall -> L12-S) start",
+   1.9
+  ],
+  [
+   "link 5 end",
+   1.9
+  ],
+  [
+   "link 6 (hall -> L12-N) start",
+   0.4
+  ],
+  [
+   "link 6 lift foot",
+   0.0
+  ],
+  [
+   "link 7 (hall -> L12-S) start",
+   0.2
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "entrance Ramon y Cajal",
+   0.4
+  ],
+  [
+   "entrance Paseo del Ferrocarril",
+   0.6
+  ],
+  [
+   "entrance Ascensor exterior RENFE 1",
+   0.5
+  ]
+ ]
+}

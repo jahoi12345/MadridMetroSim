@@ -1,0 +1,421 @@
+{
+ "station_file": "frontend/lab/pradillo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pradillo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   178,
+   228,
+   214,
+   264
+  ],
+  [
+   24,
+   478,
+   42,
+   496
+  ],
+  [
+   754,
+   222,
+   772,
+   240
+  ],
+  [
+   480,
+   180,
+   520,
+   230
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    462,
+    68
+   ],
+   "note": "the street lift labelled Accés"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    0.85,
+    -32.36
+   ],
+   "px": [
+    462,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at its horizontal pixel. It pins the view's yaw at 158 deg, from the square top face of the front lift shaft (edges 14x-6 and 9x11 px: yaw 157-159, tilt 43-46 deg, side ratio 0.82-0.86 predicted vs 0.86 drawn); the north arrow points down. Free, the fit gave 2.8 px/m and 233 m platforms."
+  },
+  {
+   "name": "platform line 0 m",
+   "crtm": [
+    43.44,
+    -64.01
+   ],
+   "px": [
+    176.0,
+    0
+   ],
+   "note": "not entrances: points every 5 m along the near (north-west) platform's centre line (3.65 m off CRTM's ANDEN 2 track), from its drawn north-east end (176 px) to its south-west end (732 px), placed where the drawing puts the platform relative to the Ascensor, for a 115 m platform (MetroSur platforms are 115 m, Comunidad de Madrid). They set the plan scale; there are 24 so that the fit cannot settle on the view turned round 180 deg, where the rails alone fit as well (with two end points only it did, at 1.6 px/m)."
+  },
+  {
+   "name": "platform line 5 m",
+   "crtm": [
+    40.35,
+    -60.08
+   ],
+   "px": [
+    200.2,
+    0
+   ]
+  },
+  {
+   "name": "platform line 10 m",
+   "crtm": [
+    37.25,
+    -56.16
+   ],
+   "px": [
+    224.3,
+    0
+   ]
+  },
+  {
+   "name": "platform line 15 m",
+   "crtm": [
+    34.16,
+    -52.23
+   ],
+   "px": [
+    248.5,
+    0
+   ]
+  },
+  {
+   "name": "platform line 20 m",
+   "crtm": [
+    31.06,
+    -48.3
+   ],
+   "px": [
+    272.7,
+    0
+   ]
+  },
+  {
+   "name": "platform line 25 m",
+   "crtm": [
+    27.97,
+    -44.37
+   ],
+   "px": [
+    296.9,
+    0
+   ]
+  },
+  {
+   "name": "platform line 30 m",
+   "crtm": [
+    24.87,
+    -40.45
+   ],
+   "px": [
+    321.0,
+    0
+   ]
+  },
+  {
+   "name": "platform line 35 m",
+   "crtm": [
+    21.78,
+    -36.52
+   ],
+   "px": [
+    345.2,
+    0
+   ]
+  },
+  {
+   "name": "platform line 40 m",
+   "crtm": [
+    18.69,
+    -32.59
+   ],
+   "px": [
+    369.4,
+    0
+   ]
+  },
+  {
+   "name": "platform line 45 m",
+   "crtm": [
+    15.59,
+    -28.66
+   ],
+   "px": [
+    393.6,
+    0
+   ]
+  },
+  {
+   "name": "platform line 50 m",
+   "crtm": [
+    12.5,
+    -24.74
+   ],
+   "px": [
+    417.7,
+    0
+   ]
+  },
+  {
+   "name": "platform line 55 m",
+   "crtm": [
+    9.4,
+    -20.81
+   ],
+   "px": [
+    441.9,
+    0
+   ]
+  },
+  {
+   "name": "platform line 60 m",
+   "crtm": [
+    6.31,
+    -16.88
+   ],
+   "px": [
+    466.1,
+    0
+   ]
+  },
+  {
+   "name": "platform line 65 m",
+   "crtm": [
+    3.21,
+    -12.95
+   ],
+   "px": [
+    490.3,
+    0
+   ]
+  },
+  {
+   "name": "platform line 70 m",
+   "crtm": [
+    0.12,
+    -9.03
+   ],
+   "px": [
+    514.4,
+    0
+   ]
+  },
+  {
+   "name": "platform line 75 m",
+   "crtm": [
+    -2.98,
+    -5.1
+   ],
+   "px": [
+    538.6,
+    0
+   ]
+  },
+  {
+   "name": "platform line 80 m",
+   "crtm": [
+    -6.07,
+    -1.17
+   ],
+   "px": [
+    562.8,
+    0
+   ]
+  },
+  {
+   "name": "platform line 85 m",
+   "crtm": [
+    -9.16,
+    2.76
+   ],
+   "px": [
+    587.0,
+    0
+   ]
+  },
+  {
+   "name": "platform line 90 m",
+   "crtm": [
+    -12.26,
+    6.68
+   ],
+   "px": [
+    611.1,
+    0
+   ]
+  },
+  {
+   "name": "platform line 95 m",
+   "crtm": [
+    -15.35,
+    10.61
+   ],
+   "px": [
+    635.3,
+    0
+   ]
+  },
+  {
+   "name": "platform line 100 m",
+   "crtm": [
+    -18.45,
+    14.54
+   ],
+   "px": [
+    659.5,
+    0
+   ]
+  },
+  {
+   "name": "platform line 105 m",
+   "crtm": [
+    -21.54,
+    18.47
+   ],
+   "px": [
+    683.7,
+    0
+   ]
+  },
+  {
+   "name": "platform line 110 m",
+   "crtm": [
+    -24.64,
+    22.39
+   ],
+   "px": [
+    707.8,
+    0
+   ]
+  },
+  {
+   "name": "platform line 115 m",
+   "crtm": [
+    -27.73,
+    26.32
+   ],
+   "px": [
+    732.0,
+    0
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 68,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mezz": {
+   "name": "Bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    449,
+    475
+   ],
+   "top_px": 68,
+   "bottom_px": 187,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor) into the vestibule"
+  },
+  {
+   "x_px": [
+    516,
+    536
+   ],
+   "top_px": 226,
+   "bottom_px": 382,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the near platform"
+  },
+  {
+   "x_px": [
+    449,
+    469
+   ],
+   "top_px": 258,
+   "bottom_px": 305,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft below the paid hall, to the far platform (its top is hidden behind the hall)"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "comp": 11,
+   "top": "mezz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "mezz",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points down. The street lift is CRTM's Ascensor; the long flight beside it (piece 9) is Pza. de Pradillo, drawn cut short, so only the lift and three made-up control points (see their notes) feed the fit.",
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -23.7,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Manuel Becerra, Mar de Cristal, Colonia Jardín). The plan scale here is 5.57 px/m, so 11.6 px per real metre, giving -23.7 m. The drawing's own lifts and stair slopes give 7.98 px/m and -34.5 m (hall -14.9, bridge -22.5); with the rails in the fit, as here for placing things in plan, 3.6 px/m."
+  }
+ ],
+ "depth_note": "The hall (-9.8 m) and the bridge over the tracks (-16.7 m) are remapped from the drawing in proportion to the platforms' assumed depth."
+}

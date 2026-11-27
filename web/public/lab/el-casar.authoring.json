@@ -1,0 +1,753 @@
+{
+ "station": "el-casar",
+ "drawing_config": "scripts/drawings/el-casar.json",
+ "note": "Authored from Albert's 2D drawing 'El Casar' (2026); no 3D model. Line 3's terminus (two side platforms, east of the Cercanías) and Line 12 (two side platforms, west) are joined by an interchange passage at platform depth that runs under the Cercanías C-3 tracks; the two street halls (Gitanilla, east, and Avda. del Casar, west) are joined by the 2017 underpass, from which escalators and lifts rise to the two at-grade Cercanías platforms (line C). Depths: Cercanías -0.5 m (OSM level 0), Line 3 -14 m (Comunidad de Madrid), halls -6.9 m and Line 12 -10.4 m remapped from the drawing. Depth validation 2026-11 follow-up: Line 12 now -15.9 m, the Comunidad de Madrid's official figure (was -10.36 m from the drawing); see real_depths.",
+ "floors": [
+  {
+   "id": "C-E",
+   "name": "Cercanías platform, east (towards Line 3)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ],
+   "clip_px": [
+    [
+     425,
+     0
+    ],
+    [
+     1113,
+     0
+    ],
+    [
+     1113,
+     800
+    ],
+    [
+     425,
+     800
+    ],
+    [
+     425,
+     403
+    ],
+    [
+     724,
+     403
+    ],
+    [
+     724,
+     370
+    ],
+    [
+     425,
+     370
+    ]
+   ],
+   "note": "cut to OSM's platform length (way 432334557, 160 m; Albert runs both platforms off the drawing's edges), and the bit at 690-724 px where Line 3's passage stub touches it is left out"
+  },
+  {
+   "id": "C-W",
+   "name": "Cercanías platform, west (towards Line 12)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    1
+   ],
+   "clip_px": [
+    [
+     461,
+     0
+    ],
+    [
+     1149,
+     0
+    ],
+    [
+     1149,
+     800
+    ],
+    [
+     461,
+     800
+    ]
+   ],
+   "note": "cut to OSM's platform length (way 432334559, 160 m)"
+  },
+  {
+   "id": "hallE",
+   "name": "Line 3 hall and Gitanilla vestibule",
+   "level": "hall",
+   "pieces": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "hallW",
+   "name": "West vestibule (Avda. del Casar) and Line 12 hall",
+   "level": "hall",
+   "pieces": [
+    8,
+    9,
+    10,
+    11,
+    15
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "underpass",
+   "name": "Underpass under the Cercanías (2017)",
+   "level": "hall",
+   "px": [
+    [
+     940,
+     245
+    ],
+    [
+     962,
+     252
+    ],
+    [
+     889,
+     405
+    ],
+    [
+     866,
+     398
+    ]
+   ],
+   "note": "hidden under the Cercanías platforms in the drawing; drawn along OSM's corridor (way 1272984587) between the Gitanilla lift foot and the west escalator"
+  },
+  {
+   "id": "L3-E",
+   "name": "Line 3 platform, east (white track)",
+   "level": "p3",
+   "line": "3",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L3-W",
+   "name": "Line 3 platform, west (yellow track)",
+   "level": "p3",
+   "line": "3",
+   "pieces": [
+    7,
+    6,
+    4
+   ],
+   "join_gap_px": 60,
+   "clip_px": [
+    [
+     400,
+     501
+    ],
+    [
+     900,
+     264
+    ],
+    [
+     900,
+     150
+    ],
+    [
+     400,
+     150
+    ]
+   ],
+   "hull": true,
+   "note": "clipped to the platform strip (the stub of the interchange passage below it is left to that link) and filled out to its outline: the platform runs on under the hall, behind the shaft and stair 20"
+  },
+  {
+   "id": "L12-E",
+   "name": "Line 12 platform, east (upper in the drawing)",
+   "level": "p12",
+   "line": "12",
+   "pieces": [
+    12,
+    13
+   ],
+   "clip_px": [
+    [
+     690,
+     835
+    ],
+    [
+     1250,
+     401
+    ],
+    [
+     1250,
+     900
+    ],
+    [
+     690,
+     900
+    ]
+   ],
+   "join_gap_px": 90,
+   "hull": true,
+   "note": "filled out to its outline: the platform runs on behind the Line 12 hall, its stairs and lift"
+  },
+  {
+   "id": "corr",
+   "name": "Interchange corridor to Line 12",
+   "level": "p12",
+   "pieces": [
+    12
+   ],
+   "clip_px": [
+    [
+     690,
+     440
+    ],
+    [
+     1100,
+     440
+    ],
+    [
+     1100,
+     518
+    ],
+    [
+     690,
+     835
+    ]
+   ]
+  },
+  {
+   "id": "L12-W",
+   "name": "Line 12 platform, west (lower in the drawing)",
+   "level": "p12",
+   "line": "12",
+   "pieces": [
+    16,
+    14
+   ],
+   "join_gap_px": 100,
+   "hull": true,
+   "note": "clipped to the platform strip (the landing bulge where piece 24 comes down is left out) and filled out to its outline: the platform runs on behind the Line 12 hall, its stairs and lift",
+   "clip_px": [
+    [
+     700,
+     916
+    ],
+    [
+     1250,
+     490
+    ],
+    [
+     1250,
+     300
+    ],
+    [
+     700,
+     300
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "L3-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "L3-W"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallE",
+    "px": [
+     799,
+     258
+    ]
+   },
+   "to": {
+    "floor": "L3-W"
+   },
+   "note": "shaft from the Line 3 hall to the west platform"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hallE",
+    "px": [
+     946,
+     252
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     950,
+     256
+    ]
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "underpass",
+    "px": [
+     878,
+     400
+    ]
+   },
+   "to": {
+    "floor": "hallW",
+    "px": [
+     930,
+     425
+    ]
+   }
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "C-E",
+    "px": [
+     824,
+     352
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     877,
+     398
+    ]
+   },
+   "note": "not drawn (hidden under the platforms): OSM's escalator way 1272984594 from the underpass up to the east platform, placed at OSM's position"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-E",
+    "px": [
+     939,
+     293
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   },
+   "note": "the short shaft drawn on the east platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "C-W"
+   },
+   "to": {
+    "floor": "hallW"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-W",
+    "px": [
+     1008,
+     335
+    ]
+   },
+   "to": {
+    "floor": "hallW"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L3-W",
+    "px": [
+     690,
+     375
+    ]
+   },
+   "to": {
+    "floor": "corr",
+    "px": [
+     757,
+     486
+    ]
+   },
+   "note": "Line 3 / Line 12 interchange passage: it leaves the west Line 3 platform (the stub at 650-720 px) and comes out below the west Cercanías platform as the corridor to Line 12. The part under the Cercanías is hidden. The drawing puts Line 12 about 3.6 m above Line 3 over a 47 m run, so it is modelled as a gently sloping passage (about 4 degrees); there may be a short flight in the hidden part instead",
+   "width": 4
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "corr",
+    "px": [
+     893,
+     668
+    ]
+   },
+   "to": {
+    "floor": "L12-E",
+    "px": [
+     905,
+     680
+    ]
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "corr"
+   },
+   "note": "piece 23 lands where the interchange corridor meets the platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "L12-W"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallW",
+    "px": [
+     1080,
+     600
+    ]
+   },
+   "to": {
+    "floor": "L12-W"
+   },
+   "note": "my reading of the shaft at the hall's east corner"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "C. Gitanilla",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     890,
+     268
+    ]
+   },
+   "note": "pieces 17 and 18 (two flights either side of the lift). The floor point is placed about 12 m north of CRTM's street point, as OSM's Gitanilla escalator (way 1272984588) runs, so the flight comes out at a normal slope"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    50.69,
+    47.49
+   ],
+   "kind": "lift",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     937,
+     255
+    ]
+   }
+  },
+  {
+   "name": "Avda. del Casar",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     912,
+     524
+    ]
+   },
+   "note": "piece 22"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    -16.56,
+    23.5
+   ],
+   "kind": "lift",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     1030,
+     500
+    ]
+   }
+  }
+ ],
+ "real_depths": {
+  "p12": {
+   "m": -15.9,
+   "source": "Depth validation 2026-11 follow-up: Line 12 moved alone from -10.36 m to -15.90 m. Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' 15.90 m for El Casar (comunidad.madrid/node/73079), the official figure to the centimetre. The drawing had Line 12 3.6 m above Line 3 (14 m, a 2022 planning figure: CRTM 8 Feb 2022 '14 de profundidad'); with the official figure Line 12 is 1.9 m below Line 3, so the L3/L12 interchange passage (hidden under the Cercanías in the drawing) now falls 1.9 m gently towards Line 12 instead of rising 3.6 m. Halls (-6.9 m), Cercanías and Line 3 are unchanged. Before: from the drawing config (scripts/drawings/el-casar.json)"
+  }
+ },
+ "authored_path": "scripts/authored/el-casar.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_casar.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías C-3 platforms (at grade)",
+   "m": -0.5
+  },
+  {
+   "id": "hall",
+   "name": "Halls and the underpass under the Cercanías",
+   "m": -6.91
+  },
+  {
+   "id": "p3",
+   "name": "Line 3 platforms and the L3/L12 interchange passage",
+   "m": -14.0
+  },
+  {
+   "id": "p12",
+   "name": "Line 12 platforms and the interchange corridor",
+   "m": -15.9
+  }
+ ],
+ "entrance_names": [
+  "Avda. del Casar",
+  "Ascensor",
+  "RENFE",
+  "C. Gitanilla",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallE -> L3-E) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (hallE -> L3-W) start",
+   1.8
+  ],
+  [
+   "link 1 end",
+   2.4
+  ],
+  [
+   "link 2 (hallE -> L3-W) start",
+   1.5
+  ],
+  [
+   "link 2 lift foot",
+   5.1
+  ],
+  [
+   "link 3 (hallE -> underpass) start",
+   2.7
+  ],
+  [
+   "link 3 end",
+   0.2
+  ],
+  [
+   "link 4 (underpass -> hallW) start",
+   0.2
+  ],
+  [
+   "link 4 end",
+   0.5
+  ],
+  [
+   "link 5 (C-E -> underpass) start",
+   0.2
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (C-E -> underpass) start",
+   0.7
+  ],
+  [
+   "link 6 lift foot",
+   6.4
+  ],
+  [
+   "link 7 (C-W -> hallW) start",
+   1.0
+  ],
+  [
+   "link 7 end",
+   1.6
+  ],
+  [
+   "link 8 (C-W -> hallW) start",
+   2.0
+  ],
+  [
+   "link 8 lift foot",
+   0.0
+  ],
+  [
+   "link 9 (L3-W -> corr) start",
+   2.2
+  ],
+  [
+   "link 9 end",
+   0.6
+  ],
+  [
+   "link 10 (corr -> L12-E) start",
+   0.2
+  ],
+  [
+   "link 10 end",
+   0.5
+  ],
+  [
+   "link 11 (hallW -> corr) start",
+   1.0
+  ],
+  [
+   "link 11 end",
+   0.9
+  ],
+  [
+   "link 12 (hallW -> L12-W) start",
+   0.8
+  ],
+  [
+   "link 12 end",
+   3.0
+  ],
+  [
+   "link 13 (hallW -> L12-W) start",
+   2.3
+  ],
+  [
+   "link 13 lift foot",
+   3.0
+  ],
+  [
+   "entrance C. Gitanilla",
+   0.3
+  ],
+  [
+   "entrance Ascensor",
+   0.9
+  ],
+  [
+   "entrance Avda. del Casar",
+   1.5
+  ],
+  [
+   "entrance Ascensor",
+   0.3
+  ]
+ ]
+}

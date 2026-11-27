@@ -1,0 +1,151 @@
+{
+ "station": "cartagena",
+ "drawing_config": "scripts/drawings/cartagena.json",
+ "note": "Authored from Albert's 2D drawing (Cartagena 2024; no 3D model). North points down. Two side platforms, no lifts (CRTM: not step-free). The vestibule (piece 0, unpaid; 1 beyond the barriers) is reached by the two Avenida de América stairs. Two long flights (10, 12) with a landing (2) go down to an X-shaped bridge over the tracks (3), from which four flights go down, two to each platform (14 and 13 to the south one, 16 and 15 to the north one). The platforms are widened where the flights land (drawn bulges), so those parts are kept as drawn floors beside the generated platform strips. Placement uses one control point, CRTM's south platform point matched to the drawn platform's middle (horizontal only). Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Landing between the long flights",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge over the tracks",
+   "level": "bridge",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "s-wide",
+   "name": "South platform with the stair landings, as drawn",
+   "level": "l7",
+   "pieces": [
+    4,
+    6
+   ],
+   "join_gap_px": 80
+  },
+  {
+   "id": "n-wide",
+   "name": "North platform with the stair landings, as drawn",
+   "level": "l7",
+   "pieces": [
+    5,
+    7,
+    8
+   ],
+   "join_gap_px": 80
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "land"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "n-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "n-wide"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de América, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     786,
+     100
+    ]
+   }
+  },
+  {
+   "name": "Avda. de América, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     905,
+     244
+    ]
+   }
+  }
+ ]
+}

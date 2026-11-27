@@ -1,0 +1,123 @@
+{
+ "station_file": "frontend/lab/valdeacederas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdeacederas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   450,
+   115,
+   487,
+   152
+  ],
+  [
+   40,
+   422,
+   58,
+   440
+  ],
+  [
+   968,
+   62,
+   986,
+   80
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Aníbal",
+   "px": [
+    922,
+    55
+   ],
+   "note": "north-east Accés: top of flight 10"
+  },
+  {
+   "name": "Capitán Blanco Argibay",
+   "px": [
+    150,
+    378
+   ],
+   "note": "south-west Accés: top of the thin flight drawn side-on"
+  }
+ ],
+ "entrances_note": "North points up. Two Accés, one at each end of the platforms, each on its vestibule over the tracks; CRTM's two entrances match them by position.",
+ "street_px": {
+  "entrance": "Aníbal",
+  "y_px": 55,
+  "note": "top of the north-east Accés flight (piece 10)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibules"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     150,
+     378
+    ],
+    [
+     193,
+     394
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "south-west Accés, drawn side-on (too thin to be a piece)"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/valdeacederas.json (real_depths): platforms 7 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

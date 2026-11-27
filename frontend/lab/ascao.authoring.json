@@ -1,0 +1,200 @@
+{
+ "station": "ascao",
+ "drawing_config": "scripts/drawings/ascao.json",
+ "note": "Authored from Albert's 2D drawing 'Ascao' (2024; no 3D model). North points down-right. One street entrance (Accés, calle de Ascao) into a vestibule; past the ticket gates a long flight goes down to a mezzanine that bridges Line 7's two tracks, with a flight down to each side platform: the north-east one (Sentido Pitis) at the mezzanine's east end, and a short, partly hidden flight from the mezzanine's west arm to the south-west one (Sentido Estadio Metropolitano). No lift is drawn or listed. Depths from the drawing alone (rails and stair slopes): hall -15.7 m, mezzanine -25.8 m, platforms -30.3 m; no published figure. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "level": "mezz",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L7-PITIS",
+   "name": "Line 7 platform, Sentido Pitis (side, north-east)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    2,
+    5
+   ],
+   "join_gap_px": 40
+  },
+  {
+   "id": "L7-ESTADIO",
+   "name": "Line 7 platform, Sentido Estadio Metropolitano (side, south-west)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    3,
+    6
+   ],
+   "join_gap_px": 40
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   },
+   "note": "the long flight from the ticket gates down to the mezzanine"
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-PITIS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     336,
+     383
+    ]
+   },
+   "to": {
+    "floor": "L7-ESTADIO",
+    "px": [
+     372,
+     394
+    ]
+   },
+   "note": "short flight from the mezzanine's west arm, partly hidden by it in the drawing"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascao",
+   "to": {
+    "floor": "hall",
+    "px": [
+     652,
+     90
+    ]
+   },
+   "note": "the Accés flight drawn in the vestibule; its foot"
+  }
+ ],
+ "real_depths": {
+  "hall": {
+   "m": -7.76,
+   "source": "Depth validation 2026-11: -15.66 m rescaled to -7.76 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "mezz": {
+   "m": -10.46,
+   "source": "Depth validation 2026-11: -25.75 m rescaled to -10.46 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "plat": {
+   "m": -15.0,
+   "source": "Depth validation 2026-11: -30.29 m rescaled to -15.00 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/ascao.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ascao.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -7.76
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "m": -10.46
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -15.0
+  }
+ ],
+ "entrance_names": [
+  "Ascao"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mezz) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   1.4
+  ],
+  [
+   "link 1 (mezz -> L7-PITIS) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   0.4
+  ],
+  [
+   "link 2 (mezz -> L7-ESTADIO) start",
+   0.4
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "entrance Ascao",
+   0.4
+  ]
+ ]
+}

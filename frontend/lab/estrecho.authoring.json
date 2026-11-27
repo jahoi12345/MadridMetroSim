@@ -1,0 +1,384 @@
+{
+ "station": "estrecho",
+ "drawing_config": "scripts/drawings/estrecho.json",
+ "note": "Authored from Albert's 2D drawing 'Estrecho' (2024; no 3D model). North points up and right. Two side platforms with a vestibule beyond each end and two Accés at each. At each end the north-west platform (Sentido Pinar de Chamartín) is one flight down from the paid hall; the south-east one (Sentido Valdecarros) is two flights with a landing between (17, 5, 18 at the north-east end; 20, 10 and a short flight at the south-west end). No lifts.",
+ "real_depths": {
+  "hall": {
+   "m": -2.8,
+   "source": "Kept 3.2 m above the platforms so a Line 1 train (about 3.6 m over the rail) and the slab clear the vestibules over the tracks; the drawing fit (-7.24 m) scaled by the platforms' factor 0.525 would give -3.80 m, only 2.2 m above the platforms."
+  },
+  "land": {
+   "m": -3.85,
+   "source": "The drawing's proportion kept: one third of the way from the vestibules (-2.8 m) down to the platforms. Drawing fit -8.61 m."
+  },
+  "plat": {
+   "m": -6.0,
+   "source": "Line 1 platforms 6 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -11.42 m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall-ne",
+   "name": "North-east vestibule (Fulgencio de Miguel, Manuel Luna)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note_join": "0 and 2 are the landings of the two Accés, 1 the unpaid hall, 3 the paid hall past the gates"
+  },
+  {
+   "id": "land-ne",
+   "name": "North-east landing on the way to the south-east platform",
+   "level": "land",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "hall-sw",
+   "name": "South-west vestibule (Navarra, Juan de Olías)",
+   "level": "hall",
+   "pieces": [
+    7,
+    8,
+    9,
+    11
+   ],
+   "note_join": "8 is the unpaid hall (two lines of gates), 9 and 11 the corridor from the Juan de Olías Accés, 7 the paid hall with arms to flights 19 and 20"
+  },
+  {
+   "id": "land-sw",
+   "name": "South-west landing on the way to the south-east platform",
+   "level": "land",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, north-west)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, south-east)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    4,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall-ne"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall-ne",
+    "px": [
+     824,
+     202
+    ]
+   },
+   "to": {
+    "floor": "land-ne",
+    "px": [
+     829,
+     220
+    ]
+   },
+   "note": "flight 17, placed by hand: its piece ends snap 3 m off"
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "land-ne"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "hall-sw"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall-sw",
+    "px": [
+     252,
+     401
+    ]
+   },
+   "to": {
+    "floor": "land-sw",
+    "px": [
+     284,
+     433
+    ]
+   },
+   "note": "flight 20, placed by hand: its top is on a small undrawn-colour floor off hall 7, so the piece end snaps 6 m off"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "land-sw",
+    "px": [
+     309,
+     434
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     326,
+     447
+    ]
+   },
+   "note": "the short flight from landing 10 to the platform's west end (too small to be a piece)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Fulgencio de Miguel",
+   "to": {
+    "floor": "hall-ne",
+    "px": [
+     882,
+     108
+    ]
+   },
+   "note": "flights 12 and 13; the foot of 13 on landing 0"
+  },
+  {
+   "name": "Manuel Luna",
+   "to": {
+    "floor": "hall-ne",
+    "px": [
+     943,
+     185
+    ]
+   },
+   "note": "flights 14 and 15; the foot of 15 on landing 2"
+  },
+  {
+   "name": "Navarra",
+   "to": {
+    "floor": "hall-sw",
+    "px": [
+     138,
+     437
+    ]
+   },
+   "note": "the south-west left Accés, two short flights; the foot on hall 8"
+  },
+  {
+   "name": "Juan de Olías",
+   "to": {
+    "floor": "hall-sw",
+    "px": [
+     208,
+     466
+    ]
+   },
+   "note": "the south-west lower Accés; its foot on piece 11"
+  }
+ ],
+ "authored_path": "scripts/authored/estrecho.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estrecho.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibules",
+   "m": -2.8
+  },
+  {
+   "id": "land",
+   "name": "Landings over the tracks on the way to the south-east platform",
+   "m": -3.85
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -6.0
+  }
+ ],
+ "entrance_names": [
+  "Navarra",
+  "Juan de Olías",
+  "Manuel Luna",
+  "Fulgencio de Miguel"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall-ne -> L1-PINAR) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (hall-ne -> land-ne) start",
+   0.5
+  ],
+  [
+   "link 1 end",
+   0.4
+  ],
+  [
+   "link 2 (land-ne -> L1-VALDECARROS) start",
+   0.9
+  ],
+  [
+   "link 2 end",
+   3.0
+  ],
+  [
+   "link 3 (hall-sw -> L1-PINAR) start",
+   0.6
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (hall-sw -> land-sw) start",
+   0.7
+  ],
+  [
+   "link 4 end",
+   0.3
+  ],
+  [
+   "link 5 (land-sw -> L1-VALDECARROS) start",
+   0.8
+  ],
+  [
+   "link 5 end",
+   0.8
+  ],
+  [
+   "entrance Fulgencio de Miguel",
+   0.2
+  ],
+  [
+   "entrance Manuel Luna",
+   0.6
+  ],
+  [
+   "entrance Navarra",
+   2.6
+  ],
+  [
+   "entrance Juan de Olías",
+   0.5
+  ]
+ ]
+}

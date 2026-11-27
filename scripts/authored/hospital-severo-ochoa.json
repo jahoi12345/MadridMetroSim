@@ -1,0 +1,264 @@
+{
+ "station": "hospital-severo-ochoa",
+ "drawing_config": "scripts/drawings/hospital-severo-ochoa.json",
+ "note": "Authored from Albert's 2D drawing 'Hospital Severo Ochoa' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at their west end: the unpaid hall (piece 0) with the Avda. de Orellana flight (piece 6), the short Hospital Severo Ochoa flight (piece 8) and the street lift, and the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (north: piece 7, south: piece 9), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -6.6,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 83.5 px, 6.6 m at 12.67 depth px/m, the scale a free fit of the three whole flights at 30 degrees with the two whole lift shafts gives (2.20x the plan scale)"
+  },
+  "plat": {
+   "m": -13.4,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 86 px, 6.8 m below the hall at 12.67 px/m"
+  }
+ },
+ "depth_note": "No published depth: hall -6.6 m and platforms -13.4 m are from the drawn lifts at the depth scale of a free fit of the flights (2.20x the plan scale). The hall slab is 6.8 m above the platforms, clear of the trains.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Casa del Reloj)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     840,
+     446
+    ],
+    [
+     276,
+     230
+    ],
+    [
+     290,
+     212
+    ],
+    [
+     501,
+     294
+    ],
+    [
+     509,
+     290
+    ],
+    [
+     531,
+     300
+    ],
+    [
+     533,
+     298
+    ],
+    [
+     538,
+     302
+    ],
+    [
+     540,
+     302
+    ],
+    [
+     545,
+     306
+    ],
+    [
+     548,
+     304
+    ],
+    [
+     578,
+     316
+    ],
+    [
+     581,
+     316
+    ],
+    [
+     598,
+     300
+    ],
+    [
+     642,
+     317
+    ],
+    [
+     624,
+     339
+    ],
+    [
+     628,
+     344
+    ],
+    [
+     853,
+     430
+    ]
+   ],
+   "note": "piece 3 (with its widening where flight 7 lands), run on west under the hall to its drawn west end (a small piece beside the unpaid hall)"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Leganés Central)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     806,
+     484
+    ],
+    [
+     578,
+     396
+    ],
+    [
+     568,
+     403
+    ],
+    [
+     555,
+     420
+    ],
+    [
+     512,
+     404
+    ],
+    [
+     508,
+     400
+    ],
+    [
+     522,
+     383
+    ],
+    [
+     509,
+     368
+    ],
+    [
+     242,
+     266
+    ],
+    [
+     257,
+     250
+    ],
+    [
+     260,
+     252
+    ],
+    [
+     820,
+     468
+    ]
+   ],
+   "note": "pieces 5, 4 and 2 (hidden in places by flight 9 and the front shaft), with the widening where flight 9 lands; its west end is hidden under the unpaid hall, so it is given the north platform's length"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    3,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     398,
+     250
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south-west corner, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     451,
+     211
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Orellana",
+   "to": {
+    "floor": "hall",
+    "px": [
+     411,
+     141
+    ]
+   },
+   "note": "piece 6, into the unpaid hall's north arm"
+  },
+  {
+   "name": "Hospital Severo Ochoa",
+   "to": {
+    "floor": "hall",
+    "px": [
+     253,
+     269
+    ]
+   },
+   "note": "piece 8, into the unpaid hall's west corner"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     330,
+     181
+    ]
+   },
+   "note": "the street lift standing on the unpaid hall"
+  }
+ ]
+}

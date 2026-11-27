@@ -1,0 +1,306 @@
+{
+ "station": "portazgo",
+ "drawing_config": "scripts/drawings/portazgo.json",
+ "note": "Authored from Albert's 2D drawing 'Portazgo' (2024; no 3D model). North points up. Two side platforms deep under Avenida de la Albufera. North-west vestibule (Albufera) with two Accés of two flights each; past the gates a long flight down to each platform. South-east vestibule (Palomeras) with two Accés of two flights each; past the gates two flights down to a landing over the tracks and a flight down from it to each platform's east end. Two street lifts in the middle, each to a small lobby beside one platform (gates onto it).",
+ "real_depths": {
+  "plat": {
+   "m": -20.0,
+   "source": "Line 1 platforms 20 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -32.34 m (its lift shafts are drawn very tall; the stairs alone would put the platforms near -15 m)"
+  },
+  "whall": {
+   "m": -8.95,
+   "source": "Drawing fit -14.48 m scaled by 0.618, the factor that puts the platforms at the published depth (the Accés' two flights at a 30° slope give about -9.5 m)."
+  },
+  "ehall": {
+   "m": -7.87,
+   "source": "Drawing fit -12.74 m scaled by 0.618."
+  },
+  "ebr": {
+   "m": -12.23,
+   "source": "Drawing fit -19.78 m scaled by 0.618; 7.8 m above the platforms over the tracks."
+  }
+ },
+ "floors": [
+  {
+   "id": "whall",
+   "name": "North-west vestibule (Albufera)",
+   "level": "whall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall with both Accés, 1 the paid hall past the gates"
+  },
+  {
+   "id": "ehall",
+   "name": "South-east vestibule (Palomeras)",
+   "level": "ehall",
+   "pieces": [
+    9,
+    7,
+    10
+   ],
+   "note_join": "9 is the unpaid hall with both Accés; 7 and 10 the paid hall past the gates (flight 18 is drawn across it)"
+  },
+  {
+   "id": "ebr",
+   "name": "Landing over the tracks",
+   "level": "ebr",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "ehall-under18",
+   "name": "South-east paid hall, under flight 18",
+   "level": "ehall",
+   "px": [
+    [
+     958,
+     350
+    ],
+    [
+     972,
+     340
+    ],
+    [
+     995,
+     352
+    ],
+    [
+     995,
+     372
+    ],
+    [
+     985,
+     380
+    ],
+    [
+     960,
+     372
+    ]
+   ],
+   "note": "the part of the paid hall hidden behind the Teniente Muñoz Díaz Accés (flight 18), where flight 20 lands"
+  },
+  {
+   "id": "nlob",
+   "name": "North lift lobby (Josefa Díaz)",
+   "level": "plat",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "slob",
+   "name": "South lift lobby (Payaso Fofó)",
+   "level": "plat",
+   "px": [
+    [
+     542,
+     349
+    ],
+    [
+     549,
+     330
+    ],
+    [
+     556,
+     312
+    ],
+    [
+     566,
+     312
+    ],
+    [
+     566,
+     364
+    ],
+    [
+     550,
+     363
+    ],
+    [
+     542,
+     357
+    ]
+   ],
+   "note": "at the foot of the south shaft, too small to be a piece; drawn up to the gates onto the platform (hidden behind the shaft)"
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    2,
+    5
+   ],
+   "note_join": "split by the north lift's lobby and the south shaft drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4,
+    6
+   ],
+   "note_join": "split by the south shaft drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    2,
+    5,
+    4,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "ehall-under18"
+   },
+   "to": {
+    "floor": "ebr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "ehall"
+   },
+   "to": {
+    "floor": "ebr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "ebr"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ebr",
+    "px": [
+     905,
+     356
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     850,
+     372
+    ]
+   },
+   "note": "the flight down to the north platform's east end (too small to be a piece)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Rogelio Folgueras",
+   "to": {
+    "floor": "whall",
+    "px": [
+     267,
+     107
+    ]
+   },
+   "note": "flights 11 and 13; the foot on hall 0"
+  },
+  {
+   "name": "Albufera, pares",
+   "to": {
+    "floor": "whall",
+    "px": [
+     230,
+     151
+    ]
+   },
+   "note": "flights 12 and 14; the foot on hall 0"
+  },
+  {
+   "name": "Albufera, impares",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     1078,
+     372
+    ]
+   },
+   "note": "flights 17 and 19; the foot on hall 9"
+  },
+  {
+   "name": "Teniente Muñoz Díaz",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     1040,
+     416
+    ]
+   },
+   "note": "flights 18 and 22; the foot on hall 9"
+  },
+  {
+   "name": "Ascensor 1",
+   "kind": "lift",
+   "to": {
+    "floor": "nlob",
+    "px": [
+     555,
+     217
+    ]
+   },
+   "note": "north street lift at CRTM's point (OSM's 3 m away); the drawn shaft stands over lobby 3, a few metres north"
+  },
+  {
+   "name": "Ascensor 2",
+   "kind": "lift",
+   "to": {
+    "floor": "slob",
+    "px": [
+     554,
+     355
+    ]
+   },
+   "note": "south street lift at CRTM's point; lobby at CRTM's 'Payaso Fofó/Ascensor' hall"
+  }
+ ]
+}

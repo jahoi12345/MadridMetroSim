@@ -1,0 +1,125 @@
+{
+ "station_file": "frontend/lab/las-musas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/las_musas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   254,
+   189,
+   289,
+   223
+  ],
+  [
+   822,
+   255,
+   836,
+   269
+  ],
+  [
+   28,
+   509,
+   43,
+   523
+  ],
+  [
+   0,
+   300,
+   480,
+   600
+  ]
+ ],
+ "blank_note": "line badges (orange 7) under the title and beside the tunnel arrows; and, for the view fit only, the rails' east (Estadio Metropolitano) half: CRTM's track data stops at the station (nothing towards Estadio Metropolitano within 220 m), and rails with no CRTM track to match threw the fit into a near-vertical view",
+ "entrances_px": [
+  {
+   "name": "Avda. de Niza, pares",
+   "px": [
+    442,
+    80
+   ]
+  },
+  {
+   "name": " Avda. de Niza, impares",
+   "px": [
+    651,
+    98
+   ]
+  }
+ ],
+ "entrances_note": "North points down, so east is to the left. The left Accés (flight 7) is Avda. de Niza, pares, the right one (flight 8) impares, as CRTM's and OSM's points lie (pares 37 m east of impares). CRTM's impares name has a leading space, kept so the names match. No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Avda. de Niza, pares",
+  "y_px": 80,
+  "note": "top of the pares flight (piece 7) as drawn"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mezz": {
+   "name": "Mezzanine over the tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "px": [
+    [
+     337,
+     325
+    ],
+    [
+     423,
+     367
+    ]
+   ],
+   "top": "mezz",
+   "bottom": "plat",
+   "width": 3,
+   "note": "flight from the mezzanine's north arm down to the north platform's landing, partly hidden under flight 9 (its two visible wedges are not extracted)"
+  },
+  {
+   "comp": 10,
+   "top": "mezz",
+   "bottom": "plat"
+  }
+ ],
+ "exits": []
+}

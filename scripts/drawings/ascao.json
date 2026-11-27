@@ -1,0 +1,142 @@
+{
+ "station_file": "frontend/lab/ascao.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ascao.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   360,
+   136,
+   394,
+   170
+  ],
+  [
+   50,
+   178,
+   64,
+   192
+  ],
+  [
+   704,
+   541,
+   718,
+   555
+  ]
+ ],
+ "blank_note": "line badges (orange 7) under the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascao",
+   "px": [
+    690,
+    97
+   ]
+  },
+  {
+   "name": "control point: platforms, Estadio Metropolitano end",
+   "crtm": [
+    81.3,
+    31.2
+   ],
+   "px": [
+    192,
+    217
+   ],
+   "note": "not an entrance: Line 7's two straight tracks leave the scale along them free. The platforms' drawn east (Estadio Metropolitano) end, placed 57.5 m from the platform centre along CRTM's track (a 115 m platform for 6 cars of 18 m); the centre is taken midway between CRTM's platform points and OSM's stop positions (10 m apart along the track). Only its horizontal position is used"
+  },
+  {
+   "name": "control point: platforms, Pitis end",
+   "crtm": [
+    14.7,
+    -62.6
+   ],
+   "px": [
+    652,
+    520
+   ],
+   "note": "as above, the drawn west (Pitis) end"
+  }
+ ],
+ "entrances_note": "North points down-right. One Accés (the short flight drawn in the hall, piece 0) is CRTM's only entrance, Ascao; no street lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Ascao",
+  "y_px": 95,
+  "note": "top of the Accés flight as drawn"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mezz": {
+   "name": "Mezzanine over the tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "comp": 8,
+   "top": "mezz",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     336,
+     383
+    ],
+    [
+     372,
+     394
+    ]
+   ],
+   "top": "mezz",
+   "bottom": "plat",
+   "width": 2,
+   "note": "short flight from the mezzanine's west arm down to the near platform, partly hidden"
+  },
+  {
+   "px": [
+    [
+     690,
+     97
+    ],
+    [
+     652,
+     90
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "width": 3,
+   "note": "the Accés flight, drawn cut short in the hall: its slope ties the hall's depth to the street"
+  }
+ ],
+ "exits": []
+}

@@ -1,0 +1,205 @@
+{
+ "station_file": "frontend/lab/arroyo-fresno.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arroyofresno.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   283,
+   99,
+   323,
+   139
+  ],
+  [
+   30,
+   230,
+   50,
+   250
+  ],
+  [
+   733,
+   466,
+   753,
+   486
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    437,
+    236
+   ],
+   "note": "the tall shaft labelled Accés"
+  },
+  {
+   "name": "Arroyo del Monte",
+   "px": [
+    545,
+    208
+   ],
+   "note": "top of the flight labelled Accés (piece 9)"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -14.93,
+    -55.47
+   ],
+   "px": [
+    139.0,
+    227.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    25.72,
+    52.11
+   ],
+   "px": [
+    695.0,
+    439.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -26.16,
+    -51.23
+   ],
+   "px": [
+    108.0,
+    264.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    14.49,
+    56.35
+   ],
+   "px": [
+    662.0,
+    476.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up-left. The tall shaft labelled Accés is the street lift, the flight labelled Accés (piece 9) the Arroyo del Monte stairs.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 236,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "land": {
+   "name": "Landing below the Arroyo del Monte stairs"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    428,
+    445
+   ],
+   "top_px": 236,
+   "bottom_px": 348,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    398,
+    415
+   ],
+   "top_px": 300,
+   "bottom_px": 410,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall to the near platform. Unweighted: the shaft is drawn about twice as tall as the rails allow (110 px, against 38 px between the hall and platform levels the rail fit gives)"
+  },
+  {
+   "x_px": [
+    458,
+    475
+   ],
+   "top_px": 300,
+   "bottom_px": 360,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall to the far platform: foot hidden behind the hall"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "land"
+  },
+  {
+   "comp": 11,
+   "top": "land",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "view_note": "Fitted to CRTM's Line 7 track, the two entrances and four platform-end control points; rails within 2.6 px, entrances and controls within 1.4 m (median). Without the controls the straight track left the tilt free (it ran to 10 deg, with the platforms 30 m short).",
+ "depth_note": "No published depth found. The rails and the street lift agree (hall 99 px vs the shaft's 112 px), but the hall-to-platform shaft is drawn twice as tall as the rails allow, so it is unweighted. Real depths are ASSUMED: see depth_anchors.",
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -14.91,
+   "weight": 1,
+   "source": "ASSUMED: 5.5 m below the hall, the least that lets the hall bridge the tracks over a train and its overhead line (the drawing's own hall-to-platform flights are drawn short and would give 3.5-5 m). No published depth found."
+  }
+ ],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "land": -3.16,
+  "hall": -9.41
+ },
+ "assumed_depths_note": "ASSUMED. Hall: the street lift's drawn height (112 px) at Albert's usual depth stretch (2.08 x the plan scale of 5.72 px/m, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). Landing: the drawing's lifts and stairs alone at the same stretch. The plan positions come from the fit with the rails (its drawn levels), which squeezes the hall and the platforms together, so the real heights are set here instead."
+}

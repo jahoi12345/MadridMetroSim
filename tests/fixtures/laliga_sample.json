@@ -1,0 +1,86 @@
+[
+ {
+  "MatchNumber": 8,
+  "RoundNumber": 1,
+  "DateUtc": "2026-08-26 19:00:00Z",
+  "Location": "Bernabéu",
+  "HomeTeam": "Real Madrid",
+  "AwayTeam": "Real Sociedad",
+  "Group": null,
+  "HomeTeamScore": 4,
+  "AwayTeamScore": 1,
+  "Winner": "Real Madrid"
+ },
+ {
+  "MatchNumber": 138,
+  "RoundNumber": 14,
+  "DateUtc": "2026-11-29 00:00:00Z",
+  "Location": "Bernabéu",
+  "HomeTeam": "Real Madrid",
+  "AwayTeam": "Deportivo Alavés",
+  "Group": null,
+  "HomeTeamScore": null,
+  "AwayTeamScore": null,
+  "Winner": ""
+ },
+ {
+  "MatchNumber": 2,
+  "RoundNumber": 1,
+  "DateUtc": "2026-08-19 19:00:00Z",
+  "Location": "Riyadh Air Metropolitano",
+  "HomeTeam": "Atlético de Madrid",
+  "AwayTeam": "Málaga CF",
+  "Group": null,
+  "HomeTeamScore": 2,
+  "AwayTeamScore": 0,
+  "Winner": "Atlético de Madrid"
+ },
+ {
+  "MatchNumber": 19,
+  "RoundNumber": 2,
+  "DateUtc": "2026-08-20 19:00:00Z",
+  "Location": "Estadio Ontime Butarque",
+  "HomeTeam": "Rayo Vallecano",
+  "AwayTeam": "Deportivo Alavés",
+  "Group": null,
+  "HomeTeamScore": 1,
+  "AwayTeamScore": 1,
+  "Winner": "Draw"
+ },
+ {
+  "MatchNumber": 16,
+  "RoundNumber": 2,
+  "DateUtc": "2026-08-23 17:30:00Z",
+  "Location": "Coliseum",
+  "HomeTeam": "Getafe CF",
+  "AwayTeam": "R. Racing Club",
+  "Group": null,
+  "HomeTeamScore": 1,
+  "AwayTeamScore": 0,
+  "Winner": "Getafe CF"
+ },
+ {
+  "MatchNumber": 78,
+  "RoundNumber": 8,
+  "DateUtc": "2026-10-10 12:00:00Z",
+  "Location": "Estadio de Vallecas",
+  "HomeTeam": "Rayo Vallecano",
+  "AwayTeam": "Athletic Club",
+  "Group": null,
+  "HomeTeamScore": null,
+  "AwayTeamScore": null,
+  "Winner": ""
+ },
+ {
+  "MatchNumber": 1,
+  "RoundNumber": 1,
+  "DateUtc": "2026-08-15 17:30:00Z",
+  "Location": "Mendizorroza",
+  "HomeTeam": "Deportivo Alavés",
+  "AwayTeam": "Getafe CF",
+  "Group": null,
+  "HomeTeamScore": 3,
+  "AwayTeamScore": 0,
+  "Winner": "Deportivo Alavés"
+ }
+]

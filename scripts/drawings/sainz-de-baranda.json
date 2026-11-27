@@ -1,0 +1,231 @@
+{
+ "station_file": "frontend/lab/sainz-de-baranda.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/sainz_de_baranda.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "6",
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   128,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   304,
+   275,
+   318,
+   289
+  ],
+  [
+   384,
+   792,
+   418,
+   826
+  ],
+  [
+   424,
+   792,
+   458,
+   826
+  ],
+  [
+   1007,
+   867,
+   1022,
+   881
+  ],
+  [
+   58,
+   1161,
+   73,
+   1176
+  ],
+  [
+   967,
+   783,
+   981,
+   797
+  ],
+  [
+   818,
+   745,
+   823,
+   820
+  ]
+ ],
+ "blank_note": "line badges (grey 6, purple 9), which share the rail colours, and a grey shaft edge",
+ "entrances_px": [
+  {
+   "name": "Sainz de Baranda",
+   "px": [
+    410,
+    88
+   ]
+  },
+  {
+   "name": "José Martínez de Velasco",
+   "px": [
+    660,
+    60
+   ]
+  },
+  {
+   "name": "Moneda, impares",
+   "px": [
+    962,
+    318
+   ]
+  },
+  {
+   "name": "Moneda, pares",
+   "px": [
+    768,
+    382
+   ]
+  },
+  {
+   "name": "Ascensor exterior 1",
+   "px": [
+    785,
+    462
+   ]
+  },
+  {
+   "name": "Ascensor exterior 2",
+   "px": [
+    802,
+    470
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor exterior 1",
+  "y_px": 462,
+  "note": "top of the left street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "vest": {
+   "name": "North vestibule"
+  },
+  "mez": {
+   "name": "Mezzanine over line 6 (north)"
+  },
+  "l6": {
+   "name": "Line 6 platforms",
+   "track": "6"
+  },
+  "s6": {
+   "name": "South concourse (lift lobby)"
+  },
+  "m9": {
+   "name": "Line 9 mezzanine"
+  },
+  "l9": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "vest",
+  "-2": "l6"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    775,
+    795
+   ],
+   "top_px": 462,
+   "bottom_px": 700,
+   "top": "street",
+   "bottom": "s6",
+   "weight": 1,
+   "note": "street lifts (Ascensor exterior 1 and 2) to the lift lobby"
+  },
+  {
+   "x_px": [
+    918,
+    945
+   ],
+   "top_px": 795,
+   "bottom_px": 962,
+   "top": "s6",
+   "bottom": "l9",
+   "weight": 1,
+   "note": "south concourse to line 9's south platform"
+  },
+  {
+   "x_px": [
+    810,
+    838
+   ],
+   "top_px": 700,
+   "bottom_px": 885,
+   "top": "s6",
+   "bottom": "l9",
+   "weight": 0,
+   "note": "lift lobby down to line 9's north platform (its foot is hidden behind the mezzanine; unweighted)"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l6",
+   "m": -18.0,
+   "weight": 1,
+   "source": "ASSUMED, not station-specific: the low end of the UPM thesis's 18-25 m range for Madrid stations built 1945-1995 (Line 6 here opened 1979, Line 9 in 1980). No published depth for Sainz de Baranda was found (CRTM book PDFs, plan_int.pdf, web search). The drawing alone puts Line 6 at -41.8 m and Line 9 at -57.6 m; with this anchor Line 9 comes out about -24.8 m, the range's top end."
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 24,
+   "top": "street",
+   "bottom": "vest"
+  },
+  {
+   "comp": 25,
+   "top": "street",
+   "bottom": "vest"
+  },
+  {
+   "comp": 26,
+   "top": "vest",
+   "bottom": "mez"
+  },
+  {
+   "comp": 27,
+   "top": "mez",
+   "bottom": "s6"
+  },
+  {
+   "comp": 28,
+   "top": "mez",
+   "bottom": "s6"
+  },
+  {
+   "comp": 33,
+   "top": "m9",
+   "bottom": "l9"
+  },
+  {
+   "comp": 36,
+   "top": "m9",
+   "bottom": "l9"
+  },
+  {
+   "comp": 35,
+   "top": "m9",
+   "bottom": "l9"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "entrances_note": "North is up-left. Of the vestibule's two north stairs the left (piece 25) is Sainz de Baranda and the right (piece 24) José Martínez de Velasco; the dark stair at the vestibule's south-east corner is Moneda impares and the dark stair from the mezzanine loop Moneda pares (west of it), matching CRTM and OSM positions. The twin shafts labelled Accés are the two street lifts (left = Ascensor exterior 1, right = 2).",
+ "depth_note": "No published depth found. Drawn levels from the street lifts, both lines' rails and stair slopes; real depths remapped linearly from one ASSUMED anchor (Line 6 at -18 m, see depth_anchors). The south concourse (s6) is placed ~8 drawn m above Line 6's rails by the street-lift shafts, so it is a mezzanine over the platforms' south ends."
+}

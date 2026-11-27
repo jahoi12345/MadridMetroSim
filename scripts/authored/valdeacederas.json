@@ -1,0 +1,30 @@
+{
+ "station": "valdeacederas",
+ "drawing_config": "scripts/drawings/valdeacederas.json",
+ "note": "Authored from Albert's 2D drawing 'Valdeacederas' (2024; no 3D model). North points up. Two side platforms with a vestibule over the tracks beyond each end: the north-east one (Aníbal Accés, gates, then a flight down to each platform, the north one by a short corridor over the tracks) and the south-west one (Capitán Blanco Argibay Accés, gates, a flight down to the south platform and a corridor round to a flight down to the north platform). No lifts.",
+ "real_depths": {
+  "hall": {"m": -3.83, "source": "Drawing fit -4.59 m scaled by 0.834, the factor that puts the platforms at the published depth (below). Leaves 4.2 m over the rails for the vestibules over the tracks."},
+  "plat": {"m": -7.0, "source": "Line 1 platforms 7 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -8.39 m"}
+ },
+ "floors": [
+  {"id": "hall-ne", "name": "North-east vestibule (Aníbal)", "level": "hall", "pieces": [0, 1, 2, 3],
+   "note_join": "2 is the unpaid hall, 3 the paid hall past the gates, 1 and 0 the corridor over the tracks to flight 11; the small step between 3 and 1 is taken as level"},
+  {"id": "hall-sw", "name": "South-west vestibule (Capitán Blanco Argibay)", "level": "hall", "pieces": [6, 7, 8, 9],
+   "note_join": "9 is the unpaid hall, 8 the paid hall past the gates, 7 and 6 the corridor round to flight 13; the small step between 8 and 7 is taken as level"},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, north)", "level": "plat", "line": "1", "pieces": [4]},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, south)", "level": "plat", "line": "1", "pieces": [5]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [4, 5], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 11, "from": {"floor": "hall-ne"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 12, "from": {"floor": "hall-ne"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 13, "from": {"floor": "hall-sw"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 14, "from": {"floor": "hall-sw"}, "to": {"floor": "L1-VALDECARROS"}}
+ ],
+ "entrances": [
+  {"name": "Aníbal", "to": {"floor": "hall-ne", "px": [886, 103]}, "note": "north-east Accés, flight 10; its foot"},
+  {"name": "Capitán Blanco Argibay", "to": {"floor": "hall-sw", "px": [194, 393]}, "note": "south-west Accés, the thin flight drawn side-on; its foot"}
+ ]
+}

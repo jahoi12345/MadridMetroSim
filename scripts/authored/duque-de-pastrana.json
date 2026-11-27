@@ -1,0 +1,138 @@
+{
+ "station": "duque-de-pastrana",
+ "drawing_config": "scripts/drawings/duque-de-pastrana.json",
+ "note": "Authored from Albert's 2D drawing 'Duque de Pastrana' (2024); no 3D model, and no lifts. Line 9 with two side platforms and one vestibule beyond their east end. The Mateo Inurria flight (6, labelled Accés) comes down into the unpaid vestibule (piece 0), past the barriers (1), then one flight (7) down to a landing (2), from which a long flight (8) goes down to the north platform (towards Puerta de Arganda) and a short one (9) to a bridge over the tracks at the platforms' east end (3), with a flight (10) from it down to the south platform (towards Paco de Lucía). CRTM puts the platform points about 100 m west of the vestibule, so the 115 m platforms end about 45 m short of it; the drawing shortens that passage. Depths assumed from the drawing (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -7.84,
+   "source": "ASSUMED depth scale (no published depth, no lifts; the flights alone collapse it): 7.8 px/m, 1.43x the plan scale, the mean of this batch's other Line 9 drawings; with every flight at 30 degrees that gives the vestibule -7.8 m, the landing -11.8 m, the bridge over the tracks -12.9 m and the platforms -20.1 m, and the two drawn routes down agree to 0.1 m."
+  },
+  "land": {
+   "m": -11.79,
+   "source": "ASSUMED depth scale (no published depth, no lifts; the flights alone collapse it): 7.8 px/m, 1.43x the plan scale, the mean of this batch's other Line 9 drawings; with every flight at 30 degrees that gives the vestibule -7.8 m, the landing -11.8 m, the bridge over the tracks -12.9 m and the platforms -20.1 m, and the two drawn routes down agree to 0.1 m."
+  },
+  "br": {
+   "m": -12.91,
+   "source": "ASSUMED depth scale (no published depth, no lifts; the flights alone collapse it): 7.8 px/m, 1.43x the plan scale, the mean of this batch's other Line 9 drawings; with every flight at 30 degrees that gives the vestibule -7.8 m, the landing -11.8 m, the bridge over the tracks -12.9 m and the platforms -20.1 m, and the two drawn routes down agree to 0.1 m."
+  },
+  "plat": {
+   "m": -20.13,
+   "source": "ASSUMED depth scale (no published depth, no lifts; the flights alone collapse it): 7.8 px/m, 1.43x the plan scale, the mean of this batch's other Line 9 drawings; with every flight at 30 degrees that gives the vestibule -7.8 m, the landing -11.8 m, the bridge over the tracks -12.9 m and the platforms -20.1 m, and the two drawn routes down agree to 0.1 m."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "landing",
+   "name": "Landing between the vestibule and the platforms",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge over the tracks",
+   "level": "br",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L9-N",
+   "name": "Line 9 platform (side, north; towards Puerta de Arganda)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ],
+   "note": "the drawn platform, 113 m"
+  },
+  {
+   "id": "L9-S",
+   "name": "Line 9 platform (side, south; towards Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5
+   ],
+   "note": "the drawn platform, 115 m with the landing bump at its east end"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn too close to split, so the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "landing"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "landing"
+   },
+   "to": {
+    "floor": "L9-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "landing"
+   },
+   "to": {
+    "floor": "bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "L9-S"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Mateo Inurria",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1070,
+     130
+    ]
+   },
+   "note": "piece 6, the flight labelled Accés"
+  }
+ ]
+}

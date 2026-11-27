@@ -1,0 +1,42 @@
+{
+  "station": "pacifico",
+  "drawing_config": "scripts/drawings/pacifico.json",
+  "note": "Authored from Albert's 2021 drawing. Line 1 (shallow, two side platforms) and line 6 (deeper, central and two side platforms) are about 150 m apart, joined through the line 1 ticket hall. No 3D model and no published depths.",
+  "floors": [
+    {"id": "hallW", "name": "Doctor Esquerdo hall", "level": "hall", "pieces": [1, 2]},
+    {"id": "hallL1", "name": "Line 1 ticket hall and passage from Doctor Esquerdo", "level": "hallL1", "pieces": [0, 3]},
+    {"id": "land", "name": "Landing on the stairs to line 6", "level": "land", "pieces": [5]},
+    {"id": "mezz6", "name": "Line 6 mezzanine", "level": "l6mezz", "pieces": [7]},
+    {"id": "lobbyE", "name": "Sánchez Barcaíztegui lobby", "level": "l1", "pieces": [12, 13]},
+    {"id": "L6-far", "name": "Line 6 platform (side, far)", "level": "l6", "line": "6", "pieces": [8]},
+    {"id": "L6-mid", "name": "Line 6 platform (between the tracks)", "level": "l6", "line": "6", "pieces": [9]},
+    {"id": "L6-near", "name": "Line 6 platform (side, near)", "level": "l6", "line": "6", "pieces": [11]}
+  ],
+  "platform_sets": [
+    {"line": "1", "level": "l1", "pieces": [4, 6, 10], "max_width": 5}
+  ],
+  "links": [
+    {"kind": "passage", "from": {"floor": "hallW", "px": [950, 158]}, "to": {"floor": "hallL1", "px": [1045, 166]}, "width": 4,
+     "note": "the passage east of the Doctor Esquerdo hall, read as a ramp up to the line 1 hall (the levels fit 3.5 m apart; Albert tags the station 'rampa')"},
+    {"kind": "stairs", "piece": 16, "from": {"floor": "hallL1"}, "to": {"floor": "L1-low"}, "note": "to the far platform (piece 4); piece 14 beside it is part of the same pair of flights"},
+    {"kind": "stairs", "piece": 19, "from": {"floor": "hallL1"}, "to": {"floor": "L1-high"}, "note": "to the near platform (pieces 6, 10)"},
+    {"kind": "stairs", "from": {"floor": "hallL1", "px": [1080, 130]}, "to": {"floor": "land", "px": [1020, 208]},
+     "note": "pieces 15 and 17: one flight from the line 1 hall passing behind the passage"},
+    {"kind": "stairs", "piece": 21, "from": {"floor": "land"}, "to": {"floor": "mezz6"}},
+    {"kind": "stairs", "piece": 23, "from": {"floor": "mezz6"}, "to": {"floor": "L6-far"}},
+    {"kind": "stairs", "piece": 24, "from": {"floor": "mezz6"}, "to": {"floor": "L6-near"}},
+    {"kind": "stairs", "from": {"floor": "mezz6", "px": [806, 283]}, "to": {"floor": "L6-mid", "px": [772, 374]},
+     "note": "piece 22, whose foot is hidden behind the mezzanine's front corridor, down to the central platform's east end"},
+    {"kind": "passage", "from": {"floor": "lobbyE", "px": [1705, 420]}, "to": {"floor": "L1-high", "px": [1690, 408]}, "width": 3},
+    {"kind": "passage", "from": {"floor": "lobbyE", "px": [1745, 428]}, "to": {"floor": "L1-low", "px": [1775, 398]}, "width": 3,
+     "note": "over the tracks at the platforms' east end (a ramp and a few steps in the drawing), modelled level"},
+    {"kind": "lift", "from": {"floor": "hallW", "px": [862, 148]}, "to": {"floor": "mezz6"}},
+    {"kind": "lift", "from": {"floor": "mezz6", "px": [721, 300]}, "to": {"floor": "L6-mid"}}
+  ],
+  "entrances": [
+    {"name": "Doctor Esquerdo, impares", "to": {"floor": "hallW", "px": [770, 143]}},
+    {"name": "Doctor Esquerdo, pares", "to": {"floor": "hallL1", "px": [985, 180]}},
+    {"name": "Ascensor", "kind": "lift", "crtm": [-50.8, 71.8], "to": {"floor": "hallW", "px": [784, 146]}},
+    {"name": "Sánchez Barcaíztegui", "to": {"floor": "lobbyE", "px": [1668, 450]}}
+  ]
+}

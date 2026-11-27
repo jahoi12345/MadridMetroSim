@@ -1,0 +1,360 @@
+{
+ "station": "leganes-central",
+ "drawing_config": "scripts/drawings/leganes-central.json",
+ "note": "Authored from Albert's 2D drawing 'Leganés Central' (2021); no 3D model. Line 12 (MetroSur) with two side platforms under the Cercanías C-5 station, which is at grade. The upper vestibule (piece 4, at the level of the underpass under the Cercanías) has the Avda. del Cobre flight (piece 16) and, past the Renfe gates (piece 3), a flight (pieces 15 and 14) and a lift up to the west Cercanías platform. From it a flight (piece 17) and a lift go down to the Metro hall over the platforms' north end (unpaid piece 7, paid piece 5 past the barriers); from the paid hall a flight (piece 18) and a lift go down to the west platform, and a lift and a mostly hidden flight to the east platform. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "cerc": {
+   "m": -0.5,
+   "source": "At grade (OSM tags the underpass steps level -1;0, and the drawing's free fit puts the platforms 0.2 m below the street); set 0.5 m below the street, as at El Casar, Príncipe Pío and Coslada Central, so the builder does not treat the platforms as street"
+  },
+  "upper": {
+   "m": -5.7,
+   "source": "From the drawing, not published: the east street lift (to the underpass level) is drawn 60 px, 5.7 m at 10.61 depth px/m, the scale a free fit of the five whole flights at 30 degrees with the four whole lift shafts gives (1.89x the plan scale). The Renfe lift (58 px up to the Cercanías platform) agrees"
+  },
+  "hall": {
+   "m": -13.1,
+   "source": "From the drawing, not published: the lift from the upper vestibule to the Metro hall is drawn 79.4 px, 7.5 m at 10.61 px/m"
+  },
+  "plat": {
+   "m": -21.2,
+   "source": "From the drawing, not published: the front shaft from the Metro paid hall to the west platform is drawn 85.25 px, 8.0 m at 10.61 px/m"
+  }
+ },
+ "depth_note": "No published depth: upper vestibule -5.7 m, Metro hall -13.1 m and platforms -21.2 m are from the drawn lifts at the depth scale of a free fit of the flights (1.89x the plan scale, a little under the 2.1-2.4x usual, so the Metro may be 2-3 m shallower). The Metro hall slab is 8 m above the platforms, clear of the trains.",
+ "floors": [
+  {
+   "id": "C-W",
+   "name": "Cercanías platform (west, Vías 2-4; C-5)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    1
+   ],
+   "note": "the drawn platform, with the opening the Renfe flight comes up through"
+  },
+  {
+   "id": "upper",
+   "name": "Upper vestibule and Renfe gates (underpass level)",
+   "level": "upper",
+   "pieces": [
+    4,
+    3
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "hall",
+   "name": "Metro hall (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    5,
+    7
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-W",
+   "name": "Line 12 platform (side, west; northbound towards San Nicasio)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     1636,
+     938
+    ],
+    [
+     1374,
+     848
+    ],
+    [
+     1324,
+     862
+    ],
+    [
+     1300,
+     854
+    ],
+    [
+     1316,
+     838
+    ],
+    [
+     1303,
+     824
+    ],
+    [
+     1259,
+     810
+    ],
+    [
+     1253,
+     816
+    ],
+    [
+     1220,
+     804
+    ],
+    [
+     1212,
+     808
+    ],
+    [
+     1191,
+     800
+    ],
+    [
+     1174,
+     794
+    ],
+    [
+     1182,
+     786
+    ],
+    [
+     1177,
+     782
+    ],
+    [
+     1078,
+     748
+    ],
+    [
+     1092,
+     734
+    ],
+    [
+     1649,
+     924
+    ]
+   ],
+   "note": "pieces 8, 10 and 11 (hidden in places by the front shaft and flight 18), with the widening where flight 18 lands"
+  },
+  {
+   "id": "L12-E",
+   "name": "Line 12 platform (side, east; southbound towards Hospital Severo Ochoa)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     1668,
+     908
+    ],
+    [
+     1110,
+     715
+    ],
+    [
+     1124,
+     702
+    ],
+    [
+     1372,
+     788
+    ],
+    [
+     1396,
+     766
+    ],
+    [
+     1416,
+     773
+    ],
+    [
+     1416,
+     796
+    ],
+    [
+     1421,
+     804
+    ],
+    [
+     1682,
+     894
+    ]
+   ],
+   "note": "pieces 6 and 9, joined under the Metro hall, with the widening where the hidden flight lands"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    9,
+    11
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-W",
+    "px": [
+     1100,
+     456
+    ]
+   },
+   "to": {
+    "floor": "upper",
+    "px": [
+     1158,
+     535
+    ]
+   },
+   "note": "pieces 14 and 15: from the Renfe gates up through the opening in the west Cercanías platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-W",
+    "px": [
+     1191,
+     490
+    ]
+   },
+   "to": {
+    "floor": "upper"
+   },
+   "note": "Renfe lift from the Renfe gates to the west Cercanías platform (drawn in two parts, below and above the platform)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "upper",
+    "px": [
+     1306,
+     627
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     1378,
+     709
+    ]
+   },
+   "note": "piece 17, from the end of the upper vestibule's south-east arm down to the hall's unpaid part (its drawn top runs past the arm's end)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "upper",
+    "px": [
+     1318,
+     632
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "lift from the upper vestibule's south-east arm to the Metro hall's unpaid part"
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1299,
+     692
+    ]
+   },
+   "to": {
+    "floor": "L12-E",
+    "px": [
+     1403,
+     786
+    ]
+   },
+   "note": "ASSUMED from a glimpse: only its top is drawn (a wedge at the paid hall's east corner, beside the big lift); the rest runs hidden under the unpaid hall (piece 7) to the east platform's widening, parallel to flight 18"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1186,
+     722
+    ]
+   },
+   "to": {
+    "floor": "L12-W"
+   },
+   "note": "front shaft at the paid hall's north-west corner, to the west platform's widening (piece 10). The drawn hall corner lies a few metres west of the shaft in plan (the shaft is drawn in front of it), so the top is placed 4 px inside the hall's north edge, over the shaft's drawn foot"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1228,
+     682
+    ]
+   },
+   "to": {
+    "floor": "L12-E"
+   },
+   "note": "back shaft at the paid hall's east edge, to the east platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. del Cobre",
+   "to": {
+    "floor": "upper",
+    "px": [
+     1075,
+     603
+    ]
+   },
+   "note": "piece 16, into the upper vestibule's west end"
+  },
+  {
+   "name": "Virgen del Camino",
+   "to": {
+    "floor": "upper",
+    "px": [
+     1180,
+     548
+    ]
+   },
+   "note": "piece 12, down to the underpass under the Cercanías (hidden in the drawing), which is taken to reach the upper vestibule at the Renfe gates"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "upper",
+    "px": [
+     1180,
+     548
+    ]
+   },
+   "note": "the east street lift, down to the hidden underpass"
+  },
+  {
+   "name": "Ascensor exterior RENFE",
+   "kind": "lift",
+   "to": {
+    "floor": "upper",
+    "px": [
+     1180,
+     548
+    ]
+   },
+   "note": "CRTM's second east lift, 6 m from the first; not drawn separately, so taken to the same underpass"
+  }
+ ]
+}

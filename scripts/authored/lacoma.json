@@ -1,0 +1,202 @@
+{
+ "station": "lacoma",
+ "drawing_config": "scripts/drawings/lacoma.json",
+ "note": "Authored from Albert's 2D drawing 'Lacoma' (2024); no 3D model. Two side platforms, with a hall bridging the tracks at mid-platform (a flight and a lift down to each platform). The street lift and the Ramón Gómez de la Serna ramp come into the hall; the Riscos de Polanco stairs come down to an upper corridor and a long flight into the hall. Depths ASSUMED (Albert's usual depth stretch): corridor -8.2, hall -11.3, Line 7 -13.3 m.",
+ "floors": [
+  {
+   "id": "corr",
+   "name": "Upper corridor (Riscos de Polanco)",
+   "level": "corr",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks (free and paid sides) and the Ramón Gómez de la Serna ramp",
+   "level": "hall",
+   "pieces": [
+    2,
+    5,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     143,
+     148
+    ],
+    [
+     707,
+     375
+    ],
+    [
+     695,
+     389
+    ],
+    [
+     131,
+     163
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 3 and 7) traced at its four corners: it runs on under the hall"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     112,
+     185
+    ],
+    [
+     675,
+     401
+    ],
+    [
+     662,
+     416
+    ],
+    [
+     99,
+     200
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 4, 8, 9 and 10) traced at its four corners: it runs on under the hall"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    3,
+    7,
+    4,
+    10
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are traced outlines"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     378,
+     168
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     430,
+     266
+    ]
+   },
+   "note": "piece 13, the flight in the hall's opening: only its top shows, its foot on the far platform is hidden under the hall (my reading)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     307,
+     252
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     366,
+     297
+    ]
+   },
+   "note": "piece 14: its foot comes out on a landing beyond the platform's outer edge (piece 9), taken as the platform edge"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     262,
+     224
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the shaft at the hall's west corner, placed above its foot on the near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     322,
+     204
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the shaft behind the hall, placed above where it stands on the far platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     519,
+     238
+    ]
+   }
+  },
+  {
+   "name": "Riscos de Polanco",
+   "to": {
+    "floor": "corr",
+    "px": [
+     380,
+     66
+    ]
+   },
+   "note": "the flight labelled Accés at the top, down to the upper corridor"
+  },
+  {
+   "name": "Ramón Gómez de la Serna",
+   "to": {
+    "floor": "hall",
+    "px": [
+     445,
+     368
+    ]
+   },
+   "note": "the ramp labelled Accés at the bottom (piece 11)"
+  }
+ ]
+}

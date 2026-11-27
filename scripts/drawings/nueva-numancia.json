@@ -1,0 +1,42 @@
+{
+ "station_file": "frontend/lab/nueva-numancia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/nueva_numancia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["1"],
+ "track_colours": {"1": [43, 182, 230]},
+ "blank": [[634, 150, 670, 186], [15, 115, 35, 135], [1000, 435, 1020, 455]],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "Avenida de la Albufera, impares (N)", "px": [205, 43], "note": "north-west upper Accés: top of flight 7"},
+  {"name": "Avenida de la Albufera, pares (N)", "px": [166, 88], "note": "north-west lower Accés: top of flight 8"},
+  {"name": "Avenida de la Albufera, impares (S)", "px": [996, 313], "note": "south-east upper Accés: top of flight 11"},
+  {"name": "Avenida de la Albufera, pares (S)", "px": [956, 362], "note": "south-east lower Accés: top of flight 14 (drawn in front of the paid hall)"}
+ ],
+ "entrances_note": "North points up. Two Accés at each end; at each, the upper (more northerly) one is impares, as CRTM's points are. CRTM and OSM agree within 4 m.",
+ "street_px": {"entrance": "Avenida de la Albufera, impares (N)", "y_px": 43, "note": "top of flight 7"},
+ "levels": {
+  "street": {"name": "Street"},
+  "whall": {"name": "North-west vestibule (Norte), over the tracks"},
+  "ehall": {"name": "South-east vestibule (Sur)"},
+  "ebr": {"name": "South-east bridge over the tracks"},
+  "plat": {"name": "Line 1 platforms", "track": "1"}
+ },
+ "crtm_levels": {"-1": "whall", "-2": "plat"},
+ "lifts": [],
+ "stairs": [
+  {"comp": 7, "top": "street", "bottom": "whall"},
+  {"comp": 8, "top": "street", "bottom": "whall"},
+  {"comp": 9, "top": "whall", "bottom": "plat"},
+  {"comp": 10, "top": "whall", "bottom": "plat"},
+  {"px": [[996, 313], [1035, 365]], "top": "street", "bottom": "ehall", "note": "flight 11"},
+  {"px": [[956, 362], [995, 410]], "top": "street", "bottom": "ehall", "note": "flight 14"},
+  {"comp": 12, "top": "ehall", "bottom": "ebr"},
+  {"comp": 15, "top": "ehall", "bottom": "ebr"},
+  {"comp": 13, "top": "ebr", "bottom": "plat"},
+  {"comp": 16, "top": "ebr", "bottom": "plat"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/nueva-numancia.json (real_depths): platforms 7 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

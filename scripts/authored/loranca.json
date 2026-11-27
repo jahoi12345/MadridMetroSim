@@ -1,0 +1,234 @@
+{
+ "station": "loranca",
+ "drawing_config": "scripts/drawings/loranca.json",
+ "note": "Authored from Albert's 2D drawing 'Loranca' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule: the unpaid hall (piece 0) runs from the street lift and the Pza. de la Concordia stairs (piece 8) on the north side across the tracks to the Avda. de Pablo Iglesias stairs (piece 10) on the south side; the paid hall (piece 2) lies past the barriers to the east. One flight from the paid hall down to each platform (north: piece 9, south: piece 11), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -5.9,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 79.5 px, 5.9 m at 13.6 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.4x the plan scale)"
+  },
+  "plat": {
+   "m": -12.3,
+   "source": "From the drawing, not published: the front shaft from the hall to the south platform is drawn 87.5 px, 6.4 m below the hall at 13.6 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall and bridge over the tracks, paid hall)",
+   "level": "hall",
+   "pieces": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Hospital de Fuenlabrada, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     182.1,
+     221.7
+    ],
+    [
+     528,
+     354.7
+    ],
+    [
+     536,
+     345
+    ],
+    [
+     544,
+     335
+    ],
+    [
+     588,
+     351
+    ],
+    [
+     592,
+     379.3
+    ],
+    [
+     743,
+     437.4
+    ],
+    [
+     730.9,
+     450.4
+    ],
+    [
+     170,
+     234.7
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 1 and 5: edge lines v = 0.3845 u + 151.7 and + 169.3 px, end edges, and the wider landing at the foot of stair 9), with its middle, hidden under the hall, filled along the same edges"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Manuela Malasaña, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     150.1,
+     257.9
+    ],
+    [
+     711,
+     473.6
+    ],
+    [
+     698.9,
+     486.5
+    ],
+    [
+     521,
+     417.7
+    ],
+    [
+     519,
+     426
+    ],
+    [
+     511,
+     437
+    ],
+    [
+     471,
+     425
+    ],
+    [
+     467,
+     397
+    ],
+    [
+     342,
+     349.0
+    ],
+    [
+     342,
+     372
+    ],
+    [
+     321,
+     365
+    ],
+    [
+     321,
+     340.8
+    ],
+    [
+     138,
+     270.5
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 3, 4, 6 and 7: edge lines v = 0.3845 u + 200.2 and + 217.4 px, end edges, and the wider landing at the foot of stair 11), filled where the hall, the front shaft and stair 11 are drawn in front; plus a small landing at the foot of the front shaft, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     331.5,
+     292
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the unpaid hall's south edge, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     395,
+     238
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pza. de la Concordia",
+   "to": {
+    "floor": "hall",
+    "px": [
+     333,
+     168
+    ]
+   },
+   "note": "piece 8, into the unpaid hall's north tip (its foot is hidden behind the street lift shaft)"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     351.5,
+     196
+    ]
+   },
+   "note": "the street lift at the unpaid hall's north end"
+  },
+  {
+   "name": "Avda. de Pablo Iglesias",
+   "to": {
+    "floor": "hall",
+    "px": [
+     232,
+     293
+    ]
+   },
+   "note": "piece 10, from the unpaid hall's south-west corner (drawn cut very short)"
+  }
+ ]
+}

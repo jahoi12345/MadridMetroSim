@@ -1,0 +1,381 @@
+{
+ "station": "coslada-central",
+ "drawing_config": "scripts/drawings/coslada-central.json",
+ "note": "Authored from Albert's 2D drawing 'Coslada Central' (2021); no 3D model. Line 7 (MetroEste, 7b) with two side platforms under a mezzanine (piece 8), and the Renfe Cercanías C-2/C-7 station at grade beside it. Street to Metro: the Doctor Fleming stairs (piece 18) and the street lift come down to an access landing (piece 7) beside the Metro's unpaid hall (pieces 2 and 5, light grey). From the hall, the Metro gates lead to the paid hall (piece 6), a flight (16) down to the mezzanine and a flight down to each platform (19, 20); lifts from the landing and the paid hall to the platforms. The Renfe link: at the unpaid hall's north end the Renfe gates lead to a small paid area (piece 3) and a flight (piece 15) up through an opening to the Cercanías platform's hall slab (piece 1, the west Cercanías platform), with a lift beside it. Left out: the far (east) Cercanías platform (piece 0), reached by an underpass the drawing hides; the Renfe station's own street accesses (CRTM 'Acceso RENFE', 'Ascensor RENFE', 'Correspondencia RENFE') and the 'Accessos sense servei'; flight 17 (from the access landing to the unpaid hall's east end), whose levels cannot be read. Depths: no published figure; from the drawing at an assumed depth stretch (see real_depths).",
+ "real_depths": {
+  "cerc": {
+   "m": -0.5,
+   "source": "OSM: the Cercanías lifts and escalators are tagged level 0;1 (platforms at street level, footbridge above); set 0.5 m below the street, as at El Casar and Príncipe Pío, so the builder does not treat the platforms as street"
+  },
+  "hall": {
+   "m": -5.8,
+   "source": "From the drawing, not published: the Renfe shaft from the Cercanías slab to the Renfe paid area is drawn 82 px, 5.3 m at 15.5 depth px/m (ASSUMED: the 2.3x plan-scale stretch fitted at Barrio del Puerto, La Rambla, Jarama and Henares; this drawing's flights alone give 0.93x). The Metro street lift (127 px) would give 8.2 m; the Renfe shaft is taken as the better-placed reference"
+  },
+  "mezz": {
+   "m": -8.0,
+   "source": "From the drawing: 41% of the way from the hall to the platforms, as the free fit of its flights places it"
+  },
+  "plat": {
+   "m": -11.2,
+   "source": "From the drawing, not published: the front shaft from the access landing to the west platform is drawn 84 px, 5.4 m at 15.5 px/m (ASSUMED stretch, as for the hall)"
+  }
+ },
+ "floors": [
+  {
+   "id": "C-W",
+   "name": "Cercanías platform (west, the one beside the Metro; with the Renfe station's hall slab)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    1
+   ],
+   "note": "one drawn piece: the long platform beside the C-2/C-7 tracks and, joined to it, the slab over the Renfe paid area with the opening flight 15 comes up through"
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule (unpaid, paid, access landing) and the Renfe paid area",
+   "level": "hall",
+   "pieces": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the Metro tracks",
+   "level": "mezz",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L7-W",
+   "name": "Line 7 platform (side, west; towards Hospital del Henares)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    13,
+    11,
+    10
+   ],
+   "join_gap_px": 70,
+   "note": "three visible parts, joined where the mezzanine, flight 20 and the front shaft are drawn in front"
+  },
+  {
+   "id": "L7-E",
+   "name": "Line 7 platform (side, east; towards Estadio Metropolitano)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    12,
+    9
+   ],
+   "join_gap_px": 70,
+   "note": "two visible parts, joined under the mezzanine"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     968,
+     516
+    ]
+   },
+   "to": {
+    "floor": "L7-E",
+    "px": [
+     1016,
+     536
+    ]
+   },
+   "note": "piece 19, from the mezzanine's back edge down to the back platform (its foot is partly hidden)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "C-W"
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "Renfe link: from the Renfe paid area (piece 3) up through the opening in the Cercanías slab"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-W",
+    "px": [
+     1060,
+     300
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "Renfe shaft beside the opening"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1126,
+     528
+    ]
+   },
+   "to": {
+    "floor": "L7-W"
+   },
+   "note": "front shaft, access landing to the front platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1072,
+     445
+    ]
+   },
+   "to": {
+    "floor": "L7-E"
+   },
+   "note": "short shaft at the paid hall's far edge, to the back platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Doctor Fleming",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1105,
+     519
+    ]
+   },
+   "note": "piece 18, from the access landing (piece 7)"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1142,
+     515
+    ]
+   },
+   "note": "the tall street lift labelled Accés, down to the access landing"
+  }
+ ],
+ "authored_path": "scripts/authored/coslada-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/coslada_central.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías platforms (at grade)",
+   "m": -0.5
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule and the Renfe connection",
+   "m": -5.8
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the Metro tracks",
+   "m": -8.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -11.2
+  }
+ ],
+ "entrance_names": [
+  "Doctor Fleming",
+  "Correspondencia RENFE",
+  "Acceso RENFE",
+  "Ascensor RENFE",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mezz) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (mezz -> L7-E) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   2.1
+  ],
+  [
+   "link 2 (mezz -> L7-W) start",
+   0.8
+  ],
+  [
+   "link 2 end",
+   0.9
+  ],
+  [
+   "link 3 (C-W -> hall) start",
+   1.8
+  ],
+  [
+   "link 3 end",
+   0.7
+  ],
+  [
+   "link 4 (C-W -> hall) start",
+   1.7
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "link 5 (hall -> L7-W) start",
+   1.4
+  ],
+  [
+   "link 5 lift foot",
+   0.0
+  ],
+  [
+   "link 6 (hall -> L7-E) start",
+   0.8
+  ],
+  [
+   "link 6 lift foot",
+   0.0
+  ],
+  [
+   "entrance Doctor Fleming",
+   0.3
+  ],
+  [
+   "entrance Ascensor",
+   0.7
+  ]
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "station_file": "frontend/lab/manuel-de-falla.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_de_falla.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   530,
+   185,
+   566,
+   220
+  ],
+  [
+   62,
+   265,
+   80,
+   281
+  ],
+  [
+   686,
+   460,
+   704,
+   476
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -54.0,
+    60.6
+   ],
+   "px": [
+    189,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    6.0,
+    -6.4
+   ],
+   "px": [
+    640,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -62.68,
+    16.86
+   ],
+   "px": [
+    414,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 414) in the direction the view draws straight down the page (yaw 284.9 deg): the platforms' ends drawn square to the track (track 1 : 0.352, end edge 1 : -1.36) give a 43.7 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "North points up and right. A stair Accés at the end of a corridor and a street lift come down to the vestibule; past the gates, a paid hall over the tracks at the platforms' west end, with flights and a lift to each platform. CRTM's entrance points are addresses (both Manuel de Falla 59) and are left out of the fit; the view comes from the platforms (90 m end controls) and a yaw control.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -24.0,
+   27.1
+  ],
+  "y_px": 207,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 370 there; published depth 16 m (rails 14.95 m down) at the lifts' scale (two 87 px shafts for 16 m, 10.9 px/m) puts the street 163 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and hall over the tracks",
+   "fixed_m": -8.0,
+   "note": "halfway: the street lift and the hall-to-platform lift are both drawn 87 px"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -16.0,
+   "note": "published, Comunidad de Madrid 2007 brochure"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    260,
+    270
+   ],
+   "top_px": 107,
+   "bottom_px": 194,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    233,
+    243
+   ],
+   "top_px": 262,
+   "bottom_px": 349,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 16 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Manuel de Falla page: 'y una profundidad de 16 metros'.",
+ "floors": {},
+ "exits": []
+}

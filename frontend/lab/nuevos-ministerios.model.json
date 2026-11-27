@@ -1,0 +1,35 @@
+{
+ "file": "models/nnmm.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 5.7,
+ "offset": [
+  -72.9,
+  149.92
+ ],
+ "fit": {
+  "points": [
+   "L8 track",
+   "L6 track",
+   "L10 track"
+  ],
+  "residuals_m": [
+   1.0,
+   1.2,
+   1.2
+  ]
+ },
+ "street_y": 15.0,
+ "level_y": {
+  "-4": -21.0,
+  "-2": -4.999999940395355,
+  "-3": -10.999999940395355
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "867d6f": "6",
+  "d46195": "8",
+  "001d65": "10",
+  "a80000": "C"
+ }
+}

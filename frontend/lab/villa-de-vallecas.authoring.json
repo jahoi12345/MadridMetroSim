@@ -1,0 +1,377 @@
+{
+ "station": "villa-de-vallecas",
+ "drawing_config": "scripts/drawings/villa-de-vallecas.json",
+ "note": "Authored from Albert's 2D drawing 'Villa de Vallecas' (2024; no 3D model). Two side platforms on a line running nearly north-south (the drawing shows them west-east). One vestibule over the platforms' north part: the García Lorca Accés (two flights via a landing) and a street lift come into the unpaid hall from the east side, the Sierra Vieja Accés (two flights via a landing) from the north-west. Past the gates, a long flight down to a landing over the tracks with a flight from it to each platform (two to the Pinar one), and a lift to each platform.",
+ "real_depths": {
+  "plat": {
+   "m": -22.0,
+   "source": "Line 1 platforms 22 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart of 'desnivel entre calle y andenes' for the 1993-98 extensions, bar 'Sierra Gador' (ends on the 22 m tick, about ±1 m): the station was built at Plaza de Sierra Gador (Comunidad de Madrid, 'Prolongación de la Línea 1 a Vallecas Villa. Tramo: Miguel Hernández-Congosto'). Drawing alone: -33.51 m"
+  },
+  "l3": {
+   "m": -8.55,
+   "source": "Drawing fit -13.02 m scaled by 0.657, the factor that puts the platforms at the published depth."
+  },
+  "hall": {
+   "m": -11.52,
+   "source": "Drawing fit -17.54 m scaled by 0.657. The Comunidad de Madrid page gives the station's three storeys as 3.53, 4.51 and 3.20 m high (slabs about 1 m): from -22 m that puts the vestibule floor near -12.3 m and the intermediate floor near -17.8 m."
+  },
+  "mez": {
+   "m": -16.59,
+   "source": "Drawing fit -25.28 m scaled by 0.657 (see the hall's note)."
+  }
+ },
+ "floors": [
+  {
+   "id": "l3",
+   "name": "Sierra Vieja Accés landing",
+   "level": "l3",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ],
+   "note_join": "1 is the unpaid hall, 2 the paid hall past the gates"
+  },
+  {
+   "id": "mez",
+   "name": "Landing over the tracks",
+   "level": "mez",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, east)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4,
+    6,
+    9
+   ],
+   "note_join": "split by the lift shaft and the landing's flights drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    7,
+    8,
+    10,
+    11
+   ],
+   "note_join": "split by the lift shaft and flights 16 and 17 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    4,
+    6,
+    9,
+    7,
+    8,
+    10,
+    11
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "l3",
+    "px": [
+     138,
+     154
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     184,
+     182
+    ]
+   },
+   "note": "the Sierra Vieja Accés' second flight (cut by the watermark), into hall 1"
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mez"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "mez"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "mez"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "mez"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     328,
+     178
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   },
+   "note": "lift from the paid hall to the east platform, placed over its drawn foot (328, 258); the shaft is drawn rising above the hall"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     275,
+     236
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   },
+   "note": "lift from the paid hall's front edge to the west platform (drawn foot 275, 352)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº Federico García Lorca",
+   "to": {
+    "floor": "hall",
+    "px": [
+     282,
+     112
+    ]
+   },
+   "note": "flights 12 and 13 via landing 0; the foot on hall 1"
+  },
+  {
+   "name": "Sierra Vieja",
+   "to": {
+    "floor": "l3",
+    "px": [
+     128,
+     162
+    ]
+   },
+   "note": "the west Accés' first flight; its foot on landing 3. CRTM's point is about 37 m further north-west than the fitted view puts the drawn Accés, so the graph adds a level passage; OSM has no named node to check it against"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     268,
+     140
+    ]
+   },
+   "note": "street lift at CRTM's point (7 m from the drawn shaft in the fitted view); its foot on hall 1"
+  }
+ ],
+ "authored_path": "scripts/authored/villa-de-vallecas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/villa_de_vallecas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "l3",
+   "name": "Sierra Vieja Accés landing",
+   "m": -8.55
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -11.52
+  },
+  {
+   "id": "mez",
+   "name": "Landing over the tracks",
+   "m": -16.59
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -22.0
+  }
+ ],
+ "entrance_names": [
+  "Pº Federico García Lorca",
+  "Sierra Vieja",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (l3 -> hall) start",
+   0.5
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (hall -> mez) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   1.3
+  ],
+  [
+   "link 2 (mez -> L1-VALDECARROS) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   0.7
+  ],
+  [
+   "link 3 (mez -> L1-PINAR) start",
+   1.4
+  ],
+  [
+   "link 3 end",
+   0.9
+  ],
+  [
+   "link 4 (mez -> L1-PINAR) start",
+   0.6
+  ],
+  [
+   "link 4 end",
+   0.8
+  ],
+  [
+   "link 5 (hall -> L1-VALDECARROS) start",
+   0.6
+  ],
+  [
+   "link 5 lift foot",
+   7.2
+  ],
+  [
+   "link 6 (hall -> L1-PINAR) start",
+   5.3
+  ],
+  [
+   "link 6 lift foot",
+   5.0
+  ],
+  [
+   "entrance Pº Federico García Lorca",
+   4.1
+  ],
+  [
+   "entrance Sierra Vieja",
+   0.5
+  ],
+  [
+   "entrance Ascensor",
+   0.9
+  ]
+ ]
+}

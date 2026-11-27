@@ -1,0 +1,285 @@
+{
+  "station_file": "frontend/lab/tribunal.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tribunal.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "1",
+    "10"
+  ],
+  "track_colours": {
+    "1": [
+      42,
+      212,
+      255
+    ],
+    "10": [
+      0,
+      0,
+      212
+    ]
+  },
+  "blank": [
+    [
+      560,
+      320,
+      660,
+      370
+    ],
+    [
+      660,
+      125,
+      700,
+      155
+    ],
+    [
+      870,
+      435,
+      905,
+      460
+    ],
+    [
+      1015,
+      475,
+      1050,
+      500
+    ],
+    [
+      75,
+      675,
+      105,
+      700
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Fuencarral",
+      "px": [
+        930,
+        90
+      ]
+    },
+    {
+      "name": "Tribunal de Cuentas",
+      "px": [
+        925,
+        220
+      ],
+      "note": "middle of the long entrance flight (pieces 27+29) down to the Fuencarral hall"
+    },
+    {
+      "name": "L1 platform middle (CRTM platform points)",
+      "crtm": [
+        -3.55,
+        21.6
+      ],
+      "px": [
+        889,
+        342
+      ]
+    },
+    {
+      "name": "L10 platform middle (CRTM platform points)",
+      "crtm": [
+        -95.77,
+        29.55
+      ],
+      "px": [
+        468,
+        600
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Fuencarral",
+    "y_px": 90
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hall": {
+      "name": "Barceló ticket hall"
+    },
+    "mezz": {
+      "name": "Fuencarral ticket hall and north corridor over Line 1"
+    },
+    "l1": {
+      "name": "Line 1 platforms",
+      "track": "1"
+    },
+    "lowa": {
+      "name": "Passages under Line 1"
+    },
+    "lowb": {
+      "name": "Lift distribution corridor"
+    },
+    "land": {
+      "name": "Landing between flights to Line 10"
+    },
+    "deck": {
+      "name": "Footbridge over Line 10"
+    },
+    "l10": {
+      "name": "Line 10 platforms",
+      "track": "10"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l1",
+    "-3": "l10"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        993,
+        1010
+      ],
+      "top_px": 45,
+      "bottom_px": 128,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 0,
+      "note": "Barceló street lift; unweighted (shaft top is not a measured street level)"
+    },
+    {
+      "x_px": [
+        1080,
+        1115
+      ],
+      "top_px": 118,
+      "bottom_px": 388,
+      "top": "hall",
+      "bottom": "lowb",
+      "weight": 0,
+      "note": "the two distributor lifts (hall to the distribution corridor); unweighted: the column is not consistent with the stairs"
+    },
+    {
+      "x_px": [
+        920,
+        935
+      ],
+      "top_px": 290,
+      "bottom_px": 330,
+      "top": "l1",
+      "bottom": "lowa",
+      "weight": 1,
+      "note": "east platform lift"
+    },
+    {
+      "x_px": [
+        775,
+        793
+      ],
+      "top_px": 285,
+      "bottom_px": 350,
+      "top": "l1",
+      "bottom": "lowa",
+      "weight": 1,
+      "note": "west platform lift"
+    },
+    {
+      "x_px": [
+        683,
+        700
+      ],
+      "top_px": 395,
+      "bottom_px": 485,
+      "top": "lowb",
+      "bottom": "l10",
+      "weight": 1,
+      "note": "Line 10 north platform lift"
+    },
+    {
+      "x_px": [
+        755,
+        772
+      ],
+      "top_px": 448,
+      "bottom_px": 535,
+      "top": "lowb",
+      "bottom": "l10",
+      "weight": 1,
+      "note": "Line 10 south platform lift"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "px": [
+        [
+          988,
+          68
+        ],
+        [
+          912,
+          152
+        ]
+      ],
+      "top": "hall",
+      "bottom": "mezz",
+      "note": "pieces 24+25, one flight under the entrance walkway"
+    },
+    {
+      "comp": 26,
+      "top": "mezz",
+      "bottom": "l1"
+    },
+    {
+      "comp": 28,
+      "top": "mezz",
+      "bottom": "l1"
+    },
+    {
+      "px": [
+        [
+          905,
+          183
+        ],
+        [
+          966,
+          313
+        ]
+      ],
+      "top": "street",
+      "bottom": "mezz",
+      "note": "pieces 27+29, Tribunal de Cuentas entrance"
+    },
+    {
+      "comp": 30,
+      "top": "mezz",
+      "bottom": "l1"
+    },
+    {
+      "comp": 32,
+      "top": "l1",
+      "bottom": "lowa"
+    },
+    {
+      "comp": 31,
+      "top": "lowa",
+      "bottom": "land"
+    },
+    {
+      "comp": 33,
+      "top": "land",
+      "bottom": "deck"
+    },
+    {
+      "comp": 35,
+      "top": "deck",
+      "bottom": "l10"
+    },
+    {
+      "comp": 36,
+      "top": "deck",
+      "bottom": "l10"
+    },
+    {
+      "comp": 34,
+      "top": "lowb",
+      "bottom": "l10"
+    }
+  ],
+  "exits": []
+}

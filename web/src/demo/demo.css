@@ -1,0 +1,21 @@
+/* Static demo only: the banner pill in the top bar, the example journeys, the "not available" notes. */
+.demo-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 12.5px;
+  background: var(--surface-2); border: 1px solid var(--border); color: inherit; white-space: nowrap; }
+.demo-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--warn); flex: none; }
+.demo-pill a { color: var(--accent); font-weight: 600; text-decoration: none; border-left: 1px solid var(--border); padding-left: 8px; }
+.demo-pill a:hover, .demo-pill a:focus-visible { text-decoration: underline; }
+.demo-pill .short { display: none; }
+@media (max-width: 760px) { .demo-pill .full { display: none; } .demo-pill .short { display: inline; } }
+.demo-examples { padding: 4px 0 8px; }
+.demo-examples h2 { margin: 6px 0 4px; }
+.demo-chips { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.demo-chips button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 8px 10px; border-radius: 10px;
+  border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.demo-chips button:hover { background: var(--surface-2); }
+.demo-chips button.on { border-color: var(--accent); background: var(--surface-2); }
+.demo-chips small { opacity: .7; font-size: 12px; }
+.demo-note { padding: 18px 4px; }
+.demo-note h3 { margin: 0 0 6px; }
+.demo-examples.compact .demo-chips { flex-direction: row; flex-wrap: wrap; }
+.demo-examples.compact .demo-chips button { padding: 5px 9px; font-size: 12.5px; }
+.demo-examples.compact .demo-route b { font-weight: 500; }

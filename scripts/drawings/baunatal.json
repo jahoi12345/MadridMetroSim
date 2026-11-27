@@ -1,0 +1,168 @@
+{
+ "station_file": "scripts/drawings/baunatal.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/baunatal.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   420,
+   93,
+   460,
+   130
+  ],
+  [
+   40,
+   460,
+   58,
+   477
+  ],
+  [
+   850,
+   173,
+   868,
+   190
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -109.2,
+    9.2
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn west (Tres Olivos) end (u only), 45 m along OSM's track from the platforms' centre, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's). The centre, 27 m west of CRTM's platform points, is where these, OSM's street lift and the yaw control agree (within 2 m)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    -21.4,
+    -10.4
+   ],
+   "px": [
+    625,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn east (Hospital Infanta Sofía) end (u only), 45 m along OSM's track from the platforms' centre, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's). The centre, 27 m west of CRTM's platform points, is where these, OSM's street lift and the yaw control agree (within 2 m)"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    -28.6,
+    11.1
+   ],
+   "px": [
+    624,
+    0
+   ],
+   "note": "the street lift (u only), at OSM's elevator node 12356205408 (6 m from CRTM's point)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -16.0,
+    -26.86
+   ],
+   "px": [
+    624,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from OSM's street lift in the direction the view draws straight down the page (yaw 18.3 deg): the platforms' west ends drawn square to the track (track 1 : -0.385, end edges 1 : 1.07-1.25) give a 40 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "North points up and left. The vestibule (street lift, gates) and a paid hall over the tracks at the platforms' east end; the stair Accés at the end of a long corridor further east. The view is fitted to OSM's Line 10 track (scripts/drawings/baunatal.station.json; CRTM's bends ~24 degrees here), two platform-end controls and OSM's street lift. CRTM's stair point is an address (Lomas del Rey 2) and is left out.",
+ "street_px": {
+  "entrance": "platform centre",
+  "crtm": [
+   -65.3,
+   -0.6
+  ],
+  "y_px": 207,
+  "note": "the street above the platforms' centre: rails drawn at v 364 there; published depth 12 m (rails 10.95 m down) at the lifts' scale (two 86 px shafts for 12 m, 14.3 px/m) puts the street 157 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and hall over the tracks",
+   "fixed_m": -6.0,
+   "note": "halfway: the street lift and the hall-to-platform lift are both drawn 86 px"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -12.0,
+   "note": "published, Comunidad de Madrid 2007 brochure"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    620,
+    629
+   ],
+   "top_px": 210,
+   "bottom_px": 296,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    557,
+    566
+   ],
+   "top_px": 261,
+   "bottom_px": 347,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 12 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Baunatal page: 'una profundidad de 12 metros'.",
+ "floors": {},
+ "exits": []
+}

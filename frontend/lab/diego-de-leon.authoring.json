@@ -1,0 +1,632 @@
+{
+ "station": "diego-de-leon",
+ "drawing_config": "scripts/drawings/diego-de-leon.json",
+ "note": "Authored from Albert's 2D drawing (no 3D model). No published depths found: all levels come from the drawing's stair slopes (30 degrees) and Line 4's track.",
+ "real_depths": {
+  "l4": {
+   "m": -6.21,
+   "source": "Depth validation 2026-11, third pass: -13.86 m -> -6.21 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-diego-de-leon.pdf (museosmetromadrid.es/wp-content/uploads/2024/11/ficha-diego-de-leon.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Dº de León' (Line 4's 1932 Goya-Diego de León branch, opened 17-9-1932, 'Reformada: No'): 'Cota de carriles 683.79', 'Cota roja 7.26'; platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 4 platforms about 6.2 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives 8 m. Only Line 4's own levels move; Line 5 (23.1 m, chart 22) and Line 6 are unchanged, so the Line 4 to Line 5 flights now drop 14 m instead of 6.5 m. Before: from the drawing"
+  },
+  "hallW": {
+   "m": -3.01,
+   "source": "Depth validation 2026-11, third pass: -10.67 m -> -3.01 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-diego-de-leon.pdf (museosmetromadrid.es/wp-content/uploads/2024/11/ficha-diego-de-leon.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Dº de León' (Line 4's 1932 Goya-Diego de León branch, opened 17-9-1932, 'Reformada: No'): 'Cota de carriles 683.79', 'Cota roja 7.26'; platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 4 platforms about 6.2 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives 8 m. Only Line 4's own levels move; Line 5 (23.1 m, chart 22) and Line 6 are unchanged, so the Line 4 to Line 5 flights now drop 14 m instead of 6.5 m. The Diego de León hall spans Line 4's tracks (they run on under it towards Pinar de Chamartín in the drawing), so it is kept 3.2 m above the platforms, the rule used for the Line 1 batch, rather than scaled (which would leave 1.4 m). Before: from the drawing"
+  }
+ },
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "Diego de León hall and north passages",
+   "level": "hallW",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "passage",
+   "name": "Line 4 to Line 5 passage",
+   "level": "pas",
+   "pieces": [
+    9,
+    12,
+    20
+   ]
+  },
+  {
+   "id": "mid6",
+   "name": "Juan Bravo hall and Line 6 mezzanine",
+   "level": "mid6",
+   "pieces": [
+    10,
+    11,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "hall6",
+   "name": "Alcántara hall",
+   "level": "hall6",
+   "pieces": [
+    5,
+    7,
+    8
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "4",
+   "level": "l4",
+   "pieces": [
+    3,
+    4
+   ],
+   "max_width": 5
+  },
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "max_width": 5
+  },
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    14,
+    15,
+    16,
+    18
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "line:4"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 28,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "line:4"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 31,
+   "from": {
+    "floor": "line:4"
+   },
+   "to": {
+    "floor": "passage"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 32,
+   "from": {
+    "floor": "line:4"
+   },
+   "to": {
+    "floor": "passage"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 38,
+   "from": {
+    "floor": "passage"
+   },
+   "to": {
+    "floor": "L5-high"
+   },
+   "note": "crosses over the Line 5 track to the far platform (chosen over the other side: 4.8 m vs 9.0 m of snapping)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mid6",
+    "px": [
+     1122,
+     675
+    ]
+   },
+   "to": {
+    "floor": "passage",
+    "px": [
+     1165,
+     745
+    ]
+   },
+   "width": 3,
+   "note": "drawn side-on: Juan Bravo hall down to the passage"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall6",
+    "px": [
+     1500,
+     432
+    ]
+   },
+   "to": {
+    "floor": "mid6",
+    "px": [
+     1422,
+     492
+    ]
+   },
+   "width": 3,
+   "note": "drawn side-on: Alcántara hall down to the mezzanine"
+  },
+  {
+   "kind": "stairs",
+   "piece": 33,
+   "from": {
+    "floor": "mid6"
+   },
+   "to": {
+    "floor": "line:6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 35,
+   "from": {
+    "floor": "mid6"
+   },
+   "to": {
+    "floor": "line:6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 36,
+   "from": {
+    "floor": "mid6"
+   },
+   "to": {
+    "floor": "line:6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 37,
+   "from": {
+    "floor": "mid6"
+   },
+   "to": {
+    "floor": "line:6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "mid6"
+   },
+   "to": {
+    "floor": "L5-low"
+   },
+   "note": "long sloping passage under Line 6 to the east end of the Line 5 platforms; my reading"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Diego de León",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     165,
+     215
+    ]
+   }
+  },
+  {
+   "name": "Francisco Silvela, impares",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     272,
+     92
+    ]
+   }
+  },
+  {
+   "name": "Francisco Silvela, pares",
+   "crtm": [
+    36.94,
+    -35.03
+   ],
+   "to": {
+    "floor": "hallW",
+    "px": [
+     398,
+     74
+    ]
+   }
+  },
+  {
+   "name": "Juan Bravo - Conde Peñalver",
+   "to": {
+    "floor": "mid6",
+    "px": [
+     975,
+     688
+    ]
+   }
+  },
+  {
+   "name": "Juan Bravo - Alcántara",
+   "to": {
+    "floor": "mid6",
+    "px": [
+     1388,
+     575
+    ]
+   }
+  },
+  {
+   "name": "Alcántara",
+   "to": {
+    "floor": "hall6",
+    "px": [
+     1300,
+     412
+    ]
+   }
+  },
+  {
+   "name": "Francisco Silvela, pares",
+   "crtm": [
+    178.82,
+    164.6
+   ],
+   "to": {
+    "floor": "hall6",
+    "px": [
+     1476,
+     364
+    ]
+   }
+  },
+  {
+   "name": "Francisco Silvela, pares",
+   "crtm": [
+    218.98,
+    228.29
+   ],
+   "to": {
+    "floor": "hall6",
+    "px": [
+     1757,
+     430
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/diego-de-leon.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/diego_de_leon.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallW",
+   "name": "Diego de León hall (Line 4)",
+   "m": -3.01
+  },
+  {
+   "id": "l4",
+   "name": "Line 4 platforms",
+   "m": -6.21
+  },
+  {
+   "id": "pas",
+   "name": "Line 4 to Line 5 passage",
+   "m": -20.34
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -23.15
+  },
+  {
+   "id": "hall6",
+   "name": "Alcántara hall (Line 6)",
+   "m": -7.11
+  },
+  {
+   "id": "mid6",
+   "name": "Juan Bravo hall and Line 6 mezzanine",
+   "m": -14.64
+  },
+  {
+   "id": "l6",
+   "name": "Line 6 platforms",
+   "m": -21.38
+  }
+ ],
+ "entrance_names": [
+  "Diego de León",
+  "Francisco Silvela, impares",
+  "Francisco Silvela, pares",
+  "Francisco Silvela, pares",
+  "Juan Bravo - Conde Peñalver",
+  "Juan Bravo - Alcántara",
+  "Francisco Silvela, pares",
+  "Francisco Silvela, pares",
+  "Alcántara"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallW -> line:4) start",
+   1.3
+  ],
+  [
+   "link 0 end",
+   3.9
+  ],
+  [
+   "link 1 (hallW -> line:4) start",
+   1.4
+  ],
+  [
+   "link 1 end",
+   5.3
+  ],
+  [
+   "link 2 (line:4 -> passage) start",
+   5.2
+  ],
+  [
+   "link 2 end",
+   1.8
+  ],
+  [
+   "link 3 (line:4 -> passage) start",
+   3.1
+  ],
+  [
+   "link 3 end",
+   1.5
+  ],
+  [
+   "link 4 (passage -> L5-high) start",
+   1.1
+  ],
+  [
+   "link 4 end",
+   4.8
+  ],
+  [
+   "link 5 (mid6 -> passage) start",
+   2.1
+  ],
+  [
+   "link 5 end",
+   1.7
+  ],
+  [
+   "link 6 (hall6 -> mid6) start",
+   1.5
+  ],
+  [
+   "link 6 end",
+   0.6
+  ],
+  [
+   "link 7 (mid6 -> line:6) start",
+   4.2
+  ],
+  [
+   "link 7 end",
+   18.3
+  ],
+  [
+   "link 8 (mid6 -> line:6) start",
+   8.8
+  ],
+  [
+   "link 8 end",
+   3.9
+  ],
+  [
+   "link 9 (mid6 -> line:6) start",
+   0.9
+  ],
+  [
+   "link 9 end",
+   0.3
+  ],
+  [
+   "link 10 (mid6 -> line:6) start",
+   3.8
+  ],
+  [
+   "link 10 end",
+   9.9
+  ],
+  [
+   "link 11 (mid6 -> L5-low) start",
+   4.3
+  ],
+  [
+   "link 11 end",
+   1.6
+  ],
+  [
+   "entrance Diego de León",
+   1.7
+  ],
+  [
+   "entrance Francisco Silvela, impares",
+   1.6
+  ],
+  [
+   "entrance Francisco Silvela, pares",
+   0.6
+  ],
+  [
+   "entrance Juan Bravo - Conde Peñalver",
+   0.3
+  ],
+  [
+   "entrance Juan Bravo - Alcántara",
+   2.0
+  ],
+  [
+   "entrance Alcántara",
+   1.4
+  ],
+  [
+   "entrance Francisco Silvela, pares",
+   0.9
+  ],
+  [
+   "entrance Francisco Silvela, pares",
+   0.5
+  ]
+ ]
+}

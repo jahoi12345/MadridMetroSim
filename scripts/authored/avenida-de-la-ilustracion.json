@@ -1,0 +1,228 @@
+{
+ "station": "avenida-de-la-ilustracion",
+ "drawing_config": "scripts/drawings/avenida-de-la-ilustracion.json",
+ "note": "Authored from Albert's 2D drawing 'Avenida de la Ilustración' (2024), which tags it a deep station; no 3D model. Two side platforms, with a hall bridging the tracks: one flight down to the far platform and two to the near one, and a lift at the hall's east end. The street lift comes straight down to the hall; the Islas Cíes stairs come down in three flights over two landings to an upper vestibule and a fourth flight into the hall. Depths ASSUMED (the drawing's lifts and stairs at Albert's usual depth stretch): landings -8.7 and -16.7, vestibule -19.6, hall -25.6, Line 7 -31.8 m.",
+ "floors": [
+  {
+   "id": "l1",
+   "name": "First landing (Islas Cíes stairs)",
+   "level": "l1",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "l0",
+   "name": "Second landing (Islas Cíes stairs)",
+   "level": "l0",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "vest",
+   "name": "Upper vestibule",
+   "level": "vest",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks (free and paid sides)",
+   "level": "hall",
+   "pieces": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     104,
+     413
+    ],
+    [
+     665,
+     194
+    ],
+    [
+     676,
+     209
+    ],
+    [
+     115,
+     428
+    ]
+   ],
+   "note": "outline traced from pieces 10 and 9 and the drawn east end (not a piece, behind the shaft): it runs on under the hall"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     134,
+     447
+    ],
+    [
+     694,
+     235
+    ],
+    [
+     705,
+     250
+    ],
+    [
+     145,
+     463
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 11, 8, 7 and 6): it runs on under the hall"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    10,
+    11,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are traced outlines"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "l1"
+   },
+   "to": {
+    "floor": "l0"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "l0"
+   },
+   "to": {
+    "floor": "vest"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     546,
+     214
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     508,
+     264
+    ]
+   },
+   "note": "piece 17"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     598,
+     240
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     569,
+     300
+    ]
+   },
+   "note": "piece 19: its foot comes out on a landing beyond the platform's outer edge (piece 8), taken as the platform edge. Its top is drawn just beyond the hall's east edge, past a short step (piece 18); taken from the hall's edge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     545,
+     261
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     474,
+     332
+    ]
+   },
+   "note": "piece 20: as piece 19"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     605,
+     245
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the shaft at the hall's east end, taken as the near platform's lift (my reading: its foot is drawn below the near platform); placed at the hall's east edge, above the platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     421,
+     268
+    ]
+   }
+  },
+  {
+   "name": "Islas Cíes",
+   "to": {
+    "floor": "l1",
+    "px": [
+     532,
+     105
+    ]
+   },
+   "note": "piece 13, the flight labelled Accés"
+  }
+ ]
+}

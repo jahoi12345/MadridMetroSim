@@ -1,0 +1,273 @@
+{
+ "station": "parque-de-los-estados",
+ "drawing_config": "scripts/drawings/parque-de-los-estados.json",
+ "note": "Authored from Albert's 2D drawing 'Parque de los Estados' (2024); no 3D model. Line 12 (MetroSur) with two side platforms; one vestibule over their west half: an L-shaped unpaid hall (pieces 1 and 0) on the north side, with the Avda. de los Estados stairs (piece 8) at its west end, the La Habana stairs (piece 7) at its north-east end and the street lift at its front; past the barriers the paid hall (piece 2) bridges the tracks. One flight from the paid hall down to each platform (north: piece 9, south: piece 10), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -6.6,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 84 px, 6.6 m at 12.8 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.27x the plan scale)"
+  },
+  "plat": {
+   "m": -13.4,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 87 px, 6.8 m below the hall at 12.8 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, paid hall and bridge over the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Arroyo Culebro, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     861.0,
+     457.5
+    ],
+    [
+     785.0,
+     428.5
+    ],
+    [
+     507.0,
+     321.5
+    ],
+    [
+     485.0,
+     311.5
+    ],
+    [
+     429.0,
+     291.5
+    ],
+    [
+     300.5,
+     241.0
+    ],
+    [
+     315.0,
+     227.5
+    ],
+    [
+     470.0,
+     287.5
+    ],
+    [
+     479.0,
+     281.5
+    ],
+    [
+     550.0,
+     309.5
+    ],
+    [
+     568.0,
+     290.5
+    ],
+    [
+     614.0,
+     307.5
+    ],
+    [
+     596.0,
+     335.5
+    ],
+    [
+     876.5,
+     443.0
+    ]
+   ],
+   "note": "the drawn platform's top face (piece 4: edge lines v = 0.3847 u + 106.8 and + 125.7 px, its east end edge, and the landing at the foot of stair 9); its west part, hidden under the hall, is run on to level with the south platform's west end"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Fuenlabrada Central, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     828.0,
+     495.5
+    ],
+    [
+     547.0,
+     387.5
+    ],
+    [
+     524.0,
+     413.5
+    ],
+    [
+     481.0,
+     397.5
+    ],
+    [
+     477.5,
+     394.0
+    ],
+    [
+     490.5,
+     380.0
+    ],
+    [
+     492.5,
+     375.0
+    ],
+    [
+     480.0,
+     360.5
+    ],
+    [
+     428.0,
+     340.5
+    ],
+    [
+     382.5,
+     325.0
+    ],
+    [
+     381,
+     352
+    ],
+    [
+     360,
+     346
+    ],
+    [
+     360,
+     315.6
+    ],
+    [
+     348.0,
+     311.5
+    ],
+    [
+     270.0,
+     281.5
+    ],
+    [
+     264.5,
+     278.0
+    ],
+    [
+     279.0,
+     264.5
+    ],
+    [
+     840.0,
+     480.5
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 3, 5 and 6: edge lines v = 0.3847 u + 158.1 and + 176.6 px, end edges, the landing at the foot of stair 10), filled where the hall, the front shaft and stair 10 are drawn in front; plus a small landing at the front shaft's foot, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     370,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's west edge, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     437,
+     204
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de los Estados",
+   "to": {
+    "floor": "hall",
+    "px": [
+     195,
+     216
+    ]
+   },
+   "note": "piece 8, into the unpaid hall's west end"
+  },
+  {
+   "name": "La Habana",
+   "to": {
+    "floor": "hall",
+    "px": [
+     387,
+     138
+    ]
+   },
+   "note": "piece 7, into the unpaid hall's north-east end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     319,
+     240
+    ]
+   },
+   "note": "the street lift at the unpaid hall's front edge (its foot hides the hall there; joined to the nearest drawn hall floor beside it)"
+  }
+ ]
+}

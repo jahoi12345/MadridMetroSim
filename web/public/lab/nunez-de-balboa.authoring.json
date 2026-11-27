@@ -1,0 +1,678 @@
+{
+ "station": "nunez-de-balboa",
+ "drawing_config": "scripts/drawings/nunez-de-balboa.json",
+ "note": "Authored from Albert's 2D drawing (Núñez de Balboa 2020); no 3D model. No published depths: all from the drawing (line 5 rails, stair slopes; line 9's drawn rails agree with its fitted depth to about 1 m). Line 5 under Juan Bravo with the Juan Bravo vestibule (Velázquez and Núñez de Balboa entrances) at its west end and a bridge over the tracks; a long passage from line 5's east end runs to a bridge over line 9's north end; line 9 under Príncipe de Vergara with the Marqués de Salamanca hall at its south end, reached by three long flights from the plaza. CRTM's 'Aparcamiento' (level -1, the car park's own access) is not drawn and is left out. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "v5",
+   "name": "Juan Bravo vestibule (turnstiles)",
+   "level": "v5",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "land5",
+   "name": "Landing between the vestibule flights",
+   "level": "land5",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "br5w",
+   "name": "West end of the bridge over line 5 (top of stair 21; not a piece)",
+   "level": "br5",
+   "px": [
+    [
+     2096,
+     292
+    ],
+    [
+     2124,
+     278
+    ],
+    [
+     2140,
+     286
+    ],
+    [
+     2112,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "br5",
+   "name": "Bridge over line 5's west end",
+   "level": "br5",
+   "pieces": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "lnd5w",
+   "name": "Landing between stairs 22 and 23 (not a piece)",
+   "level": "lnd5",
+   "px": [
+    [
+     2174,
+     331
+    ],
+    [
+     2197,
+     317
+    ],
+    [
+     2218,
+     324
+    ],
+    [
+     2192,
+     339
+    ]
+   ]
+  },
+  {
+   "id": "lnd5",
+   "name": "Landing beside line 5's west track end",
+   "level": "lnd5",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "L5-S",
+   "name": "Line 5 platform (side, south; Casa de Campo)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "L5-N",
+   "name": "Line 5 platform (side, north; Alameda de Osuna)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "pas",
+   "name": "Line 5 to line 9 passage and bridge over line 9",
+   "level": "pas",
+   "pieces": [
+    13
+   ]
+  },
+  {
+   "id": "L9-W",
+   "name": "Line 9 platform (side, west; Paco de Lucía)",
+   "level": "l9",
+   "line": "9",
+   "pieces": [
+    12
+   ]
+  },
+  {
+   "id": "L9-E",
+   "name": "Line 9 platform (side, east; Puerta de Arganda)",
+   "level": "l9",
+   "line": "9",
+   "pieces": [
+    14
+   ]
+  },
+  {
+   "id": "h9",
+   "name": "Marqués de Salamanca hall (turnstiles)",
+   "level": "h9",
+   "pieces": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "c9b",
+   "name": "Marqués de Salamanca middle corridor",
+   "level": "c9b",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "c9a",
+   "name": "Marqués de Salamanca entrance corridor",
+   "level": "c9a",
+   "pieces": [
+    2
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    7,
+    8
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "9",
+   "level": "l9",
+   "pieces": [
+    12,
+    14
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "v5",
+    "px": [
+     2278,
+     133
+    ]
+   },
+   "to": {
+    "floor": "land5",
+    "px": [
+     2219,
+     233
+    ]
+   },
+   "note": "pieces 17 and 18: one flight from the turnstile slab, passing under the entrance corridor"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "land5"
+   },
+   "to": {
+    "floor": "br5"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "br5w"
+   },
+   "to": {
+    "floor": "L5-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "br5"
+   },
+   "to": {
+    "floor": "lnd5w"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "lnd5w"
+   },
+   "to": {
+    "floor": "L5-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L5-S",
+    "px": [
+     1841,
+     453
+    ]
+   },
+   "to": {
+    "floor": "pas",
+    "px": [
+     1778,
+     602
+    ]
+   },
+   "note": "pieces 25 and 28: one flight, split where line 5's rail is drawn over it"
+  },
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "L5-N"
+   },
+   "to": {
+    "floor": "pas"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "pas",
+    "px": [
+     1178,
+     778
+    ]
+   },
+   "to": {
+    "floor": "L9-W",
+    "px": [
+     1147,
+     810
+    ]
+   },
+   "width": 2.5,
+   "note": "dark flight (not a piece) from the far platform's north end up to the bridge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "pas",
+    "px": [
+     1073,
+     833
+    ]
+   },
+   "to": {
+    "floor": "L9-E",
+    "px": [
+     1048,
+     858
+    ]
+   },
+   "width": 2.5,
+   "note": "dark flight (not a piece) from the near platform's north landing up to the bridge"
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "h9"
+   },
+   "to": {
+    "floor": "L9-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 29,
+   "from": {
+    "floor": "h9"
+   },
+   "to": {
+    "floor": "L9-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "c9b"
+   },
+   "to": {
+    "floor": "h9"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "c9a"
+   },
+   "to": {
+    "floor": "c9b"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Velázquez",
+   "to": {
+    "floor": "v5",
+    "px": [
+     2350,
+     86
+    ]
+   },
+   "note": "stair piece 15"
+  },
+  {
+   "name": "Núñez de Balboa",
+   "to": {
+    "floor": "v5",
+    "px": [
+     2165,
+     184
+    ]
+   },
+   "note": "side-on dark stair (not a piece)"
+  },
+  {
+   "name": "Pza. Marqués de Salamanca",
+   "to": {
+    "floor": "c9a",
+    "px": [
+     58,
+     157
+    ]
+   },
+   "note": "stair piece 16"
+  }
+ ],
+ "real_depths": {
+  "pas": {
+   "m": -24.93,
+   "source": "Depth validation 2026-11: -31.80 m rescaled to -24.93 m. Line 9 platforms 34 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); Line 5's 19 m there matches the graph). The Line 9 end (Marqués de Salamanca corridors and hall, the passage and Line 9) is raised 6.87 m, as the plaza stair's top sat ~6 m below the street. Before: from the drawing"
+  },
+  "l9": {
+   "m": -34.0,
+   "source": "Depth validation 2026-11: -40.87 m rescaled to -34.00 m. Line 9 platforms 34 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); Line 5's 19 m there matches the graph). The Line 9 end (Marqués de Salamanca corridors and hall, the passage and Line 9) is raised 6.87 m, as the plaza stair's top sat ~6 m below the street. Before: from the drawing"
+  },
+  "c9a": {
+   "m": -7.35,
+   "source": "Depth validation 2026-11: -14.22 m rescaled to -7.35 m. Line 9 platforms 34 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); Line 5's 19 m there matches the graph). The Line 9 end (Marqués de Salamanca corridors and hall, the passage and Line 9) is raised 6.87 m, as the plaza stair's top sat ~6 m below the street. Before: from the drawing"
+  },
+  "c9b": {
+   "m": -19.19,
+   "source": "Depth validation 2026-11: -26.06 m rescaled to -19.19 m. Line 9 platforms 34 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); Line 5's 19 m there matches the graph). The Line 9 end (Marqués de Salamanca corridors and hall, the passage and Line 9) is raised 6.87 m, as the plaza stair's top sat ~6 m below the street. Before: from the drawing"
+  },
+  "h9": {
+   "m": -26.37,
+   "source": "Depth validation 2026-11: -33.24 m rescaled to -26.37 m. Line 9 platforms 34 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); Line 5's 19 m there matches the graph). The Line 9 end (Marqués de Salamanca corridors and hall, the passage and Line 9) is raised 6.87 m, as the plaza stair's top sat ~6 m below the street. Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/nunez-de-balboa.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/nunez_de_balboa.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "v5",
+   "name": "Juan Bravo vestibule (line 5)",
+   "m": -4.16
+  },
+  {
+   "id": "land5",
+   "name": "Landing between the vestibule flights",
+   "m": -12.97
+  },
+  {
+   "id": "br5",
+   "name": "Bridge over line 5 (west end)",
+   "m": -14.95
+  },
+  {
+   "id": "lnd5",
+   "name": "Landing beside line 5's west track end",
+   "m": -17.29
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -19.47
+  },
+  {
+   "id": "pas",
+   "name": "Line 5 to line 9 passage and bridge over line 9",
+   "m": -24.93
+  },
+  {
+   "id": "l9",
+   "name": "Line 9 platforms",
+   "m": -34.0
+  },
+  {
+   "id": "c9a",
+   "name": "Marqués de Salamanca entrance corridor",
+   "m": -7.35
+  },
+  {
+   "id": "c9b",
+   "name": "Marqués de Salamanca middle corridor",
+   "m": -19.19
+  },
+  {
+   "id": "h9",
+   "name": "Marqués de Salamanca hall (line 9)",
+   "m": -26.37
+  }
+ ],
+ "entrance_names": [
+  "Velázquez",
+  "Núñez de Balboa",
+  "Aparcamiento",
+  "Pza. Marqués de Salamanca"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (v5 -> land5) start",
+   0.8
+  ],
+  [
+   "link 0 end",
+   1.7
+  ],
+  [
+   "link 1 (land5 -> br5) start",
+   1.4
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (br5w -> L5-S) start",
+   0.4
+  ],
+  [
+   "link 2 end",
+   0.9
+  ],
+  [
+   "link 3 (br5 -> lnd5w) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.4
+  ],
+  [
+   "link 4 (lnd5w -> L5-N) start",
+   0.6
+  ],
+  [
+   "link 4 end",
+   0.9
+  ],
+  [
+   "link 5 (L5-S -> pas) start",
+   0.7
+  ],
+  [
+   "link 5 end",
+   1.8
+  ],
+  [
+   "link 6 (L5-N -> pas) start",
+   1.8
+  ],
+  [
+   "link 6 end",
+   2.3
+  ],
+  [
+   "link 7 (pas -> L9-W) start",
+   0.4
+  ],
+  [
+   "link 7 end",
+   3.5
+  ],
+  [
+   "link 8 (pas -> L9-E) start",
+   1.4
+  ],
+  [
+   "link 8 end",
+   2.6
+  ],
+  [
+   "link 9 (h9 -> L9-W) start",
+   1.4
+  ],
+  [
+   "link 9 end",
+   1.4
+  ],
+  [
+   "link 10 (h9 -> L9-E) start",
+   1.3
+  ],
+  [
+   "link 10 end",
+   1.5
+  ],
+  [
+   "link 11 (c9b -> h9) start",
+   0.6
+  ],
+  [
+   "link 11 end",
+   0.9
+  ],
+  [
+   "link 12 (c9a -> c9b) start",
+   1.7
+  ],
+  [
+   "link 12 end",
+   2.2
+  ],
+  [
+   "entrance Velázquez",
+   0.8
+  ],
+  [
+   "entrance Núñez de Balboa",
+   0.9
+  ],
+  [
+   "entrance Pza. Marqués de Salamanca",
+   1.3
+  ]
+ ]
+}

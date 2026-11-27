@@ -1,0 +1,421 @@
+{
+ "station": "ventas",
+ "drawing_config": "scripts/drawings/ventas.json",
+ "note": "Authored from Albert's 2D drawing (Ventas 2020; no 3D model). All depths ASSUMED (see the drawing config's depth_note). Two street stairs ('Accés') lead to the hall; the paid side runs west over a bridge (piece 6) across Line 5's tracks, with one flight down to each Line 5 platform (pieces 14, 15). Short flights along the hall's south edge drop to a long passage (piece 1) that runs level into Line 5's east platform at its south end (modelled as a ramp) and north-east to a walkway (piece 0) with one flight down to each Line 2 platform (pieces 12, 13).",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall and bridge over Line 5",
+   "level": "hall",
+   "pieces": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "id": "corr",
+   "name": "Long passage and walkway to Line 2",
+   "level": "corr",
+   "pieces": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": "walkE",
+   "name": "End of the walkway over Line 2's tracks (above the far platform's flight)",
+   "level": "corr",
+   "px": [
+    [
+     741,
+     88
+    ],
+    [
+     776,
+     96
+    ],
+    [
+     785,
+     103
+    ],
+    [
+     767,
+     104
+    ],
+    [
+     746,
+     100
+    ]
+   ],
+   "note": "too small to be a piece; outlined by hand"
+  },
+  {
+   "id": "L5-W",
+   "name": "Line 5 platform (side, west in the drawing)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "L5-E",
+   "name": "Line 5 platform (side, east in the drawing, with the passage's end)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L2-F",
+   "name": "Line 2 platform (side, front in the drawing, with its access corridor)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L2-B",
+   "name": "Line 2 platform (side, back in the drawing)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    5,
+    9
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    7,
+    8
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "2",
+   "level": "l2",
+   "pieces": [
+    4,
+    5,
+    9
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L5-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L5-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     458,
+     150
+    ]
+   },
+   "to": {
+    "floor": "corr",
+    "px": [
+     463,
+     166
+    ]
+   },
+   "note": "one of four short flights along the hall's south edge (too small to be pieces)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     500,
+     131
+    ]
+   },
+   "to": {
+    "floor": "corr",
+    "px": [
+     505,
+     147
+    ]
+   },
+   "note": "another of the short flights"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "corr",
+    "px": [
+     345,
+     240
+    ]
+   },
+   "to": {
+    "floor": "L5-E",
+    "px": [
+     262,
+     300
+    ]
+   },
+   "width": 4,
+   "note": "the passage runs level into Line 5's east platform in the drawing; with the assumed depths it is a ramp down 4.5 m (the CAM remodelling page shows a 'rampa')"
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "L2-F"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "corr",
+    "px": [
+     730,
+     88
+    ]
+   },
+   "to": {
+    "floor": "walkE",
+    "px": [
+     746,
+     93
+    ]
+   },
+   "width": 3,
+   "note": "a short dark flight down from the walkway (piece 0); the walkway climbs over Line 2's tracks towards Las Rosas between dark flights that piece extraction misses, modelled level"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "walkE"
+   },
+   "to": {
+    "floor": "L2-B"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Plaza de Toros",
+   "crtm": [
+    19.42,
+    -34.95
+   ],
+   "to": {
+    "floor": "hall",
+    "px": [
+     385,
+     126
+    ]
+   },
+   "note": "west 'Accés' stair (piece 11)"
+  },
+  {
+   "name": "Plaza de Toros",
+   "crtm": [
+    27.13,
+    -17.23
+   ],
+   "to": {
+    "floor": "hall",
+    "px": [
+     477,
+     98
+    ]
+   },
+   "note": "east 'Accés' stair (piece 10)"
+  }
+ ],
+ "authored_path": "scripts/authored/ventas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ventas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Hall (Plaza de Toros), with the bridge over Line 5",
+   "m": -5.0
+  },
+  {
+   "id": "corr",
+   "name": "Long ramped passage between the lines",
+   "m": -6.5
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -11.0
+  },
+  {
+   "id": "l2",
+   "name": "Line 2 platforms",
+   "m": -9.0
+  }
+ ],
+ "entrance_names": [
+  "Plaza de Toros",
+  "Plaza de Toros"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L5-W) start",
+   1.4
+  ],
+  [
+   "link 0 end",
+   1.5
+  ],
+  [
+   "link 1 (hall -> L5-E) start",
+   1.5
+  ],
+  [
+   "link 1 end",
+   1.5
+  ],
+  [
+   "link 2 (hall -> corr) start",
+   0.3
+  ],
+  [
+   "link 2 end",
+   0.4
+  ],
+  [
+   "link 3 (hall -> corr) start",
+   1.1
+  ],
+  [
+   "link 3 end",
+   0.3
+  ],
+  [
+   "link 4 (corr -> L5-E) start",
+   0.2
+  ],
+  [
+   "link 4 end",
+   0.5
+  ],
+  [
+   "link 5 (corr -> L2-F) start",
+   0.9
+  ],
+  [
+   "link 5 end",
+   1.1
+  ],
+  [
+   "link 6 (corr -> walkE) start",
+   0.9
+  ],
+  [
+   "link 6 end",
+   0.2
+  ],
+  [
+   "link 7 (walkE -> L2-B) start",
+   0.4
+  ],
+  [
+   "link 7 end",
+   0.6
+  ],
+  [
+   "entrance Plaza de Toros",
+   0.8
+  ],
+  [
+   "entrance Plaza de Toros",
+   0.8
+  ]
+ ]
+}

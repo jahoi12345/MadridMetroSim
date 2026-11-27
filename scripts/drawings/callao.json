@@ -1,0 +1,50 @@
+{
+  "station_file": "frontend/lab/callao.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/callao.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": ["3", "5"],
+  "track_colours": {"3": [252, 204, 0], "5": [112, 200, 52]},
+  "depth_mode": "remap",
+  "blank": [
+    [250, 295, 330, 340], [30, 112, 48, 132], [788, 365, 806, 385], [1018, 178, 1036, 196], [428, 414, 446, 433],
+    [648, 150, 726, 225], [445, 268, 475, 302],
+    [622, 236, 650, 262], [650, 250, 680, 280], [680, 266, 710, 297], [710, 284, 740, 314], [740, 302, 770, 330], [770, 320, 800, 350], [800, 338, 830, 362]
+  ],
+  "blank_note": "legend badges, the yellow escalator steps (L3's colour), and Line 3's tunnel beyond the platforms (it bends away from the platform axis)",
+  "entrances_px": [
+    {"name": "Palacio de la Prensa", "px": [530, 48]},
+    {"name": "Gran Vía", "px": [950, 62]},
+    {"name": "Plaza de Callao", "px": [765, 128]},
+    {"name": "Ascensor", "crtm": [-11.84, 1.04], "px": [740, 119]},
+    {"name": "Ascensor", "crtm": [-82.0, -1.7], "px": [412, 190], "note": "Jacometrezo lift at OSM's position (node 4622569440): CRTM's (-40.9, 3.8) is ~40 m east of where the drawing and OSM put it"}
+  ],
+  "entrances_note": "Centro Comercial and Jacometrezo are left out of the fit: Centro Comercial's drawn stair is cut short ~28 m from CRTM's point; Jacometrezo's CRTM point disagrees with the drawing and OSM",
+  "street_px": {"entrance": "Ascensor", "crtm": [-11.84, 1.04], "y_px": 119, "note": "top of the Plaza de Callao lift"},
+  "levels": {
+    "street": {"name": "Street"},
+    "vest": {"name": "Upper vestibules (Palacio de la Prensa, Plaza de Callao, Gran Vía)"},
+    "l3": {"name": "Callao hall and Line 3 platforms", "track": "3"},
+    "w1": {"name": "Jacometrezo hall"},
+    "w2": {"name": "Passage to Line 5"},
+    "l5": {"name": "Line 5 platforms", "track": "5"}
+  },
+  "crtm_levels": {"-1": "vest", "-2": "l3"},
+  "lifts": [
+    {"x_px": [732, 748], "top_px": 119, "bottom_px": 233, "top": "street", "bottom": "l3", "weight": 1, "note": "Plaza de Callao lift"},
+    {"x_px": [402, 422], "top_px": 190, "bottom_px": 346, "top": "street", "bottom": "w1", "weight": 1, "note": "Jacometrezo lift"},
+    {"x_px": [602, 620], "top_px": 112, "bottom_px": 263, "top": "vest", "bottom": "l5", "weight": 1, "note": "from the Palacio de la Prensa vestibule (piece 1) to the corridor behind Line 5's far platform"},
+    {"x_px": [516, 534], "top_px": 231, "bottom_px": 386, "top": "l3", "bottom": "l5", "weight": 1, "note": "Line 3 near platform to Line 5"},
+    {"x_px": [552, 570], "top_px": 261, "bottom_px": 407, "top": "l3", "bottom": "l5", "weight": 1, "note": "Line 3 near platform to Line 5 near platform"},
+    {"x_px": [762, 775], "top_px": 240, "bottom_px": 394, "top": "l3", "bottom": "l5", "weight": 1, "note": "hall to Line 5's near-side passage"}
+  ],
+  "depth_anchors": [
+    {"level": "l3", "m": -9, "weight": 1, "source": "Not station-specific: UPM thesis pp. 16-17 gives about 9 m average depth for Madrid stations built 1919-1944 (Callao's Line 3 opened 1941; Wikipedia ES says the station lies close to the surface, so its vestibule is beside the Line 3 platform). No published depth for Callao was found. Line 5 then comes out about -21 m, inside the thesis's 18-25 m for 1945-1995 stations (Line 5 here opened 1968)."}
+  ],
+  "floors": {},
+  "stairs": [
+    {"comp": 24, "top": "l3", "bottom": "w1"},
+    {"comp": 25, "top": "w1", "bottom": "w2"},
+    {"comp": 26, "top": "w2", "bottom": "l5"}
+  ],
+  "exits": []
+}

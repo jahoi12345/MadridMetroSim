@@ -1,0 +1,143 @@
+{
+ "station_file": "frontend/lab/jarama.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/jarama.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   379,
+   99,
+   417,
+   137
+  ],
+  [
+   855,
+   118,
+   873,
+   137
+  ],
+  [
+   24,
+   387,
+   42,
+   405
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    758,
+    92
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "control point: platforms' west end",
+   "crtm": [
+    0.9,
+    -97.39
+   ],
+   "px": [
+    216,
+    372
+   ],
+   "note": "45 m from the mean of CRTM's two platform points along CRTM's track; the drawn platforms' far ends"
+  },
+  {
+   "name": "control point: platforms' east end",
+   "crtm": [
+    24.17,
+    -10.44
+   ],
+   "px": [
+    670,
+    232
+   ],
+   "note": "45 m the other way; where the drawn platforms end at the tunnel mouth under the hall"
+  }
+ ],
+ "entrances_note": "North points left. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the long flight (piece 6) rising from the unpaid hall's east end, labelled Accés at its top, is the Plaza de Guernica stairs. The stair's drawn top is cut short, so it is not used in the fit. Instead the platforms' ends are control points: MetroEste platforms are 90 m (es.wikipedia, Línea 7), and CRTM's platform points sit near the middle of their platforms at the other authored stations (33-78% along, mostly ~50%).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 92,
+  "note": "top of the street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    750,
+    767
+   ],
+   "top_px": 92,
+   "bottom_px": 171,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor), to the unpaid hall: 79 px drawn. Unweighted: against the rails (through CRTM's lift position) it pulls the platform level off the drawn rails"
+  },
+  {
+   "x_px": [
+    576,
+    594
+   ],
+   "top_px": 212,
+   "bottom_px": 305,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the west platform"
+  },
+  {
+   "x_px": [
+    496,
+    514
+   ],
+   "top_px": 117,
+   "bottom_px": 142,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the east platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -11.6,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/jarama.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth (MetroEste, opened May 2007). Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 93 px above the platforms). Real depths are set in scripts/authored/jarama.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (14.8 px/m, 2.3x the plan scale; Albert usually stretches ~2.08x).",
+ "floors": {},
+ "exits": []
+}

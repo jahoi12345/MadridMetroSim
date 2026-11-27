@@ -1,0 +1,151 @@
+{
+ "station_file": "frontend/lab/buenos-aires.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/buenos_aires.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   693,
+   300,
+   732,
+   338
+  ],
+  [
+   93,
+   300,
+   113,
+   320
+  ],
+  [
+   840,
+   530,
+   860,
+   550
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Pío Felipe",
+   "px": [
+    112,
+    38
+   ],
+   "note": "north Accés: top of flight 7"
+  },
+  {
+   "name": "Buenos Aires",
+   "px": [
+    30,
+    130
+   ],
+   "note": "west Accés: top of flight 9"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    144.03,
+    22.74
+   ],
+   "px": [
+    800,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east end (drawn u 800, between the two platforms' ends) placed 45 m east of a 90 m platform centred 15 m west of CRTM's platform points' midpoint, along CRTM's platform direction"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    54.59,
+    12.62
+   ],
+   "px": [
+    353,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  }
+ ],
+ "entrances_note": "North points up. One vestibule at the west end with two Accés; the upper one (flight 7) is Pío Felipe, the lower (flight 9) Buenos Aires, as CRTM's and OSM's points are (north and south of the avenue). Both Accés are at one end and the track is straight, so the free fit left the plan scale loose (platforms 133 m, 26 m apart). Two platform-end control points fix it: 90 m platforms centred 15 m west of CRTM's platform points' midpoint, the one place where they and both Accés agree (0.3 m); the view comes out at a 26° tilt.",
+ "street_px": {
+  "entrance": "Pío Felipe",
+  "y_px": 38,
+  "note": "top of flight 7"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "l0": {
+   "name": "Pío Felipe Accés landing"
+  },
+  "l2": {
+   "name": "Buenos Aires Accés landing"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mid": {
+   "name": "Intermediate ring over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "l0"
+  },
+  {
+   "comp": 8,
+   "top": "l0",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "l2"
+  },
+  {
+   "comp": 11,
+   "top": "l2",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "mid"
+  },
+  {
+   "comp": 12,
+   "top": "mid",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "mid",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/buenos-aires.json (real_depths): platforms 18 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

@@ -1,0 +1,650 @@
+{
+ "station": "callao",
+ "drawing_config": "scripts/drawings/callao.json",
+ "note": "Authored from Albert's 2D drawing (Callao 2021; no 3D model). Depths: Line 3 anchored at the 1919-1944 era average of about 9 m (no published depth for Callao); the rest scale from the drawing.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Callao hall (beside Line 3's far platform)",
+   "level": "l3",
+   "pieces": [
+    0,
+    11
+   ]
+  },
+  {
+   "id": "vest_prensa",
+   "name": "Palacio de la Prensa vestibule",
+   "level": "vest",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "vest_callao",
+   "name": "Plaza de Callao vestibule",
+   "level": "vest",
+   "pieces": [
+    5,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "vest_gv",
+   "name": "Gran Vía access passage",
+   "level": "vest",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "jaco",
+   "name": "Jacometrezo hall",
+   "level": "w1",
+   "pieces": [
+    14,
+    17
+   ]
+  },
+  {
+   "id": "w2",
+   "name": "Passage to Line 5",
+   "level": "w2",
+   "pieces": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "l5_far_side",
+   "name": "Line 5 far-side corridors",
+   "level": "l5",
+   "pieces": [
+    15,
+    16,
+    8
+   ]
+  },
+  {
+   "id": "l5_near_side",
+   "name": "Line 5 near-side passage",
+   "level": "l5",
+   "pieces": [
+    18,
+    12
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "3",
+   "level": "l3",
+   "pieces": [
+    3,
+    9,
+    13,
+    6,
+    10
+   ],
+   "max_width": 4
+  },
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    15,
+    16,
+    8,
+    18,
+    12
+   ],
+   "max_width": 4
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "jaco"
+   },
+   "note": "escalator from the hall at the far platform's east end down over the tracks to the Jacometrezo hall"
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "jaco"
+   },
+   "to": {
+    "floor": "w2"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "w2"
+   },
+   "to": {
+    "floor": "l5_near_side"
+   },
+   "note": "lands on the near-side passage at the west end of Line 5's near platform (L5-low)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest_callao",
+    "px": [
+     664,
+     165
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     660,
+     196
+    ]
+   },
+   "note": "yellow escalator (not a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest_callao",
+    "px": [
+     712,
+     190
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     720,
+     223
+    ]
+   },
+   "note": "yellow escalator (not a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest_prensa",
+    "px": [
+     667,
+     137
+    ]
+   },
+   "to": {
+    "floor": "vest_callao",
+    "px": [
+     688,
+     162
+    ]
+   },
+   "note": "short pink flight (too small to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest_gv",
+    "px": [
+     812,
+     146
+    ]
+   },
+   "to": {
+    "floor": "vest_callao",
+    "px": [
+     772,
+     168
+    ]
+   },
+   "note": "small flight and landing (793-812,142-155) from the Gran Vía passage"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall",
+    "px": [
+     630,
+     226
+    ]
+   },
+   "to": {
+    "floor": "L3-high",
+    "px": [
+     585,
+     247
+    ]
+   },
+   "width": 3,
+   "note": "underpass (paso inferior) from the hall to the near platform's east end, via piece 11 and the short pink flight"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "l5_far_side",
+    "px": [
+     770,
+     282
+    ]
+   },
+   "to": {
+    "floor": "l5_near_side",
+    "px": [
+     830,
+     345
+    ]
+   },
+   "note": "dark flight drawn across the tracks (not a piece): the crossing between Line 5's platforms, modelled level"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest_prensa",
+    "px": [
+     611,
+     116
+    ]
+   },
+   "to": {
+    "floor": "l5_far_side"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L3-high",
+    "px": [
+     525,
+     234
+    ]
+   },
+   "to": {
+    "floor": "L5-high"
+   },
+   "note": "foot hidden; drawn just west of the far platform's drawn end"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L3-high",
+    "px": [
+     561,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L5-low"
+   },
+   "note": "top drawn just past the near platform's east end"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     768,
+     240
+    ]
+   },
+   "to": {
+    "floor": "l5_near_side"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Palacio de la Prensa",
+   "to": {
+    "floor": "vest_prensa",
+    "px": [
+     598,
+     124
+    ]
+   }
+  },
+  {
+   "name": "Gran Vía",
+   "to": {
+    "floor": "vest_gv",
+    "px": [
+     885,
+     128
+    ]
+   }
+  },
+  {
+   "name": "Plaza de Callao",
+   "to": {
+    "floor": "vest_callao",
+    "px": [
+     760,
+     160
+    ]
+   }
+  },
+  {
+   "name": "Centro Comercial",
+   "to": {
+    "floor": "vest_callao",
+    "px": [
+     795,
+     192
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    -11.84,
+    1.04
+   ],
+   "to": {
+    "floor": "hall",
+    "px": [
+     740,
+     232
+    ]
+   }
+  },
+  {
+   "name": "Jacometrezo",
+   "crtm": [
+    -63.3,
+    -0.4
+   ],
+   "to": {
+    "floor": "jaco",
+    "px": [
+     452,
+     292
+    ]
+   },
+   "note": "street point from OSM (node 265983582); CRTM's is ~24 m east, where the drawing has no stairs"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    -82.0,
+    -1.7
+   ],
+   "to": {
+    "floor": "jaco",
+    "px": [
+     412,
+     336
+    ]
+   },
+   "note": "Jacometrezo lift at OSM's position (node 4622569440), matching the drawing"
+  }
+ ],
+ "authored_path": "scripts/authored/callao.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/callao.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "vest",
+   "name": "Upper vestibules (Palacio de la Prensa, Plaza de Callao, Gran Vía)",
+   "m": -7.83
+  },
+  {
+   "id": "l3",
+   "name": "Callao hall and Line 3 platforms",
+   "m": -9.0
+  },
+  {
+   "id": "w1",
+   "name": "Jacometrezo hall",
+   "m": -14.39
+  },
+  {
+   "id": "w2",
+   "name": "Passage to Line 5",
+   "m": -18.08
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -21.71
+  }
+ ],
+ "entrance_names": [
+  "Centro Comercial",
+  "Plaza de Callao",
+  "Gran Vía",
+  "Palacio de la Prensa",
+  "Jacometrezo",
+  "Ascensor",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> jaco) start",
+   2.5
+  ],
+  [
+   "link 0 end",
+   1.4
+  ],
+  [
+   "link 1 (jaco -> w2) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   1.2
+  ],
+  [
+   "link 2 (w2 -> l5_near_side) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   1.1
+  ],
+  [
+   "link 3 (vest_callao -> hall) start",
+   0.3
+  ],
+  [
+   "link 3 end",
+   0.3
+  ],
+  [
+   "link 4 (vest_callao -> hall) start",
+   1.2
+  ],
+  [
+   "link 4 end",
+   1.0
+  ],
+  [
+   "link 5 (vest_prensa -> vest_callao) start",
+   3.3
+  ],
+  [
+   "link 5 end",
+   0.7
+  ],
+  [
+   "link 6 (vest_gv -> vest_callao) start",
+   0.5
+  ],
+  [
+   "link 6 end",
+   0.5
+  ],
+  [
+   "link 7 (hall -> L3-high) start",
+   0.6
+  ],
+  [
+   "link 7 end",
+   3.1
+  ],
+  [
+   "link 8 (l5_far_side -> l5_near_side) start",
+   1.9
+  ],
+  [
+   "link 8 end",
+   2.0
+  ],
+  [
+   "link 9 (vest_prensa -> l5_far_side) start",
+   1.0
+  ],
+  [
+   "link 9 lift foot",
+   0.0
+  ],
+  [
+   "link 10 (L3-high -> L5-high) start",
+   2.9
+  ],
+  [
+   "link 10 lift foot",
+   9.9
+  ],
+  [
+   "link 11 (L3-high -> L5-low) start",
+   8.5
+  ],
+  [
+   "link 11 lift foot",
+   1.5
+  ],
+  [
+   "link 12 (hall -> l5_near_side) start",
+   5.5
+  ],
+  [
+   "link 12 lift foot",
+   0.0
+  ],
+  [
+   "entrance Palacio de la Prensa",
+   0.2
+  ],
+  [
+   "entrance Gran Vía",
+   0.3
+  ],
+  [
+   "entrance Plaza de Callao",
+   0.5
+  ],
+  [
+   "entrance Centro Comercial",
+   0.6
+  ],
+  [
+   "entrance Ascensor",
+   2.5
+  ],
+  [
+   "entrance Jacometrezo",
+   0.3
+  ],
+  [
+   "entrance Ascensor",
+   2.3
+  ]
+ ]
+}

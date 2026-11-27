@@ -1,0 +1,241 @@
+{
+  "station_file": "frontend/lab/legazpi.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/legazpi.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "3",
+    "6"
+  ],
+  "blank": [
+    [
+      95,
+      205,
+      140,
+      245
+    ],
+    [
+      985,
+      178,
+      1085,
+      208
+    ],
+    [
+      1180,
+      185,
+      1275,
+      240
+    ],
+    [
+      100,
+      298,
+      132,
+      322
+    ],
+    [
+      775,
+      262,
+      802,
+      287
+    ],
+    [
+      970,
+      268,
+      998,
+      295
+    ],
+    [
+      1515,
+      588,
+      1545,
+      615
+    ],
+    [
+      600,
+      255,
+      720,
+      285
+    ]
+  ],
+  "entrances_px": {
+    "Beata María Ana de Jesús": [
+      37,
+      213
+    ],
+    "Plaza de Legazpi": [
+      970,
+      132
+    ],
+    "Plaza de Legazpi esquina Bolivar": [
+      1041,
+      55
+    ]
+  },
+  "entrances_note": "North arrow points left: the left Accés is Beata María Ana de Jesús (north vestibule, straight to the line 3 platforms); of the two Accés at Plaza de Legazpi, the top one (stair piece 11, furthest east) is Bolívar and the dark one Plaza de Legazpi. CRTM's 'Ascensor' is not drawn (drawing dated 2020)",
+  "street_px": {
+    "entrance": "Plaza de Legazpi esquina Bolivar",
+    "y_px": 55
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "beata": {
+      "name": "Beata María Ana de Jesús vestibule"
+    },
+    "hall": {
+      "name": "South vestibule, corridor and line 3 platforms",
+      "track": "3"
+    },
+    "pas": {
+      "name": "Passage under line 3 and bridge over line 6"
+    },
+    "l6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "hall",
+    "-3": "l6"
+  },
+  "lifts": [],
+  "depth_anchors": [],
+  "depth_note": "No published depth found (CRTM Plan de Intercambiadores 2009 covers only the proposed bus interchange; Wikipedia gives none). Depths come from the drawing: rails and stair slopes only, no lift shafts drawn.",
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 11,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 12,
+      "top": "hall",
+      "bottom": "pas"
+    },
+    {
+      "comp": 13,
+      "top": "hall",
+      "bottom": "pas"
+    },
+    {
+      "comp": 15,
+      "top": "pas",
+      "bottom": "l6"
+    },
+    {
+      "px": [
+        [
+          37,
+          213
+        ],
+        [
+          78,
+          258
+        ]
+      ],
+      "top": "street",
+      "bottom": "beata",
+      "width": 3,
+      "note": "Beata entrance stair, side-on"
+    },
+    {
+      "px": [
+        [
+          970,
+          132
+        ],
+        [
+          990,
+          182
+        ]
+      ],
+      "top": "street",
+      "bottom": "hall",
+      "width": 3,
+      "note": "Plaza de Legazpi stair, dark underside"
+    },
+    {
+      "px": [
+        [
+          1378,
+          282
+        ],
+        [
+          1318,
+          356
+        ]
+      ],
+      "top": "pas",
+      "bottom": "l6",
+      "width": 3,
+      "note": "dark flight from the bridge to the far line 6 platform"
+    },
+    {
+      "px": [
+        [
+          175,
+          238
+        ],
+        [
+          240,
+          328
+        ]
+      ],
+      "top": "beata",
+      "bottom": "hall",
+      "width": 3,
+      "note": "north vestibule down to the line 3 platforms' north end, seen side-on"
+    },
+    {
+      "px": [
+        [
+          628,
+          298
+        ],
+        [
+          676,
+          372
+        ]
+      ],
+      "top": "hall",
+      "bottom": "pas",
+      "width": 3,
+      "note": "near line 3 platform down to the passage (green arrows)"
+    },
+    {
+      "px": [
+        [
+          700,
+          292
+        ],
+        [
+          748,
+          368
+        ]
+      ],
+      "top": "hall",
+      "bottom": "pas",
+      "width": 3,
+      "note": "near line 3 platform down to the passage (green arrows)"
+    },
+    {
+      "px": [
+        [
+          758,
+          262
+        ],
+        [
+          828,
+          356
+        ]
+      ],
+      "top": "hall",
+      "bottom": "pas",
+      "width": 3,
+      "note": "far line 3 platform's south end down to the passage (dark flight beside stair piece 14)"
+    }
+  ],
+  "exits": []
+}

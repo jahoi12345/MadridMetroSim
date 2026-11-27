@@ -1,0 +1,230 @@
+{
+ "station": "casa-de-campo",
+ "drawing_config": "scripts/drawings/casa-de-campo.json",
+ "note": "Authored from Albert's 2D drawing (Casa de Campo 2020); no 3D model. Three tracks and two platforms: line 5's terminal track runs between line 10's two, so each platform has line 10 on its outer face and line 5 on its inner face (change by crossing the platform). One vestibule at the north-east end, over both platforms, with a well holding the two flights down (one to each platform) and a lift to each platform; the street lift and the Camino de Campamento stair come into it. No published depths: from the drawing's rails and flights.",
+ "floors": [
+  {
+   "id": "vest",
+   "name": "Vestibule (Camino de Campamento)",
+   "level": "vest",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L10-n",
+   "name": "North platform: line 10 side (towards Tres Olivos)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L5-n",
+   "name": "North platform: line 5 side",
+   "level": "plat",
+   "line": "5",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L5-s",
+   "name": "South platform: line 5 side",
+   "level": "plat",
+   "line": "5",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L10-s",
+   "name": "South platform: line 10 side (towards Puerta del Sur)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "s-end",
+   "name": "South platform's east end, behind the lift shaft (landing of the right flight)",
+   "level": "plat",
+   "px": [
+    [
+     710,
+     220
+    ],
+    [
+     732,
+     232
+    ],
+    [
+     713,
+     243
+    ],
+    [
+     710,
+     243
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     733,
+     126
+    ]
+   },
+   "to": {
+    "floor": "L10-n",
+    "px": [
+     683,
+     208
+    ]
+   },
+   "note": "left flight in the vestibule's well (piece 5); its foot is hidden behind the south lift shaft, on the north platform's east end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     770,
+     144
+    ]
+   },
+   "to": {
+    "floor": "s-end",
+    "px": [
+     720,
+     230
+    ]
+   },
+   "note": "right flight: its top (piece 6) shows in the well, it passes under the vestibule's front slab and lands (piece 7) on the south platform's east end"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "s-end",
+    "px": [
+     712,
+     238
+    ]
+   },
+   "to": {
+    "floor": "L10-s",
+    "px": [
+     688,
+     250
+    ]
+   },
+   "width": 2.5,
+   "note": "behind the south lift shaft, along the platform to its east end (hidden by the shaft)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     665,
+     148
+    ]
+   },
+   "to": {
+    "floor": "L10-n",
+    "px": [
+     651,
+     222
+    ]
+   },
+   "note": "shaft stands at the vestibule's west corner, over the north platform's back edge"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     712,
+     181
+    ]
+   },
+   "to": {
+    "floor": "L10-s",
+    "px": [
+     699,
+     250
+    ]
+   },
+   "note": "shaft stands at the vestibule's front (south) edge, over the south platform's back edge"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L10-n",
+    "px": [
+     450,
+     330
+    ]
+   },
+   "to": {
+    "floor": "L5-n",
+    "px": [
+     450,
+     330
+    ]
+   },
+   "width": 6,
+   "note": "same platform, line 10 face to line 5 face"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L10-s",
+    "px": [
+     470,
+     360
+    ]
+   },
+   "to": {
+    "floor": "L5-s",
+    "px": [
+     470,
+     360
+    ]
+   },
+   "width": 6,
+   "note": "same platform, line 10 face to line 5 face"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "vest",
+    "px": [
+     826,
+     136
+    ]
+   }
+  },
+  {
+   "name": "Camino de Campamento s/n",
+   "to": {
+    "floor": "vest",
+    "px": [
+     866,
+     138
+    ]
+   }
+  }
+ ]
+}

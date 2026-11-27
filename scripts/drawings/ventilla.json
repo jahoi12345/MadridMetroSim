@@ -1,0 +1,1822 @@
+{
+ "station_file": "scripts/drawings/ventilla.station.json",
+ "station_file_note": "frontend/lab/ventilla.json with each track given a vertex every 5 m (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ventilla.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   53,
+   226,
+   69,
+   242
+  ],
+  [
+   677,
+   248,
+   713,
+   284
+  ],
+  [
+   900,
+   497,
+   916,
+   513
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "platform line 0",
+   "crtm": [
+    16.04,
+    -18.88
+   ],
+   "px": [
+    281.5,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 0",
+   "crtm": [
+    16.04,
+    -58.88
+   ],
+   "px": [
+    281.5,
+    0
+   ]
+  },
+  {
+   "name": "platform line 1",
+   "crtm": [
+    14.88,
+    -19.82
+   ],
+   "px": [
+    288.7,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 1",
+   "crtm": [
+    14.88,
+    -59.82
+   ],
+   "px": [
+    288.7,
+    0
+   ]
+  },
+  {
+   "name": "platform line 2",
+   "crtm": [
+    13.72,
+    -20.76
+   ],
+   "px": [
+    295.91,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 2",
+   "crtm": [
+    13.72,
+    -60.76
+   ],
+   "px": [
+    295.91,
+    0
+   ]
+  },
+  {
+   "name": "platform line 3",
+   "crtm": [
+    12.56,
+    -21.71
+   ],
+   "px": [
+    303.11,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 3",
+   "crtm": [
+    12.56,
+    -61.71
+   ],
+   "px": [
+    303.11,
+    0
+   ]
+  },
+  {
+   "name": "platform line 4",
+   "crtm": [
+    11.4,
+    -22.65
+   ],
+   "px": [
+    310.32,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 4",
+   "crtm": [
+    11.4,
+    -62.65
+   ],
+   "px": [
+    310.32,
+    0
+   ]
+  },
+  {
+   "name": "platform line 5",
+   "crtm": [
+    10.24,
+    -23.59
+   ],
+   "px": [
+    317.52,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 5",
+   "crtm": [
+    10.24,
+    -63.59
+   ],
+   "px": [
+    317.52,
+    0
+   ]
+  },
+  {
+   "name": "platform line 6",
+   "crtm": [
+    9.08,
+    -24.53
+   ],
+   "px": [
+    324.72,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 6",
+   "crtm": [
+    9.08,
+    -64.53
+   ],
+   "px": [
+    324.72,
+    0
+   ]
+  },
+  {
+   "name": "platform line 7",
+   "crtm": [
+    7.92,
+    -25.47
+   ],
+   "px": [
+    331.93,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 7",
+   "crtm": [
+    7.92,
+    -65.47
+   ],
+   "px": [
+    331.93,
+    0
+   ]
+  },
+  {
+   "name": "platform line 8",
+   "crtm": [
+    6.76,
+    -26.41
+   ],
+   "px": [
+    339.13,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 8",
+   "crtm": [
+    6.76,
+    -66.41
+   ],
+   "px": [
+    339.13,
+    0
+   ]
+  },
+  {
+   "name": "platform line 9",
+   "crtm": [
+    5.6,
+    -27.35
+   ],
+   "px": [
+    346.34,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 9",
+   "crtm": [
+    5.6,
+    -67.35
+   ],
+   "px": [
+    346.34,
+    0
+   ]
+  },
+  {
+   "name": "platform line 10",
+   "crtm": [
+    4.44,
+    -28.29
+   ],
+   "px": [
+    353.54,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 10",
+   "crtm": [
+    4.44,
+    -68.29
+   ],
+   "px": [
+    353.54,
+    0
+   ]
+  },
+  {
+   "name": "platform line 11",
+   "crtm": [
+    3.28,
+    -29.23
+   ],
+   "px": [
+    360.74,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 11",
+   "crtm": [
+    3.28,
+    -69.23
+   ],
+   "px": [
+    360.74,
+    0
+   ]
+  },
+  {
+   "name": "platform line 12",
+   "crtm": [
+    2.12,
+    -30.17
+   ],
+   "px": [
+    367.95,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 12",
+   "crtm": [
+    2.12,
+    -70.17
+   ],
+   "px": [
+    367.95,
+    0
+   ]
+  },
+  {
+   "name": "platform line 13",
+   "crtm": [
+    0.96,
+    -31.11
+   ],
+   "px": [
+    375.15,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 13",
+   "crtm": [
+    0.96,
+    -71.11
+   ],
+   "px": [
+    375.15,
+    0
+   ]
+  },
+  {
+   "name": "platform line 14",
+   "crtm": [
+    -0.2,
+    -32.05
+   ],
+   "px": [
+    382.35,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 14",
+   "crtm": [
+    -0.2,
+    -72.05
+   ],
+   "px": [
+    382.35,
+    0
+   ]
+  },
+  {
+   "name": "platform line 15",
+   "crtm": [
+    -1.36,
+    -33.0
+   ],
+   "px": [
+    389.56,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 15",
+   "crtm": [
+    -1.36,
+    -73.0
+   ],
+   "px": [
+    389.56,
+    0
+   ]
+  },
+  {
+   "name": "platform line 16",
+   "crtm": [
+    -2.52,
+    -33.94
+   ],
+   "px": [
+    396.76,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 16",
+   "crtm": [
+    -2.52,
+    -73.94
+   ],
+   "px": [
+    396.76,
+    0
+   ]
+  },
+  {
+   "name": "platform line 17",
+   "crtm": [
+    -3.68,
+    -34.88
+   ],
+   "px": [
+    403.97,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 17",
+   "crtm": [
+    -3.68,
+    -74.88
+   ],
+   "px": [
+    403.97,
+    0
+   ]
+  },
+  {
+   "name": "platform line 18",
+   "crtm": [
+    -4.84,
+    -35.82
+   ],
+   "px": [
+    411.17,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 18",
+   "crtm": [
+    -4.84,
+    -75.82
+   ],
+   "px": [
+    411.17,
+    0
+   ]
+  },
+  {
+   "name": "platform line 19",
+   "crtm": [
+    -6.0,
+    -36.76
+   ],
+   "px": [
+    418.37,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 19",
+   "crtm": [
+    -6.0,
+    -76.76
+   ],
+   "px": [
+    418.37,
+    0
+   ]
+  },
+  {
+   "name": "platform line 20",
+   "crtm": [
+    -7.16,
+    -37.7
+   ],
+   "px": [
+    425.58,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 20",
+   "crtm": [
+    -7.16,
+    -77.7
+   ],
+   "px": [
+    425.58,
+    0
+   ]
+  },
+  {
+   "name": "platform line 21",
+   "crtm": [
+    -8.32,
+    -38.64
+   ],
+   "px": [
+    432.78,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 21",
+   "crtm": [
+    -8.32,
+    -78.64
+   ],
+   "px": [
+    432.78,
+    0
+   ]
+  },
+  {
+   "name": "platform line 22",
+   "crtm": [
+    -9.48,
+    -39.58
+   ],
+   "px": [
+    439.99,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 22",
+   "crtm": [
+    -9.48,
+    -79.58
+   ],
+   "px": [
+    439.99,
+    0
+   ]
+  },
+  {
+   "name": "platform line 23",
+   "crtm": [
+    -10.64,
+    -40.52
+   ],
+   "px": [
+    447.19,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 23",
+   "crtm": [
+    -10.64,
+    -80.52
+   ],
+   "px": [
+    447.19,
+    0
+   ]
+  },
+  {
+   "name": "platform line 24",
+   "crtm": [
+    -11.8,
+    -41.46
+   ],
+   "px": [
+    454.39,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 24",
+   "crtm": [
+    -11.8,
+    -81.46
+   ],
+   "px": [
+    454.39,
+    0
+   ]
+  },
+  {
+   "name": "platform line 25",
+   "crtm": [
+    -12.96,
+    -42.4
+   ],
+   "px": [
+    461.6,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 25",
+   "crtm": [
+    -12.96,
+    -82.4
+   ],
+   "px": [
+    461.6,
+    0
+   ]
+  },
+  {
+   "name": "platform line 26",
+   "crtm": [
+    -14.12,
+    -43.34
+   ],
+   "px": [
+    468.8,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 26",
+   "crtm": [
+    -14.12,
+    -83.34
+   ],
+   "px": [
+    468.8,
+    0
+   ]
+  },
+  {
+   "name": "platform line 27",
+   "crtm": [
+    -15.28,
+    -44.29
+   ],
+   "px": [
+    476.01,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 27",
+   "crtm": [
+    -15.28,
+    -84.29
+   ],
+   "px": [
+    476.01,
+    0
+   ]
+  },
+  {
+   "name": "platform line 28",
+   "crtm": [
+    -16.44,
+    -45.23
+   ],
+   "px": [
+    483.21,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 28",
+   "crtm": [
+    -16.44,
+    -85.23
+   ],
+   "px": [
+    483.21,
+    0
+   ]
+  },
+  {
+   "name": "platform line 29",
+   "crtm": [
+    -17.6,
+    -46.17
+   ],
+   "px": [
+    490.41,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 29",
+   "crtm": [
+    -17.6,
+    -86.17
+   ],
+   "px": [
+    490.41,
+    0
+   ]
+  },
+  {
+   "name": "platform line 30",
+   "crtm": [
+    -18.76,
+    -47.11
+   ],
+   "px": [
+    497.62,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 30",
+   "crtm": [
+    -18.76,
+    -87.11
+   ],
+   "px": [
+    497.62,
+    0
+   ]
+  },
+  {
+   "name": "platform line 31",
+   "crtm": [
+    -19.92,
+    -48.05
+   ],
+   "px": [
+    504.82,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 31",
+   "crtm": [
+    -19.92,
+    -88.05
+   ],
+   "px": [
+    504.82,
+    0
+   ]
+  },
+  {
+   "name": "platform line 32",
+   "crtm": [
+    -21.08,
+    -48.99
+   ],
+   "px": [
+    512.02,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 32",
+   "crtm": [
+    -21.08,
+    -88.99
+   ],
+   "px": [
+    512.02,
+    0
+   ]
+  },
+  {
+   "name": "platform line 33",
+   "crtm": [
+    -22.24,
+    -49.93
+   ],
+   "px": [
+    519.23,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 33",
+   "crtm": [
+    -22.24,
+    -89.93
+   ],
+   "px": [
+    519.23,
+    0
+   ]
+  },
+  {
+   "name": "platform line 34",
+   "crtm": [
+    -23.4,
+    -50.87
+   ],
+   "px": [
+    526.43,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 34",
+   "crtm": [
+    -23.4,
+    -90.87
+   ],
+   "px": [
+    526.43,
+    0
+   ]
+  },
+  {
+   "name": "platform line 35",
+   "crtm": [
+    -24.56,
+    -51.81
+   ],
+   "px": [
+    533.64,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 35",
+   "crtm": [
+    -24.56,
+    -91.81
+   ],
+   "px": [
+    533.64,
+    0
+   ]
+  },
+  {
+   "name": "platform line 36",
+   "crtm": [
+    -25.72,
+    -52.75
+   ],
+   "px": [
+    540.84,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 36",
+   "crtm": [
+    -25.72,
+    -92.75
+   ],
+   "px": [
+    540.84,
+    0
+   ]
+  },
+  {
+   "name": "platform line 37",
+   "crtm": [
+    -26.88,
+    -53.69
+   ],
+   "px": [
+    548.04,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 37",
+   "crtm": [
+    -26.88,
+    -93.69
+   ],
+   "px": [
+    548.04,
+    0
+   ]
+  },
+  {
+   "name": "platform line 38",
+   "crtm": [
+    -28.04,
+    -54.63
+   ],
+   "px": [
+    555.25,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 38",
+   "crtm": [
+    -28.04,
+    -94.63
+   ],
+   "px": [
+    555.25,
+    0
+   ]
+  },
+  {
+   "name": "platform line 39",
+   "crtm": [
+    -29.2,
+    -55.58
+   ],
+   "px": [
+    562.45,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 39",
+   "crtm": [
+    -29.2,
+    -95.58
+   ],
+   "px": [
+    562.45,
+    0
+   ]
+  },
+  {
+   "name": "platform line 40",
+   "crtm": [
+    -30.36,
+    -56.52
+   ],
+   "px": [
+    569.66,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 40",
+   "crtm": [
+    -30.36,
+    -96.52
+   ],
+   "px": [
+    569.66,
+    0
+   ]
+  },
+  {
+   "name": "platform line 41",
+   "crtm": [
+    -31.52,
+    -57.46
+   ],
+   "px": [
+    576.86,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 41",
+   "crtm": [
+    -31.52,
+    -97.46
+   ],
+   "px": [
+    576.86,
+    0
+   ]
+  },
+  {
+   "name": "platform line 42",
+   "crtm": [
+    -32.68,
+    -58.4
+   ],
+   "px": [
+    584.06,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 42",
+   "crtm": [
+    -32.68,
+    -98.4
+   ],
+   "px": [
+    584.06,
+    0
+   ]
+  },
+  {
+   "name": "platform line 43",
+   "crtm": [
+    -33.84,
+    -59.34
+   ],
+   "px": [
+    591.27,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 43",
+   "crtm": [
+    -33.84,
+    -99.34
+   ],
+   "px": [
+    591.27,
+    0
+   ]
+  },
+  {
+   "name": "platform line 44",
+   "crtm": [
+    -35.0,
+    -60.28
+   ],
+   "px": [
+    598.47,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 44",
+   "crtm": [
+    -35.0,
+    -100.28
+   ],
+   "px": [
+    598.47,
+    0
+   ]
+  },
+  {
+   "name": "platform line 45",
+   "crtm": [
+    -36.16,
+    -61.22
+   ],
+   "px": [
+    605.68,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 45",
+   "crtm": [
+    -36.16,
+    -101.22
+   ],
+   "px": [
+    605.68,
+    0
+   ]
+  },
+  {
+   "name": "platform line 46",
+   "crtm": [
+    -37.32,
+    -62.16
+   ],
+   "px": [
+    612.88,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 46",
+   "crtm": [
+    -37.32,
+    -102.16
+   ],
+   "px": [
+    612.88,
+    0
+   ]
+  },
+  {
+   "name": "platform line 47",
+   "crtm": [
+    -38.48,
+    -63.1
+   ],
+   "px": [
+    620.08,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 47",
+   "crtm": [
+    -38.48,
+    -103.1
+   ],
+   "px": [
+    620.08,
+    0
+   ]
+  },
+  {
+   "name": "platform line 48",
+   "crtm": [
+    -39.64,
+    -64.04
+   ],
+   "px": [
+    627.29,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 48",
+   "crtm": [
+    -39.64,
+    -104.04
+   ],
+   "px": [
+    627.29,
+    0
+   ]
+  },
+  {
+   "name": "platform line 49",
+   "crtm": [
+    -40.8,
+    -64.98
+   ],
+   "px": [
+    634.49,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 49",
+   "crtm": [
+    -40.8,
+    -104.98
+   ],
+   "px": [
+    634.49,
+    0
+   ]
+  },
+  {
+   "name": "platform line 50",
+   "crtm": [
+    -41.96,
+    -65.92
+   ],
+   "px": [
+    641.69,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 50",
+   "crtm": [
+    -41.96,
+    -105.92
+   ],
+   "px": [
+    641.69,
+    0
+   ]
+  },
+  {
+   "name": "platform line 51",
+   "crtm": [
+    -43.12,
+    -66.86
+   ],
+   "px": [
+    648.9,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 51",
+   "crtm": [
+    -43.12,
+    -106.86
+   ],
+   "px": [
+    648.9,
+    0
+   ]
+  },
+  {
+   "name": "platform line 52",
+   "crtm": [
+    -44.28,
+    -67.81
+   ],
+   "px": [
+    656.1,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 52",
+   "crtm": [
+    -44.28,
+    -107.81
+   ],
+   "px": [
+    656.1,
+    0
+   ]
+  },
+  {
+   "name": "platform line 53",
+   "crtm": [
+    -45.44,
+    -68.75
+   ],
+   "px": [
+    663.31,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 53",
+   "crtm": [
+    -45.44,
+    -108.75
+   ],
+   "px": [
+    663.31,
+    0
+   ]
+  },
+  {
+   "name": "platform line 54",
+   "crtm": [
+    -46.6,
+    -69.69
+   ],
+   "px": [
+    670.51,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 54",
+   "crtm": [
+    -46.6,
+    -109.69
+   ],
+   "px": [
+    670.51,
+    0
+   ]
+  },
+  {
+   "name": "platform line 55",
+   "crtm": [
+    -47.76,
+    -70.63
+   ],
+   "px": [
+    677.71,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 55",
+   "crtm": [
+    -47.76,
+    -110.63
+   ],
+   "px": [
+    677.71,
+    0
+   ]
+  },
+  {
+   "name": "platform line 56",
+   "crtm": [
+    -48.92,
+    -71.57
+   ],
+   "px": [
+    684.92,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 56",
+   "crtm": [
+    -48.92,
+    -111.57
+   ],
+   "px": [
+    684.92,
+    0
+   ]
+  },
+  {
+   "name": "platform line 57",
+   "crtm": [
+    -50.08,
+    -72.51
+   ],
+   "px": [
+    692.12,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 57",
+   "crtm": [
+    -50.08,
+    -112.51
+   ],
+   "px": [
+    692.12,
+    0
+   ]
+  },
+  {
+   "name": "platform line 58",
+   "crtm": [
+    -51.24,
+    -73.45
+   ],
+   "px": [
+    699.33,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 58",
+   "crtm": [
+    -51.24,
+    -113.45
+   ],
+   "px": [
+    699.33,
+    0
+   ]
+  },
+  {
+   "name": "platform line 59",
+   "crtm": [
+    -52.4,
+    -74.39
+   ],
+   "px": [
+    706.53,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 59",
+   "crtm": [
+    -52.4,
+    -114.39
+   ],
+   "px": [
+    706.53,
+    0
+   ]
+  },
+  {
+   "name": "platform line 60",
+   "crtm": [
+    -53.56,
+    -75.33
+   ],
+   "px": [
+    713.73,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 60",
+   "crtm": [
+    -53.56,
+    -115.33
+   ],
+   "px": [
+    713.73,
+    0
+   ]
+  },
+  {
+   "name": "platform line 61",
+   "crtm": [
+    -54.72,
+    -76.27
+   ],
+   "px": [
+    720.94,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 61",
+   "crtm": [
+    -54.72,
+    -116.27
+   ],
+   "px": [
+    720.94,
+    0
+   ]
+  },
+  {
+   "name": "platform line 62",
+   "crtm": [
+    -55.88,
+    -77.21
+   ],
+   "px": [
+    728.14,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 62",
+   "crtm": [
+    -55.88,
+    -117.21
+   ],
+   "px": [
+    728.14,
+    0
+   ]
+  },
+  {
+   "name": "platform line 63",
+   "crtm": [
+    -57.04,
+    -78.15
+   ],
+   "px": [
+    735.35,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 63",
+   "crtm": [
+    -57.04,
+    -118.15
+   ],
+   "px": [
+    735.35,
+    0
+   ]
+  },
+  {
+   "name": "platform line 64",
+   "crtm": [
+    -58.2,
+    -79.1
+   ],
+   "px": [
+    742.55,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 64",
+   "crtm": [
+    -58.2,
+    -119.1
+   ],
+   "px": [
+    742.55,
+    0
+   ]
+  },
+  {
+   "name": "platform line 65",
+   "crtm": [
+    -59.36,
+    -80.04
+   ],
+   "px": [
+    749.75,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 65",
+   "crtm": [
+    -59.36,
+    -120.04
+   ],
+   "px": [
+    749.75,
+    0
+   ]
+  },
+  {
+   "name": "platform line 66",
+   "crtm": [
+    -60.52,
+    -80.98
+   ],
+   "px": [
+    756.96,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 66",
+   "crtm": [
+    -60.52,
+    -120.98
+   ],
+   "px": [
+    756.96,
+    0
+   ]
+  },
+  {
+   "name": "platform line 67",
+   "crtm": [
+    -61.68,
+    -81.92
+   ],
+   "px": [
+    764.16,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 67",
+   "crtm": [
+    -61.68,
+    -121.92
+   ],
+   "px": [
+    764.16,
+    0
+   ]
+  },
+  {
+   "name": "platform line 68",
+   "crtm": [
+    -62.84,
+    -82.86
+   ],
+   "px": [
+    771.36,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 68",
+   "crtm": [
+    -62.84,
+    -122.86
+   ],
+   "px": [
+    771.36,
+    0
+   ]
+  },
+  {
+   "name": "platform line 69",
+   "crtm": [
+    -64.0,
+    -83.8
+   ],
+   "px": [
+    778.57,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 69",
+   "crtm": [
+    -64.0,
+    -123.8
+   ],
+   "px": [
+    778.57,
+    0
+   ]
+  },
+  {
+   "name": "platform line 70",
+   "crtm": [
+    -65.16,
+    -84.74
+   ],
+   "px": [
+    785.77,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 70",
+   "crtm": [
+    -65.16,
+    -124.74
+   ],
+   "px": [
+    785.77,
+    0
+   ]
+  },
+  {
+   "name": "platform line 71",
+   "crtm": [
+    -66.32,
+    -85.68
+   ],
+   "px": [
+    792.98,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 71",
+   "crtm": [
+    -66.32,
+    -125.68
+   ],
+   "px": [
+    792.98,
+    0
+   ]
+  },
+  {
+   "name": "platform line 72",
+   "crtm": [
+    -67.48,
+    -86.62
+   ],
+   "px": [
+    800.18,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 72",
+   "crtm": [
+    -67.48,
+    -126.62
+   ],
+   "px": [
+    800.18,
+    0
+   ]
+  },
+  {
+   "name": "platform line 73",
+   "crtm": [
+    -68.64,
+    -87.56
+   ],
+   "px": [
+    807.38,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 73",
+   "crtm": [
+    -68.64,
+    -127.56
+   ],
+   "px": [
+    807.38,
+    0
+   ]
+  },
+  {
+   "name": "platform line 74",
+   "crtm": [
+    -69.8,
+    -88.5
+   ],
+   "px": [
+    814.59,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 74",
+   "crtm": [
+    -69.8,
+    -128.5
+   ],
+   "px": [
+    814.59,
+    0
+   ]
+  },
+  {
+   "name": "platform line 75",
+   "crtm": [
+    -70.96,
+    -89.44
+   ],
+   "px": [
+    821.79,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 75",
+   "crtm": [
+    -70.96,
+    -129.44
+   ],
+   "px": [
+    821.79,
+    0
+   ]
+  },
+  {
+   "name": "platform line 76",
+   "crtm": [
+    -72.12,
+    -90.39
+   ],
+   "px": [
+    829.0,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 76",
+   "crtm": [
+    -72.12,
+    -130.39
+   ],
+   "px": [
+    829.0,
+    0
+   ]
+  },
+  {
+   "name": "platform line 77",
+   "crtm": [
+    -73.28,
+    -91.33
+   ],
+   "px": [
+    836.2,
+    0
+   ]
+  },
+  {
+   "name": "yaw control 77",
+   "crtm": [
+    -73.28,
+    -131.33
+   ],
+   "px": [
+    836.2,
+    0
+   ]
+  }
+ ],
+ "entrances_note": "Not entrances: control points only. The near platform's centre line, 115 m centred 3.65 m beyond CRTM's 'Sentido PUERTA DE ARGANDA' point, sampled every 1.5 m with its drawn horizontal pixel (interpolated between the drawn ends, u 281.5 and 836.2, exact in a parallel view), and a yaw control 40 m off each sample along the direction the drawing shows as vertical, for yaw 180 deg (the north arrow points straight down; the drawing has no shaft or square opening to measure). So many because the view fit stops at the first rotation where the rails fit, which here is the view turned 180 deg; the controls must outnumber the rail samples. North is down: the top flight labelled Accés (piece 6) is Avda. Asturias impares, the left one (piece 8) Avda. Asturias pares.",
+ "street_px": {
+  "entrance": "Avda. Asturias, impares",
+  "y_px": 59,
+  "note": "top of the flight labelled Accés, piece 6",
+  "crtm": [
+   10.97,
+   29.58
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "h0": {
+   "name": "Entrance hall (Avda. Asturias)",
+   "fixed_m": -3.85
+  },
+  "hall": {
+   "name": "Vestibule",
+   "fixed_m": -8.49
+  },
+  "br": {
+   "name": "Bridge over the tracks",
+   "fixed_m": -15.67
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -21.83
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "street",
+   "bottom": "h0"
+  },
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "h0"
+  },
+  {
+   "comp": 7,
+   "top": "h0",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "br"
+  },
+  {
+   "comp": 10,
+   "top": "br",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No lifts: levels fixed from a fit of the five drawn flights alone (rails left out), 4.87 depth px per m, every flight at 30 deg. street_px.crtm puts the street level consistent with the rails at these heights."
+}

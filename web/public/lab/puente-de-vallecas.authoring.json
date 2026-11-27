@@ -1,0 +1,389 @@
+{
+ "station": "puente-de-vallecas",
+ "drawing_config": "scripts/drawings/puente-de-vallecas.json",
+ "note": "Authored from Albert's 2D drawing 'Puente de Vallecas' (2024; no 3D model). North points up. Two side platforms under Avenida de la Albufera. North-west vestibule (Peña Prieta), north of the tracks: the Accés comes down two short flights from a covered landing; past the gates a flight down to the north platform, and a flight up to a corridor that goes round to the west, crosses over the tracks and goes down a long flight to the south platform. South-east vestibule (Albufera), south of the tracks, with both Albufera Accés: past the gates a flight down to the south platform and a short flight up onto a crossing over the tracks, with a flight down to the north platform's east end. No lifts.",
+ "real_depths": {
+  "plat": {
+   "m": -6.0,
+   "source": "Line 1 platforms 6 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -7.93 m"
+  },
+  "hall": {
+   "m": -3.65,
+   "source": "Drawing fit -4.83 m scaled by 0.757, the factor that puts the platforms at the published depth."
+  },
+  "corr": {
+   "m": -2.5,
+   "source": "Set for headroom under the street: the drawing fit (-1.78 m) scaled by 0.757 gives -1.35 m, too shallow for a walkable corridor. The drawing puts flight 12 as a full flight up from the vestibule; here it is about 1 m."
+  },
+  "wbr": {
+   "m": -2.8,
+   "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear this crossing over the tracks, and below the corridor it comes from (flight 13 goes down to it); the drawing fit (-3.12 m) scaled by 0.757 would give -2.36 m."
+  },
+  "ehall": {
+   "m": -3.38,
+   "source": "Drawing fit -4.47 m scaled by 0.757."
+  },
+  "ecorr": {
+   "m": -2.62,
+   "source": "Drawing fit -3.46 m scaled by 0.757; 3.4 m above the platforms for the crossing over the tracks."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "North-west vestibule (Peña Prieta)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3
+   ],
+   "note_join": "2 is the unpaid hall, 3 the paid hall past the gates"
+  },
+  {
+   "id": "corr",
+   "name": "Corridor round to the west crossing",
+   "level": "corr",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "wbr",
+   "name": "West crossing over the tracks",
+   "level": "wbr",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "ehall",
+   "name": "South-east vestibule (Albufera)",
+   "level": "ehall",
+   "pieces": [
+    10,
+    11
+   ],
+   "note_join": "10 is the unpaid hall with both Accés, 11 the paid hall past the gates"
+  },
+  {
+   "id": "ecorr",
+   "name": "East crossing over the tracks",
+   "level": "ecorr",
+   "pieces": [
+    9,
+    8
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    7
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    5,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "corr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "wbr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "wbr"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "ehall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "ehall"
+   },
+   "to": {
+    "floor": "ecorr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "ecorr"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Peña Prieta",
+   "to": {
+    "floor": "hall",
+    "px": [
+     427,
+     88
+    ]
+   },
+   "note": "two short flights from the covered landing (piece 0); the foot on hall 2"
+  },
+  {
+   "name": "Albufera, impares",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     868,
+     343
+    ]
+   },
+   "note": "the east upper Accés; its foot on hall 10"
+  },
+  {
+   "name": "Albufera, pares",
+   "to": {
+    "floor": "ehall",
+    "px": [
+     843,
+     407
+    ]
+   },
+   "note": "the east lower Accés; its foot on hall 10"
+  }
+ ],
+ "authored_path": "scripts/authored/puente-de-vallecas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puente_de_vallecas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "North-west vestibule (Peña Prieta)",
+   "m": -3.65
+  },
+  {
+   "id": "corr",
+   "name": "Corridor round to the west crossing",
+   "m": -2.5
+  },
+  {
+   "id": "wbr",
+   "name": "West crossing over the tracks",
+   "m": -2.8
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -6.0
+  },
+  {
+   "id": "ehall",
+   "name": "South-east vestibule (Albufera)",
+   "m": -3.38
+  },
+  {
+   "id": "ecorr",
+   "name": "East crossing over the tracks",
+   "m": -2.62
+  }
+ ],
+ "entrance_names": [
+  "Albufera, pares",
+  "Albufera, impares",
+  "Peña Prieta"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L1-VALDECARROS) start",
+   0.3
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (hall -> corr) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   0.6
+  ],
+  [
+   "link 2 (corr -> wbr) start",
+   2.4
+  ],
+  [
+   "link 2 end",
+   2.6
+  ],
+  [
+   "link 3 (wbr -> L1-PINAR) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.8
+  ],
+  [
+   "link 4 (ehall -> L1-PINAR) start",
+   0.7
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (ehall -> ecorr) start",
+   2.5
+  ],
+  [
+   "link 5 end",
+   2.3
+  ],
+  [
+   "link 6 (ecorr -> L1-VALDECARROS) start",
+   0.6
+  ],
+  [
+   "link 6 end",
+   0.6
+  ],
+  [
+   "entrance Peña Prieta",
+   0.5
+  ],
+  [
+   "entrance Albufera, impares",
+   1.0
+  ],
+  [
+   "entrance Albufera, pares",
+   0.9
+  ]
+ ]
+}

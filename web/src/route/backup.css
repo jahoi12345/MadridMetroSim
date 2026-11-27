@@ -1,0 +1,19 @@
+/* Backup plans, tight changes (BackupPlan.jsx) and carriage advice (CarriageHint.jsx) on the route card. */
+.bk { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.4; white-space: normal; overflow-wrap: anywhere; }
+.bk > span { display: block; }
+.bk-ico { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bk-hurry { display: flex !important; gap: 5px; align-items: flex-start; font-weight: 600; color: var(--warn); }
+.bk-hurry .bk-ico { margin-top: 1px; }
+.bk-miss { color: var(--ink-2); }
+.bk-alt { color: var(--ink); padding-left: 8px; border-left: 2px solid var(--border); margin-top: 2px; }
+.bk-card { display: flex; gap: 5px; align-items: flex-start; margin-top: 4px; font-size: 12px; line-height: 1.4; color: var(--warn); }
+.bk-card .bk-ico { margin-top: 1px; }
+
+.ch { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 12.5px; line-height: 1.35; color: var(--ink-2); white-space: normal; width: fit-content; max-width: 100%; }
+.ch:focus-visible { outline: 2px solid var(--ink-2); outline-offset: 2px; border-radius: 4px; }
+.ch-train { width: 48px; height: 8px; flex: none; }
+.ch-train rect { fill: none; stroke: var(--ink-3); stroke-width: 1; }
+.ch-train rect.ch-good { fill: var(--ink); stroke: var(--ink); }
+.ch-train .ch-nose { fill: var(--ink-3); }
+.ch.weak { color: var(--ink-3); }
+.ch.weak .ch-good { opacity: .5; }

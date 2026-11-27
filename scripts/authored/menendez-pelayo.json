@@ -1,0 +1,317 @@
+{
+ "station": "menendez-pelayo",
+ "drawing_config": "scripts/drawings/menendez-pelayo.json",
+ "note": "Authored from Albert's 2D drawing 'Menéndez Pelayo' (2024; no 3D model). North points up. Two side platforms. West vestibule (Gutenberg) over the tracks: an Accés in two flights, gates, then a flight down to each platform. North-east hall at platform level with two Accés (pares by an upper corridor and a flight, impares by a short flight) and a street lift, gates, then a corridor onto the north platform. South-east hall (Comercio) at platform level with an Accés and a street lift, gates, then a corridor onto the south platform. CRTM has no record of the Comercio Accés or either street lift, so they are not graph entrances (the halls are modelled).",
+ "real_depths": {
+  "whall": {
+   "m": -1.8,
+   "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear the vestibule over the tracks; the drawing fit (-1.91 m against -2.75 m platforms) scaled to the published platform depth would give -3.47 m, 1.5 m above the platforms."
+  },
+  "nland": {
+   "m": -3.4,
+   "source": "Drawing fit -1.87 m scaled by 1.82, the platforms' factor."
+  },
+  "plat": {
+   "m": -5.0,
+   "source": "Line 1 platforms 5 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). The drawing's two street lifts (84 and 81 px) both land at platform level."
+  }
+ },
+ "floors": [
+  {
+   "id": "whall",
+   "name": "West vestibule (Gutenberg), over the tracks",
+   "level": "whall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"
+  },
+  {
+   "id": "nland",
+   "name": "North-east upper corridor (Menéndez Pelayo, pares)",
+   "level": "nland",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "nehall",
+   "name": "North-east hall (Menéndez Pelayo), at platform level",
+   "level": "plat",
+   "pieces": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "sehall",
+   "name": "South-east hall (Comercio), at platform level",
+   "level": "plat",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    3,
+    6
+   ],
+   "clip_px": [
+    [
+     295,
+     243
+    ],
+    [
+     780,
+     430
+    ],
+    [
+     780,
+     460
+    ],
+    [
+     295,
+     275
+    ]
+   ],
+   "note_clip": "clipped below the platform's drawn back edge (y = 362 + 0.385 (x - 600)), so the corridor from the north-east gates, drawn in the same piece, is its own floor and the carriage hints see where it meets the platform"
+  },
+  {
+   "id": "necorr",
+   "name": "North-east corridor from the gates down to the north platform",
+   "level": "plat",
+   "pieces": [
+    6
+   ],
+   "clip_px": [
+    [
+     640,
+     320
+    ],
+    [
+     770,
+     320
+    ],
+    [
+     770,
+     426
+    ],
+    [
+     640,
+     375
+    ]
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    5,
+    8
+   ],
+   "clip_px": [
+    [
+     265,
+     250
+    ],
+    [
+     745,
+     420
+    ],
+    [
+     745,
+     468
+    ],
+    [
+     265,
+     286
+    ]
+   ],
+   "note_clip": "clipped above the platform's drawn front edge (y = 373 + 0.385 (x - 500)), so the corridor from the south-east gates, drawn in the same piece, is its own floor"
+  },
+  {
+   "id": "secorr",
+   "name": "South-east corridor from the gates up to the south platform",
+   "level": "plat",
+   "pieces": [
+    5
+   ],
+   "clip_px": [
+    [
+     565,
+     400
+    ],
+    [
+     650,
+     433
+    ],
+    [
+     650,
+     490
+    ],
+    [
+     565,
+     490
+    ]
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    3,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "whall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "nland"
+   },
+   "to": {
+    "floor": "nehall"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "nehall",
+    "px": [
+     705,
+     332
+    ]
+   },
+   "to": {
+    "floor": "necorr",
+    "px": [
+     700,
+     346
+    ]
+   },
+   "note": "the north-east gates"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "necorr",
+    "px": [
+     728,
+     400
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     728,
+     408
+    ]
+   },
+   "note": "where the corridor meets the platform, near its east end"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "sehall",
+    "px": [
+     578,
+     480
+    ]
+   },
+   "to": {
+    "floor": "secorr",
+    "px": [
+     592,
+     470
+    ]
+   },
+   "note": "the south-east gates"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "secorr",
+    "px": [
+     605,
+     419
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR",
+    "px": [
+     605,
+     409
+    ]
+   },
+   "note": "where the corridor meets the platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Gutenberg",
+   "to": {
+    "floor": "whall",
+    "px": [
+     184,
+     140
+    ]
+   },
+   "note": "flights 10 and 11; the foot of 11 on hall 0"
+  },
+  {
+   "name": "Menéndez Pelayo, pares",
+   "to": {
+    "floor": "nland",
+    "px": [
+     685,
+     254
+    ]
+   },
+   "note": "the cut west end of corridor 2 (the way up to the street is not drawn)"
+  },
+  {
+   "name": "Menéndez Pelayo, impares",
+   "to": {
+    "floor": "nehall",
+    "px": [
+     803,
+     300
+    ]
+   },
+   "note": "the short flight off hall 4; its foot"
+  }
+ ]
+}

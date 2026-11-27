@@ -1,0 +1,253 @@
+{
+  "station_file": "frontend/lab/plaza-de-espana.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/plaza_de_espana.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "3",
+    "10"
+  ],
+  "track_colours": {
+    "10": [
+      0,
+      0,
+      212
+    ]
+  },
+  "blank": [
+    [
+      1040,
+      960,
+      1140,
+      1060
+    ],
+    [
+      2300,
+      380,
+      2360,
+      470
+    ],
+    [
+      1850,
+      805,
+      1880,
+      835
+    ],
+    [
+      1150,
+      1225,
+      1185,
+      1255
+    ],
+    [
+      25,
+      1035,
+      55,
+      1060
+    ],
+    [
+      750,
+      1315,
+      785,
+      1340
+    ],
+    [
+      2595,
+      40,
+      2620,
+      65
+    ],
+    [
+      2600,
+      575,
+      2630,
+      605
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Princesa",
+      "px": [
+        833,
+        1128
+      ]
+    },
+    {
+      "name": "Reyes",
+      "px": [
+        1000,
+        1115
+      ]
+    },
+    {
+      "name": "Leganitos",
+      "px": [
+        925,
+        1304
+      ]
+    },
+    {
+      "name": "Gran Vía",
+      "px": [
+        1129,
+        1209
+      ]
+    },
+    {
+      "name": "Plaza de España",
+      "px": [
+        104,
+        1112
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        -52.8,
+        -79.48
+      ],
+      "px": [
+        222,
+        1042
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        164.99,
+        -103.51
+      ],
+      "px": [
+        1599,
+        534
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Ascensor",
+    "crtm": [
+      -52.8,
+      -79.48
+    ],
+    "y_px": 1043,
+    "note": "street level from the west lift (Plaza de España side, where most entrances are); the street rises towards Conde de Toreno"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hallW": {
+      "name": "Plaza de España hall"
+    },
+    "hallL": {
+      "name": "Leganitos hall"
+    },
+    "l3": {
+      "name": "Line 3 platforms",
+      "track": "3"
+    },
+    "mid": {
+      "name": "Passage towards Line 10"
+    },
+    "hallE": {
+      "name": "Conde de Toreno hall"
+    },
+    "l10": {
+      "name": "Line 10 platforms",
+      "track": "10"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hallL",
+    "-2": "l3",
+    "-3": "hallE",
+    "-4": "l10"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        210,
+        235
+      ],
+      "top_px": 1043,
+      "bottom_px": 1130,
+      "top": "street",
+      "bottom": "l3",
+      "weight": 2,
+      "note": "west lift, street to the Line 3 platforms"
+    },
+    {
+      "x_px": [
+        1584,
+        1614
+      ],
+      "top_px": 534,
+      "bottom_px": 818,
+      "top": "street",
+      "bottom": "hallE",
+      "weight": 0,
+      "note": "east lift: its street is about 208 px (roughly 20 m) higher in the drawing than the west street, so it isn't used to fit levels"
+    },
+    {
+      "x_px": [
+        1671,
+        1694
+      ],
+      "top_px": 815,
+      "bottom_px": 910,
+      "top": "hallE",
+      "bottom": "l10",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1724,
+        1747
+      ],
+      "top_px": 836,
+      "bottom_px": 912,
+      "top": "hallE",
+      "bottom": "l10",
+      "weight": 1
+    }
+  ],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 47,
+      "top": "hallW",
+      "bottom": "l3"
+    },
+    {
+      "comp": 49,
+      "top": "hallW",
+      "bottom": "l3"
+    },
+    {
+      "comp": 54,
+      "top": "hallL",
+      "bottom": "l3"
+    },
+    {
+      "comp": 53,
+      "top": "hallL",
+      "bottom": "mid"
+    },
+    {
+      "comp": 52,
+      "top": "mid",
+      "bottom": "l10"
+    },
+    {
+      "comp": 45,
+      "top": "hallE",
+      "bottom": "l10"
+    },
+    {
+      "comp": 46,
+      "top": "hallE",
+      "bottom": "l10"
+    }
+  ],
+  "exits": []
+}

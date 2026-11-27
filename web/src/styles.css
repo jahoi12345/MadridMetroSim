@@ -1,0 +1,658 @@
+/* Neutrals are tinted, never flat grey: warm paper in light mode, a cool slate in dark. Every ink
+   colour keeps at least 4.5:1 against both surfaces. */
+:root {
+  --bg: #f6f5f2;
+  --surface: #fffefc;
+  --surface-2: #f0eee9;
+  --border: #e3e0d9;
+  --ink: #1c1b19;
+  --ink-2: #4b4943;
+  --ink-3: #737069;
+  --grid: #ebe8e2;
+  --accent: #d6001c;
+  --good: #1a7f37;
+  --warn: #9a6700;
+  --bad: #c62828;
+  --idle: #737069;
+  --shadow: 0 1px 2px rgba(28, 27, 25, .06), 0 4px 16px rgba(28, 27, 25, .05);
+  --radius: 10px;
+  /* Motion (Emil Kowalski's rules): crisp ease-out, nothing over 300 ms, exits faster than entrances. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-press: 160ms;
+  --dur-fast: 150ms;
+  --dur: 220ms;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1115;
+    --surface: #171a1f;
+    --surface-2: #1f232a;
+    --border: #2b3038;
+    --ink: #ebedf0;
+    --ink-2: #b2b7bf;
+    --ink-3: #8a909a;
+    --grid: #262a31;
+    --good: #4cc26b;
+    --warn: #e0a832;
+    --bad: #ff6b6b;
+    --idle: #8a909a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1115; --surface: #171a1f; --surface-2: #1f232a; --border: #2b3038;
+  --ink: #ebedf0; --ink-2: #b2b7bf; --ink-3: #8a909a; --grid: #262a31;
+  --good: #4cc26b; --warn: #e0a832; --bad: #ff6b6b; --idle: #8a909a; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+h1 { font-size: 16px; margin: 0; font-weight: 650; letter-spacing: -.01em; }
+h2 { font-size: 14px; margin: 20px 0 8px; font-weight: 650; color: var(--ink); }
+h3 { font-size: 15px; margin: 0; font-weight: 650; }
+.sub { margin: 0; color: var(--ink-3); font-size: 12px; }
+.num { font-variant-numeric: tabular-nums; }
+
+.topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.live-pill {
+  display: flex; align-items: center; gap: 8px; padding: 5px 10px; border-radius: 999px;
+  background: var(--surface-2); color: var(--ink-2); font-size: 12px; white-space: nowrap;
+}
+.live-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--idle); }
+.live-pill.ok .dot { background: var(--good); box-shadow: 0 0 0 3px color-mix(in srgb, var(--good) 25%, transparent); position: relative; }
+/* A ring that keeps rippling out of the dot while the feed is live. Transform and opacity only. */
+.live-pill.ok .dot::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--good);
+  animation: live-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes live-ping { from { transform: scale(1); opacity: 0.55; } to { transform: scale(2.8); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .live-pill.ok .dot::after { animation: none; opacity: 0; } }
+.live-pill.warn .dot { background: var(--warn); }
+.live-pill.bad .dot { background: var(--bad); }
+
+.layout { flex: 1; display: grid; grid-template-columns: 1fr 420px; min-height: 0; }
+.map-wrap { position: relative; min-height: 0; min-width: 0; display: flex; flex-direction: column; }
+.map-area { position: relative; flex: 1; min-height: 0; }
+#map { position: absolute; inset: 0; background: var(--surface-2); }
+
+.settings {
+  transform-origin: top right; /* grows out of the layers button beside it */
+  position: absolute; top: 0; right: 46px; z-index: 600; background: var(--surface); color: var(--ink-2);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 10px 12px; font-size: 13px;
+  display: flex; flex-direction: column; gap: 6px; min-width: 190px;
+}
+.settings[hidden] { display: none; }
+.settings h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); margin: 0 0 2px; }
+.settings label { display: flex; gap: 8px; align-items: center; cursor: pointer; color: var(--ink); }
+.settings .meta { font-size: 11px; margin: -4px 0 0 22px; }
+.map-legend[hidden] { display: none; }
+
+/* Station exits: small squares (a filled corner marks step-free access) */
+.exit-icon {
+  display: inline-block; width: 11px; height: 11px; box-sizing: border-box; border-radius: 2px;
+  background: var(--surface); border: 2px solid var(--ink); flex: none;
+}
+.exit-icon.free { background: linear-gradient(135deg, var(--ink) 50%, var(--surface) 50%); }
+.exits { display: grid; gap: 2px; }
+.exit-row {
+  display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; border-radius: 6px;
+  padding: 6px; font: inherit; color: var(--ink); cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) { .exit-row:hover { background: var(--surface-2); } }
+.exit-row .exit-icon { margin-top: 4px; }
+
+/* Playback pill: floats over the bottom of the map (the zero-height anchor sits on the map's bottom edge,
+   so the line diagram under the map is never covered). Row one: Live, play, speed, service day, clock.
+   Row two: the day's slider with its logged intervals and hour labels. */
+.timebar-anchor { position: relative; height: 0; z-index: 650; }
+.timebar-anchor .timebar { position: absolute; left: 12px; bottom: 12px; width: min(720px, calc(100% - 24px)); }
+.timebar {
+  display: grid; gap: 4px; padding: 10px 12px 6px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 18px; box-shadow: var(--shadow); font-size: 13px; container: tb / inline-size;
+}
+.tb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tb-live, .tb-day select {
+  height: 32px; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+}
+/* Live: a capsule tinted red with a pinging dot; away from live it's an outlined "Go live". The play button
+   and the chosen speed are the only inverted (ink) shapes in the pill. */
+.tb-live { display: inline-flex; align-items: center; gap: 7px; padding: 0 12px 0 10px; }
+.tb-live .dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--idle); }
+.tb-live[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--bad) 14%, var(--surface)); border-color: color-mix(in srgb, var(--bad) 32%, var(--border)); cursor: default;
+}
+.tb-live[aria-pressed="true"] .dot { background: var(--bad); }
+.tb-live[aria-pressed="true"] .dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--bad); animation: live-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+@media (prefers-reduced-motion: reduce) { .tb-live[aria-pressed="true"] .dot::after { animation: none; opacity: 0; } }
+.tb-play { width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--ink); color: var(--surface); cursor: pointer; }
+.seg.sm label { height: 24px; padding: 0 10px; font-size: 12px; }
+.tb-day { position: relative; margin-left: auto; display: inline-flex; align-items: center; }
+.tb-day select { appearance: none; -webkit-appearance: none; padding: 0 28px 0 12px; }
+.tb-day select:disabled { opacity: .6; cursor: default; }
+.tb-day .ico { position: absolute; right: 9px; width: 14px; height: 14px; color: var(--ink-3); pointer-events: none; }
+@media (hover: hover) and (pointer: fine) { .tb-day select:not(:disabled):hover, .tb-live[aria-pressed="false"]:hover { background: var(--surface-2); } }
+
+/* The clock: HH:MM, with the seconds smaller and paler while replaying. The digits are cells so a changed
+   digit can rise into place (Timebar.jsx). */
+.tb-time { position: relative; display: inline-flex; align-items: baseline; gap: 6px; min-width: 80px; justify-content: flex-start; font-size: 17px; font-weight: 650; color: var(--ink); white-space: nowrap; }
+.tb-digits { display: inline-flex; align-items: baseline; }
+.tb-digits i { display: inline-block; font-style: normal; font-variant-numeric: tabular-nums; }
+.tb-sec { display: inline-flex; font-size: 13px; font-weight: 500; color: var(--ink-3); }
+.tb-time.no-sec .tb-sec { visibility: hidden; } /* the clock keeps its width, so nothing shifts between live and replay */
+/* Replaying a moment with nothing recorded: said at the right end of the slider row. */
+.tb-note { position: absolute; right: 0; top: 12px; font-size: 11px; font-weight: 600; line-height: 1; color: var(--warn); }
+.tb-break { display: none; }
+.tb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The slider: logged stretches filled in, hour labels beneath, a round playhead (red while live). The bar
+   and the slider are inset by the playhead's radius, so it lines up with both ends. */
+.tb-track { position: relative; height: 30px; }
+.tb-intervals { position: absolute; left: 7px; right: 7px; top: 6px; height: 8px; border-radius: 4px; background: var(--surface-2); }
+.tb-intervals i { position: absolute; top: 0; height: 8px; border-radius: 4px; background: var(--seq-3); }
+.tb-intervals b { position: absolute; top: 13px; font-size: 10px; font-weight: 500; line-height: 1; color: var(--ink-3); transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+.tb-intervals b::before { content: ""; position: absolute; left: 50%; top: -4px; width: 1px; height: 3px; background: var(--ink-3); opacity: .6; }
+.tb-track input[type="range"] { position: absolute; left: 7px; top: 0; width: calc(100% - 14px); height: 20px; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; }
+.tb-track input[type="range"]::-webkit-slider-runnable-track { height: 20px; background: transparent; }
+.tb-track input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 14px; height: 14px; margin-top: 3px; border-radius: 50%; background: var(--ink); border: 2px solid var(--surface); cursor: ew-resize;
+}
+.tb-track input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); border: 2px solid var(--surface); cursor: ew-resize; }
+.tb-track input[type="range"]::-moz-range-track { background: transparent; }
+.timebar:not(.history) .tb-track input[type="range"]::-webkit-slider-thumb { background: var(--bad); }
+.timebar:not(.history) .tb-track input[type="range"]::-moz-range-thumb { background: var(--bad); }
+.tb-track input[type="range"]:focus-visible { outline: none; }
+.tb-track input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tb-track input[type="range"]:disabled { opacity: .5; }
+
+/* A narrow pill (a small map, or the phone strip) always puts the clock and the day on a second row, so
+   its height never depends on what the clock is showing. */
+@container tb (max-width: 559px) {
+  .tb-break { display: block; order: 4; flex-basis: 100%; height: 0; }
+  .tb-time { order: 5; margin-right: auto; }
+  .tb-day { order: 6; margin-left: 0; }
+}
+
+/* Line diagram strip */
+.diagram { background: var(--surface); border-top: 1px solid var(--border); padding: 8px 12px 6px; min-width: 0; }
+.dg-head { display: flex; align-items: center; gap: 8px; }
+.dg-head .meta { flex: 1; }
+.dg-close { background: none; border: 0; color: var(--ink-3); font-size: 15px; cursor: pointer; padding: 2px 6px; }
+.dg-scroll { overflow-x: auto; }
+.dg-svg { display: block; }
+.dg-stop { fill: var(--surface); stroke: var(--ink); stroke-width: 1.5; cursor: pointer; }
+.dg-stop.ix { stroke-width: 2.2; }
+.dg-label { font-size: 10.5px; fill: var(--ink-2); cursor: pointer; }
+@media (hover: hover) and (pointer: fine) { .dg-label:hover { fill: var(--ink); } }
+.dg-note { font-size: 9.5px; fill: var(--ink-3); }
+.dg-break { stroke: var(--ink-3); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.dg-train { stroke: var(--surface); stroke-width: 1.5; paint-order: stroke; }
+.dg-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 11.5px; color: var(--ink-2); margin-top: 2px; }
+.dg-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dg-arrow { width: 0; height: 0; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 10px solid currentColor; display: inline-block; }
+.dg-arrow.b { transform: rotate(180deg); }
+.map-legend {
+  /* Stacked above the playback pill on the same left edge: 12 px under the pill, 10 px between (--tb-h is the
+     pill's height, set by Timebar.jsx, since it is two rows when the map is narrow). */
+  position: absolute; left: 12px; bottom: calc(var(--tb-h, 84px) + 22px); z-index: 500; background: var(--surface);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px 10px;
+  display: flex; flex-wrap: wrap; gap: 4px; max-width: 340px;
+}
+
+.panel { background: var(--surface); border-left: 1px solid var(--border); display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.tabs { display: flex; border-bottom: 1px solid var(--border); padding: 0 8px; position: relative; }
+/* The selected tab's underline: one element that slides between tabs (motion.js sets its transform). */
+.tab-ink {
+  position: absolute; left: 0; bottom: -1px; width: 100px; height: 2px; background: var(--accent);
+  transform-origin: 0 0; pointer-events: none;
+}
+.tabs button {
+  flex: 1; background: none; border: 0; padding: 12px 8px; font: inherit; font-weight: 600; color: var(--ink-3);
+  border-bottom: 2px solid transparent; cursor: pointer;
+}
+.tabs button[aria-selected="true"] { color: var(--ink); }
+.tab-body { padding: 14px 16px 24px; overflow-y: auto; flex: 1; }
+.empty { color: var(--ink-3); padding: 24px 4px; text-align: center; }
+
+.search input, .controls select {
+  width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--ink); font: inherit;
+}
+.controls { margin-bottom: 8px; }
+.controls label { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 13px; }
+.controls select { width: auto; flex: 1; }
+
+.chip {
+  display: inline-grid; place-items: center; min-width: 24px; height: 22px; padding: 0 6px; border-radius: 6px;
+  font-weight: 750; font-size: 12px; line-height: 1;
+}
+button.chip { border: 0; cursor: pointer; }
+
+.station-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin: 14px 0 4px; }
+.station-head .chips { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.btn-3d {
+  display: inline-block; margin: 4px 0 10px; padding: 6px 12px; border-radius: 8px; font-weight: 600; font-size: 13px;
+  color: #fff; background: var(--accent); text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) { .btn-3d:hover { filter: brightness(1.1); } }
+.meta { color: var(--ink-3); font-size: 12px; }
+
+.board { border: 1px solid var(--border); border-radius: var(--radius); margin-top: 10px; overflow: hidden; }
+.board-line { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: var(--surface-2); font-weight: 600; }
+.board-row { display: grid; grid-template-columns: 1fr auto auto; gap: 14px; align-items: center; padding: 8px 10px; border-top: 1px solid var(--border); }
+.board-row .dest { color: var(--ink-2); }
+.board-row .dest::before { content: "→ "; color: var(--ink-3); }
+.mins { font-variant-numeric: tabular-nums; text-align: right; min-width: 48px; }
+.mins b { font-size: 18px; }
+.mins small { color: var(--ink-3); }
+.mins.later { color: var(--ink-3); }
+.mins.stale { color: var(--ink-3); white-space: nowrap; cursor: help; }
+.board-row.inactive .dest { color: var(--ink-3); }
+
+.cards { display: grid; gap: 10px; }
+.card { border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 12px; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.status { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; }
+.status svg { width: 14px; height: 14px; }
+.status.ok { color: var(--good); } .status.failing { color: var(--bad); }
+.status.stopped { color: var(--warn); } .status.never { color: var(--idle); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin-top: 6px; font-size: 12.5px; }
+.kv dt { color: var(--ink-3); } .kv dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.err { margin-top: 6px; font-size: 12px; color: var(--bad); word-break: break-word; }
+/* Notes are a soft tint of their tone, not a coloured stripe down one side. */
+.note {
+  background: color-mix(in srgb, var(--warn) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--warn) 22%, transparent);
+  padding: 8px 10px; border-radius: 8px; font-size: 12.5px; color: var(--ink-2); margin: 8px 0;
+}
+.note.info { background: var(--surface-2); border-color: var(--border); }
+code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: right; font-weight: 600; color: var(--ink-3); font-size: 11.5px; padding: 6px 4px; border-bottom: 1px solid var(--border); }
+th:first-child, td:first-child { text-align: left; }
+td { text-align: right; padding: 6px 4px; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+tr.clickable { cursor: pointer; }
+@media (hover: hover) and (pointer: fine) { tr.clickable:hover td { background: var(--surface-2); } }
+
+.chart { width: 100%; height: auto; display: block; overflow: visible; }
+.chart text { fill: var(--ink-3); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .gridline { stroke: var(--grid); stroke-width: 1; }
+.chart .axis { stroke: var(--border); stroke-width: 1; }
+.chart-legend { display: flex; gap: 14px; font-size: 12px; color: var(--ink-2); margin: 4px 0 2px; }
+.chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.swatch.band { height: 10px; opacity: .25; }
+.swatch.dash { background: repeating-linear-gradient(90deg, var(--ink-3) 0 4px, transparent 4px 7px); }
+.back { background: none; border: 0; color: var(--ink-2); font: inherit; cursor: pointer; padding: 4px 0; }
+
+.tooltip {
+  position: fixed; z-index: 2000; pointer-events: none; background: var(--ink); color: var(--surface);
+  padding: 6px 8px; border-radius: 6px; font-size: 12px; box-shadow: var(--shadow); max-width: 240px;
+}
+
+/* Coverage grid: ordinal blue ramp (dataviz reference palette); light steps 250..600, dark 600..250. */
+:root {
+  --seq-1: #86b6ef; --seq-2: #5598e7; --seq-3: #3987e5; --seq-4: #256abf; --seq-5: #184f95;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --seq-1: #184f95; --seq-2: #1c5cab; --seq-3: #2a78d6; --seq-4: #5598e7; --seq-5: #86b6ef; }
+}
+:root[data-theme="dark"] { --seq-1: #184f95; --seq-2: #1c5cab; --seq-3: #2a78d6; --seq-4: #5598e7; --seq-5: #86b6ef; }
+
+.cov {
+  display: grid; grid-template-columns: 58px repeat(var(--cols), minmax(0, 1fr));
+  gap: 2px; margin: 10px 0 6px; align-items: center;
+}
+.cov-band {
+  grid-row: 1; font-size: 10.5px; color: var(--ink-3); text-align: center; white-space: nowrap;
+  border-bottom: 1px solid var(--border); padding-bottom: 2px; margin-bottom: 2px;
+}
+.cov-label { font-size: 11.5px; color: var(--ink-2); white-space: nowrap; }
+.cov-cell {
+  height: 22px; border-radius: 3px; display: grid; place-items: center;
+  font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; cursor: default;
+}
+.cov-hour { font-size: 10.5px; color: var(--ink-3); text-align: left; }
+.lvl-0 { background: var(--surface-2); color: var(--ink-3); }
+.lvl-1 { background: var(--seq-1); color: var(--ink); }
+.lvl-2 { background: var(--seq-2); color: var(--ink); }
+.lvl-3 { background: var(--seq-3); color: var(--ink); }
+.lvl-4 { background: var(--seq-4); color: var(--surface); }
+.lvl-5 { background: var(--seq-5); color: var(--surface); }
+.cov-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 11.5px; color: var(--ink-2); }
+.cov-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.cov-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+.leaflet-container { font: inherit; }
+/* Base map: OSM tiles muted (light) or inverted (dark). --map-land is the filtered OSM land colour, so
+   tiles still loading during a zoom read as empty land rather than flashing a grey block. */
+:root { --map-land: #f0efed; }
+#map.leaflet-container { background: var(--map-land); }
+.base-tiles { filter: saturate(.35) contrast(.92) brightness(1.04); }
+/* Leaflet blends tile edges with plus-lighter; under the invert filter those edges show as dark lines. */
+.base-tiles img.leaflet-tile { mix-blend-mode: normal; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --map-land: #191917; }
+  :root:not([data-theme="light"]) .base-tiles { filter: invert(1) hue-rotate(180deg) saturate(.3) brightness(.85) contrast(.9); }
+}
+:root[data-theme="dark"] { --map-land: #191917; }
+:root[data-theme="dark"] .base-tiles { filter: invert(1) hue-rotate(180deg) saturate(.3) brightness(.85) contrast(.9); }
+.station-tip { font-size: 12px; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .map-area { flex: none; height: 46vh; }
+  .panel { border-left: 0; border-top: 1px solid var(--border); }
+  .map-legend { display: none; }
+  .tabs { padding: 0 4px; }
+  .tabs button { padding: 12px 4px; font-size: 13px; white-space: nowrap; }
+  .topbar { padding: 10px 16px; }
+  .sub { display: none; }
+  h1 { white-space: nowrap; font-size: 15px; overflow: hidden; text-overflow: ellipsis; }
+  .brand > div { min-width: 0; }
+  .live-pill { min-width: 0; max-width: 52%; }
+  .cov-cell { font-size: 8.5px; letter-spacing: -.02em; }
+  #live-text { overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* Route tab */
+.rt-pin.a, .rt-marker.a { background: var(--good); }
+.rt-pin.b, .rt-marker.b { background: var(--accent); }
+.rt-go { margin-left: auto; padding: 7px 16px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
+.rt-head { margin: 14px 0 8px; font-size: 13px; }
+.rt-card {
+  display: block; width: 100%; text-align: left; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface); color: var(--ink); font: inherit; padding: 10px 12px; margin-bottom: 8px; cursor: pointer;
+}
+.rt-card.sel { border-color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--ink-2); }
+.rt-row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.rt-chips { display: flex; align-items: center; flex-wrap: wrap; gap: 3px; color: var(--ink-2); }
+.rt-sep { color: var(--ink-3); font-size: 12px; }
+.rt-time b { font-size: 20px; font-variant-numeric: tabular-nums; }
+.rt-range { position: relative; height: 10px; margin: 8px 0 6px; background: var(--surface-2); border-radius: 5px; }
+.rt-range i { position: absolute; top: 2px; height: 6px; border-radius: 3px; background: var(--ink-3); }
+.rt-range b { position: absolute; top: 0; width: 3px; height: 10px; margin-left: -1.5px; border-radius: 2px; background: var(--ink); }
+.walk-ico { width: 17px; height: 17px; color: var(--ink-2); flex: none; overflow: visible; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.walk-ico circle { fill: currentColor; }
+.rt-legs { list-style: none; padding: 0; margin: 10px 0 0; border-top: 1px solid var(--border); }
+.rt-legs li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0 0; font-size: 13.5px; line-height: 1.45; }
+.rt-legs li > .chip, .rt-legs li > .walk-ico, .rt-legs li > .rt-dot { margin-top: 1px; flex: none; }
+.rt-dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--ink-3); margin: 3px 2px 0; }
+.rt-notes { margin-top: 10px; }
+.rt-marker {
+  border-radius: 50%; display: grid !important; place-items: center; color: #fff; font: 800 11px/1 sans-serif;
+  border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .4);
+}
+#map.picking, #map.picking .leaflet-interactive { cursor: crosshair; }
+
+.rt-card.custom { border-color: var(--ink-2); }
+.rt-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2); margin-bottom: 4px; }
+.rt-cmp { font-size: 13px; color: var(--ink-2); margin: 4px 0 8px; }
+.rt-warn { font-size: 12px; color: var(--warn); margin-top: 4px; }
+.rt-copy { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); text-decoration: underline; cursor: pointer; }
+
+/* Live EMT buses (real GPS): a pill with the line number; faded when the last report is old */
+.bus-icon {
+  background: #0178bc; color: #fff; font: 700 10.5px/1 system-ui, sans-serif; padding: 3px 5px;
+  border-radius: 9px; border: 1.5px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .35);
+  white-space: nowrap; width: auto !important; height: auto !important; min-width: 18px; text-align: center;
+}
+.bus-icon.stale { opacity: .45; }
+.bus-stop-icon { background: var(--surface); border: 2px solid #0178bc; border-radius: 2px; box-sizing: border-box; }
+
+/* ---------- motion rules (Emil Kowalski) ---------- */
+/* Press feedback: controls sink slightly while held. Transform only, as a transition so it can be
+   interrupted mid-way; cards sink less than buttons. */
+:is(.rt-go, .rt-add, .rt-swap, .rt-pick, .rt-chip, .rt-refresh, .rt-loc, .tb-play, .tb-live, .settings-btn, .btn-3d, .back, button.chip) {
+  transition: transform var(--dur-press) var(--ease-out);
+}
+:is(.rt-go, .rt-add, .rt-swap, .rt-pick, .rt-chip, .rt-refresh, .rt-loc, .tb-play, .tb-live, .settings-btn, .btn-3d, .back, button.chip):active { transform: scale(.97); }
+:is(.rt-card, .exit-row, .rt-suggest button) { transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
+:is(.rt-card, .exit-row, .rt-suggest button):active { transform: scale(.99); }
+
+/* Map tooltips: the first one waits a moment (so sweeping across the map doesn't flash labels), then
+   neighbours appear at once while the pointer moves between stations (MapView adds .tips-warm). */
+.leaflet-tooltip { animation: tip-in var(--dur-fast) var(--ease-out) 300ms both; }
+.tips-warm .leaflet-tooltip { animation-delay: 0ms; }
+@keyframes tip-in { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.rt-go, .rt-add, .rt-swap, .rt-pick, .rt-chip, .rt-refresh, .rt-loc, .tb-play, .tb-live, .settings-btn, .btn-3d, .back, button.chip, .rt-card, .exit-row, .rt-suggest button):active { transform: none; }
+}
+
+/* ---------- station boards: Metro de Madrid's platform displays ---------- */
+/* Amber dot-matrix on black in both themes: it's a picture of a physical display. The dot grid is a
+   fine mesh of the panel colour laid over the text, so each glyph reads as lit LEDs. */
+.mboard { margin-top: 14px; }
+.mboard-head { display: flex; align-items: center; gap: 8px; font-weight: 650; margin-bottom: 6px; }
+.led {
+  --led: #ffa823; --led-dim: #c47f12; --led-off: #5e4c2f; --panel: #0c0c0d;
+  position: relative; overflow: hidden; margin-top: 8px; padding: 12px 14px 11px;
+  background: var(--panel); border-radius: 8px; box-shadow: inset 0 0 0 1px #222226;
+  color: var(--led); font: 700 17px/1.3 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  letter-spacing: .05em; text-transform: uppercase; cursor: default;
+}
+.led::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle, transparent 0 0.85px, var(--panel) 1.15px);
+  background-size: 3px 3px; opacity: .35;
+}
+.led.off { color: var(--led-off); }
+.led-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 12px; }
+.led-row.second { color: var(--led-dim); font-size: 14px; margin-top: 5px; }
+.led-dest { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.led-now { display: inline-flex; align-items: baseline; }
+.led-min { font-variant-numeric: tabular-nums; font-size: 30px; line-height: 1; white-space: nowrap; }
+.led-row.second .led-min { font-size: 19px; }
+.led-min small { font-size: 13px; margin-left: 4px; letter-spacing: .04em; }
+.led-min.arriving { font-size: 20px; }
+.led-min.none { font-size: 13px; }
+.roll { display: inline-grid; overflow: hidden; vertical-align: bottom; }
+.roll > span { grid-area: 1 / 1; }
+.live-ico { width: 16px; height: 16px; margin-right: 8px; align-self: center; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+/* The waves light up outwards in turn, like Transit's live icon: it marks the times that are live now. */
+.live-ico path { animation: live-wave 1.8s var(--ease-out) infinite; }
+.live-ico path:first-of-type { animation-delay: .3s; }
+@keyframes live-wave { 0%, 100% { opacity: .35; } 40% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .live-ico path { animation: none; } }
+.live-ico circle { fill: currentColor; stroke: none; }
+
+/* ---------- status island (replaces the live pill) ---------- */
+/* The slot keeps the pill's room in the top bar; the island sits on top of it, laid out at its open
+   size and clipped to the pill while closed, so opening animates clip-path only. */
+.island-slot { position: relative; flex: none; width: var(--pill-w, 120px); height: var(--pill-h, 26px); }
+.island {
+  position: absolute; top: 0; right: 0; z-index: 1100; width: min(300px, calc(100vw - 32px));
+  background: var(--surface-2); border-radius: 16px; padding-bottom: 12px; cursor: pointer; outline: none;
+  clip-path: inset(0 0 calc(100% - var(--pill-h, 26px)) calc(100% - var(--pill-w, 120px)) round 999px);
+  transition: clip-path 260ms var(--ease-out);
+}
+.island.open { clip-path: inset(0 round 16px); cursor: default; }
+.island .live-pill { width: max-content; margin-left: auto; }
+.island:focus-visible .live-pill { outline: 2px solid var(--accent); outline-offset: -2px; }
+.island-body { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 16px; margin: 8px 14px 0; font-size: 12.5px; }
+.island-body dt { color: var(--ink-3); }
+.island-body dd { margin: 0; text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }
+.island-body dd.bad { color: var(--bad); }
+@media (prefers-reduced-motion: reduce) { .island { transition: none; } }
+
+/* ---------- toasts ---------- */
+.toaster { position: fixed; bottom: 16px; right: 16px; z-index: 1200; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+.toast {
+  pointer-events: auto; display: flex; align-items: center; gap: 10px; max-width: min(340px, calc(100vw - 32px));
+  padding: 9px 10px 9px 12px; border-radius: 10px; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--border); box-shadow: var(--shadow); font-size: 13px;
+}
+.toast-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--ink-3); }
+.toast.good .toast-dot { background: var(--good); }
+.toast.warn .toast-dot { background: var(--warn); }
+.toast.bad .toast-dot { background: var(--bad); }
+.toast-x { margin-left: auto; border: 0; background: none; color: var(--ink-3); cursor: pointer; font-size: 12px; padding: 2px 4px; }
+
+/* "Replay · 08:12" above the boards while the timebar is replaying the past. */
+.replay-tag {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin-top: 12px; padding: 7px 10px;
+  border-radius: 8px; background: var(--surface-2); font-weight: 650; font-variant-numeric: tabular-nums;
+}
+.replay-tag .meta { font-weight: 400; }
+.replay-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
+.led-platform { color: var(--led-dim); font-size: 11px; letter-spacing: .1em; margin-bottom: 3px; }
+
+/* ---------- map controls: one column on the right ---------- */
+.map-stack { position: absolute; top: 12px; right: 12px; z-index: 600; display: flex; flex-direction: column; gap: 8px; }
+.stack-group { position: relative; display: flex; flex-direction: column; border-radius: 10px; background: var(--surface); box-shadow: var(--shadow); }
+.stack-group > .stack-btn + .stack-btn { border-top: 1px solid var(--border); }
+.stack-btn {
+  width: 36px; height: 36px; display: grid; place-items: center; border: 0; background: none; color: var(--ink);
+  border-radius: 10px; cursor: pointer; transition: transform var(--dur-press) var(--ease-out);
+}
+.stack-btn:active { transform: scale(.94); }
+.stack-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.stack-btn[aria-expanded="true"], .stack-btn[aria-pressed="true"] { background: var(--surface-2); }
+.stack-btn.busy svg { opacity: .4; }
+@media (hover: hover) and (pointer: fine) { .stack-btn:hover { background: var(--surface-2); } }
+.legend-x { border: 0; background: none; color: var(--ink-3); cursor: pointer; font-size: 12px; padding: 0 2px 0 4px; align-self: center; }
+
+/* ---------- train popup ---------- */
+.train-popup .leaflet-popup-content-wrapper { padding: 0; border-radius: 12px; overflow: hidden; background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+.train-popup .leaflet-popup-content { margin: 0; width: 240px !important; font: inherit; }
+.train-popup .leaflet-popup-tip { background: var(--surface); }
+.tp-head { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; font-size: 14px; }
+.tp-head span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tp-body { padding: 10px 12px 12px; font-size: 13px; display: grid; gap: 4px; }
+.tp-actions { display: flex; gap: 6px; margin-top: 6px; }
+.tp-actions button {
+  font: inherit; font-size: 12.5px; font-weight: 600; padding: 6px 10px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--ink);
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.tp-actions button:active { transform: scale(.97); }
+.tp-actions .tp-follow.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tp-actions .tp-close { margin-left: auto; padding: 6px 8px; color: var(--ink-3); }
+
+/* Metro de Madrid logo in the top bar (public/metro-logo.svg). */
+.logo-img { height: 28px; width: auto; flex: none; display: block; }
+
+/* ---------- route planning: progress steps and the journey strip ---------- */
+.rt-steps { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 8px; font-size: 13px; color: var(--ink-3); }
+.rt-steps li { display: flex; align-items: center; gap: 10px; transition: color var(--dur-fast) var(--ease-out); }
+.rt-steps li.active { color: var(--ink); font-weight: 600; }
+.rt-steps li.done { color: var(--ink-2); }
+.rt-step-mark { width: 14px; height: 14px; flex: none; border-radius: 50%; border: 1.5px solid var(--border); position: relative; }
+.rt-steps li.done .rt-step-mark { border-color: var(--good); background: var(--good); }
+.rt-steps li.done .rt-step-mark::after {
+  content: ""; position: absolute; left: 4px; top: 1.5px; width: 3px; height: 6px;
+  border: solid #fff; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.rt-steps li.active .rt-step-mark { border-color: var(--accent); border-right-color: transparent; animation: step-spin .8s linear infinite; }
+@keyframes step-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .rt-steps li.active .rt-step-mark { animation: none; } }
+
+/* The trip from leaving to arriving: walking (dotted), waiting (pale), each ride in its line's colour
+   with the line written in it, and changes (hatched), each as long as it takes. */
+.rt-trip { margin: 10px 0 6px; }
+.rt-strip { display: flex; gap: 2px; height: 18px; border-radius: 5px; overflow: hidden; }
+.rt-strip i {
+  min-width: 4px; border-radius: 3px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  font-weight: 700; font-size: 11px; line-height: 1; font-style: normal; white-space: nowrap;
+}
+.rt-strip i.walk { background: var(--surface-2); color: var(--ink-3); box-shadow: inset 0 0 0 1px var(--border); }
+.rt-strip i.walk .walk-ico { width: 13px; height: 13px; color: var(--ink-3); }
+.rt-strip i.wait { background: repeating-linear-gradient(90deg, var(--grid) 0 4px, transparent 4px 7px); }
+.rt-strip i.change { background: repeating-linear-gradient(45deg, var(--ink-3) 0 2px, transparent 2px 5px); opacity: .55; }
+.rt-trip-times { display: flex; justify-content: space-between; margin-top: 4px; font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.rt-spread { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; margin: 6px 0 6px; }
+.rt-spread .rt-range { margin: 0; }
+.rt-spread-label, .rt-spread-val { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* ---------- search (⌘K) ---------- */
+.topbar-right { display: flex; align-items: center; gap: 10px; }
+.search-btn {
+  display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 8px 0 10px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink-3); font: inherit; font-size: 12.5px;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.search-btn:active { transform: scale(.97); }
+.search-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+kbd { font: 600 11px/1 ui-monospace, Menlo, monospace; padding: 3px 5px; border-radius: 5px; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--border); }
+@media (max-width: 700px) { .search-btn span, .search-btn kbd { display: none; } .search-btn { padding: 0 8px; } }
+/* ES | EN in the top bar. */
+.lang-switch { display: flex; flex: none; height: 30px; padding: 2px; gap: 2px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); }
+.lang-switch button {
+  border: 0; border-radius: 999px; padding: 0 8px; background: none; color: var(--ink-3); cursor: pointer;
+  font-family: inherit; font-size: 11.5px; font-weight: 600; line-height: 1; letter-spacing: .02em; transition: background var(--dur-press) var(--ease-out), color var(--dur-press) var(--ease-out);
+}
+.lang-switch button[aria-pressed="true"] { background: var(--surface-2); color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .lang-switch button[aria-pressed="false"]:hover { color: var(--ink-2); } }
+/* Phones fold ES | EN into one "ES/EN" button (TopBar.jsx), and the live pill drops its clock. */
+.lang-toggle, .live-pill .pill-short { display: none; }
+.lang-toggle {
+  flex: none; height: 30px; padding: 0 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
+  color: var(--ink-3); cursor: pointer; font-family: inherit; font-size: 11.5px; font-weight: 600; line-height: 1; letter-spacing: .02em;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.lang-toggle:active { transform: scale(.97); }
+.lang-toggle b { font-weight: inherit; }
+.lang-toggle b.on { color: var(--ink); }
+@media (max-width: 480px) {
+  .lang-switch { display: none; }
+  .lang-toggle { display: block; }
+  .live-pill .pill-full { display: none; }
+  .live-pill .pill-short { display: inline; }
+}
+.palette-backdrop { position: fixed; inset: 0; z-index: 1300; background: rgba(15, 17, 21, .35); display: flex; justify-content: center; align-items: flex-start; padding: 12vh 16px 16px; }
+.palette { width: min(560px, 100%); background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+.palette input { width: 100%; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: inherit; font-size: 16px; padding: 14px 16px; outline: none; }
+.palette ul { list-style: none; margin: 0; padding: 6px; max-height: 50vh; overflow-y: auto; }
+.palette li { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+.palette li.active { background: var(--surface-2); }
+.pal-chips { display: flex; gap: 3px; }
+.pal-pin { color: var(--ink-3); padding-left: 4px; }
+.pal-label { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pal-hint { color: var(--ink-3); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+.pal-empty { margin: 0; padding: 14px 16px; color: var(--ink-3); font-size: 13px; }
+.pal-foot { margin: 0; padding: 8px 14px; border-top: 1px solid var(--border); color: var(--ink-3); font-size: 12px; display: flex; gap: 4px; align-items: center; }
+
+/* ---------- Route tab polish (taste-skill pass) ---------- */
+/* Every figure keeps its width as it updates (countdowns, times, minutes). */
+body { font-variant-numeric: tabular-nums; }
+.rt-time b { font-size: 24px; }
+.rt-facts { font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.rt-facts b { color: var(--ink); }
+.rt-legs li > span b { white-space: nowrap; }
+/* 16 px stroke icons (lib/icons.jsx) */
+.ico { width: 16px; height: 16px; flex: none; display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ico .fill { fill: currentColor; stroke: none; }
+
+/* Segmented control: radio inputs over a track, one pill that slides to the checked option
+   (--i = its index, --n = how many). Used by the route's time options and the playback speed. */
+.seg { position: relative; display: grid; grid-template-columns: repeat(var(--n), 1fr); padding: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); }
+.seg-pill {
+  position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / var(--n)); border-radius: 999px; background: var(--ink);
+  transform: translateX(calc(var(--i) * 100%)); transition: transform var(--dur) var(--ease-out);
+}
+.seg label { position: relative; z-index: 1; display: grid; place-items: center; height: 28px; padding: 0 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.seg label > span { transition: color var(--dur-fast) var(--ease-out); }
+.seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.seg input:checked + span { color: var(--surface); }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (prefers-reduced-motion: reduce) { .seg-pill { transition: none; } }
+
+.x-ico { width: 14px; height: 14px; display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.leaflet-control-attribution { margin-right: 16px !important; }
+@media (max-width: 480px) { .leaflet-control-attribution { margin: 0 16px !important; } }
+.nw { white-space: nowrap; } /* keep "11 min" and "9 stops" on one line */

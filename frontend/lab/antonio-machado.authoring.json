@@ -1,0 +1,332 @@
+{
+ "station": "antonio-machado",
+ "drawing_config": "scripts/drawings/antonio-machado.json",
+ "note": "Authored from Albert's 2D drawing 'Antonio Machado' (2024); no 3D model. Two side platforms, with the hall bridging the tracks at their south end: a flight and a lift down to each platform. The street lift comes straight down to the hall; both Valderrodrigo entrances come down to a looping corridor, and a flight joins it to the hall. Depths ASSUMED: corridor -5.1, hall -7.5 (the drawing's lifts and stairs at Albert's usual depth stretch), Line 7 -13.0 m (5.5 m below the hall). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "corr",
+   "name": "Corridor from the Valderrodrigo entrances",
+   "level": "corr",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks (free and paid sides)",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     267,
+     179
+    ],
+    [
+     830,
+     398
+    ],
+    [
+     818,
+     414
+    ],
+    [
+     255,
+     195
+    ]
+   ],
+   "note": "outline traced from piece 3, run on south under the hall as far as the near platform goes (its south end is hidden)"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "px": [
+    [
+     238,
+     222
+    ],
+    [
+     798,
+     435
+    ],
+    [
+     786,
+     451
+    ],
+    [
+     226,
+     238
+    ]
+   ],
+   "note": "outline of the drawn platform (pieces 4, 5 and 6): it runs on under the hall"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    3,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are traced outlines"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     459,
+     184
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     525,
+     281
+    ]
+   },
+   "note": "piece 10: its foot comes out on a landing behind the platform's back edge, taken as the platform edge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     387,
+     268
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     452,
+     335
+    ]
+   },
+   "note": "piece 11"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     338,
+     222
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the shaft in front of the hall, at the hall's edge above the near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     398,
+     192
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the shaft behind the paid hall, taken as the far platform's lift (my reading; its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     309,
+     163
+    ]
+   }
+  },
+  {
+   "name": "Valderrodrigo",
+   "to": {
+    "floor": "corr",
+    "px": [
+     150,
+     145
+    ]
+   },
+   "note": "pieces 7 and 8, the flight labelled Accés at the far left, down to the corridor"
+  },
+  {
+   "name": "Valderrodrigo - Valdesangil",
+   "to": {
+    "floor": "corr",
+    "px": [
+     210,
+     160
+    ]
+   },
+   "note": "the short flight labelled Accés out of the corridor's loop"
+  }
+ ],
+ "real_depths": {
+  "corr": {
+   "m": -7.41,
+   "source": "Depth validation 2026-11: -5.06 m rescaled to -7.41 m. Line 7 platforms 19 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "hall": {
+   "m": -10.95,
+   "source": "Depth validation 2026-11: -7.48 m rescaled to -10.95 m. Line 7 platforms 19 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "p7": {
+   "m": -19.0,
+   "source": "Depth validation 2026-11: -12.98 m rescaled to -19.00 m. Line 7 platforms 19 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/antonio-machado.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/antonio_machado.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "corr",
+   "name": "Corridor from the Valderrodrigo entrances",
+   "m": -7.41
+  },
+  {
+   "id": "hall",
+   "name": "Hall over Line 7's tracks, at the platforms' south end",
+   "m": -10.95
+  },
+  {
+   "id": "p7",
+   "name": "Line 7 platforms",
+   "m": -19.0
+  }
+ ],
+ "entrance_names": [
+  "Valderrodrigo - Valdesangil",
+  "Valderrodrigo",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (corr -> hall) start",
+   0.7
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (hall -> L7-far) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L7-near) start",
+   1.3
+  ],
+  [
+   "link 2 end",
+   2.6
+  ],
+  [
+   "link 3 (hall -> L7-near) start",
+   1.9
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "link 4 (hall -> L7-far) start",
+   0.4
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "entrance Ascensor",
+   0.3
+  ],
+  [
+   "entrance Valderrodrigo",
+   0.0
+  ],
+  [
+   "entrance Valderrodrigo - Valdesangil",
+   2.3
+  ]
+ ]
+}

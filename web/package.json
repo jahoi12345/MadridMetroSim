@@ -1,0 +1,24 @@
+{
+  "name": "madridsim-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:demo": "VITE_STATIC_DEMO=1 VITE_BASE=/MadridMetroSim/ vite build --outDir dist-demo"
+  },
+  "dependencies": {
+    "animejs": "4.5.0",
+    "leaflet": "1.9.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.1",
+    "zustand": "5.0.15"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.1.2",
+    "vite": "8.3.4"
+  }
+}

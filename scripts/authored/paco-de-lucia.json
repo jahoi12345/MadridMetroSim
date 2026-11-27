@@ -1,0 +1,297 @@
+{
+ "station": "paco-de-lucia",
+ "drawing_config": "scripts/drawings/paco-de-lucia.json",
+ "note": "Authored from Albert's 2D drawing 'Paco de Lucía' (2021); no 3D model. Line 9's terminus, two side platforms under the Metro hall at their east end, beside the Mirasierra-Paco de Lucía Cercanías station (C-3a, C-7, C-8) on the same street hall. The Costa Brava way in is level into the street hall (piece 5); from it a long flight (14) and a lift (Ascensor Exterior, shaft beside the hall) go down to the Metro hall (unpaid 6, paid 7), and from there one flight and one lift to each Line 9 platform. Past the Cercanías gates the street hall becomes a passage under the Cercanías tracks (pieces 3, 1), with a flight and a lift up to each Cercanías platform (the drawing's north access building, piece 2, is a Cercanías way in, not a CRTM Metro entrance, and is left out). Depths from the drawing; none is published.",
+ "real_depths": {
+  "hall0": {
+   "m": -0.5,
+   "source": "From the drawing, not published (none found): its lifts (Metro hall 84 px below the street hall, platforms 45 px below the Metro hall, Cercanías platforms 45 px above the passage) and the five flights' slopes give 6.98 depth px per m (1.41x the plan scale), with the street hall ASSUMED at -0.5 m (the drawn way in from the street is level): Cercanías platforms +5.9 m, Metro hall -12.4 m, Line 9 -18.8 m. The same depths put the drawn Cercanías rails on OSM's tracks and the Line 9 rails on CRTM's."
+  },
+  "cerc": {
+   "m": 5.9,
+   "source": "From the drawing, not published (none found): its lifts (Metro hall 84 px below the street hall, platforms 45 px below the Metro hall, Cercanías platforms 45 px above the passage) and the five flights' slopes give 6.98 depth px per m (1.41x the plan scale), with the street hall ASSUMED at -0.5 m (the drawn way in from the street is level): Cercanías platforms +5.9 m, Metro hall -12.4 m, Line 9 -18.8 m. The same depths put the drawn Cercanías rails on OSM's tracks and the Line 9 rails on CRTM's."
+  },
+  "mhall": {
+   "m": -12.44,
+   "source": "From the drawing, not published (none found): its lifts (Metro hall 84 px below the street hall, platforms 45 px below the Metro hall, Cercanías platforms 45 px above the passage) and the five flights' slopes give 6.98 depth px per m (1.41x the plan scale), with the street hall ASSUMED at -0.5 m (the drawn way in from the street is level): Cercanías platforms +5.9 m, Metro hall -12.4 m, Line 9 -18.8 m. The same depths put the drawn Cercanías rails on OSM's tracks and the Line 9 rails on CRTM's."
+  },
+  "plat": {
+   "m": -18.83,
+   "source": "From the drawing, not published (none found): its lifts (Metro hall 84 px below the street hall, platforms 45 px below the Metro hall, Cercanías platforms 45 px above the passage) and the five flights' slopes give 6.98 depth px per m (1.41x the plan scale), with the street hall ASSUMED at -0.5 m (the drawn way in from the street is level): Cercanías platforms +5.9 m, Metro hall -12.4 m, Line 9 -18.8 m. The same depths put the drawn Cercanías rails on OSM's tracks and the Line 9 rails on CRTM's."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall0",
+   "name": "Street hall and the passage under the Cercanías tracks",
+   "level": "hall0",
+   "pieces": [
+    5,
+    3,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "passage-s",
+   "name": "Passage to the south Cercanías platform's lift",
+   "level": "hall0",
+   "px": [
+    [
+     1164,
+     197
+    ],
+    [
+     1197,
+     178
+    ],
+    [
+     1187,
+     172
+    ],
+    [
+     1154,
+     191
+    ]
+   ],
+   "note": "hidden: 3 m wide, from the foot of the south Cercanías platform's lift (under the platform) to the passage under the tracks"
+  },
+  {
+   "id": "passage-n",
+   "name": "Passage to the north Cercanías platform's lift",
+   "level": "hall0",
+   "px": [
+    [
+     1118,
+     147
+    ],
+    [
+     1135,
+     133
+    ],
+    [
+     1123,
+     128
+    ],
+    [
+     1106,
+     142
+    ]
+   ],
+   "note": "hidden: 3 m wide, from the foot of the north Cercanías platform's lift to the passage under the tracks (piece 1)"
+  },
+  {
+   "id": "C-south",
+   "name": "Cercanías platform (south, vía 2 side)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "C-north",
+   "name": "Cercanías platform (north, vía 1 side)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "mhall",
+   "name": "Metro hall (unpaid and paid)",
+   "level": "mhall",
+   "pieces": [
+    6,
+    7
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L9-N",
+   "name": "Line 9 platform (side, north; arrivals, sentido Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "px": [
+    [
+     576,
+     528
+    ],
+    [
+     1045,
+     372
+    ],
+    [
+     1058,
+     385
+    ],
+    [
+     590,
+     541
+    ]
+   ],
+   "note": "piece 9 as drawn (2.5-7.8 m from the track axis), carried on east under the Metro hall to the near platform's east end (109 m): its east part, where the back lift comes down, is hidden"
+  },
+  {
+   "id": "L9-S",
+   "name": "Line 9 platform (side, south; departures towards Puerta de Arganda)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    11,
+    10,
+    8
+   ],
+   "join_gap_px": 60,
+   "note": "the drawn platform, 109 m; its parts joined across flight 16 and the front shaft, drawn in front of it"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn too close to split, so the platforms are the drawn floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall0"
+   },
+   "to": {
+    "floor": "mhall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "mhall"
+   },
+   "to": {
+    "floor": "L9-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "mhall"
+   },
+   "to": {
+    "floor": "L9-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mhall",
+    "px": [
+     1009,
+     403
+    ]
+   },
+   "to": {
+    "floor": "L9-S"
+   },
+   "note": "front shaft, paid Metro hall to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mhall",
+    "px": [
+     964,
+     357
+    ]
+   },
+   "to": {
+    "floor": "L9-N"
+   },
+   "note": "back shaft on the paid Metro hall, to the north platform (its foot is hidden)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "C-south"
+   },
+   "to": {
+    "floor": "hall0"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "C-north"
+   },
+   "to": {
+    "floor": "hall0"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-south",
+    "px": [
+     1162,
+     148
+    ]
+   },
+   "to": {
+    "floor": "passage-s"
+   },
+   "note": "shaft from the south Cercanías platform down to the passage"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-north",
+    "px": [
+     1114,
+     98
+    ]
+   },
+   "to": {
+    "floor": "passage-n"
+   },
+   "note": "shaft from the north Cercanías platform down to the passage (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Costa Brava",
+   "to": {
+    "floor": "hall0",
+    "px": [
+     1270,
+     230
+    ]
+   },
+   "note": "the level way in labelled Accés, at the street hall's east end"
+  },
+  {
+   "name": "Ascensor Exterior",
+   "kind": "lift",
+   "to": {
+    "floor": "mhall",
+    "px": [
+     1138,
+     365
+    ]
+   },
+   "note": "the shaft beside the street hall, down to the unpaid Metro hall's east end; its foot is about 10 m beyond the drawn hall (a short hidden passage)"
+  }
+ ]
+}

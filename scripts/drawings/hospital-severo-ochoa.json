@@ -1,0 +1,180 @@
+{
+ "station_file": "frontend/lab/hospital-severo-ochoa.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_severo_ochoa.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   40,
+   192,
+   58,
+   210
+  ],
+  [
+   766,
+   195,
+   804,
+   233
+  ],
+  [
+   882,
+   466,
+   900,
+   484
+  ],
+  [
+   380,
+   208,
+   419,
+   252
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    330,
+    103.5
+   ],
+   "note": "the street lift labelled Accés (shaft centre)"
+  },
+  {
+   "name": "Avda. de Orellana",
+   "px": [
+    478,
+    58
+   ],
+   "note": "street end of the north flight (piece 6)"
+  },
+  {
+   "name": "Hospital Severo Ochoa",
+   "px": [
+    185,
+    235
+   ],
+   "note": "street end of the west flight (piece 8)"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    -7.68,
+    79.86
+   ],
+   "px": [
+    330.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m south of the Ascensor along the direction the drawing shows as vertical (yaw 330.0 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    -107.68,
+    -93.34
+   ],
+   "px": [
+    330.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m north of the Ascensor along the direction the drawing shows as vertical (yaw 330.0 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  }
+ ],
+ "entrances_note": "North points up-right (the drawing's arrow). The tall shaft labelled Accés is the street lift (CRTM Ascensor); the flight rising north from the unpaid hall (piece 6) is Avda. de Orellana, the short flight off its west corner (piece 8) Hospital Severo Ochoa. Two yaw controls pin the view's yaw; the three entrances set the scale (platforms about 116 m). Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 103.5,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    320,
+    340
+   ],
+   "top_px": 103.5,
+   "bottom_px": 187,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corner of its top face to its foot on the unpaid hall, 83.5 px. Unweighted: it is tied to CRTM's lift position, which the drawn rails need not agree with; the hall is placed against the platforms by the front shaft"
+  },
+  {
+   "x_px": [
+    385,
+    406
+   ],
+   "top_px": 261.25,
+   "bottom_px": 347.25,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: hall to the south platform, front corner of its top face to its foot, 86 px"
+  },
+  {
+   "x_px": [
+    441,
+    461
+   ],
+   "top_px": 196.75,
+   "bottom_px": 217.4,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "stairs_note": "the short west flight (piece 8) is left out of the depth fit: it is drawn nearly level, cut short at the drawing's edge",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.4,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/hospital-severo-ochoa.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

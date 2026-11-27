@@ -1,0 +1,277 @@
+{
+  "station_file": "frontend/lab/nunez-de-balboa.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/nunez_de_balboa.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "5",
+    "9"
+  ],
+  "track_colours": {
+    "5": [
+      112,
+      200,
+      52
+    ],
+    "9": [
+      128,
+      0,
+      128
+    ]
+  },
+  "blank": [
+    [
+      2247,
+      271,
+      2266,
+      290
+    ],
+    [
+      1619,
+      529,
+      1637,
+      547
+    ],
+    [
+      1207,
+      651,
+      1285,
+      689
+    ],
+    [
+      626,
+      573,
+      644,
+      591
+    ],
+    [
+      1177,
+      848,
+      1195,
+      867
+    ]
+  ],
+  "blank_note": "line badges (green 5, purple 9) beside the tunnel arrows and under the title, which share the rail colours",
+  "entrances_px": [
+    {
+      "name": "Velázquez",
+      "px": [
+        2376,
+        37
+      ]
+    },
+    {
+      "name": "Núñez de Balboa",
+      "px": [
+        2133,
+        158
+      ]
+    },
+    {
+      "name": "Pza. Marqués de Salamanca",
+      "px": [
+        55,
+        99
+      ]
+    },
+    {
+      "name": "control point: line 9 platforms, middle",
+      "crtm": [
+        251.3,
+        125.6
+      ],
+      "px": [
+        900,
+        715
+      ],
+      "note": "not an entrance: CRTM's line 9 track lies more than 220 m from the origin, so the fitter drops it and line 5's single straight track leaves the tilt free. This matches CRTM's line 9 platform points (their mean) to the middle of the drawn line 9 platforms; only its horizontal position is used"
+    }
+  ],
+  "entrances_note": "North points down-right. Line 5 (Juan Bravo) is on the right, line 9 (Príncipe de Vergara) on the left, joined by the long passage (piece 13). Of the two Accés at the line 5 end, the far one (stair 15, furthest west) is Velázquez and the nearer side-on dark stair is Núñez de Balboa; the lone Accés at the line 9 end (stair 16, furthest south) is Pza. Marqués de Salamanca. CRTM's 'Aparcamiento' (level -1, the car park's own access) is not drawn and is not placed.",
+  "street_px": {
+    "entrance": "Velázquez",
+    "y_px": 37,
+    "note": "top of the Velázquez stair (piece 15)"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "v5": {
+      "name": "Juan Bravo vestibule (line 5)"
+    },
+    "land5": {
+      "name": "Landing between the vestibule flights"
+    },
+    "br5": {
+      "name": "Bridge over line 5 (west end)"
+    },
+    "lnd5": {
+      "name": "Landing beside line 5's west track end"
+    },
+    "l5": {
+      "name": "Line 5 platforms",
+      "track": "5"
+    },
+    "pas": {
+      "name": "Line 5 to line 9 passage and bridge over line 9"
+    },
+    "l9": {
+      "name": "Line 9 platforms",
+      "track": "9"
+    },
+    "c9a": {
+      "name": "Marqués de Salamanca entrance corridor"
+    },
+    "c9b": {
+      "name": "Marqués de Salamanca middle corridor"
+    },
+    "h9": {
+      "name": "Marqués de Salamanca hall (line 9)"
+    }
+  },
+  "crtm_levels": {
+    "-1": "v5",
+    "-2": "l5",
+    "-3": "l9"
+  },
+  "lifts": [],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 15,
+      "top": "street",
+      "bottom": "v5"
+    },
+    {
+      "px": [
+        [
+          2133,
+          158
+        ],
+        [
+          2165,
+          184
+        ]
+      ],
+      "top": "street",
+      "bottom": "v5",
+      "width": 3,
+      "note": "Núñez de Balboa stair, side-on and dark (not a piece)"
+    },
+    {
+      "px": [
+        [
+          2278,
+          133
+        ],
+        [
+          2219,
+          233
+        ]
+      ],
+      "top": "v5",
+      "bottom": "land5",
+      "note": "pieces 17 and 18: one flight from the turnstile slab passing under the entrance corridor"
+    },
+    {
+      "comp": 20,
+      "top": "land5",
+      "bottom": "br5"
+    },
+    {
+      "comp": 21,
+      "top": "br5",
+      "bottom": "l5"
+    },
+    {
+      "comp": 22,
+      "top": "br5",
+      "bottom": "lnd5"
+    },
+    {
+      "comp": 23,
+      "top": "lnd5",
+      "bottom": "l5"
+    },
+    {
+      "px": [
+        [
+          1841,
+          453
+        ],
+        [
+          1778,
+          602
+        ]
+      ],
+      "top": "l5",
+      "bottom": "pas",
+      "note": "pieces 25 and 28: one flight, split where the line 5 rail is drawn over it"
+    },
+    {
+      "comp": 27,
+      "top": "l5",
+      "bottom": "pas"
+    },
+    {
+      "comp": 16,
+      "top": "street",
+      "bottom": "c9a"
+    },
+    {
+      "comp": 19,
+      "top": "c9a",
+      "bottom": "c9b"
+    },
+    {
+      "comp": 24,
+      "top": "c9b",
+      "bottom": "h9"
+    },
+    {
+      "comp": 29,
+      "top": "h9",
+      "bottom": "l9"
+    },
+    {
+      "comp": 26,
+      "top": "h9",
+      "bottom": "l9"
+    },
+    {
+      "px": [
+        [
+          1178,
+          778
+        ],
+        [
+          1147,
+          810
+        ]
+      ],
+      "top": "pas",
+      "bottom": "l9",
+      "width": 2.5,
+      "note": "dark flight from the far platform's north end up to the bridge (not a piece)"
+    },
+    {
+      "px": [
+        [
+          1073,
+          833
+        ],
+        [
+          1048,
+          858
+        ]
+      ],
+      "top": "pas",
+      "bottom": "l9",
+      "width": 2.5,
+      "note": "dark flight from the near platform's north landing up to the bridge (not a piece)"
+    }
+  ],
+  "exits": [],
+  "depth_note": "No published depth found (CRTM Plan de Intercambiadores and the other PDFs don't mention the station; no BOE or web figure). Depths come from the drawing: rails of both lines and stair slopes; no lift shafts are drawn."
+}

@@ -1,0 +1,33 @@
+{
+ "file": "models/opera.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 5.6,
+ "offset": [
+  -12.64,
+  -5.32
+ ],
+ "fit": {
+  "points": [
+   "LR track",
+   "L2 track",
+   "L5 track"
+  ],
+  "residuals_m": [
+   14.8,
+   0.5,
+   1.0
+  ]
+ },
+ "street_y": 5.0,
+ "level_y": {
+  "-2": -2.9999998807907104,
+  "-3": -10.99999988079071
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "ffffff": "R",
+  "508302": "5",
+  "be0607": "2"
+ }
+}

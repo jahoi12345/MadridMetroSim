@@ -1,0 +1,256 @@
+{
+ "station": "hospital-infanta-sofia",
+ "drawing_config": "scripts/drawings/hospital-infanta-sofia.json",
+ "note": "Authored from Albert's 2D drawing 'Hospital Infanta Sofía' (2024; no 3D model). Terminus of 10B: two side platforms either side of the one track in normal use (the other, 'via sense servei habitual', is drawn but has no platform face here). A vestibule beyond the platforms' east end with two stair Accés (north to Poeta Rafael Morales, east towards the hospital, with a street lift); past the gates, a flight and a lift down to each platform.",
+ "real_depths": {
+  "hall": {
+   "m": -5.3,
+   "source": "The street lift (62 px) and the platform lifts (82-87 px) split the depth 42:58 (drawing)."
+  },
+  "plat": {
+   "m": -12.6,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), 'Hospital del Norte' page: 'una profundidad máxima de 12,6 metros'. Drawing alone: -28.8 m."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (both Accés and the street lift) and the paid hall",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall and its corridors to the Accés, 1 the paid hall past the gates"
+  },
+  {
+   "id": "plat-n",
+   "name": "Line 10 platform (side, north)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "plat-s",
+   "name": "Line 10 platform (side, south)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    3
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    2,
+    3
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     548,
+     318
+    ]
+   },
+   "to": {
+    "floor": "plat-n",
+    "px": [
+     473,
+     407
+    ]
+   },
+   "note": "flight 6, placed by hand"
+  },
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-s"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     558,
+     318
+    ]
+   },
+   "to": {
+    "floor": "plat-n"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     600,
+     378
+    ]
+   },
+   "to": {
+    "floor": "plat-s"
+   },
+   "note": "its foot is hidden behind flight 7; joined to the platform's east end by a short passage"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Poeta Rafael Morales",
+   "crtm": [
+    0.6,
+    -45.6
+   ],
+   "crtm_m": 2,
+   "to": {
+    "floor": "hall",
+    "px": [
+     713,
+     153
+    ]
+   },
+   "note": "north Accés, flight 4's foot; top at OSM's node 1514903497"
+  },
+  {
+   "name": "Hospital Infanta Sofía",
+   "crtm": [
+    62.7,
+    6.7
+   ],
+   "crtm_m": 7,
+   "to": {
+    "floor": "hall",
+    "px": [
+     871,
+     392
+    ]
+   },
+   "note": "east Accés, flight 5's foot; top at OSM's node 996145224"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     884,
+     366
+    ]
+   },
+   "note": "street lift"
+  }
+ ],
+ "authored_path": "scripts/authored/hospital-infanta-sofia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_infanta_sofia.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -5.3
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -12.6
+  }
+ ],
+ "entrance_names": [
+  "Poeta Rafael Morales",
+  "Hospital Infanta Sofía",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> plat-n) start",
+   2.7
+  ],
+  [
+   "link 0 end",
+   0.5
+  ],
+  [
+   "link 1 (hall -> plat-s) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   1.4
+  ],
+  [
+   "link 2 (hall -> plat-n) start",
+   1.2
+  ],
+  [
+   "link 2 lift foot",
+   3.0
+  ],
+  [
+   "link 3 (hall -> plat-s) start",
+   1.9
+  ],
+  [
+   "link 3 lift foot",
+   8.0
+  ],
+  [
+   "entrance Poeta Rafael Morales",
+   0.7
+  ],
+  [
+   "entrance Hospital Infanta Sofía",
+   0.5
+  ],
+  [
+   "entrance Ascensor",
+   1.3
+  ]
+ ]
+}

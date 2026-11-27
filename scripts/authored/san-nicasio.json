@@ -1,0 +1,31 @@
+{
+ "station": "san-nicasio",
+ "drawing_config": "scripts/drawings/san-nicasio.json",
+ "note": "Authored from Albert's 2D drawing 'San Nicasio' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at their north-west end (as drawn; see the placement doubt in the drawing config): the unpaid hall (piece 0) with the La Encina flight (piece 5), the short Avda. del Mar Mediterráneo flight and the street lift, and the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (north-east: piece 6, south-west: piece 7), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {"m": -6.8, "source": "From the drawing, not published: the street lift (top to the hall) is drawn 85.5 px, 6.8 m at 12.5 depth px/m, the scale a free fit of the three whole flights at 30 degrees with the two whole lift shafts gives (2.21x the plan scale)"},
+  "plat": {"m": -12.1, "source": "From the drawing, not published: the front shaft from the paid hall to the south-west platform is drawn 66 px, 5.3 m below the hall at 12.5 px/m (shorter than at the other MetroSur stations, about 7 m)"}
+ },
+ "depth_note": "No published depth: hall -6.8 m and platforms -12.1 m are from the drawn lifts at the depth scale of a free fit of the flights (2.21x the plan scale). The front shaft is drawn short, so the hall is only 5.3 m above the platforms: the slab clears a 3.5-3.9 m train by about 1-1.5 m; the platforms may be 1-2 m deeper.",
+ "floors": [
+  {"id": "hall", "name": "Vestibule (unpaid and paid)", "level": "hall", "pieces": [0, 1], "join_gap_px": 45},
+  {"id": "L12-NE", "name": "Line 12 platform (side, north-east; south-eastbound towards Leganés Central)", "level": "plat", "line": "12",
+   "px": [[815, 450], [252, 234], [265, 218], [417, 278], [425, 272], [476, 292], [493, 274], [506, 278], [560, 300], [542, 322], [545, 326], [828, 434]],
+   "note": "piece 3 (with its widening where flight 6 lands), run on north-west under the hall for the drawing's usual 563 px (115 m)"},
+  {"id": "L12-SW", "name": "Line 12 platform (side, south-west; north-westbound towards Puerta del Sur)", "level": "plat", "line": "12",
+   "px": [[784, 486], [499, 376], [496, 376], [475, 398], [470, 398], [408, 374], [422, 356], [410, 342], [220, 269], [234, 254], [237, 256], [797, 470]],
+   "note": "pieces 4 and 2 (hidden in places by flight 7 and the front shaft), with the widening where flight 7 lands"}
+ ],
+ "platform_sets": [{"line": "12", "level": "plat", "pieces": [3, 4], "sides": [], "note": "rails only: the platforms are the drawn floors"}],
+ "links": [
+  {"kind": "stairs", "piece": 6, "from": {"floor": "hall"}, "to": {"floor": "L12-NE"}},
+  {"kind": "stairs", "piece": 7, "from": {"floor": "hall"}, "to": {"floor": "L12-SW"}},
+  {"kind": "lift", "from": {"floor": "hall", "px": [315, 252]}, "to": {"floor": "L12-SW"}, "note": "front shaft at the paid hall's south-west corner, to the south-west platform"},
+  {"kind": "lift", "from": {"floor": "hall", "px": [367, 213]}, "to": {"floor": "L12-NE"}, "note": "back shaft at the paid hall's north edge, to the north-east platform; its foot is hidden"}
+ ],
+ "entrances": [
+  {"name": "La Encina", "to": {"floor": "hall", "px": [300, 136]}, "note": "piece 5, into the unpaid hall's north arm"},
+  {"name": "Avda. del Mar Mediterráneo", "to": {"floor": "hall", "px": [228, 292]}, "note": "the short, nearly level flight off the unpaid hall's south-west corner (not extracted as a piece)"},
+  {"name": "Ascensor", "kind": "lift", "to": {"floor": "hall", "px": [221, 262]}, "note": "the street lift at the unpaid hall's west edge"}
+ ]
+}

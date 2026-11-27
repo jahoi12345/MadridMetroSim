@@ -1,0 +1,198 @@
+{
+ "station_file": "frontend/lab/lacoma.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/lacoma.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   28,
+   159,
+   48,
+   179
+  ],
+  [
+   635,
+   195,
+   675,
+   235
+  ],
+  [
+   731,
+   395,
+   751,
+   415
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    519,
+    108
+   ],
+   "note": "the tall shaft labelled Accés"
+  },
+  {
+   "name": "Riscos de Polanco",
+   "px": [
+    418,
+    47
+   ],
+   "note": "top of the flight labelled Accés at the top, above the upper corridor (piece 0)"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -15.19,
+    -50.53
+   ],
+   "px": [
+    141.0,
+    158.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    26.97,
+    56.46
+   ],
+   "px": [
+    698.0,
+    370.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -26.35,
+    -46.13
+   ],
+   "px": [
+    109.0,
+    195.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    15.81,
+    60.86
+   ],
+   "px": [
+    665.0,
+    407.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up-left. The tall shaft labelled Accés is the street lift; the flight at the top end of the upper corridor and the ramp at the bottom are matched to Riscos de Polanco and Ramón Gómez de la Serna by position (the other way round fits worse).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 108,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corr": {
+   "name": "Upper corridor (Riscos de Polanco side)"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    510,
+    528
+   ],
+   "top_px": 108,
+   "bottom_px": 240,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    250,
+    269
+   ],
+   "top_px": 207,
+   "bottom_px": 290,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall to the near platform (unweighted: where its top meets the hall is unclear)"
+  },
+  {
+   "x_px": [
+    313,
+    332
+   ],
+   "top_px": 150,
+   "bottom_px": 230,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall to the far platform: foot hidden behind the hall"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 12,
+   "top": "corr",
+   "bottom": "hall"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -16.78,
+   "weight": 1,
+   "source": "ASSUMED: 5.5 m below the hall, the least that lets the hall bridge the tracks over a train and its overhead line (the drawing's own hall-to-platform flights are drawn short and would give 3.5-5 m). No published depth found."
+  }
+ ],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "corr": -5.44,
+  "hall": -11.28
+ },
+ "assumed_depths_note": "ASSUMED. Hall: the street lift's drawn height (132 px) at Albert's usual depth stretch (2.08 x the plan scale of 5.63 px/m, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). Upper corridor: the drawing's lifts and stairs alone at the same stretch. The plan positions come from the fit with the rails (its drawn levels), which squeezes the hall and the platforms together, so the real heights are set here instead."
+}

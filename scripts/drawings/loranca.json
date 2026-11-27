@@ -1,0 +1,28 @@
+{
+ "station_file": "frontend/lab/loranca.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/loranca.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["12"],
+ "track_colours": {"12": [164, 153, 1]},
+ "blank": [[29, 227, 47, 245], [638, 242, 676, 280], [773, 470, 791, 488], [324, 232, 362, 276]],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {"name": "Ascensor", "px": [351.5, 116.5], "note": "top of the street lift"},
+  {"name": "yaw control", "crtm": [34.01, 26.64], "px": [351.5, 0], "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 328.6 deg, solved from the platforms' end edges (north platform's east end 12.6, -12 px; south platform's west end 12, -14.4 px) against their long edges (slope 0.3845) with CRTM's track bearing (tilt 40 deg). With one straight track the yaw and tilt are otherwise free."},
+  {"name": "north platform, west end", "crtm": [-16.57, 2.97], "px": [177.3, 0], "note": "not an entrance: the north platform's drawn west end (piece 1), on the platform's centre line 3.65 m north of CRTM's north point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."},
+  {"name": "north platform, east end", "crtm": [98.43, 1.85], "px": [735.1, 0], "note": "not an entrance: the north platform's drawn east end (piece 5), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The south platform is drawn the same length (597 px)."}
+ ],
+ "entrances_note": "North points up-right. The tall shaft labelled Accés at the unpaid hall's north end is the street lift (CRTM Ascensor); the long flight rising north-east from it (piece 8) is Pza. de la Concordia and the short flight at the hall's south-west corner (piece 10) is Avda. de Pablo Iglesias, both drawn cut short, so they are left out of the fit. Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {"entrance": "Ascensor", "y_px": 116.5, "note": "front corner of the street lift's top face"},
+ "levels": {"street": {"name": "Street"}, "hall": {"name": "Vestibule and bridge over the tracks"}, "plat": {"name": "Line 12 platforms", "track": "12"}},
+ "crtm_levels": {"-1": "hall", "-2": "plat"},
+ "lifts": [
+  {"x_px": [341, 362], "top_px": 116.5, "bottom_px": 196, "top": "street", "bottom": "hall", "weight": 0, "note": "street lift (Ascensor): front corners of its top face and its foot on the unpaid hall, 79.5 px. Unweighted: it is tied to CRTM's lift position across the track, which the rails need not agree with"},
+  {"x_px": [321, 342], "top_px": 287.5, "bottom_px": 375, "top": "hall", "bottom": "plat", "weight": 1, "note": "front shaft: hall's south edge to the south platform, front corners of its top face and its foot, 87.5 px"},
+  {"x_px": [385, 405], "top_px": 215, "bottom_px": 240, "top": "hall", "bottom": "plat", "weight": 0, "note": "back shaft at the paid hall's north edge, to the north platform; its foot is hidden and its top is drawn above the hall floor"}
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 9, 11) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": []
+}

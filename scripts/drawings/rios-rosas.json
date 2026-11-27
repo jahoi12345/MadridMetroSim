@@ -1,0 +1,134 @@
+{
+ "station_file": "frontend/lab/rios-rosas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rios_rosas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   563,
+   230,
+   605,
+   270
+  ],
+  [
+   36,
+   217,
+   53,
+   236
+  ],
+  [
+   890,
+   485,
+   908,
+   503
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Ríos Rosas, impares",
+   "px": [
+    342,
+    42
+   ],
+   "note": "north-west upper Accés: top of flight 7"
+  },
+  {
+   "name": "Ríos Rosas, pares",
+   "px": [
+    390,
+    87
+   ],
+   "note": "north-west right Accés: top of flight 8"
+  },
+  {
+   "name": "Sta. Engracia - Pza. Descubridor Diego de Ordás",
+   "px": [
+    952,
+    531
+   ],
+   "note": "south-east Accés: top of flight 12"
+  }
+ ],
+ "entrances_note": "North points up and left. Two Accés at the north-west end (the more northerly, upper one is impares) and one at the south-east end. OSM's walking extract has no entrances here.",
+ "street_px": {
+  "entrance": "Ríos Rosas, impares",
+  "y_px": 42,
+  "note": "top of flight 7"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "North-west vestibule (Ríos Rosas)"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  },
+  "se": {
+   "name": "South-east vestibule (Bretón de los Herreros) and passage"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "plat",
+   "bottom": "se"
+  },
+  {
+   "px": [
+    [
+     952,
+     531
+    ],
+    [
+     873,
+     552
+    ]
+   ],
+   "top": "street",
+   "bottom": "se",
+   "note": "south-east Accés, flight 12 and a second short flight with a landing, as one"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/rios-rosas.json (real_depths): platforms 7 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

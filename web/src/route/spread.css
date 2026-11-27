@@ -1,0 +1,24 @@
+/* Arrival-time spread on a route option card (SpreadChart.jsx). Shares the card's muted palette: bars in
+   the tertiary ink, the usual time as a solid ink tick, the p10-p90 band under the baseline like the old
+   range bar, and arrivals after an arrive-by deadline in the "bad" tone. */
+.rt-arr { margin: 8px 0 6px; }
+.rt-arr-chart { display: block; width: 100%; height: 34px; overflow: visible; }
+.rt-arr-chart line, .rt-arr-chart path { vector-effect: non-scaling-stroke; fill: none; }
+.rt-arr-bars rect { fill: var(--ink-3); opacity: .55; }
+.rt-arr-bars.late rect { fill: var(--bad); opacity: .8; }
+.rt-arr-late { fill: color-mix(in srgb, var(--bad) 7%, transparent); }
+.rt-arr-grid { stroke: var(--grid); stroke-width: 1; }
+.rt-arr-base { stroke: var(--border); stroke-width: 1; }
+.rt-arr-band { stroke: var(--ink-3); stroke-width: 4; }
+.rt-arr-q { stroke: var(--ink-3); stroke-width: 1.5; }
+.rt-arr-p50 { stroke: var(--ink); stroke-width: 2; }
+.rt-arr-deadline { stroke: var(--bad); stroke-width: 1.5; stroke-dasharray: 3 2; }
+.rt-arr-tail { stroke: var(--ink-3); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.rt-arr-text {
+  display: flex; justify-content: space-between; gap: 8px; margin-top: 3px;
+  font-size: 12.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+.rt-arr-text b { color: var(--ink-2); font-weight: 650; }
+.rt-arr-text > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* Narrow cards (and the longer Spanish line) drop the "Arrival" label first. */
+@media (max-width: 420px) { .rt-arr-text > span:first-child { display: none; } .rt-arr-text { justify-content: flex-end; } }

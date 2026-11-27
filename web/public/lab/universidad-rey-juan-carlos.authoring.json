@@ -1,0 +1,278 @@
+{
+ "station": "universidad-rey-juan-carlos",
+ "drawing_config": "scripts/drawings/universidad-rey-juan-carlos.json",
+ "note": "Authored from Albert's 2D drawing 'Universidad Rey Juan Carlos' (2024); no 3D model. Line 12 (MetroSur) runs north-south here, with two side platforms under one vestibule at the south end (unpaid piece 3, paid piece 2 past the barriers). The Avda. Alcalde de Móstoles stairs (CRTM lists the flight twice, 1.7 m apart) and the street lift come into the unpaid part; from the paid hall one flight goes down to each platform (west: 6, east: 8), and a lift to each. Depths from the drawing's lifts and stair slopes (hall -10.0 m, platforms -19.9 m); none is published. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L12-E",
+   "name": "Line 12 platform (side, east; towards Móstoles Central, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     760,
+     180
+    ],
+    [
+     205,
+     400
+    ],
+    [
+     194,
+     385
+    ],
+    [
+     749,
+     164
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide), 4.0-8.3 m east of the line midway between CRTM's two platform points (on its east track at 2.5 m), along the drawn platform's 115 m (pieces 5, 4, 1). Albert draws it about 10 m wide and 3 m further west."
+  },
+  {
+   "id": "L12-W",
+   "name": "Line 12 platform (side, west; towards Parque Oeste, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     728,
+     136
+    ],
+    [
+     173,
+     356
+    ],
+    [
+     162,
+     341
+    ],
+    [
+     717,
+     120
+    ]
+   ],
+   "note": "a 4.3 m strip, 4.0-8.3 m west of that line, 115 m; drawn only north of the hall (piece 0), its south part hidden under the hall. Albert draws it about 10 m wide and 2 m further west."
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     295,
+     213
+    ]
+   },
+   "to": {
+    "floor": "L12-W",
+    "px": [
+     356,
+     268
+    ]
+   },
+   "note": "piece 6, its foot moved 31 px onto the 4.3 m platform strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     232,
+     265
+    ]
+   },
+   "to": {
+    "floor": "L12-W"
+   },
+   "note": "back shaft on the unpaid hall's north edge, to the west platform; its foot is hidden, and it is placed over the platform strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     291,
+     294
+    ]
+   },
+   "to": {
+    "floor": "L12-E"
+   },
+   "note": "front shaft at the paid hall's east edge, to the east platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. Alcalde de Móstoles",
+   "crtm": [
+    2.23,
+    41.34
+   ],
+   "to": {
+    "floor": "hall",
+    "px": [
+     205,
+     300
+    ]
+   },
+   "note": "piece 7 (the flight labelled Accés, left of the street lift); CRTM lists it twice, 1.7 m apart"
+  },
+  {
+   "name": "Avda. Alcalde de Móstoles",
+   "crtm": [
+    0.67,
+    40.63
+   ],
+   "to": {
+    "floor": "hall",
+    "px": [
+     205,
+     300
+    ]
+   },
+   "note": "the same flight"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     192,
+     318
+    ]
+   },
+   "note": "the street lift labelled Accés, at the unpaid hall's south-west corner"
+  }
+ ],
+ "real_depths": {
+  "hall": {
+   "m": -6.31,
+   "source": "Depth validation 2026-11: -10.00 m rescaled to -6.31 m. Line 12 platforms 12.56 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: from the drawing"
+  },
+  "plat": {
+   "m": -12.56,
+   "source": "Depth validation 2026-11: -19.90 m rescaled to -12.56 m. Line 12 platforms 12.56 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/universidad-rey-juan-carlos.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/universidad_rey_juan_carlos.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -6.31
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -12.56
+  }
+ ],
+ "entrance_names": [
+  "Avda. Alcalde de Móstoles",
+  "Avda. Alcalde de Móstoles",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-E) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   1.0
+  ],
+  [
+   "link 1 (hall -> L12-W) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   0.4
+  ],
+  [
+   "link 2 (hall -> L12-W) start",
+   0.5
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L12-E) start",
+   0.5
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Avda. Alcalde de Móstoles",
+   1.0
+  ],
+  [
+   "entrance Avda. Alcalde de Móstoles",
+   1.0
+  ],
+  [
+   "entrance Ascensor",
+   0.1
+  ]
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "station_file": "frontend/lab/alvarado.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alvarado.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   268,
+   168,
+   308,
+   207
+  ],
+  [
+   30,
+   393,
+   48,
+   411
+  ],
+  [
+   767,
+   133,
+   786,
+   152
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Bravo Murillo, impares",
+   "px": [
+    703,
+    33
+   ],
+   "note": "upper Accés: top of flight 9"
+  },
+  {
+   "name": "Bravo Murillo, pares",
+   "px": [
+    733,
+    120
+   ],
+   "note": "lower Accés: top of flight 11"
+  },
+  {
+   "name": "platform end N",
+   "crtm": [
+    -13.88,
+    38.53
+   ],
+   "px": [
+    605,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn north-east end (u only), placed in plan on the track 45 m north of the platform centre, for 90 m Line 1 platforms. The centre, 13 m south of CRTM's platform points' midpoint, is where these two control points and both Accés agree (entrances within 0.1 m); with the Accés alone the straight track left the scale free and the platforms came out ~110 m, 50 m too far south"
+  },
+  {
+   "name": "platform end S",
+   "crtm": [
+    -23.6,
+    128.01
+   ],
+   "px": [
+    158,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn south-west end, 45 m south of the centre"
+  }
+ ],
+ "entrances_note": "North points up and right. One vestibule at the north end of the platforms with two Accés; the one further east (down and right in the drawing) is pares, as CRTM and OSM have it (they agree within 7 m). Two platform-end control points fix the plan scale (below).",
+ "street_px": {
+  "entrance": "Bravo Murillo, impares",
+  "y_px": 33,
+  "note": "top of flight 9"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "land": {
+   "name": "Landing on the way to the east platform"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 14,
+   "top": "land",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/alvarado.json (real_depths): platforms 6 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

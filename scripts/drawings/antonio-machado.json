@@ -1,0 +1,211 @@
+{
+ "station_file": "frontend/lab/antonio-machado.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/antonio_machado.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   674,
+   168,
+   714,
+   208
+  ],
+  [
+   51,
+   187,
+   71,
+   207
+  ],
+  [
+   859,
+   429,
+   879,
+   449
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    309,
+    72
+   ],
+   "note": "the tall shaft labelled Accés"
+  },
+  {
+   "name": "Valderrodrigo",
+   "px": [
+    68,
+    56
+   ],
+   "note": "top of the flight labelled Accés at the far left (piece 7)"
+  },
+  {
+   "name": "Valderrodrigo - Valdesangil",
+   "px": [
+    192,
+    170
+   ],
+   "note": "the short flight labelled Accés out of the corridor's loop"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -17.88,
+    12.58
+   ],
+   "px": [
+    261.0,
+    187.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    71.47,
+    -59.81
+   ],
+   "px": [
+    824.0,
+    406.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -25.43,
+    3.26
+   ],
+   "px": [
+    232.0,
+    230.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    63.92,
+    -69.13
+   ],
+   "px": [
+    792.0,
+    443.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points right. The tall shaft labelled Accés is the street lift; the flight at the far left (pieces 7 and 8) is Valderrodrigo, the short one out of the corridor's loop Valderrodrigo - Valdesangil, matching the order of CRTM's and OSM's points.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 72,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corr": {
+   "name": "Corridor from the Valderrodrigo entrances"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks, at the platforms' south end"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    300,
+    318
+   ],
+   "top_px": 72,
+   "bottom_px": 161,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    328,
+    347
+   ],
+   "top_px": 218,
+   "bottom_px": 300,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "hall to the near platform (unweighted: where its top meets the hall is unclear)"
+  },
+  {
+   "x_px": [
+    388,
+    408
+   ],
+   "top_px": 192,
+   "bottom_px": 260,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "the shaft behind the paid hall, taken as the far platform's lift (foot hidden)"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "corr"
+  },
+  {
+   "comp": 9,
+   "top": "corr",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -12.98,
+   "weight": 1,
+   "source": "ASSUMED: 5.5 m below the hall, the least that lets the hall bridge the tracks over a train and its overhead line (the drawing's own flights give 4-5 m). No published depth found."
+  }
+ ],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "corr": -5.06,
+  "hall": -7.48
+ },
+ "assumed_depths_note": "ASSUMED. Hall and corridor: the drawing's lifts and stairs alone at Albert's usual depth stretch (2.08 x the plan scale of 5.72 px/m, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). The plan positions come from the fit with the rails (its drawn levels)."
+}

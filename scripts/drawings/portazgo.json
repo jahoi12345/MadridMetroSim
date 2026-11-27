@@ -1,0 +1,46 @@
+{
+ "station_file": "frontend/lab/portazgo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/portazgo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["1"],
+ "track_colours": {"1": [43, 182, 230]},
+ "blank": [[734, 186, 772, 224], [15, 120, 35, 140], [1000, 440, 1020, 460]],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "Rogelio Folgueras", "px": [196, 30], "note": "north-west upper Accés: top of flight 11"},
+  {"name": "Albufera, pares", "px": [157, 75], "note": "north-west lower Accés: top of flight 12"},
+  {"name": "Albufera, impares", "px": [1007, 293], "note": "south-east upper Accés: top of flight 17"},
+  {"name": "Teniente Muñoz Díaz", "px": [968, 337], "note": "south-east lower Accés: top of flight 18 (drawn in front of the paid hall)"},
+  {"name": "Ascensor 1", "px": [555, 84], "note": "north street lift, top of its shaft"},
+  {"name": "Ascensor 2", "px": [572, 231], "note": "south street lift, top of its shaft"}
+ ],
+ "entrances_note": "North points up. Two Accés at each end: the upper (more northerly) NW one is Rogelio Folgueras, the lower Albufera pares; the upper SE one Albufera impares, the lower Teniente Muñoz Díaz, as CRTM's and OSM's points are (within 5 m). Two street lifts in the middle, one to each platform.",
+ "street_px": {"entrance": "Rogelio Folgueras", "y_px": 30, "note": "top of flight 11"},
+ "levels": {
+  "street": {"name": "Street"},
+  "whall": {"name": "North-west vestibule (Albufera)"},
+  "ehall": {"name": "South-east vestibule (Palomeras)"},
+  "ebr": {"name": "South-east landing over the tracks"},
+  "plat": {"name": "Line 1 platforms", "track": "1"}
+ },
+ "crtm_levels": {"-1": "whall", "-2": "plat"},
+ "lifts": [
+  {"x_px": [545, 565], "top_px": 84, "bottom_px": 217, "top": "street", "bottom": "plat", "weight": 1, "note": "north street lift (Ascensor 1) to the north platform's lobby"},
+  {"x_px": [563, 582], "top_px": 231, "bottom_px": 365, "top": "street", "bottom": "plat", "weight": 1, "note": "south street lift (Ascensor 2) to the south platform's lobby"}
+ ],
+ "stairs": [
+  {"px": [[196, 30], [258, 104]], "top": "street", "bottom": "whall", "note": "Rogelio Folgueras Accés, flights 11 and 13 with a landing, as one"},
+  {"px": [[157, 75], [220, 150]], "top": "street", "bottom": "whall", "note": "Albufera pares Accés, flights 12 and 14 with a landing, as one"},
+  {"comp": 15, "top": "whall", "bottom": "plat"},
+  {"comp": 16, "top": "whall", "bottom": "plat"},
+  {"px": [[1007, 293], [1078, 372]], "top": "street", "bottom": "ehall", "note": "Albufera impares Accés, flights 17 and 19 with a landing, as one"},
+  {"px": [[968, 337], [1040, 416]], "top": "street", "bottom": "ehall", "note": "Teniente Muñoz Díaz Accés, flights 18 and 22 with a landing, as one"},
+  {"comp": 20, "top": "ehall", "bottom": "ebr"},
+  {"comp": 21, "top": "ehall", "bottom": "ebr"},
+  {"comp": 23, "top": "ebr", "bottom": "plat"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/portazgo.json (real_depths); the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

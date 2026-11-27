@@ -1,0 +1,307 @@
+{
+ "station": "arroyo-fresno",
+ "drawing_config": "scripts/drawings/arroyo-fresno.json",
+ "note": "Authored from Albert's 2D drawing 'Arroyofresno' (2024); no 3D model. Two side platforms, with a hall bridging the tracks at mid-platform: a flight and a lift down to each platform. The street lift comes straight down to the hall; the Arroyo del Monte stairs come down to a landing and a second flight into the hall. Depths ASSUMED (Albert's usual depth stretch): landing -2.6, hall -8.3, Line 7 -13.0 m.",
+ "floors": [
+  {
+   "id": "land",
+   "name": "Landing below the Arroyo del Monte stairs",
+   "level": "land",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall over the tracks (free and paid sides)",
+   "level": "hall",
+   "pieces": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, upper in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "note": "outline of the drawn platform (pieces 0 and 6) traced at its four corners: it runs on under the hall, so the hidden middle is included",
+   "px": [
+    [
+     141,
+     217
+    ],
+    [
+     704,
+     433
+    ],
+    [
+     692,
+     449
+    ],
+    [
+     130,
+     231
+    ]
+   ]
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, lower in the drawing)",
+   "level": "p7",
+   "line": "7",
+   "note": "outline of the drawn platform (pieces 2, 7 and 8) traced at its four corners: it runs on under the hall, so the hidden middle is included",
+   "px": [
+    [
+     100,
+     252
+    ],
+    [
+     672,
+     471
+    ],
+    [
+     660,
+     489
+    ],
+    [
+     90,
+     268
+    ]
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    0,
+    6,
+    2,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     422,
+     268
+    ]
+   },
+   "to": {
+    "floor": "L7-far",
+    "px": [
+     364,
+     302
+    ]
+   },
+   "note": "piece 10: its foot comes out on a landing behind the platform's back edge (piece 0's bulge), taken as the platform edge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     365,
+     329
+    ]
+   },
+   "to": {
+    "floor": "L7-near",
+    "px": [
+     300,
+     346
+    ]
+   },
+   "note": "piece 12: its foot comes out on a landing beyond the platform's outer edge (piece 2's bulge), taken as the platform edge"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     406,
+     348
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the shaft in front of the hall's edge (its drawn top is about 70 px too high for the levels); a short passage joins it to the hall"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     466,
+     292
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the short shaft behind the street lift; its foot is hidden behind the hall"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     437,
+     340
+    ]
+   }
+  },
+  {
+   "name": "Arroyo del Monte",
+   "to": {
+    "floor": "land",
+    "px": [
+     596,
+     272
+    ]
+   },
+   "note": "piece 9, the flight labelled Accés"
+  }
+ ],
+ "authored_path": "scripts/authored/arroyo-fresno.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arroyofresno.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "land",
+   "name": "Landing below the Arroyo del Monte stairs",
+   "m": -3.16
+  },
+  {
+   "id": "hall",
+   "name": "Hall over Line 7's tracks",
+   "m": -9.41
+  },
+  {
+   "id": "p7",
+   "name": "Line 7 platforms",
+   "m": -14.91
+  }
+ ],
+ "entrance_names": [
+  "Arroyo del Monte",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (land -> hall) start",
+   0.8
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (hall -> L7-far) start",
+   0.3
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L7-near) start",
+   0.7
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (hall -> L7-near) start",
+   2.0
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "link 4 (hall -> L7-far) start",
+   2.8
+  ],
+  [
+   "link 4 lift foot",
+   1.0
+  ],
+  [
+   "entrance Ascensor",
+   2.3
+  ],
+  [
+   "entrance Arroyo del Monte",
+   0.4
+  ]
+ ]
+}

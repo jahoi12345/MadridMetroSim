@@ -1,0 +1,226 @@
+{
+ "station": "hospital-de-fuenlabrada",
+ "drawing_config": "scripts/drawings/hospital-de-fuenlabrada.json",
+ "note": "Authored from Albert's 2D drawing 'Hospital de Fuenlabrada' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule near their west half: a long unpaid corridor (piece 3) runs from the Cº del Molino - Universidad stairs (piece 13) north to the Cº del Molino - Hospital stairs (pieces 12 and 10) and the street lift; past the barriers the paid hall (piece 1) bridges the tracks. One flight from the paid hall down to each platform (north: piece 9, south: piece 11), and a lift to each. Depths ASSUMED (see real_depths). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "hall": {
+   "m": -8.73,
+   "source": "Depth validation 2026-11: -6.40 m rescaled to -8.73 m. Line 12 platforms 18 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: Assumed, not published: the street lift (top to the hall) is drawn 81.5 px, 6.4 m at 12.7 depth px/m, i.e. 2.3x the plan scale (the stretch Manuela Malasaña's and Loranca's flights give); this drawing's own short flights give an implausible 1.36x"
+  },
+  "plat": {
+   "m": -18.0,
+   "source": "Depth validation 2026-11: -13.20 m rescaled to -18.00 m. Line 12 platforms 18 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: Assumed, not published: the front shaft from the paid hall to the south platform is drawn 86.5 px, 6.8 m below the hall at 12.7 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid corridor, paid hall and bridge over the tracks)",
+   "level": "hall",
+   "pieces": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Parque Europa, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     144,
+     249.0
+    ],
+    [
+     478,
+     120.6
+    ],
+    [
+     481,
+     91
+    ],
+    [
+     529,
+     75
+    ],
+    [
+     547,
+     94.1
+    ],
+    [
+     704.1,
+     33.7
+    ],
+    [
+     717,
+     47.4
+    ],
+    [
+     156.9,
+     262.7
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 6 and 0: edge lines v = -0.3845 u + 304.4 and + 323.1 px, end edges, and the wider landing at the foot of stair 9), with its middle, hidden under the hall, filled along the same edges"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Loranca, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     177,
+     287.4
+    ],
+    [
+     737.2,
+     72.0
+    ],
+    [
+     750,
+     85.7
+    ],
+    [
+     608,
+     140.3
+    ],
+    [
+     605,
+     170
+    ],
+    [
+     563,
+     186
+    ],
+    [
+     545,
+     164.5
+    ],
+    [
+     441,
+     204.5
+    ],
+    [
+     441,
+     224
+    ],
+    [
+     421,
+     231
+    ],
+    [
+     421,
+     212.2
+    ],
+    [
+     189.8,
+     301.1
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 7, 5, 4 and 2: edge lines v = -0.3845 u + 355.5 and + 374.1 px, end edges, and the wider landing at the foot of stair 11), filled where the hall, the lift shafts and the stairs are drawn in front; plus a small landing at the foot of the front shaft, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     431,
+     140
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft through the paid hall, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     374,
+     96
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Cº del Molino - Hospital",
+   "to": {
+    "floor": "hall",
+    "px": [
+     320,
+     214
+    ]
+   },
+   "note": "pieces 12 and 10, from the unpaid hall's north end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     345.5,
+     234
+    ]
+   },
+   "note": "the street lift beside the barriers"
+  },
+  {
+   "name": "Cº del Molino - Universidad",
+   "to": {
+    "floor": "hall",
+    "px": [
+     332,
+     552
+    ]
+   },
+   "note": "piece 13, at the far (south) end of the unpaid corridor"
+  }
+ ]
+}

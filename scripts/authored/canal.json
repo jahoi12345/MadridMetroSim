@@ -1,0 +1,341 @@
+{
+ "station": "canal",
+ "drawing_config": "scripts/drawings/canal.json",
+ "note": "Authored from Albert's 2D drawing (Canal 2024; no 3D model). North points down-left. One vestibule (pieces 0-2) under Bravo Murillo with two stairs and the street lift. Line 2's two side platforms below it: the east one by two flights from the hall's west end, the west one by a long flight to a landing at its south (Las Rosas) end. From that landing a flight goes down to a mezzanine bridging Line 7's tracks, which has stairs down to both Line 7 side platforms. Depths: the drawing places the pieces; the real depths are remapped from an ASSUMED Line 7 depth (no published figure). Piece 6 (a strip drawn below Line 2's west platform, ending at the west lift shaft) and piece 5 (a wedge under the landing) are left out: their levels and joins can't be read.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L2-E",
+   "name": "Line 2 platform (side, east)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L2-W",
+   "name": "Line 2 platform (side, west)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    4
+   ],
+   "clip_px": [
+    [
+     150,
+     300
+    ],
+    [
+     556,
+     300
+    ],
+    [
+     556,
+     500
+    ],
+    [
+     150,
+     500
+    ]
+   ]
+  },
+  {
+   "id": "landing",
+   "name": "Landing at the south end of Line 2's west platform",
+   "level": "l2",
+   "pieces": [
+    4
+   ],
+   "clip_px": [
+    [
+     556,
+     300
+    ],
+    [
+     800,
+     300
+    ],
+    [
+     800,
+     500
+    ],
+    [
+     556,
+     500
+    ]
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over Line 7",
+   "level": "mezz",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north)",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south)",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    9,
+    11
+   ],
+   "join_gap_px": 70,
+   "note_join": "piece 9 (west end) and piece 11 are one platform, cut by the mezzanine drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "2",
+   "level": "l2",
+   "pieces": [
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L2-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L2-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "landing"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L2-W",
+    "px": [
+     550,
+     352
+    ]
+   },
+   "to": {
+    "floor": "landing",
+    "px": [
+     562,
+     350
+    ]
+   },
+   "width": 4,
+   "note": "the platform runs on into the landing (one drawn piece, split at x=556)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "landing"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L7-N",
+    "px": [
+     632,
+     556
+    ]
+   },
+   "to": {
+    "floor": "mezz",
+    "px": [
+     664,
+     512
+    ]
+   },
+   "note": "uncertain: dark (underside) flight from the north platform's middle up towards the mezzanine's west end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     745,
+     518
+    ]
+   },
+   "to": {
+    "floor": "L7-S",
+    "px": [
+     760,
+     540
+    ]
+   },
+   "note": "uncertain: short dark (underside) flight under the mezzanine's front edge down to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     543,
+     214
+    ]
+   },
+   "to": {
+    "floor": "L2-E"
+   },
+   "note": "west shaft, hall to Line 2's east platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L2-E",
+    "px": [
+     543,
+     336
+    ]
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "west shaft, Line 2 to Line 7 (its foot is beside the north platform's west end)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     708,
+     234
+    ]
+   },
+   "to": {
+    "floor": "landing"
+   },
+   "note": "east shaft, hall to the Line 2 landing"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "landing",
+    "px": [
+     708,
+     395
+    ]
+   },
+   "to": {
+    "floor": "mezz"
+   },
+   "note": "east shaft, Line 2 landing to the mezzanine over Line 7"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Bravo Murillo, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     736,
+     145
+    ]
+   }
+  },
+  {
+   "name": "Bravo Murillo, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     828,
+     186
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     727,
+     232
+    ]
+   }
+  }
+ ]
+}

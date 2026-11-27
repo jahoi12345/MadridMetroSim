@@ -1,0 +1,143 @@
+{
+ "station": "ibiza",
+ "drawing_config": "scripts/drawings/ibiza.json",
+ "note": "Authored from Albert's 2D drawing 'Ibiza' (2024; no 3D model). North points up-left. Two side platforms. One Accés flight down to the vestibule with the gates, two long flights with a landing down to a corridor that crosses over the tracks near the platforms' north end, and from its two ends a flight down along the track to each platform. No lift is drawn or listed (CRTM: not step-free). The platforms are drawn in two parts each, cut by the corridor drawn in front; each pair is one floor. The view's yaw and scale are pinned by control points (one entrance and a straight track leave them free). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Landing between the long flights",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "ring",
+   "name": "Corridor over the tracks",
+   "level": "ring",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, east)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4,
+    6
+   ],
+   "join_gap_px": 70,
+   "note_join": "pieces 4 and 6 are one platform, cut by the corridor drawn in front"
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, west)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5,
+    7
+   ],
+   "join_gap_px": 70,
+   "note_join": "pieces 5 and 7 are one platform, cut by the corridor and flight 12 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "land"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "ring"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "ring"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "ring"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ibiza",
+   "to": {
+    "floor": "hall",
+    "px": [
+     521,
+     128
+    ]
+   },
+   "note": "the Accés, flight 8; its foot"
+  }
+ ],
+ "real_depths": {
+  "hall": {
+   "m": -4.92,
+   "source": "Depth validation 2026-11: -3.86 m rescaled to -4.92 m. Line 9 platforms 29 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "land": {
+   "m": -12.9,
+   "source": "Depth validation 2026-11: -10.11 m rescaled to -12.90 m. Line 9 platforms 29 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "ring": {
+   "m": -20.85,
+   "source": "Depth validation 2026-11: -16.34 m rescaled to -20.85 m. Line 9 platforms 29 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "plat": {
+   "m": -29.0,
+   "source": "Depth validation 2026-11: -22.73 m rescaled to -29.00 m. Line 9 platforms 29 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  }
+ }
+}

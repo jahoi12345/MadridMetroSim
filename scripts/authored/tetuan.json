@@ -1,0 +1,30 @@
+{
+ "station": "tetuan",
+ "drawing_config": "scripts/drawings/tetuan.json",
+ "note": "Authored from Albert's 2D drawing 'Tetuán' (2024; no 3D model). North points up and right. Two side platforms on a curve, with a vestibule over the tracks beyond each end: the north-east one (General Margallo Accés at the end of a long unpaid corridor, gates, then a flight down to each platform, the north-west one by a short corridor over the tracks) and the south-west one (Algodonales Accés in two flights, gates, a flight down to each platform). No lifts.",
+ "real_depths": {
+  "hall": {"m": -3.75, "source": "Drawing fit -5.37 m scaled by 0.699, the factor that puts the platforms at the published depth (below). Leaves 5.3 m over the rails for the vestibules over the tracks."},
+  "plat": {"m": -8.0, "source": "Line 1 platforms 8 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -11.44 m"}
+ },
+ "floors": [
+  {"id": "hall-ne", "name": "North-east vestibule and corridor (General Margallo)", "level": "hall", "pieces": [0, 1, 2, 3],
+   "note_join": "0 is the long unpaid corridor from the Accés, 3 the paid hall past the gates, 2 and 1 the corridor over the tracks to flight 8"},
+  {"id": "hall-sw", "name": "South-west vestibule (Algodonales)", "level": "hall", "pieces": [6, 7],
+   "note_join": "7 is the unpaid hall, 6 the paid hall past the gates, with arms to flights 11 and 14"},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, north-west)", "level": "plat", "line": "1", "pieces": [4]},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, south-east)", "level": "plat", "line": "1", "pieces": [5]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [4, 5], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 8, "from": {"floor": "hall-ne"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "from": {"floor": "hall-ne", "px": [815, 153]}, "to": {"floor": "L1-VALDECARROS", "px": [776, 205]}, "note": "flights 9 and 10, one flight cut in two by the watermark"},
+  {"kind": "stairs", "piece": 11, "from": {"floor": "hall-sw"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 14, "from": {"floor": "hall-sw"}, "to": {"floor": "L1-VALDECARROS"}}
+ ],
+ "entrances": [
+  {"name": "General Margallo", "to": {"floor": "hall-ne", "px": [979, 97]}, "note": "north-east Accés, the thin flight at the end of corridor 0; its foot"},
+  {"name": "Algodonales", "to": {"floor": "hall-sw", "px": [148, 356]}, "note": "south-west Accés, flights 12 and 13; the foot of 13"}
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "station_file": "frontend/lab/vicalvaro.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vicalvaro_metro.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   33,
+   272,
+   51,
+   290
+  ],
+  [
+   364,
+   162,
+   402,
+   200
+  ],
+  [
+   797,
+   516,
+   815,
+   534
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Pº Artilleros, pares",
+   "px": [
+    726,
+    51
+   ],
+   "note": "north Accés: top of flight 8"
+  },
+  {
+   "name": "Pº Artilleros, impares",
+   "px": [
+    748,
+    229
+   ],
+   "note": "south-east Accés: its stub (drawn cut short)"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    541,
+    202
+   ],
+   "note": "street lift: shaft 1 (labelled Accés)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -25.74,
+    31.56
+   ],
+   "px": [
+    475.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the midpoint of the north platform's centre line (1.15 m north of CRTM's Sentido Puerta de Arganda point) along the direction the drawing shows as vertical, for a yaw of 333.3 deg. That yaw (tilt 41.7 deg) is solved from the drawn track direction (0.934, 0.358) and the vestibule's edges across it (0.657, -0.754), which meet the track at right angles."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -101.12,
+    -7.42
+   ],
+   "px": [
+    193.0,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end, placed in plan on its centre line 57.5 m west of the midpoint, for a 115 m platform (Line 9: 6 cars of about 18 m)"
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    13.69,
+    -0.94
+   ],
+   "px": [
+    757.0,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn east end, 57.5 m east of the midpoint"
+  }
+ ],
+ "entrances_note": "North points up. The upper hall's two Accés are Pº Artilleros, pares (the long flight north) and Pº Artilleros, impares (the stub to the south-east, CRTM 37 m further south-east); the street lift (shaft 1, labelled Accés) comes down beside the lower hall.",
+ "street_px": {
+  "entrance": "Pº Artilleros, pares",
+  "y_px": 51,
+  "note": "top of the north Accés flight (piece 8)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallU": {
+   "name": "Upper hall"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hallU"
+  },
+  {
+   "comp": 9,
+   "top": "hallU",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. From the drawing: the rails and the four flights agree (all at 30 deg) at 8.0 px per m, 1.41x the plan scale: upper hall -3.6 m, vestibule -11.2 m, platforms -20.7 m (the vestibule over the tracks is 9.5 m above the platforms). The lift shafts are left out of the depth fit (drawn taller than the flights make the drops, as at Pavones and Valdebernardo). All depths assumed from the drawing.",
+ "floors": {},
+ "exits": []
+}

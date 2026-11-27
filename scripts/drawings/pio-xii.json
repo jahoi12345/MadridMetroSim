@@ -1,0 +1,150 @@
+{
+ "station_file": "frontend/lab/pio-xii.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pio_xii.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   166,
+   328,
+   184,
+   346
+  ],
+  [
+   805,
+   373,
+   843,
+   411
+  ],
+  [
+   1182,
+   667,
+   1200,
+   685
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Avda. de Pío XII",
+   "crtm": [
+    23.17,
+    -222.24
+   ],
+   "px": [
+    84,
+    50
+   ],
+   "note": "north (drawn upper-left) Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. de Pío XII",
+   "crtm": [
+    -14.76,
+    42.62
+   ],
+   "px": [
+    1437,
+    588
+   ],
+   "note": "south (drawn lower-right) Accés: top of its thin flight"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -52.18,
+    56.76
+   ],
+   "px": [
+    1437,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the south Accés along the direction the drawing shows as vertical, at that Accés's horizontal pixel. It pins the view's yaw at 69.3 deg, solved from the drawn track direction and the corridors over the tracks at each end, which cross the track at right angles (drawn directions -0.933,-0.359 for the rails and -0.652,0.759 for the corridors' inner edges; tilt then 42 deg, as at Concha Espina). Free, the fit (a single straight track and two entrances) gives yaw 53.6 deg and tilt 20 deg, which draws those corridors about 35 deg off square."
+  }
+ ],
+ "entrances_note": "North points up-left; the drawing's left end is the north (Paco de Lucía) end. Both CRTM entrances are named 'Avda. de Pío XII', so each is given by its CRTM position. No lift is drawn or listed.",
+ "street_px": {
+  "crtm": [
+   23.17,
+   -222.24
+  ],
+  "y_px": 50,
+  "note": "top of the north Accés flight (piece 8)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallN": {
+   "name": "North vestibule (Manuel Montilla end)"
+  },
+  "ringN": {
+   "name": "North distributor over the tracks"
+  },
+  "hallS": {
+   "name": "South vestibule"
+  },
+  "ringS": {
+   "name": "South distributor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallN",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hallN"
+  },
+  {
+   "comp": 9,
+   "top": "hallN",
+   "bottom": "ringN"
+  },
+  {
+   "comp": 10,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hallS",
+   "bottom": "ringS"
+  },
+  {
+   "comp": 12,
+   "top": "ringS",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "ringS",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No published depth. From the drawing: with the rails the platforms come out at -21.5 m, and from the stair slopes alone (no rails) at -21.1 m (7.3-7.7 depth px per m, 1.26-1.33x the plan scale); both ends then agree to 1.6 m (vestibules -5.0/-6.6 m, corridors -13.2/-12.7 m), so the drawing's depths are used as real ones."
+}

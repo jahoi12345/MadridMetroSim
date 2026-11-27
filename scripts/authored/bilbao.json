@@ -1,0 +1,409 @@
+{
+ "station": "bilbao",
+ "drawing_config": "scripts/drawings/bilbao.json",
+ "note": "Authored from Albert's 2D drawing (Bilbao 2021); no 3D model. No published depths: all from the drawing (street lift, four more lift shafts, rails and stair slopes). Central hall at the Glorieta with the street lift, Fuencarral and Manuela Malasaña; line 4 just below it; line 1 deeper, with the Luchana vestibule at its north-east end. Two distributor lifts drop from the hall to a corridor under line 4 that serves the platform lifts.",
+ "real_depths": {
+  "l4": {
+   "m": -5.35,
+   "source": "Depth validation 2026-11, third pass: -9.12 m -> -5.35 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-bilbao.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-bilbao.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Bilbao I, LÍNEA I' (1919; 'con fecha 24-3-44 se inauguró el vestíbulo actual con la línea IV'): 'Cota de carriles 685.80', 'Cota roja 9.58', 'Rampa 4%'; 'ESTACIÓN Bilbao IV, LÍNEA IV' (opened 24-3-1944): 'Cota de carriles 688.93', 'Cota roja 6.40' (the two cards give the same street level, 695.4 m, so the hand-written figures are read consistently); platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 1 platforms about 8.5 m and Line 4 about 5.35 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives Line 1 8 m and Line 4 5 m. Levels down to Line 4 are scaled by 0.587 (Line 4's factor), Line 1 is set to 8.5 m (3.15 m below Line 4, as the cards' rails), levels below Line 1 by 0.697 (Line 1's factor). Before: from the drawing"
+  },
+  "l1": {
+   "m": -8.5,
+   "source": "Depth validation 2026-11, third pass: -12.19 m -> -8.50 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-bilbao.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-bilbao.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Bilbao I, LÍNEA I' (1919; 'con fecha 24-3-44 se inauguró el vestíbulo actual con la línea IV'): 'Cota de carriles 685.80', 'Cota roja 9.58', 'Rampa 4%'; 'ESTACIÓN Bilbao IV, LÍNEA IV' (opened 24-3-1944): 'Cota de carriles 688.93', 'Cota roja 6.40' (the two cards give the same street level, 695.4 m, so the hand-written figures are read consistently); platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 1 platforms about 8.5 m and Line 4 about 5.35 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives Line 1 8 m and Line 4 5 m. Levels down to Line 4 are scaled by 0.587 (Line 4's factor), Line 1 is set to 8.5 m (3.15 m below Line 4, as the cards' rails), levels below Line 1 by 0.697 (Line 1's factor). Before: from the drawing"
+  },
+  "hall": {
+   "m": -3.99,
+   "source": "Depth validation 2026-11, third pass: -6.79 m -> -3.99 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-bilbao.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-bilbao.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Bilbao I, LÍNEA I' (1919; 'con fecha 24-3-44 se inauguró el vestíbulo actual con la línea IV'): 'Cota de carriles 685.80', 'Cota roja 9.58', 'Rampa 4%'; 'ESTACIÓN Bilbao IV, LÍNEA IV' (opened 24-3-1944): 'Cota de carriles 688.93', 'Cota roja 6.40' (the two cards give the same street level, 695.4 m, so the hand-written figures are read consistently); platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 1 platforms about 8.5 m and Line 4 about 5.35 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives Line 1 8 m and Line 4 5 m. Levels down to Line 4 are scaled by 0.587 (Line 4's factor), Line 1 is set to 8.5 m (3.15 m below Line 4, as the cards' rails), levels below Line 1 by 0.697 (Line 1's factor). The hall stays 4.5 m over Line 1's platforms (its tracks pass under the hall in the drawing) and 1.4 m over Line 4's. Before: from the drawing"
+  },
+  "luch": {
+   "m": -3.62,
+   "source": "Depth validation 2026-11, third pass: -6.16 m -> -3.62 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-bilbao.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-bilbao.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Bilbao I, LÍNEA I' (1919; 'con fecha 24-3-44 se inauguró el vestíbulo actual con la línea IV'): 'Cota de carriles 685.80', 'Cota roja 9.58', 'Rampa 4%'; 'ESTACIÓN Bilbao IV, LÍNEA IV' (opened 24-3-1944): 'Cota de carriles 688.93', 'Cota roja 6.40' (the two cards give the same street level, 695.4 m, so the hand-written figures are read consistently); platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 1 platforms about 8.5 m and Line 4 about 5.35 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives Line 1 8 m and Line 4 5 m. Levels down to Line 4 are scaled by 0.587 (Line 4's factor), Line 1 is set to 8.5 m (3.15 m below Line 4, as the cards' rails), levels below Line 1 by 0.697 (Line 1's factor). Before: from the drawing"
+  },
+  "mid": {
+   "m": -11.34,
+   "source": "Depth validation 2026-11, third pass: -16.26 m -> -11.34 m. Metro de Madrid museum, 'Estaciones con historia' sheet ficha-bilbao.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-bilbao.pdf), station data card 'Ficha de características' (c.1944, updated 1958): 'ESTACIÓN Bilbao I, LÍNEA I' (1919; 'con fecha 24-3-44 se inauguró el vestíbulo actual con la línea IV'): 'Cota de carriles 685.80', 'Cota roja 9.58', 'Rampa 4%'; 'ESTACIÓN Bilbao IV, LÍNEA IV' (opened 24-3-1944): 'Cota de carriles 688.93', 'Cota roja 6.40' (the two cards give the same street level, 695.4 m, so the hand-written figures are read consistently); platform taken as about 1.05 m above the rail head (the design standard; the Argüelles L3/L4 cards give 7.68/10.46 m against 6.5/9.5 m in the glTF, i.e. 1.0-1.2 m): Line 1 platforms about 8.5 m and Line 4 about 5.35 m deep. COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m) gives Line 1 8 m and Line 4 5 m. Levels down to Line 4 are scaled by 0.587 (Line 4's factor), Line 1 is set to 8.5 m (3.15 m below Line 4, as the cards' rails), levels below Line 1 by 0.697 (Line 1's factor). Before: from the drawing"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Central hall",
+   "level": "hall",
+   "pieces": [
+    8,
+    10,
+    12,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "malasana",
+   "name": "Manuela Malasaña corridor",
+   "level": "hall",
+   "pieces": [
+    14
+   ]
+  },
+  {
+   "id": "L1-far",
+   "name": "Line 1 platform (side, far), with the west junction",
+   "level": "l1",
+   "line": "1",
+   "pieces": [
+    4,
+    7,
+    2
+   ]
+  },
+  {
+   "id": "L1-near",
+   "name": "Line 1 platform (side, near)",
+   "level": "l1",
+   "line": "1",
+   "pieces": [
+    11,
+    9,
+    5
+   ]
+  },
+  {
+   "id": "L4-far",
+   "name": "Line 4 platform (side, far)",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    17
+   ]
+  },
+  {
+   "id": "L4-near",
+   "name": "Line 4 platform (side, near) and its south corridor",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "mid",
+   "name": "Lift distributor corridor",
+   "level": "mid",
+   "pieces": [
+    13
+   ]
+  },
+  {
+   "id": "under4",
+   "name": "Corridor under line 4's near platform (lift feet; mostly hidden)",
+   "level": "mid",
+   "px": [
+    [
+     362,
+     540
+    ],
+    [
+     380,
+     540
+    ],
+    [
+     458,
+     578
+    ],
+    [
+     450,
+     616
+    ],
+    [
+     388,
+     616
+    ],
+    [
+     388,
+     596
+    ],
+    [
+     362,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "luch",
+   "name": "Luchana vestibule and corridor",
+   "level": "luch",
+   "pieces": [
+    1,
+    0
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "l1",
+   "pieces": [
+    2,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (line 4's two rails read as one), so the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "4",
+   "level": "l4",
+   "pieces": [
+    17,
+    19
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (line 4's two rails read as one), so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "malasana",
+    "px": [
+     208,
+     428
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     226,
+     404
+    ]
+   },
+   "note": "short flight from the Malasaña corridor into the hall (too small to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 30,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L4-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 31,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L4-near"
+   },
+   "note": "via the landings (pieces 15, 16) below the hall"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     418,
+     352
+    ]
+   },
+   "to": {
+    "floor": "L1-far",
+    "px": [
+     452,
+     343
+    ]
+   },
+   "note": "ASSUMED: the hall corridor meets line 1's west junction behind the distributor shafts; the drop between them is hidden"
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "luch"
+   },
+   "to": {
+    "floor": "L1-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "luch"
+   },
+   "to": {
+    "floor": "L1-near"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 29,
+   "from": {
+    "floor": "L1-near"
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L1-far",
+    "px": [
+     592,
+     328
+    ]
+   },
+   "to": {
+    "floor": "L1-near",
+    "px": [
+     632,
+     368
+    ]
+   },
+   "width": 2,
+   "note": "dark flight drawn across the tracks (not a piece): the crossing between line 1's platforms, modelled level"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "mid",
+    "px": [
+     485,
+     500
+    ]
+   },
+   "to": {
+    "floor": "under4",
+    "px": [
+     440,
+     585
+    ]
+   },
+   "width": 3,
+   "note": "ASSUMED: the distributor corridor dives under line 4's far platform to the platform lifts' feet (hidden)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     435,
+     336
+    ]
+   },
+   "to": {
+    "floor": "mid"
+   },
+   "note": "two distributor lifts"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L1-near",
+    "px": [
+     643,
+     342
+    ]
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L4-near",
+    "px": [
+     428,
+     531
+    ]
+   },
+   "to": {
+    "floor": "under4"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L4-far",
+    "px": [
+     370,
+     462
+    ]
+   },
+   "to": {
+    "floor": "under4"
+   },
+   "note": "shaft stands just behind the far platform; its lower part shows below the near platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Fuencarral",
+   "to": {
+    "floor": "hall",
+    "px": [
+     285,
+     335
+    ]
+   }
+  },
+  {
+   "name": "Manuela Malasaña",
+   "to": {
+    "floor": "malasana",
+    "px": [
+     96,
+     420
+    ]
+   }
+  },
+  {
+   "name": "Luchana - Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     302,
+     385
+    ]
+   }
+  },
+  {
+   "name": "Luchana, impares",
+   "to": {
+    "floor": "luch",
+    "px": [
+     1680,
+     98
+    ]
+   }
+  },
+  {
+   "name": "Trafalgar",
+   "to": {
+    "floor": "luch",
+    "px": [
+     1336,
+     155
+    ]
+   }
+  },
+  {
+   "name": "Francisco de Rojas",
+   "to": {
+    "floor": "luch",
+    "px": [
+     1300,
+     228
+    ]
+   }
+  }
+ ]
+}

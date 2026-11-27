@@ -1,0 +1,187 @@
+{
+ "station_file": "frontend/lab/julian-besteiro.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/julian_besteiro.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   378,
+   124,
+   420,
+   166
+  ],
+  [
+   15,
+   445,
+   34,
+   465
+  ],
+  [
+   860,
+   155,
+   880,
+   175
+  ],
+  [
+   580,
+   180,
+   622,
+   220
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    668,
+    99.4
+   ],
+   "note": "the street lift labelled Accés (shaft centre)"
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -85.09,
+    0.85
+   ],
+   "px": [
+    148.9,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end (piece 4), on the platform's centre line 3.65 m north of CRTM's north point, placed where the drawing puts it relative to the Ascensor for a 115 m platform (MetroSur platforms are 115 m, Comunidad de Madrid). With the east end it sets the plan scale: the two street flights (pieces 8-9, 10) are drawn 33 px east of where CRTM's points put them against the Ascensor, and alone would make the platforms 99 m"
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    29.89,
+    3.17
+   ],
+   "px": [
+    711.35,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn east end (piece 2), 115 m on along CRTM's track"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    -35.98,
+    96.39
+   ],
+   "px": [
+    668.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m south of the Ascensor along the direction the drawing shows as vertical (yaw 31.4 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    68.22,
+    -74.33
+   ],
+   "px": [
+    668.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m north of the Ascensor along the direction the drawing shows as vertical (yaw 31.4 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  }
+ ],
+ "entrances_note": "North points up-left (the drawing's arrow). The tall shaft labelled Accés is the street lift (CRTM Ascensor); the north flight (pieces 9 and 8, split by the lift drawn in front) is Avda. Rey Juan Carlos I impares, the east flight (piece 10) the pares. Two yaw controls and two platform-end control points pin the view. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 99.4,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    658,
+    678
+   ],
+   "top_px": 99.4,
+   "bottom_px": 184.4,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corner of its top face to its foot on the unpaid hall, 85 px. Unweighted: it is tied to CRTM's lift position, which the drawn rails need not agree with; the hall is placed against the platforms by the front shaft"
+  },
+  {
+   "x_px": [
+    602,
+    622
+   ],
+   "top_px": 236.25,
+   "bottom_px": 322.9,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform, front corner of its top face to its foot, 86.6 px"
+  },
+  {
+   "x_px": [
+    544,
+    565
+   ],
+   "top_px": 166.5,
+   "bottom_px": 190.25,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -15.8,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/julian-besteiro.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

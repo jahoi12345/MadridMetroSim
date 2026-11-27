@@ -1,0 +1,119 @@
+{
+ "station_file": "frontend/lab/barrio-del-puerto.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_del_puerto.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   618,
+   108,
+   656,
+   146
+  ],
+  [
+   21,
+   112,
+   40,
+   130
+  ],
+  [
+   769,
+   333,
+   788,
+   351
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": {
+  "Ascensor": [
+   288,
+   84
+  ],
+  "Avda. España": [
+   336,
+   138
+  ]
+ },
+ "entrances_note": "North points up. The tall shaft at the hall's north-west corner, by the upper Accés label, is taken as the street lift (CRTM Ascensor); the flight rising from the hall's south-west corner (piece 8, cut short by the front shaft) as the Avda. España stairs. Only their horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 84,
+  "note": "top of the north-west street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    329,
+    346
+   ],
+   "top_px": 139,
+   "bottom_px": 229,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: hall to the south platform (its foot on the platform's west end, piece 5)"
+  },
+  {
+   "x_px": [
+    279,
+    297
+   ],
+   "top_px": 84,
+   "bottom_px": 178,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "north-west street lift; unweighted: CRTM puts it 9-10 m north of the tracks, which the drawing (shaft over the hall's void) does not, and weighting it against the rails collapses the depth scale"
+  },
+  {
+   "x_px": [
+    380,
+    398
+   ],
+   "top_px": 75,
+   "bottom_px": 106,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge: hall to the north platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No published depth (Wikipedia, Comunidad de Madrid, urbanrail; MetroEste opened May 2007). Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 90 px above the platforms). Real depths are set in scripts/authored/barrio-del-puerto.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (12.0 px/m, 2.27x the plan scale).",
+ "stairs_for_slope_note": "The two platform flights (pieces 7, 9) are not used as slope constraints: against the rails they pull the platform level ~20 px off the drawn rails, which shifts the platform pieces ~7 m in plan. Placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives 12.0 depth px/m (2.27x the plan scale), used for the real depths.",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -15.3,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/barrio-del-puerto.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

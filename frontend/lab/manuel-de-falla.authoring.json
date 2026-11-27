@@ -1,0 +1,293 @@
+{
+ "station": "manuel-de-falla",
+ "drawing_config": "scripts/drawings/manuel-de-falla.json",
+ "note": "Authored from Albert's 2D drawing 'Manuel de Falla' (2024; no 3D model). North points up and right. Two side platforms. A stair Accés at the end of a corridor and a street lift come down to the vestibule; past the gates a paid hall over the tracks at the platforms' Tres Olivos end, with two flights and a lift to each platform. The door is placed from the fitted drawing (network.EXIT_COORDS); CRTM's hall point is at the platforms' other end, so the placement is low-medium confidence.",
+ "real_depths": {
+  "hall": {
+   "m": -8.0,
+   "source": "Halfway: the street lift and the hall-to-platform lift are both drawn 87 px."
+  },
+  "plat": {
+   "m": -16.0,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Manuel de Falla page: 'y una profundidad de 16 metros'."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule and paid hall over the tracks",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall and the corridor to the Accés, 1 the paid hall past the gates"
+  },
+  {
+   "id": "plat-u",
+   "name": "Line 10 platform (side, drawn behind the tracks)",
+   "level": "plat",
+   "line": "10",
+   "px": [
+    [
+     202,
+     249
+    ],
+    [
+     657,
+     413
+    ],
+    [
+     657,
+     437
+    ],
+    [
+     202,
+     273
+    ]
+   ],
+   "note": "its western half is hidden under the paid hall; outlined along the visible part's edges (piece 4: back edge y = 328 + 0.36 (x - 420)) to the platforms' western end"
+  },
+  {
+   "id": "plat-l",
+   "name": "Line 10 platform (side, drawn in front of the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "join_gap_px": 60
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    4,
+    2,
+    3,
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-u"
+   },
+   "note": "the visible foot of a second flight behind flight 8"
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     290,
+     210
+    ]
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     238,
+     268
+    ]
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Manuel de Falla",
+   "to": {
+    "floor": "hall",
+    "px": [
+     135,
+     133
+    ]
+   },
+   "note": "flight 7's foot; its top at the door placed from the fitted drawing (network.EXIT_COORDS), 98 m from CRTM's address point; low-medium confidence"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     265,
+     196
+    ]
+   },
+   "note": "street lift, at the door placed from the fitted drawing (network.EXIT_COORDS), 76 m from CRTM's address point"
+  }
+ ],
+ "authored_path": "scripts/authored/manuel-de-falla.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_de_falla.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and hall over the tracks",
+   "m": -8.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -16.0
+  }
+ ],
+ "entrance_names": [
+  "Manuel de Falla",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> plat-u) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   2.0
+  ],
+  [
+   "link 1 (hall -> plat-u) start",
+   1.3
+  ],
+  [
+   "link 1 end",
+   1.6
+  ],
+  [
+   "link 2 (hall -> plat-l) start",
+   2.1
+  ],
+  [
+   "link 2 end",
+   0.7
+  ],
+  [
+   "link 3 (hall -> plat-l) start",
+   0.6
+  ],
+  [
+   "link 3 end",
+   1.0
+  ],
+  [
+   "link 4 (hall -> plat-u) start",
+   3.5
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "link 5 (hall -> plat-l) start",
+   2.2
+  ],
+  [
+   "link 5 lift foot",
+   4.0
+  ],
+  [
+   "entrance Manuel de Falla",
+   0.6
+  ],
+  [
+   "entrance Ascensor",
+   2.5
+  ]
+ ]
+}

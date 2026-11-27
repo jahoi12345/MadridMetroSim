@@ -1,0 +1,229 @@
+{
+ "station_file": "frontend/lab/estrella.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estrella.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   431,
+   326,
+   449,
+   344
+  ],
+  [
+   885,
+   313,
+   923,
+   351
+  ],
+  [
+   1234,
+   612,
+   1252,
+   630
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Estrella Polar",
+   "crtm": [
+    -138.8,
+    -33.45
+   ],
+   "px": [
+    53,
+    100
+   ],
+   "note": "west Accés: top of its thin flight (drawn edge-on)"
+  },
+  {
+   "name": "Camino de los Vinateros, impares",
+   "crtm": [
+    141.81,
+    28.48
+   ],
+   "px": [
+    1603,
+    532
+   ],
+   "note": "north-east Accés: top of flight 12"
+  },
+  {
+   "name": "Camino de los Vinateros, pares",
+   "crtm": [
+    137.16,
+    95.57
+   ],
+   "px": [
+    1465,
+    783
+   ],
+   "note": "south-east Accés: top of flight 16"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -130.76,
+    5.73
+   ],
+   "px": [
+    53,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Estrella Polar along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 348.4 deg. That yaw (tilt 42.2 deg) is solved from the drawn track direction (0.934, 0.357) and the inner edge of the west corridor over the tracks (0.646, -0.763), which crosses the track at right angles, as at the other Line 9 stations of this batch. One per entrance, so it weighs as much as the entrances."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    149.85,
+    67.66
+   ],
+   "px": [
+    1603,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Camino de los Vinateros, impares along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 348.4 deg. That yaw (tilt 42.2 deg) is solved from the drawn track direction (0.934, 0.357) and the inner edge of the west corridor over the tracks (0.646, -0.763), which crosses the track at right angles, as at the other Line 9 stations of this batch. One per entrance, so it weighs as much as the entrances."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    145.2,
+    134.75
+   ],
+   "px": [
+    1465,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Camino de los Vinateros, pares along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 348.4 deg. That yaw (tilt 42.2 deg) is solved from the drawn track direction (0.934, 0.357) and the inner edge of the west corridor over the tracks (0.646, -0.763), which crosses the track at right angles, as at the other Line 9 stations of this batch. One per entrance, so it weighs as much as the entrances."
+  }
+ ],
+ "entrances_note": "North points up; the drawing's left end is the west (Paco de Lucía) end, the Estrella Polar vestibule. At the east (Moratalaz) end a long corridor runs south to the second Accés: the upper Accés is Camino de los Vinateros, impares, and the lower one pares (CRTM 67 m further south). No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Estrella Polar",
+  "y_px": 100,
+  "note": "top of the west Accés flight"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallW": {
+   "name": "Estrella Polar vestibule (west)"
+  },
+  "ringW": {
+   "name": "West corridor over the tracks"
+  },
+  "hallE": {
+   "name": "Moratalaz vestibule (east)"
+  },
+  "ringE": {
+   "name": "East corridor over the tracks"
+  },
+  "landNE": {
+   "name": "Landing in the north-east Accés flights"
+  },
+  "landSE": {
+   "name": "Landing in the south-east Accés flights"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallW",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "hallW",
+   "bottom": "ringW"
+  },
+  {
+   "comp": 9,
+   "top": "ringW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "ringW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hallE",
+   "bottom": "ringE"
+  },
+  {
+   "comp": 11,
+   "top": "ringE",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "ringE",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     53,
+     100
+    ],
+    [
+     78,
+     105
+    ]
+   ],
+   "top": "street",
+   "bottom": "hallW",
+   "note": "west Accés flight, drawn edge-on (not extracted)"
+  },
+  {
+   "comp": 12,
+   "top": "street",
+   "bottom": "landNE"
+  },
+  {
+   "comp": 14,
+   "top": "landNE",
+   "bottom": "hallE"
+  },
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "landSE"
+  },
+  {
+   "px": [
+    [
+     1401,
+     799
+    ],
+    [
+     1386,
+     807
+    ]
+   ],
+   "top": "landSE",
+   "bottom": "hallE",
+   "note": "short lower flight of the south-east Accés (not extracted)"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. From the drawing: with the rails the platforms come out at -19.8 m, from the stair slopes alone at -20.5 m (6.5-6.7 depth px per m, 1.07-1.12x the plan scale), so the drawing's depths are used as real ones (vestibules -5.3/-6.5 m, corridors over the tracks -9.0/-11.6 m). Without the Accés flights in the fit the east vestibule came out above the street.",
+ "floors": {},
+ "exits": []
+}

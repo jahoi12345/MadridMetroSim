@@ -1,0 +1,428 @@
+{
+ "station": "iglesia",
+ "drawing_config": "scripts/drawings/iglesia.json",
+ "note": "Authored from Albert's 2D drawing 'Iglesia' (2024; no 3D model). North points up and left. Two side platforms under Santa Engracia with three vestibules. North-east (Martínez Campos): two Accés and a street lift down to a hall beside the east platform, gates, then a short flight down to that platform and a long flight (17) across the tracks to the south-west vestibule. South-west (Eloy Gonzalo): two Accés and a street lift down to a hall level with the west platform, gates, and a level arm onto that platform. South-east (Sagunto): a long unpaid corridor from its Accés, gates, then a short flight up to the west platform's end and a passage that the rails are drawn over (under the tracks) with a flight up to the east platform's end. Both street lifts are as tall as street-to-platform in the drawing, which puts the north-east and south-west halls at about platform level; CRTM's step-free flags agree (west platform step-free, east platform 'restricted', a few steps).",
+ "real_depths": {
+  "ne": {
+   "m": -6.0,
+   "source": "Assumed 1 m above the platforms for the short flight 16 down to the east platform (CRTM: that platform has restricted access, a few steps). The drawing fit puts this hall at platform level (-8.43 against -8.52 m: the street lift is as tall as street-to-platform)."
+  },
+  "sw": {
+   "m": -7.0,
+   "source": "Level with the west platform, as the drawing has it (-8.66 against -8.52 m, held by the street lift) and CRTM's flags (west platform step-free)."
+  },
+  "plat": {
+   "m": -7.0,
+   "source": "Line 1 platforms 7 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -8.52 m"
+  },
+  "se": {
+   "m": -9.0,
+   "source": "Drawing fit -10.92 m (2.4 m below the platforms) scaled by 0.822, the platforms' factor. Doubtful: a real passage under the tracks would be about 4.5 m below the platforms."
+  }
+ },
+ "floors": [
+  {
+   "id": "ne",
+   "name": "North-east vestibule (Martínez Campos)",
+   "level": "ne",
+   "pieces": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "note_join": "0 is the landing at the foot of flight 15 (a second flight behind the lift shaft is hidden), 1 the unpaid hall with the lift and the Santa Engracia Accés, 3 the paid hall past the gates, 5 the head of flight 17"
+  },
+  {
+   "id": "sw",
+   "name": "South-west vestibule (Eloy Gonzalo)",
+   "level": "sw",
+   "pieces": [
+    8,
+    9,
+    10,
+    13
+   ],
+   "note_join": "9 is the unpaid hall with the lift, 10 and 13 the feet of the two Accés, 8 the paid hall past the gates"
+  },
+  {
+   "id": "se",
+   "name": "South-east vestibule (Sagunto) and the passage under the tracks",
+   "level": "se",
+   "pieces": [
+    11,
+    12,
+    14
+   ],
+   "note_join": "14 is the long unpaid corridor from the Accés, 11 the paid hall past the gates, 12 the passage at the foot of flight 18"
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, east)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4,
+    7
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    2,
+    4,
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "ne"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "ne"
+   },
+   "to": {
+    "floor": "sw"
+   },
+   "note": "drawn as one flight across the tracks between two halls at about platform level; if it really climbs over the trains, crossings this way are ~10 s longer"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "sw",
+    "px": [
+     398,
+     283
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR",
+    "px": [
+     416,
+     272
+    ]
+   },
+   "note": "the paid hall's arm onto the west platform, level, partly behind the lift shaft"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     664,
+     307
+    ]
+   },
+   "to": {
+    "floor": "se",
+    "px": [
+     705,
+     357
+    ]
+   },
+   "note": "flight 18; its foot is hidden behind the rails, so it is placed by hand on passage 12"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "L1-PINAR"
+   },
+   "to": {
+    "floor": "se"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "General Martínez Campos",
+   "to": {
+    "floor": "ne",
+    "px": [
+     512,
+     98
+    ]
+   },
+   "note": "flight 15; its foot on landing 0"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    44.39,
+    -16.11
+   ],
+   "kind": "lift",
+   "to": {
+    "floor": "ne",
+    "px": [
+     529,
+     168
+    ]
+   },
+   "note": "north-east street lift, at CRTM's point (OSM's lift node is 0.4 m from it; the drawn shaft is about 9 m east)"
+  },
+  {
+   "name": "Santa Engracia",
+   "to": {
+    "floor": "ne",
+    "px": [
+     532,
+     198
+    ]
+   },
+   "note": "the north-east lower Accés, drawn from below; its foot on hall 1"
+  },
+  {
+   "name": "Eloy Gonzalo, impares",
+   "to": {
+    "floor": "sw",
+    "px": [
+     264,
+     320
+    ]
+   },
+   "note": "the south-west left Accés; its foot on landing 10 (flight 19 joins it to hall 9)"
+  },
+  {
+   "name": "Eloy Gonzalo, pares",
+   "to": {
+    "floor": "sw",
+    "px": [
+     355,
+     377
+    ]
+   },
+   "note": "the south-west lower Accés; its foot on piece 13"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    1.41,
+    15.22
+   ],
+   "kind": "lift",
+   "to": {
+    "floor": "sw",
+    "px": [
+     415,
+     346
+    ]
+   },
+   "note": "south-west street lift, at CRTM's point"
+  },
+  {
+   "name": "Sagunto",
+   "to": {
+    "floor": "se",
+    "px": [
+     935,
+     489
+    ]
+   },
+   "note": "flight 21, a landing and a second short flight; the foot on corridor 14"
+  }
+ ],
+ "authored_path": "scripts/authored/iglesia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/iglesia.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "ne",
+   "name": "North-east vestibule (Martínez Campos)",
+   "m": -6.0
+  },
+  {
+   "id": "sw",
+   "name": "South-west vestibule (Eloy Gonzalo)",
+   "m": -7.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -7.0
+  },
+  {
+   "id": "se",
+   "name": "South-east vestibule (Sagunto) and passage under the tracks",
+   "m": -9.0
+  }
+ ],
+ "entrance_names": [
+  "General Martínez Campos",
+  "Santa Engracia",
+  "Sagunto",
+  "Eloy Gonzalo, pares",
+  "Eloy Gonzalo, impares",
+  "Ascensor",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (ne -> L1-VALDECARROS) start",
+   0.4
+  ],
+  [
+   "link 0 end",
+   0.7
+  ],
+  [
+   "link 1 (ne -> sw) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   1.1
+  ],
+  [
+   "link 2 (sw -> L1-PINAR) start",
+   0.6
+  ],
+  [
+   "link 2 end",
+   1.6
+  ],
+  [
+   "link 3 (L1-VALDECARROS -> se) start",
+   0.8
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (L1-PINAR -> se) start",
+   2.4
+  ],
+  [
+   "link 4 end",
+   2.0
+  ],
+  [
+   "entrance General Martínez Campos",
+   0.6
+  ],
+  [
+   "entrance Ascensor",
+   0.3
+  ],
+  [
+   "entrance Santa Engracia",
+   0.2
+  ],
+  [
+   "entrance Eloy Gonzalo, impares",
+   0.4
+  ],
+  [
+   "entrance Eloy Gonzalo, pares",
+   0.5
+  ],
+  [
+   "entrance Ascensor",
+   1.6
+  ],
+  [
+   "entrance Sagunto",
+   0.5
+  ]
+ ]
+}

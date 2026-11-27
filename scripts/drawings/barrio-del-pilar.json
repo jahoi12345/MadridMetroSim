@@ -1,0 +1,177 @@
+{
+ "station_file": "scripts/drawings/barrio-del-pilar.station.json",
+ "station_file_note": "frontend/lab/barrio-del-pilar.json with each track given a vertex every 5 m (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/barrio_del_pilar.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   809,
+   311,
+   845,
+   347
+  ],
+  [
+   213,
+   319,
+   229,
+   335
+  ],
+  [
+   1151,
+   628,
+   1167,
+   644
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -52.26,
+    22.69
+   ],
+   "px": [
+    727.2,
+    0
+   ]
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -39.19,
+    -61.05
+   ],
+   "px": [
+    457.6,
+    0
+   ]
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -8.77,
+    49.86
+   ],
+   "px": [
+    996.8,
+    0
+   ]
+  }
+ ],
+ "entrances_note": "Only control points are fitted: yaw 45 deg from the square stair openings in the platforms (edges 35x14 and 20x-24 px: yaw 44.9, tilt 42.8 deg; the north arrow points up-left), and the near platform's drawn ends for a 115 m platform centred 3.65 m beyond CRTM's 'Sentido PACO DE LUCIA' point.",
+ "street_px": {
+  "entrance": "Melchor Fernández Almagro",
+  "y_px": 502,
+  "note": "top of the south-west street flight (piece 16)",
+  "crtm": [
+   -30.45,
+   97.04
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "nh": {
+   "name": "North vestibule (Ginzo de Limia)",
+   "fixed_m": -19.49
+  },
+  "nb": {
+   "name": "North bridge over the tracks",
+   "fixed_m": -27.15
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -32.17
+  },
+  "sb": {
+   "name": "South bridge over the tracks",
+   "fixed_m": -26.43
+  },
+  "sl": {
+   "name": "South stairs landing",
+   "fixed_m": -15.46
+  },
+  "sh": {
+   "name": "South vestibule (Melchor Fernández Almagro)",
+   "fixed_m": -4.45
+  }
+ },
+ "crtm_levels": {
+  "-1": "nh",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "nh"
+  },
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "nh"
+  },
+  {
+   "comp": 11,
+   "top": "nh",
+   "bottom": "nb"
+  },
+  {
+   "comp": 12,
+   "top": "nb",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "nb",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "sb",
+   "bottom": "plat"
+  },
+  {
+   "comp": 19,
+   "top": "sb",
+   "bottom": "plat"
+  },
+  {
+   "comp": 18,
+   "top": "sl",
+   "bottom": "sb"
+  },
+  {
+   "comp": 17,
+   "top": "sh",
+   "bottom": "sl"
+  },
+  {
+   "comp": 13,
+   "top": "street",
+   "bottom": "sh"
+  },
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "sh"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No lifts: levels fixed from a fit of the eleven flights alone (rails left out), 7.98 depth px per m, every flight at about 30 deg. The north vestibule's -19.5 m rests only on its two short street flights and is the least certain level. street_px.crtm puts the street level consistent with the rails at these heights."
+}

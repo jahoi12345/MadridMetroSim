@@ -1,0 +1,581 @@
+{
+ "station": "guzman-el-bueno",
+ "drawing_config": "scripts/drawings/guzman-el-bueno.json",
+ "note": "Authored from Albert's 2D drawing (Guzmán el Bueno 2021; north is down); no 3D model. Line 6 anchored at -46 m (Comunidad de Madrid 1994); the rest scales from the drawing. General Rodrigo hall (west) with the street lift; three flights down to the line 6 distributor, which has two flights and two lifts to the line 6 platforms and a long corridor (moving walkways in OSM) west to line 7, which lies above it. The hall also drops via a passage over line 7's tracks to both line 7 platforms. Reina Victoria hall (east) reaches line 6's east end by a chain of side-on flights.",
+ "floors": [
+  {
+   "id": "grh",
+   "name": "General Rodrigo hall",
+   "level": "grh",
+   "pieces": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "gr0",
+   "name": "General Rodrigo stair landing",
+   "level": "gr0",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "gri",
+   "name": "Reina Victoria impares stair landing",
+   "level": "gri",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "ga",
+   "name": "Landing between the hall's flights (not a piece)",
+   "level": "ga",
+   "px": [
+    [
+     1428,
+     312
+    ],
+    [
+     1466,
+     306
+    ],
+    [
+     1474,
+     322
+    ],
+    [
+     1436,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "gb",
+   "name": "Landing between the hall's flights",
+   "level": "gb",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "mid",
+   "name": "Line 6 distributor and corridor to line 7",
+   "level": "mid",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "under7",
+   "name": "Corridor under line 7's tracks (hidden; OSM way 1053381722)",
+   "level": "mid",
+   "px": [
+    [
+     1500,
+     449
+    ],
+    [
+     1737,
+     413
+    ],
+    [
+     1739,
+     424
+    ],
+    [
+     1502,
+     460
+    ]
+   ]
+  },
+  {
+   "id": "br7",
+   "name": "Passage over line 7",
+   "level": "br7",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "rvh",
+   "name": "Reina Victoria hall",
+   "level": "rvh",
+   "pieces": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "rv1",
+   "name": "Reina Victoria entrance landing",
+   "level": "rv1",
+   "pieces": [
+    12
+   ]
+  },
+  {
+   "id": "rv2",
+   "name": "Reina Victoria stair landing",
+   "level": "rv2",
+   "pieces": [
+    14
+   ]
+  },
+  {
+   "id": "rv3",
+   "name": "Landing below the Reina Victoria hall",
+   "level": "rv3",
+   "pieces": [
+    18
+   ]
+  },
+  {
+   "id": "L6-far",
+   "name": "Line 6 platform (side, far) with the east-end passage",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    11,
+    17
+   ]
+  },
+  {
+   "id": "L6-near",
+   "name": "Line 6 platform (side, near)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    13,
+    19
+   ]
+  },
+  {
+   "id": "L7-W",
+   "name": "Line 7 platform (side, west in the drawing's left)",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "L7-E",
+   "name": "Line 7 platform (side, right)",
+   "level": "l7",
+   "line": "7",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "lobby7",
+   "name": "Lobby beside line 7's right platform",
+   "level": "l7",
+   "pieces": [
+    9
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    11,
+    13
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "gr0"
+   },
+   "to": {
+    "floor": "grh"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "gri",
+    "px": [
+     1470,
+     180
+    ]
+   },
+   "to": {
+    "floor": "grh",
+    "px": [
+     1535,
+     222
+    ]
+   },
+   "width": 3,
+   "note": "dark side-on flight (not a piece)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "grh"
+   },
+   "to": {
+    "floor": "ga"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "ga"
+   },
+   "to": {
+    "floor": "gb"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "gb"
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 28,
+   "from": {
+    "floor": "mid"
+   },
+   "to": {
+    "floor": "L6-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 29,
+   "from": {
+    "floor": "mid"
+   },
+   "to": {
+    "floor": "L6-near"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "grh"
+   },
+   "to": {
+    "floor": "br7"
+   },
+   "note": "from the landing (piece 4) at the hall's west corner"
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "br7"
+   },
+   "to": {
+    "floor": "L7-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "br7"
+   },
+   "to": {
+    "floor": "L7-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mid",
+    "px": [
+     1522,
+     452
+    ]
+   },
+   "to": {
+    "floor": "L7-W",
+    "px": [
+     1588,
+     414
+    ]
+   },
+   "width": 3,
+   "note": "light flight at the corridor's end up to the line 7 platform (too thin to be a piece); OSM has the moving-walkway corridor at layer -4 and L7 at -3"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "rv1",
+    "px": [
+     145,
+     585
+    ]
+   },
+   "to": {
+    "floor": "rv2",
+    "px": [
+     195,
+     598
+    ]
+   },
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "rv2",
+    "px": [
+     232,
+     594
+    ]
+   },
+   "to": {
+    "floor": "rvh",
+    "px": [
+     292,
+     620
+    ]
+   },
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "rvh",
+    "px": [
+     412,
+     600
+    ]
+   },
+   "to": {
+    "floor": "rv3",
+    "px": [
+     475,
+     632
+    ]
+   },
+   "width": 3,
+   "note": "dark side-on flight"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "rv3",
+    "px": [
+     508,
+     630
+    ]
+   },
+   "to": {
+    "floor": "L6-far",
+    "px": [
+     560,
+     645
+    ]
+   },
+   "width": 3,
+   "note": "dark side-on flight to the east-end passage (piece 17)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L6-far",
+    "px": [
+     652,
+     680
+    ]
+   },
+   "to": {
+    "floor": "L6-near",
+    "px": [
+     724,
+     712
+    ]
+   },
+   "width": 2,
+   "note": "dark flight drawn across the tracks' east ends (not a piece), modelled level; OSM has a cross passage above the platforms with flights down to each"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mid",
+    "px": [
+     1243,
+     452
+    ]
+   },
+   "to": {
+    "floor": "L6-far"
+   },
+   "note": "distributor lift; foot hidden (OSM elevator at -36, 7)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mid",
+    "px": [
+     1275,
+     470
+    ]
+   },
+   "to": {
+    "floor": "L6-near"
+   },
+   "note": "distributor lift (OSM elevator at -31, 19)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "lobby7",
+    "px": [
+     1704,
+     423
+    ]
+   },
+   "to": {
+    "floor": "under7",
+    "px": [
+     1728,
+     440
+    ]
+   },
+   "width": 3,
+   "note": "dark flight (not a piece) from the lobby down to the corridor's hidden far end; OSM has escalator and steps here (corridor layer -4 up to L7 layer -3)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "lobby7",
+    "px": [
+     1684,
+     424
+    ]
+   },
+   "to": {
+    "floor": "L7-E",
+    "px": [
+     1660,
+     430
+    ]
+   },
+   "width": 3,
+   "note": "lobby to the platform beside the lift shaft"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "grh",
+    "px": [
+     1626,
+     234
+    ]
+   },
+   "to": {
+    "floor": "L7-W"
+   },
+   "note": "left shaft; foot hidden between the tracks (OSM elevator at -111, 20, levels -3;-4)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "grh",
+    "px": [
+     1684,
+     242
+    ]
+   },
+   "to": {
+    "floor": "L7-E"
+   },
+   "note": "right shaft (OSM elevator at -123, 17, levels -3;-4 from the hall's footway at layer -1); drawn running on past the platform to the lobby"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "General Rodrigo",
+   "to": {
+    "floor": "gr0",
+    "px": [
+     1730,
+     106
+    ]
+   },
+   "note": "via stair piece 20"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "grh",
+    "px": [
+     1609,
+     190
+    ]
+   }
+  },
+  {
+   "name": "Reina Victoria, impares - G. el Bueno",
+   "to": {
+    "floor": "gri",
+    "px": [
+     1440,
+     177
+    ]
+   },
+   "note": "dark side-on flight"
+  },
+  {
+   "name": "Los Vascos",
+   "to": {
+    "floor": "rv1",
+    "px": [
+     140,
+     572
+    ]
+   },
+   "note": "via stair piece 30"
+  },
+  {
+   "name": "Reina Victoria, pares",
+   "to": {
+    "floor": "rv1",
+    "px": [
+     102,
+     575
+    ]
+   },
+   "note": "dark side-on flight"
+  }
+ ]
+}

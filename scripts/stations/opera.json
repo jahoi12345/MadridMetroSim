@@ -1,0 +1,21 @@
+{
+  "station_file": "frontend/lab/opera.json",
+  "model": "frontend/lab/models/opera.gltf",
+  "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+  "placement": {
+    "scale": 1.0,
+    "rotation_deg": 5.6,
+    "offset": [
+      -12.64,
+      -5.32
+    ],
+    "street_y": 5.0,
+    "source": "scripts/station_model_fit.py: model rails on CRTM tracks, median {'R': 14.8, '2': 0.5, '5': 1.0} m"
+  },
+  "track_lines": {
+    "ffffff": "R",
+    "508302": "5",
+    "be0607": "2"
+  },
+  "depth_anchors": []
+}

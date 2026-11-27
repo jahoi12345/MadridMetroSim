@@ -1,0 +1,497 @@
+{
+ "station": "francos-rodriguez",
+ "drawing_config": "scripts/drawings/francos-rodriguez.json",
+ "note": "Authored from Albert's 2D drawing (Francos Rodríguez 2024; no 3D model). North points left. Two side platforms. The vestibule (piece 3) is reached from the two Pablo Iglesias entrances by a passage (piece 1) and a flight (25), and from Alejandro Rodríguez by landings (2, 4) and short flights; a corridor (10, 13) runs from it across the tracks to the Moguer stair. One flight (27/28, seen through a hole in the vestibule floor) goes down to the mezzanine bridging the tracks (5, 7 unpaid; 8 beyond the barriers), which the street lift reaches directly. From the mezzanine two flights (30, 32) and a lift go down to the west platform, and two flights (29, 31) and a lift to a landing behind the east platform's middle (12, 14). Piece 0 (a landing inside the pares entrance stair) is left out. Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "nw",
+   "name": "Passage from the Pablo Iglesias entrances",
+   "level": "nw",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "ne",
+   "name": "Landings below the Alejandro Rodríguez entrance",
+   "level": "ne",
+   "pieces": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and corridor to Moguer",
+   "level": "hall",
+   "pieces": [
+    3,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "level": "mezz",
+   "pieces": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "east-landing",
+   "name": "Landing behind the east platform",
+   "level": "l7",
+   "pieces": [
+    12,
+    14
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    6,
+    9,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "nw"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "ne"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     365,
+     295
+    ]
+   },
+   "to": {
+    "floor": "mezz",
+    "px": [
+     437,
+     392
+    ]
+   },
+   "note": "pieces 27 and 28: one flight, seen through a hole in the vestibule floor and below its edge"
+  },
+  {
+   "kind": "stairs",
+   "piece": 30,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-high"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     588,
+     499
+    ]
+   },
+   "to": {
+    "floor": "L7-high",
+    "px": [
+     550,
+     540
+    ]
+   },
+   "note": "piece 32: its top is hidden under the mezzanine's front edge, so it is placed from the edge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     658,
+     444
+    ]
+   },
+   "to": {
+    "floor": "east-landing",
+    "px": [
+     680,
+     477
+    ]
+   },
+   "note": "piece 29"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     637,
+     482
+    ]
+   },
+   "to": {
+    "floor": "east-landing",
+    "px": [
+     650,
+     510
+    ]
+   },
+   "note": "piece 31"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     624,
+     483
+    ]
+   },
+   "to": {
+    "floor": "L7-high"
+   },
+   "note": "front shaft, mezzanine to the west platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     673,
+     426
+    ]
+   },
+   "to": {
+    "floor": "L7-low"
+   },
+   "note": "back shaft, mezzanine to the east platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pablo Iglesias, pares - Francos Rodríguez",
+   "to": {
+    "floor": "nw",
+    "px": [
+     158,
+     140
+    ]
+   }
+  },
+  {
+   "name": "Pablo Iglesias, impares - Francos Rodríguez",
+   "to": {
+    "floor": "nw",
+    "px": [
+     150,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Alejandro Rodríguez",
+   "to": {
+    "floor": "ne",
+    "px": [
+     667,
+     222
+    ]
+   }
+  },
+  {
+   "name": "Moguer",
+   "to": {
+    "floor": "hall",
+    "px": [
+     442,
+     495
+    ]
+   },
+   "crtm": [
+    -29.6,
+    -13.3
+   ],
+   "note": "street point from OSM (subway_entrance node); CRTM's is 29 m east, on the far side of the tracks from the corridor's end where the drawing puts this stair"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "mezz",
+    "px": [
+     481,
+     368
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/francos-rodriguez.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/francos_rodriguez.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "nw",
+   "name": "Passage from the Pablo Iglesias entrances",
+   "m": -2.42
+  },
+  {
+   "id": "ne",
+   "name": "Landings below the Alejandro Rodríguez entrance",
+   "m": -2.29
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and passage to Moguer",
+   "m": -5.11
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the platforms",
+   "m": -9.79
+  },
+  {
+   "id": "l7",
+   "name": "Line 7 platforms",
+   "m": -17.9
+  }
+ ],
+ "entrance_names": [
+  "Moguer",
+  "Alejandro Rodríguez",
+  "Pablo Iglesias, impares - Francos Rodríguez",
+  "Pablo Iglesias, pares - Francos Rodríguez",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (nw -> hall) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (ne -> hall) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   0.9
+  ],
+  [
+   "link 2 (hall -> mezz) start",
+   0.5
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (mezz -> L7-high) start",
+   0.5
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (mezz -> L7-high) start",
+   0.6
+  ],
+  [
+   "link 4 end",
+   1.1
+  ],
+  [
+   "link 5 (mezz -> east-landing) start",
+   0.4
+  ],
+  [
+   "link 5 end",
+   0.1
+  ],
+  [
+   "link 6 (mezz -> east-landing) start",
+   2.8
+  ],
+  [
+   "link 6 end",
+   0.4
+  ],
+  [
+   "link 7 (mezz -> L7-high) start",
+   1.2
+  ],
+  [
+   "link 7 lift foot",
+   2.7
+  ],
+  [
+   "link 8 (mezz -> L7-low) start",
+   1.3
+  ],
+  [
+   "link 8 lift foot",
+   1.8
+  ],
+  [
+   "entrance Pablo Iglesias, pares - Francos Rodríguez",
+   0.4
+  ],
+  [
+   "entrance Pablo Iglesias, impares - Francos Rodríguez",
+   0.2
+  ],
+  [
+   "entrance Alejandro Rodríguez",
+   0.5
+  ],
+  [
+   "entrance Moguer",
+   0.2
+  ],
+  [
+   "entrance Ascensor",
+   0.7
+  ]
+ ]
+}

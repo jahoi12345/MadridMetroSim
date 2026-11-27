@@ -1,0 +1,319 @@
+{
+ "station": "cuatro-vientos",
+ "drawing_config": "scripts/drawings/cuatro-vientos.json",
+ "note": "Authored from Albert's 2D drawing 'Cuatro Vientos' (2021; no 3D model). North points up. Line 10 only: two side platforms below a hall that bridges the tracks at their east end. North: Pº de los Húsares stair and Ascensor nº1 at the top of a long corridor south to the vestibule; south: Pº de Extremadura (a mechanical flight) and Ascensor nº2 beside the vestibule. Past the gates, a flight and a lift down to each platform. The Cercanías C-5 station east of the vestibule (CRTM 'Correspondencia RENFE') is not modelled.",
+ "real_depths": {
+  "hall": {
+   "m": -12.7,
+   "source": "No published depth (es.wikipedia: an underground station below the Cercanías one, which runs in a cutting). Set by the drawing's flight slopes at 30 degrees: flight 12 needs 7.4 m, the long mechanical flight from Pº de Extremadura 17.9 m; their mean. The lift shafts would give -16.5 m."
+  },
+  "plat": {
+   "m": -19.5,
+   "source": "No published depth. Hall -12.7 m plus the two platform flights at 30 degrees (6.8-6.9 m). The lift shafts would give -30.5 m. CRTM: hall level -1, platforms -2. Low confidence."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Corridor, vestibule and hall over the tracks",
+   "level": "hall",
+   "pieces": [
+    2,
+    4,
+    7
+   ],
+   "note_join": "2 is the long corridor from the north entrances, 4 the vestibule (and its corridor east to the Cercanías), 7 the paid hall over the tracks past the gates"
+  },
+  {
+   "id": "L10-TRES-OLIVOS",
+   "name": "Line 10 platform, Sentido Tres Olivos (side, north)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    9,
+    8
+   ],
+   "join_gap_px": 110,
+   "hull": true,
+   "note_hull": "straight platform, its middle hidden behind the hall, flights and lifts: clipped below its drawn back edge (y = 478 - 0.255 (x - 159); the landing of flight 15 sticks out above it) and filled out to its outline",
+   "clip_px": [
+    [
+     150,
+     481
+    ],
+    [
+     700,
+     341
+    ],
+    [
+     700,
+     386
+    ],
+    [
+     150,
+     526
+    ]
+   ]
+  },
+  {
+   "id": "L10-PUERTA-DEL-SUR",
+   "name": "Line 10 platform, Sentido Puerta del Sur (side, south)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    11,
+    10
+   ],
+   "join_gap_px": 60,
+   "hull": true,
+   "note_hull": "straight platform, its middle hidden behind the hall, flights and lifts: filled out to its outline"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    9,
+    8,
+    11,
+    10
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     500,
+     322
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS",
+    "px": [
+     440,
+     412
+    ]
+   },
+   "note": "flight 15, placed by hand: its drawn landing is clipped off the platform strip"
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     552,
+     317
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     599,
+     330
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº de los Húsares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     573,
+     138
+    ]
+   },
+   "note": "north, flight 12's foot at the top of corridor 2"
+  },
+  {
+   "name": "Ascensor nº1",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     545,
+     152
+    ]
+   },
+   "note": "north street lift"
+  },
+  {
+   "name": "Pº de Extremadura",
+   "to": {
+    "floor": "hall",
+    "px": [
+     588,
+     276
+    ]
+   },
+   "note": "south, the mechanical flight's foot"
+  },
+  {
+   "name": "Ascensor nº2",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     600,
+     296
+    ]
+   },
+   "note": "south street lift"
+  }
+ ],
+ "authored_path": "scripts/authored/cuatro-vientos.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuatro_vientos.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule, corridor and hall over the tracks",
+   "m": -12.7
+  },
+  {
+   "id": "plat",
+   "name": "Line 10 platforms",
+   "m": -19.5
+  }
+ ],
+ "entrance_names": [
+  "Pº de Extremadura",
+  "Pº de los Húsares",
+  "Ascensor nº2",
+  "Ascensor nº1",
+  "Correspondencia RENFE"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L10-TRES-OLIVOS) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (hall -> L10-PUERTA-DEL-SUR) start",
+   2.0
+  ],
+  [
+   "link 1 end",
+   0.7
+  ],
+  [
+   "link 2 (hall -> L10-TRES-OLIVOS) start",
+   1.3
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L10-PUERTA-DEL-SUR) start",
+   2.7
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Pº de los Húsares",
+   0.5
+  ],
+  [
+   "entrance Ascensor nº1",
+   0.4
+  ],
+  [
+   "entrance Pº de Extremadura",
+   0.1
+  ],
+  [
+   "entrance Ascensor nº2",
+   0.4
+  ]
+ ]
+}

@@ -1,0 +1,433 @@
+{
+  "station_file": "scripts/drawings/embajadores.station.json",
+  "station_file_note": "frontend/lab/embajadores.json plus Acacias' CRTM entrance and platforms in this frame (see that file's note): the walking graph names its entrances from this list",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/embajadores_acacias.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "3"
+  ],
+  "track_colours": {
+    "3": [
+      252,
+      204,
+      0
+    ],
+    "5": [
+      112,
+      200,
+      52
+    ],
+    "C": [
+      212,
+      0,
+      0
+    ]
+  },
+  "blank": [
+    [
+      1015,
+      880,
+      1100,
+      925
+    ],
+    [
+      195,
+      735,
+      220,
+      758
+    ],
+    [
+      1618,
+      1010,
+      1664,
+      1036
+    ],
+    [
+      552,
+      1040,
+      575,
+      1063
+    ],
+    [
+      276,
+      1246,
+      320,
+      1270
+    ],
+    [
+      2460,
+      228,
+      2500,
+      275
+    ],
+    [
+      2072,
+      250,
+      2118,
+      295
+    ],
+    [
+      1805,
+      482,
+      1830,
+      505
+    ]
+  ],
+  "blank_note": "line badges and the Cercanías logos",
+  "entrances_px": [
+    {
+      "name": "Ascensor",
+      "px": [
+        689,
+        662
+      ]
+    },
+    {
+      "name": "Ronda de Valencia",
+      "px": [
+        243,
+        838
+      ]
+    },
+    {
+      "name": "control point: Pº Esperanza (Acacias)",
+      "crtm": [
+        -329.16,
+        151.06
+      ],
+      "px": [
+        2385,
+        62
+      ]
+    },
+    {
+      "name": "control point: Acacias south platform east end",
+      "crtm": [
+        -233.0,
+        105.4
+      ],
+      "px": [
+        1904,
+        456
+      ]
+    },
+    {
+      "name": "control point: Acacias south platform west end",
+      "crtm": [
+        -317.2,
+        135.7
+      ],
+      "px": [
+        2355,
+        291
+      ]
+    },
+    {
+      "name": "control point: Acacias north platform east end",
+      "crtm": [
+        -236.2,
+        95.8
+      ],
+      "px": [
+        1952,
+        475
+      ]
+    },
+    {
+      "name": "control point: Cercanías south platform east end",
+      "crtm": [
+        54.2,
+        -10.5
+      ],
+      "px": [
+        411,
+        1215
+      ]
+    },
+    {
+      "name": "control point: Cercanías south platform west end",
+      "crtm": [
+        -126.0,
+        -8.6
+      ],
+      "px": [
+        1553,
+        1008
+      ]
+    },
+    {
+      "name": "control point: Cercanías north platform east end",
+      "crtm": [
+        52.8,
+        -22.3
+      ],
+      "px": [
+        453,
+        1242
+      ]
+    },
+    {
+      "name": "control point: Cercanías north platform west end",
+      "crtm": [
+        -124.7,
+        -20.2
+      ],
+      "px": [
+        1579,
+        1038
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Ascensor",
+    "y_px": 662
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "nhall": {
+      "name": "North hall over Line 3 (Ronda de Valencia passage)"
+    },
+    "l3": {
+      "name": "Line 3 platforms and the south hall",
+      "track": "3"
+    },
+    "corr": {
+      "name": "Corridor towards Cercanías"
+    },
+    "under": {
+      "name": "Passage under Line 3"
+    },
+    "mezz": {
+      "name": "Cercanías vestibule"
+    },
+    "mezz2": {
+      "name": "Cercanías lower vestibule (over the platforms)"
+    },
+    "cplat": {
+      "name": "Cercanías platforms"
+    },
+    "pas": {
+      "name": "Passage to Acacias and Acacias east hall"
+    },
+    "atop": {
+      "name": "Acacias west hall (Pº Esperanza)"
+    },
+    "aland": {
+      "name": "Acacias west landing"
+    },
+    "l5": {
+      "name": "Line 5 platforms (Acacias)"
+    }
+  },
+  "crtm_levels": {
+    "-1": "nhall",
+    "-2": "l3"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        677,
+        702
+      ],
+      "top_px": 662,
+      "bottom_px": 748,
+      "top": "street",
+      "bottom": "l3",
+      "weight": 1,
+      "note": "the street lift (CRTM 'Ascensor'), down to where the south hall crosses in front of it"
+    },
+    {
+      "x_px": [
+        393,
+        421
+      ],
+      "top_px": 865,
+      "bottom_px": 979,
+      "top": "l3",
+      "bottom": "under",
+      "weight": 1,
+      "note": "east platform down to the passage under the tracks"
+    },
+    {
+      "x_px": [
+        726,
+        755
+      ],
+      "top_px": 875,
+      "bottom_px": 990,
+      "top": "corr",
+      "bottom": "mezz",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        738,
+        766
+      ],
+      "top_px": 1015,
+      "bottom_px": 1130,
+      "top": "mezz",
+      "bottom": "cplat",
+      "weight": 1,
+      "note": "to the south Cercanías platform"
+    },
+    {
+      "x_px": [
+        827,
+        856
+      ],
+      "top_px": 1056,
+      "bottom_px": 1177,
+      "top": "mezz2",
+      "bottom": "cplat",
+      "weight": 1,
+      "note": "to the north Cercanías platform"
+    },
+    {
+      "x_px": [
+        1900,
+        1908
+      ],
+      "top_px": 293,
+      "bottom_px": 456,
+      "top": "street",
+      "bottom": "l5",
+      "weight": 1,
+      "note": "NOT a lift: pins Acacias' Line 5 platform height, which nothing else ties to the street (its rails aren't in the station file). top_px is where the street at the south platform's east end (OSM way 695778868) falls in the fitted view; bottom_px is that platform end as drawn"
+    },
+    {
+      "x_px": [
+        2351,
+        2359
+      ],
+      "top_px": 128,
+      "bottom_px": 291,
+      "top": "street",
+      "bottom": "l5",
+      "weight": 1,
+      "note": "NOT a lift: as above, at the south platform's west end"
+    },
+    {
+      "x_px": [
+        1549,
+        1557
+      ],
+      "top_px": 685,
+      "bottom_px": 1008,
+      "top": "street",
+      "bottom": "cplat",
+      "weight": 1,
+      "note": "NOT a lift: the same for the Cercanías platforms, at the south platform's west end (OSM way 695749633)"
+    },
+    {
+      "x_px": [
+        449,
+        457
+      ],
+      "top_px": 914,
+      "bottom_px": 1242,
+      "top": "street",
+      "bottom": "cplat",
+      "weight": 1,
+      "note": "NOT a lift: as above, at the north platform's east end (OSM way 695749634)"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 42,
+      "top": "street",
+      "bottom": "l3"
+    },
+    {
+      "px": [
+        [
+          243,
+          838
+        ],
+        [
+          275,
+          903
+        ]
+      ],
+      "top": "street",
+      "bottom": "nhall",
+      "note": "Ronda de Valencia dark flight"
+    },
+    {
+      "px": [
+        [
+          310,
+          851
+        ],
+        [
+          360,
+          960
+        ]
+      ],
+      "top": "l3",
+      "bottom": "under",
+      "note": "pieces 47 and 49, one flight with the passage 19 drawn in front"
+    },
+    {
+      "comp": 45,
+      "top": "l3",
+      "bottom": "corr"
+    },
+    {
+      "comp": 46,
+      "top": "corr",
+      "bottom": "mezz"
+    },
+    {
+      "comp": 50,
+      "top": "mezz",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 51,
+      "top": "mezz",
+      "bottom": "mezz2"
+    },
+    {
+      "comp": 52,
+      "top": "mezz2",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 34,
+      "top": "atop",
+      "bottom": "aland"
+    },
+    {
+      "comp": 36,
+      "top": "aland",
+      "bottom": "l5"
+    },
+    {
+      "comp": 40,
+      "top": "pas",
+      "bottom": "l5"
+    },
+    {
+      "px": [
+        [
+          2385,
+          62
+        ],
+        [
+          2310,
+          128
+        ]
+      ],
+      "top": "street",
+      "bottom": "atop",
+      "note": "Acacias' entrance flight (grey, not a piece)"
+    }
+  ],
+  "exits": [],
+  "entrances_note": "Embajadores' street entrances (Ascensor = top of the street lift, Embajadores = top of the drawn flight, Ronda de Valencia = top of the dark flight) plus control points, which fix only the drawing's horizontal position: Acacias' entrance (CRTM Pº Esperanza), the ends of Acacias' two Line 5 platforms and of the two Cercanías platforms (OpenStreetMap ways 695778868/695778869 and 695749633/695749634). Acacias' Line 5 tracks are in the ACACIAS CRTM station, which the fitter does not load (and they lie over 220 m from Embajadores' origin), so Line 3's rails and these points fix the view.",
+  "view_note": "The view's tilt is checked by three level runs whose plan length OpenStreetMap gives: the passage to Acacias (drawn 1078 x -396 px -> -202, 72 m; OSM -204, 67 m), a Cercanías platform (-181, 4 m; OSM -180, 2 m) and Acacias' south platform (-84.5, 30 m; OSM -84, 30 m). Embajadores' drawn entrance flight is left out of the fit: it is cut short (3.5 m off CRTM's point) and pulled the tilt to 18.8 degrees, where those runs come out 5-30 m wrong."
+}

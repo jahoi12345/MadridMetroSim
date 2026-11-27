@@ -1,0 +1,140 @@
+{
+ "station_file": "frontend/lab/fuencarral.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/fuencarral.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   532,
+   327,
+   570,
+   364
+  ],
+  [
+   961,
+   369,
+   978,
+   386
+  ],
+  [
+   61,
+   684,
+   78,
+   701
+  ],
+  [
+   505,
+   360,
+   960,
+   560
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrows); and the rails north of the platforms' middle, because CRTM's track here stops at its platform points (only the southward pieces are in the layer), so the drawn rails beyond would pull the view north",
+ "entrances_px": [
+  {
+   "name": "Barrio Sta. Ana",
+   "px": [
+    700,
+    47
+   ],
+   "note": "the one Accés: top of flight 5, above the vestibule at the north end"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -76.02,
+    -4.91
+   ],
+   "px": [
+    700,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Accés in the plan direction the view draws straight down the page (yaw 276.9 deg). The straight track and one Accés leave the view free; Albert draws corridors square to the track, and the drawn angle between them (track 1 : -0.403, landing sides 1 : 1.12) gives a 42 deg tilt and this yaw (as at Cuzco)"
+  },
+  {
+   "name": "platform end N",
+   "crtm": [
+    49.6,
+    -2.4
+   ],
+   "px": [
+    765,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn north end (u only), placed in plan on the track 57.5 m north of the platform centre, for 115 m Line 10 platforms. The centre, 10 m south of CRTM's platform points, is where these two control points and the Accés agree (within 0.5 m); with one Accés the plan scale was free and the platforms came out ~200 m"
+  },
+  {
+   "name": "platform end S",
+   "crtm": [
+    96.6,
+    102.6
+   ],
+   "px": [
+    200,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn south end (u only), placed in plan on the track 57.5 m south of the platform centre, for 115 m Line 10 platforms. The centre, 10 m south of CRTM's platform points, is where these two control points and the Accés agree (within 0.5 m); with one Accés the plan scale was free and the platforms came out ~200 m"
+  }
+ ],
+ "entrances_note": "North points right (the drawing's arrow). One Accés (Barrio Sta. Ana) at the north end; CRTM's and OSM's points agree within 7 m. A yaw control fixes the view (below). Two platform-end control points fix the plan scale (below).",
+ "street_px": {
+  "entrance": "Barrio Sta. Ana",
+  "y_px": 47,
+  "note": "top of flight 5"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and corridor"
+  },
+  "land": {
+   "name": "Landing over the tracks"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 5,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 6,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 7,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 8,
+   "top": "land",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/fuencarral.json (real_depths): platforms 7 m below the street from the COAM Urbanismo no. 33 Line 10 chart; the drawing only places the pieces.",
+ "floors": {},
+ "exits": []
+}

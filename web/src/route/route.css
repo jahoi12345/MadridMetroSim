@@ -1,0 +1,132 @@
+/* Route tab: the start/destination rail, the time chip, the quick-start lists and the route builder.
+   The option cards (.rt-card, the journey strip and the legs inside them) live in styles.css and are
+   left as they were. */
+
+/* ---------- start and destination: one rail, two rows, a dotted line between the pins ---------- */
+.rt-form { display: grid; gap: 10px; position: relative; }
+.rt-fields { display: grid; grid-template-columns: minmax(0, 1fr) 34px; align-items: center; gap: 8px; }
+.rt-rail {
+  position: relative; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.rt-rail:focus-within { border-color: var(--ink-2); }
+.rt-rail::before { content: ""; position: absolute; left: 21px; top: 39px; bottom: 39px; border-left: 2px dotted var(--ink-3); opacity: .7; }
+.rt-field { position: relative; display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 6px 6px 6px 10px; }
+.rt-field + .rt-field::before { content: ""; position: absolute; left: 42px; right: 0; top: 0; height: 1px; background: var(--border); }
+.rt-pin { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; flex: none; font-size: 11px; font-weight: 800; color: #fff; }
+.rt-field input {
+  flex: 1; min-width: 0; padding: 6px 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: 14px;
+}
+.rt-field input::placeholder { color: var(--ink-3); }
+.rt-pick, .rt-swap { display: grid; place-items: center; flex: none; cursor: pointer; color: var(--ink-3); transition: color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out); }
+.rt-pick { width: 32px; height: 32px; border: 0; border-radius: 8px; background: none; }
+.rt-pick.active { background: var(--ink); color: var(--surface); }
+.rt-swap { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); }
+@media (hover: hover) and (pointer: fine) {
+  .rt-pick:not(.active):hover { color: var(--ink); background: var(--surface); }
+  .rt-swap:hover { background: var(--surface-2); color: var(--ink); }
+}
+
+/* Search results drop in under the rail, growing from its top-left corner. */
+.rt-suggest { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); overflow: hidden; transform-origin: top left; }
+.rt-suggest[hidden] { display: none; }
+.rt-suggest button {
+  display: flex; align-items: baseline; gap: 8px; width: 100%; text-align: left; padding: 10px 12px; border: 0; border-top: 1px solid var(--border);
+  background: var(--surface); color: var(--ink); font: inherit; cursor: pointer;
+}
+.rt-suggest button:first-child { border-top: 0; }
+@media (hover: hover) and (pointer: fine) { .rt-suggest button:hover { background: var(--surface-2); } }
+.rt-suggest > div { padding: 10px 12px; }
+
+/* ---------- when: a chip that opens the options; planning happens by itself ---------- */
+.rt-when-row { display: flex; align-items: center; gap: 8px; }
+.rt-chip {
+  display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 9px 0 10px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600;
+}
+.rt-chip .ico { width: 15px; height: 15px; color: var(--ink-3); }
+.rt-chip .chev { transition: transform var(--dur) var(--ease-out); }
+.rt-chip[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.rt-refresh { margin-left: auto; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.rt-reset {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 11px 0 9px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); font: inherit; font-size: 13px; font-weight: 600;
+}
+.rt-reset .ico, .rt-reset svg { width: 14px; height: 14px; }
+.rt-reset + .rt-refresh { margin-left: 0; }
+@media (hover: hover) and (pointer: fine) { .rt-chip:hover, .rt-refresh:hover, .rt-reset:hover { background: var(--surface-2); } }
+.rt-when-panel { display: grid; gap: 8px; padding: 10px; border-radius: 12px; background: var(--surface-2); }
+.rt-when-panel[hidden] { display: none; }
+.rt-when-panel .seg { background: var(--surface); }
+.rt-when-panel input[type="datetime-local"] {
+  width: 100%; height: 34px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; font-size: 13px;
+}
+.rt-when-panel input[type="datetime-local"][hidden] { display: none; }
+.rt-form > .meta { margin: 0; }
+
+/* ---------- before there is a route: my location, saved places, recent trips ---------- */
+.rt-quick { margin-top: 16px; }
+.rt-quick h2 { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; }
+.rt-loc {
+  display: flex; align-items: center; gap: 10px; width: 100%; height: 44px; padding: 0 12px; border-radius: 12px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; text-align: left;
+}
+.rt-loc .ico { width: 18px; height: 18px; color: var(--ink-2); }
+@media (hover: hover) and (pointer: fine) { .rt-loc:hover { background: var(--surface-2); } }
+.rt-saved { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.rt-place { display: flex; align-items: stretch; min-width: 0; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.rt-place > button:first-child {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 8px 4px 8px 10px; border: 0; border-radius: 12px;
+  background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.rt-place .ico { width: 18px; height: 18px; color: var(--ink-3); }
+.rt-place-text { display: grid; min-width: 0; line-height: 1.3; }
+.rt-place-text b { font-size: 13px; }
+.rt-place-text small { font-size: 12px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rt-place .rt-place-x { flex: none; width: 30px; border: 0; background: none; color: var(--ink-3); cursor: pointer; display: grid; place-items: center; }
+button.rt-place.empty {
+  justify-content: center; align-items: center; gap: 6px; height: 50px; border-style: dashed; color: var(--ink-3); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+button.rt-place.empty .ico { width: 15px; height: 15px; }
+@media (hover: hover) and (pointer: fine) {
+  .rt-place > button:first-child:hover, button.rt-place.empty:hover { background: var(--surface-2); }
+  .rt-place .rt-place-x:hover { color: var(--ink); }
+}
+.rt-recent { display: grid; gap: 2px; margin: 0 -6px; }
+.rt-recent button {
+  display: grid; grid-template-columns: 16px minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; text-align: left;
+  padding: 9px 6px; border: 0; border-radius: 10px; background: none; color: var(--ink); font: inherit; font-size: 13px; cursor: pointer;
+}
+.rt-recent .ico { width: 15px; height: 15px; color: var(--ink-3); }
+.rt-recent span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (hover: hover) and (pointer: fine) { .rt-recent button:hover { background: var(--surface-2); } }
+.rt-arrow { color: var(--ink-3); }
+.rt-clear { border: 0; background: none; color: var(--ink-3); font: inherit; font-size: 12px; cursor: pointer; text-transform: none; letter-spacing: 0; }
+
+/* ---------- test your own route ---------- */
+.rt-custom { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border); }
+.rt-custom summary { display: flex; align-items: center; justify-content: space-between; list-style: none; cursor: pointer; font-weight: 650; color: var(--ink); padding: 6px 0; }
+.rt-custom summary::-webkit-details-marker { display: none; }
+.rt-custom summary .ico { color: var(--ink-3); transition: transform var(--dur) var(--ease-out); }
+.rt-custom[open] summary .ico { transform: rotate(180deg); }
+.rt-ride {
+  display: grid; grid-template-columns: 22px 1fr 28px; grid-template-rows: auto auto auto; gap: 6px 8px; align-items: center;
+  border-radius: 12px; background: var(--surface-2); padding: 10px; margin-bottom: 8px;
+}
+.rt-ride-n { grid-row: 1 / 4; align-self: start; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--surface); font-size: 11px; font-weight: 700; }
+.rt-ride select {
+  grid-column: 2; width: 100%; min-width: 0; height: 34px; padding: 0 8px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 13px;
+}
+.rt-ride select:disabled { opacity: .5; }
+.rt-del { grid-column: 3; grid-row: 1; width: 28px; height: 28px; display: grid; place-items: center; background: none; border: 0; border-radius: 8px; color: var(--ink-3); cursor: pointer; }
+@media (hover: hover) and (pointer: fine) { .rt-del:hover { color: var(--ink); background: var(--surface); } }
+.rt-custom-actions { display: flex; gap: 8px; align-items: center; margin: 4px 0 10px; }
+.rt-add { height: 34px; padding: 0 14px; border-radius: 999px; border: 1px dashed var(--border); background: none; color: var(--ink-2); font: inherit; font-weight: 600; cursor: pointer; }
+
+/* ---------- results header: the count and time, and "Add to scorecard" on the right ---------- */
+#rt-results .rt-head { display: flex; align-items: baseline; gap: 6px 12px; flex-wrap: wrap; }
+/* "I'd take this one" next to "Edit as my own route", and "Check my route on the scorecard" under your route. */
+.rt-card .rt-take { display: inline-block; margin: 8px 0 0 14px; font-size: 12.5px; }
+.rt-take-own { margin-top: 8px; }
+#rt-results .rt-head .rt-sc-add { margin-left: auto; font-size: 12px; white-space: nowrap; }

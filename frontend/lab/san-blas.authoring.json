@@ -1,0 +1,221 @@
+{
+ "station": "san-blas",
+ "drawing_config": "scripts/drawings/san-blas.json",
+ "note": "Authored from Albert's 2D drawing 'San Blas' (2024; no 3D model). North points down. Both street entrances (Pobladura del Valle pares, at the vestibule's south end, and impares, at the foot of a long corridor running over the west end of the platforms) come into one vestibule; past the gates a long flight goes down to a mezzanine that crosses over the tracks diagonally, with a flight down to each side platform: the south one (Sentido Pitis) and the north one (Sentido Estadio Metropolitano). No lift is drawn or listed. Depths from the drawing (rails and stair slopes): vestibule -8.1 m, platforms -18.8 m; the mezzanine is ASSUMED at -14 m (the drawing alone leaves it 2.9 m above the platforms, too low to cross the tracks). No published figure.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "level": "mezz",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L7-PITIS",
+   "name": "Line 7 platform, Sentido Pitis (side, south)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    7,
+    5,
+    2
+   ],
+   "join_gap_px": 70,
+   "note": "piece 7 and 5 are cut by the mezzanine drawn in front, 5 and 2 by the impares corridor"
+  },
+  {
+   "id": "L7-ESTADIO",
+   "name": "Line 7 platform, Sentido Estadio Metropolitano (side, north)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    8,
+    6
+   ],
+   "join_gap_px": 50,
+   "note": "cut by the mezzanine drawn in front"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   },
+   "note": "the long flight from the gates down to the mezzanine"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     446,
+     317
+    ]
+   },
+   "to": {
+    "floor": "L7-PITIS",
+    "px": [
+     416,
+     360
+    ]
+   },
+   "note": "piece 12, placed by its ends so its foot lands on the platform's landing"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-ESTADIO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pobladura del Valle, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     757,
+     116
+    ]
+   },
+   "note": "flight 9; its foot"
+  },
+  {
+   "name": "Pobladura del Valle, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     703,
+     296
+    ]
+   },
+   "note": "flight 11, drawn cut short; its foot at the corridor's end"
+  }
+ ],
+ "authored_path": "scripts/authored/san-blas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_blas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -8.1
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "m": -14.0
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -18.84
+  }
+ ],
+ "entrance_names": [
+  "Pobladura del Valle, pares",
+  "Pobladura del Valle, impares"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mezz) start",
+   1.2
+  ],
+  [
+   "link 0 end",
+   1.4
+  ],
+  [
+   "link 1 (mezz -> L7-PITIS) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   0.2
+  ],
+  [
+   "link 2 (mezz -> L7-ESTADIO) start",
+   0.8
+  ],
+  [
+   "link 2 end",
+   0.8
+  ],
+  [
+   "entrance Pobladura del Valle, pares",
+   0.5
+  ],
+  [
+   "entrance Pobladura del Valle, impares",
+   0.6
+  ]
+ ]
+}

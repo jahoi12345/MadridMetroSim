@@ -1,0 +1,208 @@
+{
+ "station_file": "frontend/lab/chamartin.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/chamartin.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1",
+  "10"
+ ],
+ "track_colours": {
+  "1": [
+   40,
+   180,
+   228
+  ],
+  "10": [
+   0,
+   80,
+   148
+  ]
+ },
+ "blank": [
+  [
+   365,
+   230,
+   445,
+   270
+  ],
+  [
+   250,
+   435,
+   275,
+   455
+  ],
+  [
+   678,
+   693,
+   700,
+   712
+  ],
+  [
+   678,
+   718,
+   700,
+   738
+  ],
+  [
+   60,
+   845,
+   82,
+   865
+  ],
+  [
+   580,
+   155,
+   660,
+   180
+  ]
+ ],
+ "entrances_px": {
+  "Ascensor": [
+   797,
+   413
+  ],
+  "Chamartín": [
+   853,
+   437
+  ]
+ },
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 413
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Ticket hall"
+  },
+  "mezz": {
+   "name": "Line 10 mezzanine"
+  },
+  "l10": {
+   "name": "Line 10 platforms",
+   "lines": [
+    "10"
+   ],
+   "note": "no track height constraint: CRTM's Line 10 track puts it above the hall, contradicting stair 51"
+  },
+  "l1mid": {
+   "name": "Landing above Line 1"
+  },
+  "l1": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  },
+  "renfe": {
+   "name": "Renfe platforms (Cercanías, vías 1-11)",
+   "note": "not drawn: only the flights, escalators and lifts up to them from the two underpasses (at the ticket hall's level). Fixed height (fixed_m), not fitted, so every other level's fit is unchanged.",
+   "fixed_m": 0.86,
+   "source": "Albert's drawing: the 12 lift shafts from the underpasses up to the Renfe platforms are each 99-100 px tall = 6.0 m at this drawing's 16.58 px/m, above the ticket hall/underpass level (-5.14 m as fitted): +0.86 m. The stair pieces' 30-degree slope would give 4.3 m instead (about 5 s less per flight); OSM tags the underpasses level -1 and the platforms level 0 (one storey)."
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "0": "hall",
+  "-3": "l10",
+  "-4": "l1"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    791,
+    804
+   ],
+   "top_px": 413,
+   "bottom_px": 482,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 2
+  },
+  {
+   "x_px": [
+    458,
+    475
+   ],
+   "top_px": 482,
+   "bottom_px": 811,
+   "top": "hall",
+   "bottom": "l1",
+   "weight": 1
+  },
+  {
+   "x_px": [
+    392,
+    405
+   ],
+   "top_px": 448,
+   "bottom_px": 771,
+   "top": "hall",
+   "bottom": "l1",
+   "weight": 1
+  },
+  {
+   "x_px": [
+    349,
+    363
+   ],
+   "top_px": 406,
+   "bottom_px": 733,
+   "top": "hall",
+   "bottom": "l1",
+   "weight": 1
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l1",
+   "m": -27.7,
+   "weight": 3,
+   "source": "Derived, not published: Line 1 is drawn ~396 px below street (its rails and the lift chain agree); Albert's drawings stretch depth ~2.08x the plan scale (2.10 at Cuatro Caminos, 2.06 at Príncipe Pío), i.e. 14.3 px/m here"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 51,
+   "top": "hall",
+   "bottom": "l10"
+  },
+  {
+   "comp": 48,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "comp": 49,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "comp": 56,
+   "top": "mezz",
+   "bottom": "l10"
+  },
+  {
+   "comp": 57,
+   "top": "l10",
+   "bottom": "l1mid"
+  },
+  {
+   "px": [
+    [
+     395,
+     650
+    ],
+    [
+     345,
+     785
+    ]
+   ],
+   "top": "l10",
+   "bottom": "l1",
+   "note": "escalators, drawn side-on"
+  }
+ ],
+ "exits": []
+}

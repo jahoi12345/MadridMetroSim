@@ -1,0 +1,32 @@
+{
+ "note": "Kept by hand. One entry per school year, copied from the Comunidad de Madrid's yearly school-calendar order (Orden de la Consejería de Educación) published in the BOCM, usually in May/June for the year starting in September. Copy the dates from the BOCM text itself, not from press summaries (they disagree). Covers public and publicly funded schools: Infantil 2nd cycle, Primaria, ESO, Bachillerato, FP. Escuelas Infantiles (0-3) and adult/art/language schools have other dates (see the order). Public holidays are not repeated here: madridsim.holidays.school_day_off also reads holidays.json (city of Madrid only; other towns' local holidays are missing). Dates are inclusive, YYYY-MM-DD.",
+ "courses": [
+  {
+   "course": "2026-2027",
+   "order": "ORDEN 2034/2026, de 25 de mayo, de la Consejera de Educación, Ciencia y Universidades, por la que se establece el calendario escolar para el curso 2026/2027",
+   "bocm": "BOCM núm. 131, jueves 4 de junio de 2026, págs. 155-159 (BOCM-20260604-13)",
+   "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/06/04/BOCM-20260604-13.PDF",
+   "checked": "2026-10-27, against the BOCM PDF (apartados 2.2.2, 3.2.1, 5.1, 5.2)",
+   "from": "2026-09-01",
+   "to": "2027-08-31",
+   "classes": {
+    "start": "2026-09-07",
+    "end": "2027-06-18",
+    "secondary_start": "2026-09-08",
+    "note": "Infantil (2nd cycle), Primaria and Educación Especial start 7 Sep 2026; ESO, Bachillerato and FP start 8 Sep 2026; all end 18 Jun 2027 (2º Bachillerato earlier, by the university entrance exam). Summer holidays from 1 Jul 2027; 19-30 Jun are evaluation days without classes."
+   },
+   "no_school": [
+    {"start": "2026-10-12", "end": "2026-10-12", "name": "Festividad (5.2.1 a)"},
+    {"start": "2026-11-02", "end": "2026-11-02", "name": "Festividad (5.2.1 a)"},
+    {"start": "2026-12-07", "end": "2026-12-08", "name": "Festividades (5.2.1 a)"},
+    {"start": "2026-12-23", "end": "2027-01-06", "name": "Navidad (5.1.1)"},
+    {"start": "2027-01-07", "end": "2027-01-08", "name": "Días no lectivos (5.2.2)"},
+    {"start": "2027-02-12", "end": "2027-02-12", "name": "Día no lectivo (5.2.2)"},
+    {"start": "2027-02-15", "end": "2027-02-15", "name": "Día no lectivo (5.2.2)"},
+    {"start": "2027-03-19", "end": "2027-03-19", "name": "Día no lectivo (5.2.2)"},
+    {"start": "2027-03-20", "end": "2027-03-28", "name": "Semana Santa (5.1.2)"},
+    {"start": "2027-03-29", "end": "2027-03-29", "name": "Día no lectivo (5.2.2)"}
+   ]
+  }
+ ]
+}

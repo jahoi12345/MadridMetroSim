@@ -1,0 +1,185 @@
+{
+ "station_file": "scripts/drawings/herrera-oria.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/herrera_oria.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   150,
+   394,
+   166,
+   410
+  ],
+  [
+   811,
+   397,
+   847,
+   433
+  ],
+  [
+   1104,
+   744,
+   1120,
+   760
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -42.68,
+    42.66
+   ],
+   "px": [
+    727.55,
+    0
+   ]
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -78.57,
+    -34.18
+   ],
+   "px": [
+    460.4,
+    0
+   ]
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    8.48,
+    40.96
+   ],
+   "px": [
+    994.7,
+    0
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Ginzo de Limia",
+  "y_px": 748,
+  "note": "top of the east street flight (piece 18)",
+  "crtm": [
+   51.91,
+   126.32
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "h0": {
+   "name": "West vestibule (Cardenal Herrera Oria)",
+   "fixed_m": -2.05
+  },
+  "l2": {
+   "name": "West stairs, upper landing",
+   "fixed_m": -9.69
+  },
+  "l3": {
+   "name": "West stairs, lower landing",
+   "fixed_m": -17.4
+  },
+  "mz": {
+   "name": "West bridge over the tracks",
+   "fixed_m": -25.11
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -30.3
+  },
+  "emz": {
+   "name": "East bridge over the tracks",
+   "fixed_m": -25.06
+  },
+  "eh": {
+   "name": "East vestibule (Ginzo de Limia)",
+   "fixed_m": -11.56
+  }
+ },
+ "crtm_levels": {
+  "-1": "h0",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "px": [
+    [
+     361,
+     81
+    ],
+    [
+     343,
+     100
+    ]
+   ],
+   "top": "street",
+   "bottom": "h0"
+  },
+  {
+   "comp": 10,
+   "top": "h0",
+   "bottom": "l2"
+  },
+  {
+   "comp": 11,
+   "top": "l2",
+   "bottom": "l3"
+  },
+  {
+   "comp": 12,
+   "top": "l3",
+   "bottom": "mz"
+  },
+  {
+   "comp": 13,
+   "top": "mz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "mz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "emz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 17,
+   "top": "emz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "eh",
+   "bottom": "emz"
+  },
+  {
+   "comp": 18,
+   "top": "street",
+   "bottom": "eh"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "entrances_px_note": "Drawn street tops, not used in the fit (the drawing shortens the walks to both entrances): Cardenal Herrera Oria [361, 81], Ginzo de Limia [1306, 748].",
+ "station_file_note": "frontend/lab/herrera-oria.json with each track given a vertex every 5 m (see that file's note)",
+ "depth_note": "No lifts: levels fixed from a fit of the ten flights alone (rails left out), 7.37 depth px per m, every flight at 30 deg. street_px.crtm puts the street level consistent with the rails at these heights. The view: yaw 11 deg from the square stair opening in the north-east platform (edges 36x14 and 20x-24 px: yaw 10.9-11.5, tilt 41-42 deg; the north arrow points up), and the near platform's ends for 115 m centred on CRTM's point; CRTM's tracks are densified (their vertices lay beyond the fit's radius)."
+}

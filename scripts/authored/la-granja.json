@@ -1,0 +1,180 @@
+{
+ "station": "la-granja",
+ "drawing_config": "scripts/drawings/la-granja.json",
+ "note": "Authored from Albert's 2D drawing 'La Granja' (2024; no 3D model). North points left. Two side platforms. A stair Accés and a street lift come down to the vestibule; past the gates, a flight down to an intermediate level that bridges the tracks, then a flight to each platform; a lift from the paid hall to each platform.",
+ "real_depths": {
+  "hall": {
+   "m": -10.5,
+   "source": "The street lift (85 px) and the hall-to-platform lifts (125 px) split the published 26 m 40:60 (drawing)."
+  },
+  "inter": {
+   "m": -20.5,
+   "source": "Assumed 5.5 m over the platforms (it bridges the tracks); the brochure lists the level ('nivel intermedio') but gives no figure."
+  },
+  "plat": {
+   "m": -26.0,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), La Granja page: 'La profundidad de esta estación es de 26 metros'."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"
+  },
+  {
+   "id": "inter",
+   "name": "Intermediate level over the tracks",
+   "level": "inter",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "plat-u",
+   "name": "Line 10 platform (side, drawn behind the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    2,
+    4,
+    7
+   ],
+   "join_gap_px": 80
+  },
+  {
+   "id": "plat-l",
+   "name": "Line 10 platform (side, drawn in front of the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    5,
+    6,
+    8
+   ],
+   "join_gap_px": 80
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    2,
+    4,
+    7,
+    5,
+    6,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "inter"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "inter",
+    "px": [
+     500,
+     271
+    ]
+   },
+   "to": {
+    "floor": "plat-u",
+    "px": [
+     452,
+     316
+    ]
+   },
+   "note": "flight 11 (its foot is hidden under flight 10), placed by hand"
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "inter"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     372,
+     180
+    ]
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     300,
+     255
+    ]
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "La Granja",
+   "crtm": [
+    28.0,
+    -29.9
+   ],
+   "crtm_m": 42.7,
+   "to": {
+    "floor": "hall",
+    "px": [
+     262,
+     122
+    ]
+   },
+   "note": "flight 9's foot; top where the drawing puts it (CRTM's point is the address Sepúlveda 1, 43 m away)"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    18.2,
+    -20.5
+   ],
+   "crtm_m": 16.3,
+   "to": {
+    "floor": "hall",
+    "px": [
+     262,
+     146
+    ]
+   },
+   "note": "street lift, where the drawing puts it (CRTM's point, the address Granja 14, is 16 m away)"
+  }
+ ]
+}

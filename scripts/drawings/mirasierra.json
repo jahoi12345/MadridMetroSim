@@ -1,0 +1,174 @@
+{
+ "station_file": "frontend/lab/mirasierra.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mirasierra.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   490,
+   351,
+   526,
+   387
+  ],
+  [
+   83,
+   518,
+   100,
+   534
+  ],
+  [
+   879,
+   764,
+   895,
+   780
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -130.76,
+    -136.32
+   ],
+   "px": [
+    535.85,
+    0
+   ]
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -73.94,
+    -71.96
+   ],
+   "px": [
+    259.5,
+    0
+   ]
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -177.83,
+    -121.27
+   ],
+   "px": [
+    812.2,
+    0
+   ]
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor Exterior",
+  "y_px": 186,
+  "note": "the street lift's top-face centre (v 168) less its 18 px cabin above the street",
+  "crtm": [
+   -71.48,
+   -36.4
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "l1": {
+   "name": "Upper landing of the street stairs",
+   "fixed_m": -7.29
+  },
+  "l2": {
+   "name": "Lower landing of the street stairs",
+   "fixed_m": -14.33
+  },
+  "hall": {
+   "name": "Vestibule",
+   "fixed_m": -21.35
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -29.12
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    265,
+    286
+   ],
+   "top_px": 186,
+   "bottom_px": 370,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor Exterior): 184 px from street level to its foot on the hall. Its drawn top (top-face centre at v 168) stands 18 px above the street, as the back shaft's cabin stands 18 px above the hall floor"
+  },
+  {
+   "x_px": [
+    315,
+    337
+   ],
+   "top_px": 553,
+   "bottom_px": 620,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the near (north-east) platform, 67 px (its drawn top stands 18 px above the hall floor, like the back shaft)"
+  },
+  {
+   "x_px": [
+    386,
+    406
+   ],
+   "top_px": 472,
+   "bottom_px": 497,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft on the paid hall, to the far (south-west) platform; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "l1"
+  },
+  {
+   "comp": 9,
+   "top": "l1",
+   "bottom": "l2"
+  },
+  {
+   "comp": 10,
+   "top": "l2",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_note": "Levels fixed from a fit of the drawing's lifts and five flights alone (rails left out): 8.62 depth px per m. Each shaft's drawn top is taken 18 px above its floor (the back shaft's cabin height). street_px.crtm is the plan point under the drawn street lift that puts the street level consistent with the rails at these heights (CRTM's lift point lies about 50 m further east than the drawing shows it). The view: yaw 173 deg from the square top faces of the shafts (yaw 172-175, tilt 38-39 deg), and the near platform's ends for a 115 m platform centred on CRTM's point; the real entrances are left out of the fit (the drawing shortens the walk to them)."
+}

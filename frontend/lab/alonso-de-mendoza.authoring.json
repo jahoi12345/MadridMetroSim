@@ -1,0 +1,291 @@
+{
+ "station": "alonso-de-mendoza",
+ "drawing_config": "scripts/drawings/alonso-de-mendoza.json",
+ "note": "Authored from Albert's 2D drawing 'Alonso de Mendoza' (2024); no 3D model. Line 12 (MetroSur) with two side platforms and one vestibule at their north end: an unpaid hall (piece 1) where the Ferrocarril - El Greco stairs (two flights, 7 and 8, with a landing, piece 0) and the street lift come down, the ticket barriers, then a paid hall that bridges the tracks (piece 2). From the bridge's south edge one flight runs down along the track to each platform's outer landing (west: 10, east: 9), and a lift to each. Read with north to the left: the drawing's north arrow and its 'sentit' labels are the other way round from CRTM and OSM (see the drawing config). Depths from the drawing (hall -10.6 m, platforms -18.4 m); none is published.",
+ "real_depths": {
+  "hall": {
+   "m": -10.6,
+   "source": "From the drawing, not published: 78 px below the street (the street lift's 113 px less its ~35 px kiosk; the two Ferrocarril flights rise about 76 px between them at 30 deg) at 7.38 depth px per m, the scale the two platform flights give at 30 deg"
+  },
+  "plat": {
+   "m": -18.4,
+   "source": "From the drawing, not published: 58 px below the hall (see scripts/drawings/alonso-de-mendoza.json, front shaft) at 7.38 depth px per m: 7.9 m, which clears the trains"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, barriers, and the paid hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L12-W",
+   "name": "Line 12 platform (side, west; towards Getafe Central, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     153,
+     342
+    ],
+    [
+     714,
+     556
+    ],
+    [
+     701,
+     570
+    ],
+    [
+     420,
+     463
+    ],
+    [
+     397,
+     488
+    ],
+    [
+     349,
+     469
+    ],
+    [
+     372,
+     444
+    ],
+    [
+     141,
+     356
+    ]
+   ],
+   "note": "the drawn platform (pieces 3, 5, 6, split where the front shaft and its flight are drawn in front) as one outline: track edge 3.8 m from the track axis, 4.4 m wide, with its stair landing; 115 m between its drawn ends"
+  },
+  {
+   "id": "L12-E",
+   "name": "Line 12 platform (side, east; towards Conservatorio, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     735,
+     532
+    ],
+    [
+     175,
+     318
+    ],
+    [
+     195,
+     296
+    ],
+    [
+     351,
+     356
+    ],
+    [
+     344,
+     363
+    ],
+    [
+     417,
+     391
+    ],
+    [
+     440,
+     365
+    ],
+    [
+     488,
+     384
+    ],
+    [
+     465,
+     409
+    ],
+    [
+     748,
+     517
+    ]
+   ],
+   "note": "the drawn platform (piece 4, track edge 3.8 m from the track axis, 4.6 m wide, with its stair landing and a 6.9 m wide part where it goes under the bridge), run on north under the hall to the west platform's drawn north end: 115 m. Its north part is hidden under the hall."
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-E"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     241,
+     337
+    ]
+   },
+   "to": {
+    "floor": "L12-W"
+   },
+   "note": "front shaft at the bridge's west corner (drawn at 221-238 px), to the west platform: placed 12 px (2 m) east of the drawn shaft, where the hall above and the platform below both reach it"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     295,
+     285
+    ]
+   },
+   "to": {
+    "floor": "L12-E"
+   },
+   "note": "back shaft at the bridge's east edge, to the east platform's part under the bridge; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ferrocarril - El Greco",
+   "to": {
+    "floor": "hall",
+    "px": [
+     234,
+     205
+    ]
+   },
+   "note": "pieces 8, 0 and 7, the two flights labelled Accés with a landing between them; their foot on the unpaid hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     175,
+     221
+    ]
+   },
+   "note": "the street lift labelled Accés; its foot on the unpaid hall's west corner"
+  }
+ ],
+ "authored_path": "scripts/authored/alonso-de-mendoza.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alonso_de_mendoza.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and bridge over the tracks",
+   "m": -10.6
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -18.4
+  }
+ ],
+ "entrance_names": [
+  "Ferrocarril - El Greco",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-W) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.5
+  ],
+  [
+   "link 1 (hall -> L12-E) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   0.6
+  ],
+  [
+   "link 2 (hall -> L12-W) start",
+   0.5
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L12-E) start",
+   0.5
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Ferrocarril - El Greco",
+   0.8
+  ],
+  [
+   "entrance Ascensor",
+   0.4
+  ]
+ ]
+}

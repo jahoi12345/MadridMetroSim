@@ -1,0 +1,206 @@
+{
+ "station_file": "frontend/lab/concha-espina.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/concha_espina.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   348,
+   421,
+   366,
+   439
+  ],
+  [
+   993,
+   454,
+   1031,
+   492
+  ],
+  [
+   1364,
+   760,
+   1382,
+   778
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Príncipe de Vergara",
+   "px": [
+    98,
+    47
+   ],
+   "note": "north (drawn upper-left) Accés: top of flight 10"
+  },
+  {
+   "name": "Plaza de Cataluña",
+   "px": [
+    1757,
+    679
+   ],
+   "note": "south (drawn lower-right) Accés: top of flight 18"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -61.13,
+    239.73
+   ],
+   "px": [
+    1757,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Plaza de Cataluña entrance along the direction the drawing shows as vertical, at that entrance's horizontal pixel. It pins the view's yaw at 65.3 deg, solved from the drawn track direction (0.934, 0.356) and the inner edge of the north corridor over the tracks (-0.648, 0.762), which crosses the track at right angles (tilt then 42 deg; Pío XII's drawing gives the same tilt). Free, a single straight track and two entrances leave the yaw loose."
+  }
+ ],
+ "entrances_note": "North points up-left; the drawing's left end is the north (Paco de Lucía) end: Príncipe de Vergara (CRTM 146 m north of the platform point), and Plaza de Cataluña at the south end. No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Príncipe de Vergara",
+  "y_px": 47,
+  "note": "top of the north Accés flight (piece 10)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallN": {
+   "name": "Príncipe de Vergara vestibule"
+  },
+  "landN": {
+   "name": "Landing between the north flights"
+  },
+  "ringN": {
+   "name": "North corridor over the tracks"
+  },
+  "hallS": {
+   "name": "Plaza de Cataluña vestibule",
+   "fixed_m": -4.9,
+   "fixed_note": "Drawn height pinned by hand for placing it in plan: with the rails in the fit, the slope rule (which fixes the size of a height difference, not its sign) puts this vestibule 2 m above the street. -4.9 drawn m is its stair-only height scaled as the other levels' are between the two fits (0.62-0.66). Its real depth is the anchor."
+  },
+  "landS": {
+   "name": "Landing between the south flights"
+  },
+  "ringS": {
+   "name": "South corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallN",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hallN"
+  },
+  {
+   "comp": 11,
+   "top": "hallN",
+   "bottom": "landN"
+  },
+  {
+   "comp": 12,
+   "top": "landN",
+   "bottom": "ringN"
+  },
+  {
+   "comp": 13,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 18,
+   "top": "street",
+   "bottom": "hallS"
+  },
+  {
+   "comp": 16,
+   "top": "hallS",
+   "bottom": "landS"
+  },
+  {
+   "comp": 17,
+   "top": "landS",
+   "bottom": "ringS"
+  },
+  {
+   "comp": 15,
+   "top": "ringS",
+   "bottom": "plat"
+  },
+  {
+   "comp": 19,
+   "top": "ringS",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "hallN",
+   "m": -6.84,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "landN",
+   "m": -12.47,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "ringN",
+   "m": -18.11,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "hallS",
+   "m": -5.41,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "landS",
+   "m": -10.6,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "ringS",
+   "m": -16.69,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  },
+  {
+   "level": "plat",
+   "m": -25.99,
+   "weight": 1,
+   "source": "From the drawing, not published: the stair slopes alone (all ten flights, no rails) give 7.77 depth px per m (1.29x the plan scale) and these depths, the two ends agreeing to 1.5 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the depth scale falls to 5.6 px/m (the rails sit about 70 px higher under the street points than the flights put them, likely CRTM's entrance points lying off Albert's drawn Accés tops)."
+  }
+ ],
+ "depth_note": "No published depth (Albert tags the station 'profunda'). Real depths are the drawing's own, from the stair slopes alone: platforms -26.0 m, corridors over the tracks -16.7/-18.1 m, vestibules -5.4/-6.8 m. See depth_anchors."
+}

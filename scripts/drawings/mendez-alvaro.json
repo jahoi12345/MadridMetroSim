@@ -1,0 +1,252 @@
+{
+  "station_file": "frontend/lab/mendez-alvaro.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mendez_alvaro.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "6"
+  ],
+  "blank": [
+    [
+      460,
+      355,
+      478,
+      371
+    ],
+    [
+      1199,
+      469,
+      1218,
+      487
+    ],
+    [
+      368,
+      452,
+      408,
+      492
+    ],
+    [
+      590,
+      355,
+      640,
+      375
+    ],
+    [
+      1140,
+      460,
+      1200,
+      485
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Méndez Alvaro, impares",
+      "px": [
+        1272,
+        385
+      ]
+    },
+    {
+      "name": "Méndez Alvaro, pares",
+      "px": [
+        1382,
+        398
+      ]
+    },
+    {
+      "name": "control point: Pasillo Verde platforms, west end",
+      "crtm": [
+        -112,
+        5
+      ],
+      "px": [
+        1130,
+        275
+      ],
+      "note": "not an entrance: the Line 6 rails are one straight line, so the view's yaw rests on the two west entrances only. This adds the Pasillo Verde platforms' west end (OSM ways 255246424/255246431, Vía 1 and 2, where they meet the bridge over calle Méndez Álvaro) at the drawn west end of the curved platforms; only its horizontal position is used"
+    }
+  ],
+  "entrances_note": "North arrow points down. The two Accés at the west end (dark flights) are calle Méndez Álvaro: the upper-right one, furthest west and south, is 'pares' and the other 'impares'. The Accés at the top of the long flight from the bus-station landing is taken as Pedro Bosch (OSM's Pedro Bosch steps lead into the passages between the Cercanías and the Metro hall). The top Accés with gates is the Renfe building's own entrance, not a CRTM Metro entrance. Not drawn: Retama, Ascensor exterior intercambiador, Parking; Correspondencia RENFE and Correspondencia Autobuses are internal (level -1)",
+  "street_px": {
+    "entrance": "Méndez Alvaro, pares",
+    "y_px": 398
+  },
+  "depth_mode": "remap",
+  "levels": {
+    "street": {
+      "name": "Street (calle Méndez Álvaro)"
+    },
+    "pv": {
+      "name": "Pasillo Verde Cercanías platforms and the Renfe hall (surface)"
+    },
+    "fb": {
+      "name": "Passage under the Pasillo Verde"
+    },
+    "c5": {
+      "name": "C-5 Cercanías platforms"
+    },
+    "bus": {
+      "name": "Bus-station landing"
+    },
+    "hall": {
+      "name": "Interchange corridor and Line 6 hall"
+    },
+    "plat": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    },
+    "west": {
+      "name": "Line 6 west vestibule (calle Méndez Álvaro)"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "plat"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        455,
+        475
+      ],
+      "top_px": 250,
+      "bottom_px": 335,
+      "top": "bus",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "dark shaft under the bus-station landing ('Accés a estació d'autobusos') down to the hall's lower arm; my reading"
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "pv",
+      "m": -0.5,
+      "weight": 1,
+      "source": "Renfe Cercanías Madrid, 'Estación Méndez Álvaro' page: the Pasillo Verde station has 'dos andenes en la superficie' (246 m x 3.5 m), on a bridge over calle Méndez Álvaro, with an underground connection to the C-5 platforms and the common Metro-Cercanías vestibule. Set 0.5 m below the street, as Príncipe Pío's surface Cercanías platforms are, so the walking-graph builder doesn't treat the platforms as street (only CRTM entrances are)"
+    },
+    {
+      "level": "plat",
+      "m": -21.5,
+      "weight": 1,
+      "source": "ASSUMED, not station-specific: the middle of the UPM thesis's 18-25 m range for Madrid stations built 1945-1995 (as used for Callao's Line 5); Line 6 here opened 1981. No published depth for Méndez Álvaro was found (CRTM book PDFs, plan_int.pdf, web). Without it the drawing alone puts Line 6 at about -45 m"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 15,
+      "top": "pv",
+      "bottom": "c5"
+    },
+    {
+      "comp": 18,
+      "top": "fb",
+      "bottom": "c5"
+    },
+    {
+      "comp": 20,
+      "top": "c5",
+      "bottom": "bus"
+    },
+    {
+      "comp": 21,
+      "top": "bus",
+      "bottom": "hall"
+    },
+    {
+      "comp": 22,
+      "top": "hall",
+      "bottom": "plat"
+    },
+    {
+      "comp": 23,
+      "top": "hall",
+      "bottom": "plat"
+    },
+    {
+      "px": [
+        [
+          548,
+          66
+        ],
+        [
+          500,
+          149
+        ]
+      ],
+      "top": "pv",
+      "bottom": "fb"
+    },
+    {
+      "px": [
+        [
+          585,
+          122
+        ],
+        [
+          522,
+          178
+        ]
+      ],
+      "top": "pv",
+      "bottom": "fb"
+    },
+    {
+      "px": [
+        [
+          530,
+          187
+        ],
+        [
+          488,
+          245
+        ]
+      ],
+      "top": "street",
+      "bottom": "bus"
+    },
+    {
+      "px": [
+        [
+          1265,
+          386
+        ],
+        [
+          1282,
+          430
+        ]
+      ],
+      "top": "street",
+      "bottom": "west"
+    },
+    {
+      "px": [
+        [
+          1372,
+          398
+        ],
+        [
+          1390,
+          440
+        ]
+      ],
+      "top": "street",
+      "bottom": "west"
+    },
+    {
+      "px": [
+        [
+          1192,
+          447
+        ],
+        [
+          1130,
+          487
+        ]
+      ],
+      "top": "west",
+      "bottom": "plat"
+    }
+  ],
+  "stair_notes": "px stairs: the double flight from the Renfe hall under the Pasillo Verde (pieces 14, 16, 17 are its visible parts), the dark flight from the north Pasillo Verde platform's landing, the street flight above the bus landing, and the dark flights at the west end",
+  "exits": []
+}

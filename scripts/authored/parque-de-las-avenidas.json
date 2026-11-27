@@ -1,0 +1,144 @@
+{
+ "station": "parque-de-las-avenidas",
+ "drawing_config": "scripts/drawings/parque-de-las-avenidas.json",
+ "note": "Authored from Albert's 2D drawing (Parque de las Avenidas; no 3D model). North points up-left. Two side platforms, no lifts (CRTM: not step-free). The vestibule (pieces 0, 1 unpaid; 2 beyond the barriers) is reached by the two Avenida de Bruselas stairs (thin, not pieces). One long flight (10) goes down to a ring of passages over the tracks (3), from which flights go down to the north platform (11, and 12 from a stairwell at the ring's west corner, its foot hidden under the ring) and to the south one (13, and 14 across the tracks to a landing at the platform's back). The platforms are widened where the flights land, so those parts are kept as drawn floors beside the generated strips. Placement uses two ASSUMED control points (the south platform's ends, 115 m apart around CRTM's platform point). Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Ring of passages over the tracks",
+   "level": "bridge",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "n-wide",
+   "name": "North platform with the stair landings, as drawn",
+   "level": "l7",
+   "pieces": [
+    4,
+    6,
+    8
+   ],
+   "join_gap_px": 80
+  },
+  {
+   "id": "s-wide",
+   "name": "South platform with the stair landings, as drawn",
+   "level": "l7",
+   "pieces": [
+    5,
+    7,
+    9
+   ],
+   "join_gap_px": 80
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bridge",
+    "px": [
+     262,
+     312
+    ]
+   },
+   "to": {
+    "floor": "n-wide",
+    "px": [
+     300,
+     446
+    ]
+   },
+   "note": "piece 12: from a stairwell at the ring's west corner; its foot is hidden under the ring's west arm"
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "n-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "s-wide"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Bruselas, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     300,
+     112
+    ]
+   }
+  },
+  {
+   "name": "Avda. de Bruselas, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     245,
+     172
+    ]
+   }
+  }
+ ]
+}

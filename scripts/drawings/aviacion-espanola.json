@@ -1,0 +1,183 @@
+{
+ "station_file": "frontend/lab/aviacion-espanola.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aviacion_espanola.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   420,
+   150,
+   456,
+   186
+  ],
+  [
+   782,
+   228,
+   798,
+   243
+  ],
+  [
+   28,
+   483,
+   44,
+   499
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Fuente de Lima",
+   "crtm": [
+    3.3,
+    -7.3
+   ],
+   "px": [
+    847,
+    100
+   ],
+   "note": "the stair Accés at the right of the street-level landing (piece 0); at OSM's node 316421747 (CRTM's point is 13 m north)"
+  },
+  {
+   "name": "Ascensor",
+   "crtm": [
+    -11.4,
+    -9.3
+   ],
+   "px": [
+    764,
+    0
+   ],
+   "note": "the street lift (u only); at OSM's elevator way 1215058357 (CRTM's point is 12 m north-east). OSM puts the lift 15 m west of the stair, as the drawing does; CRTM's two points are only 5 m apart"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -22.63,
+    -47.69
+   ],
+   "px": [
+    764,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the street lift in the direction the view draws straight down the page (yaw 343.7 deg). The two entrances are side by side and the track straight, so the tilt was free (the free fit, 16 deg, made every flight 45 deg steep); Albert draws the hall's sides square to the track, and the drawn angle between them (track 1 : -0.388, hall sides 1 : 0.906) gives a 36 deg tilt and this yaw"
+  },
+  {
+   "name": "platform end E",
+   "crtm": [
+    -17.6,
+    -26.1
+   ],
+   "px": [
+    759,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (u only), on the track 57.5 m north-east of the platform centre, for 115 m Line 10 platforms. The centre is where these control points and both entrances agree: 148 m south-west of CRTM's platform points (see entrances_note)"
+  },
+  {
+   "name": "platform end W",
+   "crtm": [
+    -102.8,
+    51.1
+   ],
+   "px": [
+    186,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (u only), on the track 57.5 m south-west of the platform centre, for 115 m Line 10 platforms. The centre is where these control points and both entrances agree: 148 m south-west of CRTM's platform points (see entrances_note)"
+  }
+ ],
+ "entrances_note": "North points up. A stair Accés and a street lift side by side north-east of a hall that bridges the tracks at the platforms' east end; the graph uses OSM's points, which match the drawing's spacing (CRTM's are 12-13 m off, within the 40 m match). A yaw control fixes the view (below). Two platform-end control points fix the plan scale. CONFLICT: the drawing (and its north arrow and 'a Tres Olivos' label agree) puts the hall at the platforms' north-east end with both entrances beside it, but CRTM's platform points are 83 m north-east of the entrances along the track, so the platforms here come out ~150 m south-west of CRTM's points. Which end the exits are at is therefore uncertain; carriage hints should be held back (NO_HINTS) until it is checked.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "crtm": [
+   -11.4,
+   -9.3
+  ],
+  "y_px": 74,
+  "note": "top of the street lift's shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall over the tracks"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    759,
+    769
+   ],
+   "top_px": 74,
+   "bottom_px": 199,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    564,
+    574
+   ],
+   "top_px": 175,
+   "bottom_px": 280,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "to the north platform (its middle hidden by the flight)"
+  },
+  {
+   "x_px": [
+    627,
+    637
+   ],
+   "top_px": 247,
+   "bottom_px": 354,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (Comunidad de Madrid's Metronorte brochure covers only 10B; es.wikipedia: built between diaphragm walls). Depths are the drawing fit (three lift shafts, rails, flight slopes).",
+ "floors": {},
+ "exits": []
+}

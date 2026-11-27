@@ -1,0 +1,165 @@
+{
+ "station_file": "frontend/lab/menendez-pelayo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/menendez_pelayo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   533,
+   200,
+   571,
+   238
+  ],
+  [
+   28,
+   218,
+   46,
+   236
+  ],
+  [
+   776,
+   442,
+   794,
+   460
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Gutenberg",
+   "px": [
+    237,
+    48
+   ],
+   "note": "north-west Accés: top of flight 10"
+  },
+  {
+   "name": "Menéndez Pelayo, pares",
+   "px": [
+    676,
+    252
+   ],
+   "note": "north-east left Accés: the cut end of corridor 2 (the way up to the street is not drawn)"
+  },
+  {
+   "name": "Menéndez Pelayo, impares",
+   "px": [
+    808,
+    309
+   ],
+   "note": "north-east lower Accés: top of its short flight"
+  },
+  {
+   "name": "NE lift (OSM)",
+   "crtm": [
+    30.8,
+    -5.5
+   ],
+   "px": [
+    862,
+    206
+   ],
+   "note": "not a CRTM entrance: OSM's 'Menéndez Pelayo-Ascensor' (node 11495561224), the drawn street lift down to the north-east hall; used in the fit only"
+  }
+ ],
+ "entrances_note": "North points up. CRTM lists three entrances (Gutenberg at the west vestibule, Menéndez Pelayo pares and impares at the north-east hall) but not the south-east hall's Comercio Accés and lift, nor the north-east street lift, which OSM has. OSM's north-east lift is a fit control (street level is its shaft top); OSM's Comercio points were tried as controls too but disagree with the drawing by 25-67 px, so they are left out. CRTM's and OSM's common points agree within 7 m.",
+ "street_px": {
+  "entrance": "NE lift (OSM)",
+  "crtm": [
+   30.8,
+   -5.5
+  ],
+  "y_px": 206,
+  "note": "top of the north-east street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "whall": {
+   "name": "West vestibule (Gutenberg), over the tracks"
+  },
+  "nland": {
+   "name": "North-east upper corridor (pares Accés)"
+  },
+  "plat": {
+   "name": "Line 1 platforms, with the east halls at their level",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "whall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    852,
+    872
+   ],
+   "top_px": 206,
+   "bottom_px": 290,
+   "top": "street",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "north-east street lift, down to the hall at platform level"
+  },
+  {
+   "x_px": [
+    537,
+    557
+   ],
+   "top_px": 387,
+   "bottom_px": 468,
+   "top": "street",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "south-east street lift (Comercio), down to the hall at platform level"
+  }
+ ],
+ "stairs": [
+  {
+   "px": [
+    [
+     237,
+     48
+    ],
+    [
+     184,
+     140
+    ]
+   ],
+   "top": "street",
+   "bottom": "whall",
+   "note": "flights 10 and 11 with a landing, as one"
+  },
+  {
+   "comp": 12,
+   "top": "whall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "whall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "nland",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/menendez-pelayo.json (real_depths): platforms 5 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

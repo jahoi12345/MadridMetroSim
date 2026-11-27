@@ -1,0 +1,127 @@
+{
+ "station_file": "frontend/lab/la-poveda.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_poveda.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   328,
+   108,
+   370,
+   150
+  ],
+  [
+   832,
+   116,
+   854,
+   138
+  ],
+  [
+   26,
+   384,
+   48,
+   406
+  ]
+ ],
+ "blank_note": "9b line badges beside the arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -21.26,
+    39.29
+   ],
+   "px": [
+    511.1,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the near (south, Sentido Puerta de Arganda) platform's middle along the direction the drawing shows as vertical, at the platform's mid pixel. It pins the view's yaw near 36 deg, solved as at Rivas Vaciamadrid (the same drawing layout) from the drawn track direction (0.930, -0.368) and the platforms' drawn end edges (0.668, 0.744), which cross the track at right angles."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -54.82,
+    1.58
+   ],
+   "px": [
+    228.8,
+    0
+   ],
+   "note": "not an entrance: the near (south, Sentido Puerta de Arganda) platform's drawn west end (middle of its end edge), on a centre line 3.65 m beyond CRTM's platform point, 57.5 m from it, for a 115 m platform (Comunidad de Madrid: the 1999 extension's platforms are 115 m)."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    59.66,
+    12.52
+   ],
+   "px": [
+    793.4,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn east end, 57.5 m the other way"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ctra. Campo Real",
+  "crtm": [
+   0,
+   0
+  ],
+  "y_px": 322.0,
+  "note": "set from the rails: the street level that puts the platform level, 1.05 m above the fitted rails, at its free-fit height (crtm [0,0] at v 322)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall at street level",
+   "fixed_m": 0.0,
+   "source": "street level: CRTM's vestibule NIVEL 0, the Accés level with the street"
+  },
+  "plat": {
+   "name": "Line 9 platforms (on the viaduct)",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    310,
+    334
+   ],
+   "top_px": 367,
+   "bottom_px": 440,
+   "top": "plat",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "the front shaft, from the hall (its foot at its front-left edge) up to the near platform (the platform floor at that edge); read as at Rivas Vaciamadrid, the drawing being the same layout 20 px higher"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "plat",
+   "bottom": "hall"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up-left. One Accés (CRTM 'Ctra. Campo Real', step-free), at street level in front of the hall under the viaduct, on the south side. Not a fit point.",
+ "depth_note": "Elevated (Comunidad de Madrid: 'en superficie'; Albert: 'elevada'; CRTM platforms NIVEL 1). Heights from the drawing alone, self-consistent: the rails, the front lift (73 px) and the near flight (29 deg) give the platforms 6.6 m ABOVE the street hall. Depth scale 11.0 px per m, 1.92x the plan scale. No published figure."
+}

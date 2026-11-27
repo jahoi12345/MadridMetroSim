@@ -1,0 +1,781 @@
+{
+ "station": "pueblo-nuevo",
+ "drawing_config": "scripts/drawings/pueblo-nuevo.json",
+ "note": "Authored from Albert's 2D drawing (Pueblo Nuevo 2020; no 3D model). North is down in the drawing. No published depths: all from the drawing (the street lift, the Line 7 lift, both lines' rails and stair slopes). The Emilio Ferrari hall reaches Line 5's west end (stairs and a lift to each side platform) and two corridors to Line 7: the lower one (pieces 9, 11, with the moving walkway) to the distributor over Line 7's platform heads, and the upper one (pieces 5, 2, 4) back from it. Line 7 has the Spanish solution: stairs to each side platform, the lift and an assumed hidden flight to the central one. The Vicente Espinel vestibule serves Line 5's east end. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Emilio Ferrari hall",
+   "level": "hall",
+   "pieces": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "vestE",
+   "name": "Vicente Espinel vestibule and paid hall",
+   "level": "vestE",
+   "pieces": [
+    19,
+    18
+   ]
+  },
+  {
+   "id": "c524",
+   "name": "Upper corridor from Line 7 to the hall",
+   "level": "c524",
+   "pieces": [
+    5,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "pas",
+   "name": "Lower corridor and Line 7 distributor",
+   "level": "pas",
+   "pieces": [
+    9,
+    11,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "land7",
+   "name": "Landing on the far Line 7 platform's stairs",
+   "level": "land7",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L5-S",
+   "name": "Line 5 platform (side, south)",
+   "level": "l5",
+   "pieces": [
+    8
+   ],
+   "line": "5"
+  },
+  {
+   "id": "L5-N",
+   "name": "Line 5 platform (side, north)",
+   "level": "l5",
+   "pieces": [
+    14
+   ],
+   "line": "5"
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south)",
+   "level": "l7",
+   "pieces": [
+    12
+   ],
+   "line": "7"
+  },
+  {
+   "id": "L7-C",
+   "name": "Line 7 platform (between the tracks)",
+   "level": "l7",
+   "pieces": [
+    15,
+    13
+   ],
+   "line": "7"
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north)",
+   "level": "l7",
+   "pieces": [
+    17,
+    16
+   ],
+   "line": "7"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    8,
+    14
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    12,
+    15,
+    17
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L5-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     700,
+     222
+    ]
+   },
+   "to": {
+    "floor": "L5-S",
+    "px": [
+     668,
+     276
+    ]
+   },
+   "width": 3,
+   "note": "two flights from the hall's west arm via a small landing (the lower one is piece 27) to the south platform's west end"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     684,
+     214
+    ]
+   },
+   "to": {
+    "floor": "L5-S"
+   },
+   "note": "lift beside the west-arm stairs"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     803,
+     230
+    ]
+   },
+   "to": {
+    "floor": "pas"
+   },
+   "note": "lift down to the lower corridor's west end (piece 9), beside the ramp to the north platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 30,
+   "from": {
+    "floor": "L5-N"
+   },
+   "to": {
+    "floor": "pas"
+   },
+   "note": "short ramp from the landing at the north platform's end to the lower corridor"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     830,
+     233
+    ]
+   },
+   "to": {
+    "floor": "pas",
+    "px": [
+     887,
+     287
+    ]
+   },
+   "width": 3,
+   "note": "dark flight from the hall down to the lower corridor (piece 9)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     905,
+     205
+    ]
+   },
+   "to": {
+    "floor": "c524",
+    "px": [
+     960,
+     258
+    ]
+   },
+   "width": 3,
+   "note": "dark flight from the hall's east end down to the upper corridor (piece 5)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "c524"
+   },
+   "to": {
+    "floor": "pas"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "land7"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 28,
+   "from": {
+    "floor": "land7"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 29,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "over the north track to the north platform's head (piece 16)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "pas",
+    "px": [
+     1487,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L7-C"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "pas",
+    "px": [
+     1400,
+     298
+    ]
+   },
+   "to": {
+    "floor": "L7-C",
+    "px": [
+     1425,
+     322
+    ]
+   },
+   "width": 3,
+   "note": "ASSUMED: hidden flight from the central platform's head (piece 13) up to the distributor (piece 7); the drawing's flow arrow on piece 13 points to it, but the flight is under piece 7"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vestE",
+    "px": [
+     292,
+     462
+    ]
+   },
+   "to": {
+    "floor": "L5-N",
+    "px": [
+     322,
+     498
+    ]
+   },
+   "width": 3,
+   "note": "dark flight from the Vicente Espinel paid hall down to the north platform's east end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vestE",
+    "px": [
+     250,
+     466
+    ]
+   },
+   "to": {
+    "floor": "L5-S",
+    "px": [
+     306,
+     458
+    ]
+   },
+   "width": 3,
+   "note": "uncertain: the small dark flight under the paid hall towards the south platform's east end, which is drawn touching the hall"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Emilio Ferrari",
+   "to": {
+    "floor": "hall",
+    "px": [
+     893,
+     155
+    ]
+   },
+   "note": "stair pieces 21 and 23"
+  },
+  {
+   "name": "Hnos. de Pablo",
+   "to": {
+    "floor": "hall",
+    "px": [
+     918,
+     193
+    ]
+   },
+   "note": "stair piece 22, its landing (piece 1) and a dark flight"
+  },
+  {
+   "name": "Ascensor exterior",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     823,
+     192
+    ]
+   }
+  },
+  {
+   "name": "Vicente Espinel",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     80,
+     495
+    ]
+   },
+   "note": "the side-on dark flights at the far left"
+  },
+  {
+   "name": "Campuzano",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     122,
+     482
+    ]
+   },
+   "note": "stair pieces 31 and 33"
+  },
+  {
+   "name": "Doctor Vallejo",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     190,
+     482
+    ]
+   },
+   "note": "stair piece 32"
+  }
+ ],
+ "real_depths": {
+  "landA": {
+   "m": -2.62,
+   "source": "Depth validation 2026-11: -4.64 m rescaled to -2.62 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "landB": {
+   "m": -5.44,
+   "source": "Depth validation 2026-11: -9.63 m rescaled to -5.44 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "hall": {
+   "m": -6.32,
+   "source": "Depth validation 2026-11: -11.19 m rescaled to -6.32 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "landW": {
+   "m": -8.6,
+   "source": "Depth validation 2026-11: -15.21 m rescaled to -8.60 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "landE": {
+   "m": -5.36,
+   "source": "Depth validation 2026-11: -9.48 m rescaled to -5.36 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "vestE": {
+   "m": -6.39,
+   "source": "Depth validation 2026-11: -11.30 m rescaled to -6.39 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "l5": {
+   "m": -9.39,
+   "source": "Depth validation 2026-11: -16.61 m rescaled to -9.39 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "c524": {
+   "m": -8.73,
+   "source": "Depth validation 2026-11: -15.45 m rescaled to -8.73 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "pas": {
+   "m": -10.6,
+   "source": "Depth validation 2026-11: -18.76 m rescaled to -10.60 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "land7": {
+   "m": -12.92,
+   "source": "Depth validation 2026-11: -22.86 m rescaled to -12.92 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  },
+  "l7": {
+   "m": -15.57,
+   "source": "Depth validation 2026-11: -27.55 m rescaled to -15.57 m. Line 7 platforms 16 m and Line 5 9 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (0.565) fits both. Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/pueblo-nuevo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pueblo_nuevo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "landA",
+   "name": "Landing between the Emilio Ferrari flights",
+   "m": -2.62
+  },
+  {
+   "id": "landB",
+   "name": "Landing between the Hnos. de Pablo flights",
+   "m": -5.44
+  },
+  {
+   "id": "hall",
+   "name": "Emilio Ferrari hall",
+   "m": -6.32
+  },
+  {
+   "id": "landW",
+   "name": "Landing at the hall's west arm",
+   "m": -8.6
+  },
+  {
+   "id": "landE",
+   "name": "Landing on the Campuzano stairs",
+   "m": -5.36
+  },
+  {
+   "id": "vestE",
+   "name": "Vicente Espinel vestibule",
+   "m": -6.39
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -9.39
+  },
+  {
+   "id": "c524",
+   "name": "Upper corridor (Line 7 towards the hall)",
+   "m": -8.73
+  },
+  {
+   "id": "pas",
+   "name": "Lower corridor and Line 7 distributor",
+   "m": -10.6
+  },
+  {
+   "id": "land7",
+   "name": "Landing on the far Line 7 platform stairs",
+   "m": -12.92
+  },
+  {
+   "id": "l7",
+   "name": "Line 7 platforms",
+   "m": -15.57
+  }
+ ],
+ "entrance_names": [
+  "Hnos. de Pablo",
+  "Emilio Ferrari",
+  "Doctor Vallejo",
+  "Vicente Espinel",
+  "Campuzano",
+  "Ascensor exterior"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L5-N) start",
+   1.3
+  ],
+  [
+   "link 0 end",
+   1.5
+  ],
+  [
+   "link 1 (hall -> L5-S) start",
+   0.5
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L5-S) start",
+   1.3
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> pas) start",
+   1.2
+  ],
+  [
+   "link 3 lift foot",
+   6.7
+  ],
+  [
+   "link 4 (L5-N -> pas) start",
+   1.1
+  ],
+  [
+   "link 4 end",
+   0.8
+  ],
+  [
+   "link 5 (hall -> pas) start",
+   2.9
+  ],
+  [
+   "link 5 end",
+   0.1
+  ],
+  [
+   "link 6 (hall -> c524) start",
+   0.9
+  ],
+  [
+   "link 6 end",
+   1.2
+  ],
+  [
+   "link 7 (c524 -> pas) start",
+   0.9
+  ],
+  [
+   "link 7 end",
+   1.0
+  ],
+  [
+   "link 8 (pas -> land7) start",
+   0.8
+  ],
+  [
+   "link 8 end",
+   0.7
+  ],
+  [
+   "link 9 (land7 -> L7-S) start",
+   0.8
+  ],
+  [
+   "link 9 end",
+   0.6
+  ],
+  [
+   "link 10 (pas -> L7-N) start",
+   0.8
+  ],
+  [
+   "link 10 end",
+   0.6
+  ],
+  [
+   "link 11 (pas -> L7-C) start",
+   1.4
+  ],
+  [
+   "link 11 lift foot",
+   0.0
+  ],
+  [
+   "link 12 (pas -> L7-C) start",
+   0.6
+  ],
+  [
+   "link 12 end",
+   0.7
+  ],
+  [
+   "link 13 (vestE -> L5-N) start",
+   0.9
+  ],
+  [
+   "link 13 end",
+   0.7
+  ],
+  [
+   "link 14 (vestE -> L5-S) start",
+   1.9
+  ],
+  [
+   "link 14 end",
+   0.6
+  ],
+  [
+   "entrance Emilio Ferrari",
+   0.3
+  ],
+  [
+   "entrance Hnos. de Pablo",
+   1.7
+  ],
+  [
+   "entrance Ascensor exterior",
+   1.2
+  ],
+  [
+   "entrance Vicente Espinel",
+   2.2
+  ],
+  [
+   "entrance Campuzano",
+   1.0
+  ],
+  [
+   "entrance Doctor Vallejo",
+   0.3
+  ]
+ ]
+}

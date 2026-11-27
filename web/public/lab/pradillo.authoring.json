@@ -1,0 +1,309 @@
+{
+ "station": "pradillo",
+ "drawing_config": "scripts/drawings/pradillo.json",
+ "note": "Authored from Albert's 2D drawing 'Pradillo' (2024); no 3D model. Line 12 (MetroSur) with two side platforms. The vestibule (unpaid piece 0, paid piece 1) sits over the south-east platform; Pza. de Pradillo stairs (piece 9) and the street lift come into it. From the paid hall a flight (10) goes down to a bridge across the tracks (piece 4), from which one flight goes down to each platform (south-east: 11, north-west: 12); a lift goes from the paid hall to each platform. Depths ASSUMED (Albert's usual 2.08x depth stretch): platforms -23.7 m, bridge -16.7 m, hall -9.8 m; the drawing alone gives -34.5 m. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge over the tracks",
+   "level": "mezz",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L12-NW",
+   "name": "Line 12 platform (side, north-west; towards Móstoles Central, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     733,
+     272
+    ],
+    [
+     177,
+     488
+    ],
+    [
+     165,
+     474
+    ],
+    [
+     721,
+     258
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide), 4.0-8.3 m north-west of the line midway between CRTM's two platform points (on its north-west track at 2.4 m), along the drawn platform (pieces 8, 6, 3), 115 m. Albert draws it about 9 m wide."
+  },
+  {
+   "id": "L12-SE",
+   "name": "Line 12 platform (side, south-east; towards Hospital de Móstoles, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     699,
+     232
+    ],
+    [
+     143,
+     448
+    ],
+    [
+     131,
+     434
+    ],
+    [
+     687,
+     218
+    ]
+   ],
+   "note": "as L12-NW, south-east of the tracks (pieces 7, 5, 2)"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "bridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bridge",
+    "px": [
+     326,
+     277
+    ]
+   },
+   "to": {
+    "floor": "L12-SE",
+    "px": [
+     390,
+     352
+    ]
+   },
+   "note": "piece 11 is only the top of this flight, at the bridge's south-east end; the rest runs down hidden behind the platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bridge",
+    "px": [
+     403,
+     365
+    ]
+   },
+   "to": {
+    "floor": "L12-NW",
+    "px": [
+     472,
+     372
+    ]
+   },
+   "note": "piece 12, its foot moved 28 px onto the 4.3 m platform strip (Albert draws the platform about 9 m wide)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     520,
+     225
+    ]
+   },
+   "to": {
+    "floor": "L12-NW"
+   },
+   "note": "front shaft at the paid hall's south corner, to the north-west platform; placed over the 4.3 m platform strip"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     459,
+     198
+    ]
+   },
+   "to": {
+    "floor": "L12-SE"
+   },
+   "note": "shaft drawn below the paid hall (its top hidden), to the south-east platform; placed over the 4.3 m platform strip"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pza. de Pradillo",
+   "to": {
+    "floor": "hall",
+    "px": [
+     523,
+     150
+    ]
+   },
+   "note": "piece 9"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     462,
+     192
+    ]
+   },
+   "note": "the street lift labelled Accés"
+  }
+ ],
+ "real_depths": {
+  "hall": {
+   "m": -6.72,
+   "source": "Depth validation 2026-11: -9.80 m rescaled to -6.72 m. Line 12 platforms 16.25 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: from the drawing"
+  },
+  "mezz": {
+   "m": -11.25,
+   "source": "Depth validation 2026-11: -16.74 m rescaled to -11.25 m. Line 12 platforms 16.25 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: from the drawing"
+  },
+  "plat": {
+   "m": -16.25,
+   "source": "Depth validation 2026-11: -23.70 m rescaled to -16.25 m. Line 12 platforms 16.25 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/pradillo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pradillo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -6.72
+  },
+  {
+   "id": "mezz",
+   "name": "Bridge over the tracks",
+   "m": -11.25
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -16.25
+  }
+ ],
+ "entrance_names": [
+  "Pza. de Pradillo",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> bridge) start",
+   0.8
+  ],
+  [
+   "link 0 end",
+   1.0
+  ],
+  [
+   "link 1 (bridge -> L12-SE) start",
+   0.6
+  ],
+  [
+   "link 1 end",
+   0.6
+  ],
+  [
+   "link 2 (bridge -> L12-NW) start",
+   1.1
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (hall -> L12-NW) start",
+   0.3
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "link 4 (hall -> L12-SE) start",
+   0.2
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "entrance Pza. de Pradillo",
+   0.9
+  ],
+  [
+   "entrance Ascensor",
+   0.5
+  ]
+ ]
+}

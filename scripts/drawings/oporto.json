@@ -1,0 +1,185 @@
+{
+  "station_file": "frontend/lab/oporto.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/oporto.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "5",
+    "6"
+  ],
+  "track_colours": {
+    "5": [
+      112,
+      200,
+      52
+    ]
+  },
+  "blank": [
+    [
+      698,
+      381,
+      779,
+      420
+    ],
+    [
+      1812,
+      176,
+      1834,
+      195
+    ],
+    [
+      962,
+      288,
+      984,
+      308
+    ],
+    [
+      28,
+      354,
+      48,
+      374
+    ],
+    [
+      960,
+      548,
+      982,
+      569
+    ]
+  ],
+  "blank_note": "line badges (green 5, grey 6), which share the rail colours",
+  "entrances_px": {
+    "Oca": [
+      812,
+      266
+    ],
+    "Valle de Oro": [
+      1023,
+      381
+    ],
+    "General Ricardos, pares": [
+      1915,
+      67
+    ],
+    "General Ricardos, impares": [
+      1934,
+      98
+    ]
+  },
+  "street_px": {
+    "entrance": "General Ricardos, pares",
+    "y_px": 67
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "vestE": {
+      "name": "General Ricardos vestibule"
+    },
+    "vestW": {
+      "name": "Valle de Oro vestibule"
+    },
+    "l5": {
+      "name": "Line 5 platforms",
+      "track": "5"
+    },
+    "br5": {
+      "name": "Bridge over Line 5 (west end)"
+    },
+    "l6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    }
+  },
+  "crtm_levels": {
+    "-1": "vestW",
+    "-2": "l6"
+  },
+  "lifts": [],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 12,
+      "top": "street",
+      "bottom": "vestE"
+    },
+    {
+      "comp": 13,
+      "top": "street",
+      "bottom": "vestE"
+    },
+    {
+      "comp": 14,
+      "top": "vestE",
+      "bottom": "l5"
+    },
+    {
+      "comp": 15,
+      "top": "vestE",
+      "bottom": "l5"
+    },
+    {
+      "comp": 17,
+      "top": "vestW",
+      "bottom": "l6",
+      "note": "wide escalator shaft from the Valle de Oro vestibule down to the Line 6 hall (drawn at the platforms' level)"
+    },
+    {
+      "px": [
+        [
+          812,
+          266
+        ],
+        [
+          868,
+          298
+        ]
+      ],
+      "top": "street",
+      "bottom": "vestW",
+      "width": 3,
+      "note": "Oca stair, side-on (not a piece)"
+    },
+    {
+      "px": [
+        [
+          1023,
+          381
+        ],
+        [
+          985,
+          417
+        ]
+      ],
+      "top": "street",
+      "bottom": "vestW",
+      "width": 3,
+      "note": "Valle de Oro stair, dark side (not a piece)"
+    },
+    {
+      "comp": 16,
+      "top": "br5",
+      "bottom": "l5",
+      "note": "from the bridge down to the corridor at Line 5's south platform"
+    },
+    {
+      "px": [
+        [
+          1172,
+          240
+        ],
+        [
+          1210,
+          274
+        ]
+      ],
+      "top": "br5",
+      "bottom": "l5",
+      "width": 2.5,
+      "note": "narrow flight from the north platform's west end up to the bridge (too thin to be a piece)"
+    }
+  ],
+  "exits": [],
+  "entrances_note": "North is up. Upper-left Accés is Oca, the lower one beside the vestibule Valle de Oro; of the two east Accés the upper (stair piece 12) is General Ricardos pares and the lower (piece 13) impares, matching CRTM and OSM positions",
+  "depth_note": "No published depth found (Wikipedia ES only says line 6 is deeper; nothing in the CRTM Plan de Intercambiadores or the other PDFs; no BOE figure). Depths come from the drawing: rails and stair slopes only, no lift shafts drawn. Line 5 about -8.3 m, line 6 about -23.2 m. The bridge over line 5 (br5) is held only by its two flights' slopes."
+}

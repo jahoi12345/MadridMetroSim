@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+!data/.gitkeep
+
+# web app (Vite + React)
+web/node_modules/
+web/dist/
+
+# iOS app shell (Capacitor); ios-app/ios/.gitignore covers the Xcode build output
+ios-app/node_modules/
+
+# design-taste-frontend skill's working files (screenshots, reports)
+.taste-skill/
+
+ios-native/build/
+
+# local tooling and OS files
+.claude/
+.DS_Store
+*.orig
+.ruff_cache/
+web/dist-demo/

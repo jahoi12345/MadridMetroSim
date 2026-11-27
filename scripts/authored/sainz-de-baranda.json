@@ -1,0 +1,424 @@
+{
+ "station": "sainz-de-baranda",
+ "drawing_config": "scripts/drawings/sainz-de-baranda.json",
+ "note": "Authored from Albert's 2D drawing (Sainz de Baranda 2020; no 3D model). All depths ASSUMED (see the drawing config). North vestibule (piece 0) with three street stairs; a long flight (26) down to a mezzanine loop over Line 6 (pieces 5-8, with the Moneda pares stair); two flights (27, 28) down to the south concourse (12, with the street-lift lobby 15) over the south ends of Line 6's three platforms; short flights down to each platform. From the concourse a down flight (30) and an up flight (31/29) serve two Line 9 mezzanines (18, 17) above Line 9's two side platforms, each with flights to both platforms. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "vest",
+   "name": "North vestibule",
+   "level": "vest",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "mez",
+   "name": "Mezzanine loop over Line 6",
+   "level": "mez",
+   "pieces": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "s6",
+   "name": "South concourse and lift lobby",
+   "level": "s6",
+   "pieces": [
+    12,
+    15
+   ]
+  },
+  {
+   "id": "m9W",
+   "name": "Line 9 mezzanine (west, from the down flight)",
+   "level": "m9",
+   "pieces": [
+    18
+   ]
+  },
+  {
+   "id": "m9E",
+   "name": "Line 9 mezzanine (east, to the up flight)",
+   "level": "m9",
+   "pieces": [
+    17
+   ]
+  },
+  {
+   "id": "L6-W",
+   "name": "Line 6 platform (side, west)",
+   "level": "l6",
+   "pieces": [
+    4
+   ],
+   "line": "6"
+  },
+  {
+   "id": "L6-C",
+   "name": "Line 6 platform (between the tracks)",
+   "level": "l6",
+   "pieces": [
+    3,
+    10
+   ],
+   "line": "6"
+  },
+  {
+   "id": "L6-E",
+   "name": "Line 6 platform (side, east)",
+   "level": "l6",
+   "pieces": [
+    2,
+    9,
+    14
+   ],
+   "line": "6",
+   "join_gap_px": 170
+  },
+  {
+   "id": "L9-N",
+   "name": "Line 9 platform (side, north)",
+   "level": "l9",
+   "pieces": [
+    20,
+    19
+   ],
+   "line": "9"
+  },
+  {
+   "id": "L9-S",
+   "name": "Line 9 platform (side, south)",
+   "level": "l9",
+   "pieces": [
+    23,
+    22,
+    21
+   ],
+   "line": "9"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    4,
+    3,
+    10,
+    2,
+    9,
+    14
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "9",
+   "level": "l9",
+   "pieces": [
+    20,
+    19,
+    23,
+    22,
+    21
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "mez"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "mez"
+   },
+   "to": {
+    "floor": "s6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 28,
+   "from": {
+    "floor": "mez"
+   },
+   "to": {
+    "floor": "s6"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "s6",
+    "px": [
+     700,
+     655
+    ]
+   },
+   "to": {
+    "floor": "L6-W",
+    "px": [
+     655,
+     597
+    ]
+   },
+   "note": "ASSUMED position: short flight from the concourse down to the west platform's south end (drawn as the small dark flight beside piece 16)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "s6",
+    "px": [
+     752,
+     648
+    ]
+   },
+   "to": {
+    "floor": "L6-C",
+    "px": [
+     765,
+     628
+    ]
+   },
+   "note": "ASSUMED position: short flight from the concourse crossbar down to the central platform's south end (small dark flight)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "s6",
+    "px": [
+     906,
+     697
+    ]
+   },
+   "to": {
+    "floor": "L6-E",
+    "px": [
+     900,
+     680
+    ]
+   },
+   "note": "ASSUMED position: short flight from the concourse down to the east platform's south end (small dark flight)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 30,
+   "from": {
+    "floor": "s6"
+   },
+   "to": {
+    "floor": "m9W"
+   },
+   "note": "down escalator to the west Line 9 mezzanine"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "m9E",
+    "px": [
+     850,
+     826
+    ]
+   },
+   "to": {
+    "floor": "s6",
+    "px": [
+     940,
+     736
+    ]
+   },
+   "width": 3,
+   "note": "up flight (pieces 31 and 29, split by a lift shaft)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 33,
+   "from": {
+    "floor": "m9W"
+   },
+   "to": {
+    "floor": "L9-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 36,
+   "from": {
+    "floor": "m9W"
+   },
+   "to": {
+    "floor": "L9-S"
+   },
+   "note": "from the mezzanine arm over the tracks down to the south platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 35,
+   "from": {
+    "floor": "m9E"
+   },
+   "to": {
+    "floor": "L9-S"
+   },
+   "note": "from the mezzanine arm over the tracks down to the south platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "m9E",
+    "px": [
+     740,
+     812
+    ]
+   },
+   "to": {
+    "floor": "L9-N",
+    "px": [
+     628,
+     933
+    ]
+   },
+   "width": 3,
+   "note": "pieces 32 and 34, one flight split by the west mezzanine's arm drawn over it"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "s6",
+    "px": [
+     930,
+     795
+    ]
+   },
+   "to": {
+    "floor": "L9-S"
+   },
+   "note": "shaft at the concourse's south-east arm, down to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "s6",
+    "px": [
+     824,
+     705
+    ]
+   },
+   "to": {
+    "floor": "L9-N",
+    "px": [
+     826,
+     895
+    ]
+   },
+   "note": "shaft from the lift lobby; its foot is hidden behind the east mezzanine"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Sainz de Baranda",
+   "to": {
+    "floor": "vest",
+    "px": [
+     455,
+     195
+    ]
+   }
+  },
+  {
+   "name": "José Martínez de Velasco",
+   "to": {
+    "floor": "vest",
+    "px": [
+     705,
+     168
+    ]
+   }
+  },
+  {
+   "name": "Moneda, impares",
+   "to": {
+    "floor": "vest",
+    "px": [
+     935,
+     368
+    ]
+   }
+  },
+  {
+   "name": "Moneda, pares",
+   "to": {
+    "floor": "mez",
+    "px": [
+     728,
+     428
+    ]
+   }
+  },
+  {
+   "name": "Ascensor exterior 1",
+   "kind": "lift",
+   "to": {
+    "floor": "s6",
+    "px": [
+     812,
+     690
+    ]
+   }
+  },
+  {
+   "name": "Ascensor exterior 2",
+   "kind": "lift",
+   "to": {
+    "floor": "s6",
+    "px": [
+     818,
+     695
+    ]
+   }
+  }
+ ],
+ "real_depths": {
+  "vest": {
+   "m": -6.36,
+   "source": "Depth validation 2026-11: -3.57 m rescaled to -6.36 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  },
+  "mez": {
+   "m": -16.52,
+   "source": "Depth validation 2026-11: -9.28 m rescaled to -16.52 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  },
+  "l6": {
+   "m": -32.04,
+   "source": "Depth validation 2026-11: -18.00 m rescaled to -32.04 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  },
+  "s6": {
+   "m": -25.99,
+   "source": "Depth validation 2026-11: -14.60 m rescaled to -25.99 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  },
+  "m9": {
+   "m": -36.41,
+   "source": "Depth validation 2026-11: -20.45 m rescaled to -36.41 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  },
+  "l9": {
+   "m": -44.06,
+   "source": "Depth validation 2026-11: -24.75 m rescaled to -44.06 m. Line 9 platforms 43 m (also urbanrail.net 'L-9: 43 m') and Line 6 35 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m)); one factor (1.78) fits both to 1-3 m. Before: from the drawing"
+  }
+ }
+}

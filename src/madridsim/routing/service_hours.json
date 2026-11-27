@@ -1,0 +1,18 @@
+{
+  "_about": "Metro opening hours and temporary closures used by routing/night.py (last trains, the Metro's night closure, night buses). Times are seconds on the service-day clock (25:30 = 01:30 the next morning). Checked 2026-11-11.",
+  "checked": "2026-11-11",
+  "sources": {
+    "metro_hours": "Metro de Madrid runs 06:00-01:30: station entrances close at 01:30 (the exits table, gtfs/network.py METRO_CLOSE_S) and, as on CRTM's reduced-hours notices (e.g. Christmas Eve 2025: last departures from the termini 30 min before service ends, entrances closing then), the last trains leave the termini at 01:30; the Metro GTFS bands run to 02:00, the end of service. No regular later service on Friday or Saturday nights (only one-off extensions, e.g. 02:30 for the Pope's visit, June 2026). https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/18122025-la-comunidad-de-madrid-activa-el-dispositivo-especial-de-navidad-en-el-transporte-publico/",
+    "line6": "CRTM notice 9 Jan 2026: from 11 Jan 2026 Line 6 ends at 23:00 on Sunday to Thursday nights (Friday and Saturday nights as usual); free EMT buses SC1 (platform 1) and SC2 (platform 2) run along it every 6-7 min from 23:00 to about 02:10-02:20. Night works extended to the end of 2026 (madridinforma.eldiario.es, April 2026). https://crtm.es/comunicacion/actualidad-del-servicio/avisos/09012026-servicio-especial-de-autobuses-emt-cierre-anticipado-linea-6-de-metro/"
+  },
+  "metro": {
+    "opens_s": 21600,
+    "last_departure_s": 91800,
+    "service_end_s": 93600
+  },
+  "closures": [
+    {"mode": "metro", "line": "6", "from": "2026-01-11", "until": "2026-12-31", "service_weekdays": [6, 0, 1, 2, 3],
+     "close_s": 82800, "replacement": ["SC1", "SC2"], "free": true}
+  ],
+  "night_bus_prefix": "N"
+}

@@ -1,0 +1,157 @@
+{
+ "station_file": "frontend/lab/lago.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/lago.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   480,
+   130,
+   518,
+   165
+  ],
+  [
+   928,
+   134,
+   944,
+   150
+  ],
+  [
+   40,
+   446,
+   56,
+   462
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "El Lago",
+   "px": [
+    880,
+    125
+   ],
+   "note": "the Accés: the unpaid hall's street end, at street level (CRTM: level 0, step-free)"
+  },
+  {
+   "name": "lift N",
+   "crtm": [
+    49.8,
+    -15.2
+   ],
+   "px": [
+    741,
+    0
+   ],
+   "note": "not an entrance: OSM elevator 12335648910, the drawn lift down to the north platform (u only)"
+  },
+  {
+   "name": "lift S",
+   "crtm": [
+    51.8,
+    -2.3
+   ],
+   "px": [
+    773,
+    0
+   ],
+   "note": "not an entrance: OSM elevator 12335648920, the drawn lift down to the south platform (u only)"
+  },
+  {
+   "name": "platform end E",
+   "crtm": [
+    55.4,
+    -9.5
+   ],
+   "px": [
+    793,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (u only), placed in plan on the track 57.5 m east of the platform centre, for 115 m Line 10 platforms. The centre, 12 m east of CRTM's platform points, is where these two control points, El Lago and the two lifts agree; with the lifts and one entrance alone the plan scale came out too small (platforms ~160 m long, 10 m wide)"
+  },
+  {
+   "name": "platform end W",
+   "crtm": [
+    -58.1,
+    9.0
+   ],
+   "px": [
+    199,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (u only), placed in plan on the track 57.5 m west of the platform centre, for 115 m Line 10 platforms. The centre, 12 m east of CRTM's platform points, is where these two control points, El Lago and the two lifts agree; with the lifts and one entrance alone the plan scale came out too small (platforms ~160 m long, 10 m wide)"
+  }
+ ],
+ "entrances_note": "North points up. One entrance (El Lago) at street level into a hall that bridges the tracks at the platforms' east end; CRTM and OSM agree within 4 m. OSM's two platform lifts are fit controls. Two platform-end control points fix the plan scale (below).",
+ "street_px": {
+  "entrance": "lift N",
+  "crtm": [
+   49.8,
+   -15.2
+  ],
+  "y_px": 138,
+  "note": "top of the north platform lift's shaft, at the hall (street) level"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall over the tracks",
+   "fixed_m": -0.5,
+   "note": "CRTM level 0, step-free from the street; set 0.5 m down so its platform lifts are not read as street lifts"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    737,
+    746
+   ],
+   "top_px": 138,
+   "bottom_px": 204,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1
+  },
+  {
+   "x_px": [
+    769,
+    778
+   ],
+   "top_px": 177,
+   "bottom_px": 235,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 4,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth: the COAM Urbanismo no. 33 Line 10 chart has no bar for Lago (nor Batán, Empalme or Aluche, a viaduct), i.e. no descent from the street there; the hall is at street level (CRTM level 0) on a bridge over the tracks, and the platforms are below it in the line's cutting. The drawing's lift shafts and the rails give the height.",
+ "floors": {},
+ "exits": []
+}

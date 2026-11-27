@@ -1,0 +1,170 @@
+{
+  "station_file": "frontend/lab/casa-de-campo.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/casa_de_campo.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "5",
+    "10"
+  ],
+  "track_colours": {
+    "10": [
+      0,
+      0,
+      212
+    ],
+    "5": [
+      112,
+      200,
+      52
+    ]
+  },
+  "blank": [
+    [
+      383,
+      196,
+      420,
+      232
+    ],
+    [
+      422,
+      196,
+      461,
+      232
+    ],
+    [
+      43,
+      468,
+      60,
+      490
+    ],
+    [
+      97,
+      490,
+      117,
+      510
+    ],
+    [
+      876,
+      56,
+      897,
+      76
+    ]
+  ],
+  "blank_note": "line badges (green 5, blue 10) in the title and beside the tunnel arrows",
+  "entrances_px": [
+    {
+      "name": "Ascensor",
+      "px": [
+        826,
+        57
+      ],
+      "note": "top of the street lift shaft (the upper Accés)"
+    },
+    {
+      "name": "Camino de Campamento s/n",
+      "px": [
+        920,
+        96
+      ],
+      "note": "top of the stair rising east from the vestibule (the right-hand Accés)"
+    }
+  ],
+  "entrances_note": "Two Accés, two CRTM entrances: the tall shaft is the street lift (CRTM 'Ascensor', OSM elevator 2 m away); the stair rising east from the vestibule is Camino de Campamento (OSM subway_entrance 5 m from CRTM's point).",
+  "street_px": {
+    "entrance": "Ascensor",
+    "y_px": 57,
+    "note": "top of the street lift shaft"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "vest": {
+      "name": "Vestibule (Camino de Campamento)"
+    },
+    "plat": {
+      "name": "Line 5 and 10 platforms",
+      "track": "10",
+      "lines": [
+        "5"
+      ]
+    }
+  },
+  "crtm_levels": {
+    "-1": "vest",
+    "-2": "plat"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        815,
+        836
+      ],
+      "top_px": 57,
+      "bottom_px": 138,
+      "top": "street",
+      "bottom": "vest",
+      "weight": 1,
+      "note": "street lift"
+    },
+    {
+      "x_px": [
+        641,
+        662
+      ],
+      "top_px": 146,
+      "bottom_px": 222,
+      "top": "vest",
+      "bottom": "plat",
+      "weight": 1,
+      "note": "vestibule to the north platform"
+    },
+    {
+      "x_px": [
+        689,
+        710
+      ],
+      "top_px": 169,
+      "bottom_px": 250,
+      "top": "vest",
+      "bottom": "plat",
+      "weight": 1,
+      "note": "vestibule to the south platform"
+    }
+  ],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 5,
+      "top": "vest",
+      "bottom": "plat",
+      "note": "flight in the vestibule's well down to the north platform"
+    },
+    {
+      "comp": 7,
+      "top": "vest",
+      "bottom": "plat",
+      "note": "lower part of the flight down to the south platform (its top, piece 6, shows in the well)"
+    },
+    {
+      "px": [
+        [
+          925,
+          95
+        ],
+        [
+          868,
+          138
+        ]
+      ],
+      "top": "street",
+      "bottom": "vest",
+      "width": 3,
+      "note": "Camino de Campamento stair, seen from below (dark, not a piece)",
+      "weight_note": "kept in the fit; with the shafts it implies a steep (about 45 degree) flight"
+    }
+  ],
+  "exits": [],
+  "depth_note": "No published depth found (nothing in the CRTM Plan de Intercambiadores or the other PDFs; Wikipedia ES and a web search give none), so no anchors. Depths are the drawing's own fit, dominated by the three lift shafts and line 10's rails: vestibule about -14.7 m, platforms about -33.2 m. Doubt: the drawn flights (partly hidden) and the Camino de Campamento stair would fit a vertical stretch of 2.2x (vestibule -10.7, platforms -15.2), but then the vestibule no longer lies over the platforms in plan and none of the three shafts lands; so the shafts' reading is kept."
+}

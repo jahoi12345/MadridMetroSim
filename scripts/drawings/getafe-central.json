@@ -1,0 +1,235 @@
+{
+ "station_file": "scripts/drawings/getafe-central.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/getafe_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   167,
+   185,
+   91
+  ],
+  "2": [
+   212,
+   0,
+   0
+  ]
+ },
+ "blank": [
+  [
+   922,
+   178,
+   940,
+   196
+  ],
+  [
+   970,
+   441,
+   1008,
+   479
+  ],
+  [
+   1668,
+   521,
+   1686,
+   539
+  ],
+  [
+   1518,
+   189,
+   1534,
+   207
+  ],
+  [
+   33,
+   428,
+   51,
+   446
+  ],
+  [
+   1030,
+   441,
+   1068,
+   479
+  ],
+  [
+   1088,
+   222,
+   1172,
+   268
+  ],
+  [
+   1308,
+   290,
+   1364,
+   330
+  ]
+ ],
+ "blank_note": "line 12 and Renfe badges beside the tunnel arrows and under the title, and the yellow ticket barriers",
+ "entrances_px": [
+  {
+   "name": "Ascensor exterior RENFE 1",
+   "px": [
+    1244.5,
+    57
+   ],
+   "note": "the tall street lift (shaft x 1232-1257)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -21.2,
+    -24.49
+   ],
+   "px": [
+    1244.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 135 deg, solved from the Metro hall's two edge directions, along the track (446,218 px) and across it (100,-53 px), with Line 12's plan direction from CRTM (tilt 30.6 deg); the drawn Cercanías rails then run within 2 deg of OSM's C-4 tunnel. The free fit's tilt agrees (29.9 deg)."
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    18.2,
+    -7.04
+   ],
+   "px": [
+    1160.5,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn east end (mid-point of its end edge), on the platform's centre line, placed in plan where the drawing puts it relative to the street lift; the two ends are 115 m apart (MetroSur platforms are 115 m), which sets the plan scale (5.41 px/m) that nothing else here fixes"
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -96.79,
+    -5.59
+   ],
+   "px": [
+    1606,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end (mid-point of its end edge), on the platform's centre line, placed in plan where the drawing puts it relative to the street lift; the two ends are 115 m apart (MetroSur platforms are 115 m), which sets the plan scale (5.41 px/m) that nothing else here fixes"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor exterior RENFE 1",
+  "y_px": 57,
+  "note": "top of the street lift shaft, which stands about 24 px above the concourse (the concourse is at about street level: OSM tags its corridor level 0)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "conc": {
+   "name": "Station building concourse (about street level)",
+   "fixed_m": -3.69,
+   "note": "held by hand: 24 px below the street lift's top, which puts the street lift's foot in the concourse (and its plan position 0.4 m from CRTM's)"
+  },
+  "land": {
+   "name": "Landing between the concourse and the Renfe hall",
+   "fixed_m": -12.92,
+   "note": "held by hand: midway between the concourse and the Renfe hall (the upper flight is hidden)"
+  },
+  "renfe": {
+   "name": "Renfe hall and Cercanías C-4 platform",
+   "fixed_m": -22.12,
+   "note": "held by hand: 120 px below the concourse (the street lift's 152 px less the ~30 px it stands above the concourse; two flights of about 60 px), which puts the lift's foot 3 m from its top in plan. Flight 13 then runs along the Cercanías (dir -64 deg vs OSM's -72 deg). The island then lies 12-15 m east of OSM's C-4 centre line (OSM's two tracks are only 5.6 m apart there, too close for an island, so OSM is doubtful too)."
+  },
+  "hall": {
+   "name": "Metro vestibule and bridge over the tracks",
+   "fixed_m": -30.58,
+   "note": "held by hand: 55 px below the Renfe hall, flight 14-15 being drawn the same as flight 13"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "fixed_m": -39.51,
+   "note": "held by hand, not fitted to the rails: 58 px below the Metro hall (the drop that makes both platform flights run along the track; the front shaft's top stands ~38 px above the hall), which puts the two drawn platforms symmetrically either side of CRTM's track axis (track edges at -3.9 and +3.0 m)."
+  }
+ },
+ "crtm_levels": {
+  "0": "conc",
+  "-1": "renfe",
+  "-2": "hall",
+  "-3": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1232,
+    1257
+   ],
+   "top_px": 57,
+   "bottom_px": 209,
+   "top": "street",
+   "bottom": "renfe",
+   "weight": 0,
+   "note": "street lift (Ascensor exterior RENFE 1), from above the concourse down to the Renfe hall (piece 0 drawn in front of it); unweighted"
+  },
+  {
+   "x_px": [
+    1310,
+    1335
+   ],
+   "top_px": 355,
+   "bottom_px": 413,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft, Metro hall to the north platform. Drawn 317-413 px; its top stands ~38 px above the hall floor, so the hall-to-platform drop is taken as 58 px. With all levels held, it alone sets the depth scale: 6.49 px/m"
+  },
+  {
+   "x_px": [
+    1378,
+    1403
+   ],
+   "top_px": 282,
+   "bottom_px": 375,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the bridge's south edge, hall to the south platform (its middle hidden by the bridge)"
+  }
+ ],
+ "stairs": [],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "conc",
+   "m": -0.5,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/getafe-central.json (depth validation 2026-11: platforms at the published 19.9 m, the rest scaled 0.547x)"
+  },
+  {
+   "level": "land",
+   "m": -5.3,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/getafe-central.json (depth validation 2026-11: platforms at the published 19.9 m, the rest scaled 0.547x)"
+  },
+  {
+   "level": "renfe",
+   "m": -10.39,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/getafe-central.json (depth validation 2026-11: platforms at the published 19.9 m, the rest scaled 0.547x)"
+  },
+  {
+   "level": "hall",
+   "m": -14.9,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/getafe-central.json (depth validation 2026-11: platforms at the published 19.9 m, the rest scaled 0.547x)"
+  },
+  {
+   "level": "plat",
+   "m": -19.9,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/getafe-central.json (depth validation 2026-11: platforms at the published 19.9 m, the rest scaled 0.547x)"
+  }
+ ],
+ "depth_mode": "remap",
+ "fit_tracks_note": "Only Line 12 is fitted: adding the Cercanías centre line (line key '2' in the station file, from OSM) pulled the view off the hall's right angles (tilt 25 deg, the Line 12 platforms no longer parallel to their track).",
+ "entrances_note": "North is down-left (yaw 135 deg), as the drawing's arrow shows. The tall shaft from the concourse down to the Renfe hall is the street lift (CRTM 'Ascensor exterior RENFE 1'; its top lands 0.4 m from CRTM's point). The concourse's two doors labelled Accés are Ramón y Cajal (west, drawn faded) and Paseo del Ferrocarril (the front notch). CRTM's 'Correspondencia RENFE' (level -1) is the internal Renfe link, not a street entrance, so it is not listed. Along the track the Line 12 platforms are placed where the drawing puts them relative to the street lift, which leaves CRTM's platform points 18 m from their west ends; OSM's Line 12 tracks (14 m apart) and stop positions (by the hall) disagree with CRTM and are not used.",
+ "depth_note": "Depth validation 2026-11: the Comunidad de Madrid's Line 12 page gives 'Diferencia cota calle-andén' 19.9 m here (comunidad.madrid/node/73079), so the earlier reading (platforms -36.4 m at 6.5 depth px/m) was about 1.8x too deep. All levels are still held by hand (fixed_m) to place the pieces in plan; real depths are scaled 0.547x to put the platforms at -19.9 m, keeping the Metro hall 5 m above them as it bridges the tracks: concourse -0.5 m, landing -5.3, Renfe hall and C-4 -10.4, Metro hall -14.9, platforms -19.9."
+}

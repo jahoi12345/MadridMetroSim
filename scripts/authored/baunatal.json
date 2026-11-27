@@ -1,0 +1,28 @@
+{
+ "station": "baunatal",
+ "drawing_config": "scripts/drawings/baunatal.json",
+ "note": "Authored from Albert's 2D drawing 'Baunatal' (2024; no 3D model). North points up and left. Two side platforms. The vestibule (street lift, gates) and a paid hall over the tracks at the platforms' east end; the stair Accés at the end of a long corridor further east along Avenida Lomas del Rey. From the paid hall, flights and a lift to each platform.",
+ "real_depths": {
+  "hall": {"m": -6.0, "source": "Halfway: the street lift and the hall-to-platform lift are both drawn 86 px."},
+  "plat": {"m": -12.0, "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Baunatal page: 'una profundidad de 12 metros'."}
+ },
+ "floors": [
+  {"id": "hall", "name": "Corridor, vestibule and paid hall over the tracks", "level": "hall", "pieces": [0, 1, 2], "note_join": "0 is the corridor east to the Accés, 1 the unpaid hall at the street lift, 2 the paid hall past the gates"},
+  {"id": "plat-u", "name": "Line 10 platform (side, drawn behind the tracks)", "level": "plat", "line": "10", "px": [[143, 422], [625, 236], [625, 255], [143, 441]], "note": "its eastern part is hidden under the paid hall; outlined along the visible part's edges (piece 5: back edge y = 400 - 0.385 (x - 200), 19 px deep)"},
+  {"id": "plat-l", "name": "Line 10 platform (side, drawn in front of the tracks)", "level": "plat", "line": "10", "pieces": [7, 6, 4, 3], "join_gap_px": 60}
+ ],
+ "platform_sets": [
+  {"line": "10", "level": "plat", "pieces": [5, 7, 6, 4, 3], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 9, "from": {"floor": "hall"}, "to": {"floor": "plat-u"}},
+  {"kind": "stairs", "piece": 11, "from": {"floor": "hall"}, "to": {"floor": "plat-l"}},
+  {"kind": "stairs", "piece": 12, "from": {"floor": "hall"}, "to": {"floor": "plat-l"}},
+  {"kind": "lift", "from": {"floor": "hall", "px": [510, 222]}, "to": {"floor": "plat-u"}},
+  {"kind": "lift", "from": {"floor": "hall", "px": [561, 265]}, "to": {"floor": "plat-l"}}
+ ],
+ "entrances": [
+  {"name": "Avda. Lomas del Rey", "to": {"floor": "hall", "px": [779, 201]}, "note": "flight 8's foot at the end of corridor 0; its top lands on Avenida Lomas del Rey, 14 m from CRTM's point"},
+  {"name": "Ascensor", "kind": "lift", "crtm": [-28.6, 11.1], "crtm_m": 6, "to": {"floor": "hall", "px": [612, 255]}, "note": "street lift, at OSM's elevator node 12356205408"}
+ ]
+}

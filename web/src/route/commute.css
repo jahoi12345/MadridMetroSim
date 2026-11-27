@@ -1,0 +1,70 @@
+/* Route tab › Your commute (CommuteReport.jsx). */
+.cm h2 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cm-days {
+  height: 26px; padding: 0 8px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface);
+  color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 600;
+}
+.cm-trip {
+  border: 1px solid var(--border); border-radius: 12px; background: var(--surface); padding: 10px 12px 10px;
+  margin-bottom: 8px; min-width: 0;
+}
+.cm-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.cm-head > b { font-size: 13.5px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cm-tracked { display: inline-flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.cm-link {
+  border: 0; padding: 2px 0; background: none; color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px;
+}
+.cm-link.quiet { color: var(--ink-3); font-weight: 500; }
+.cm-link:disabled { color: var(--ink-3); cursor: default; text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .cm-link:not(:disabled):hover { color: var(--ink); text-decoration-color: currentColor; } }
+.cm-link:focus-visible, .cm-week button:focus-visible, .cm-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cm-headline { margin: 6px 0 4px; font-size: 13px; color: var(--ink); text-wrap: pretty; }
+.cm-empty { margin: 6px 0 2px; }
+.cm-note { margin: 4px 0 0; }
+.cm-foot { margin: 4px 0 0; }
+
+.cm-chart { margin: 4px 0 2px; min-width: 0; }
+.cm-chart .chart { width: 100%; }
+.cm-hit { fill: transparent; }
+.cm-band { fill: color-mix(in srgb, var(--ink-3) 22%, transparent); }
+.cm-band.pending { fill: none; stroke: var(--ink-3); stroke-dasharray: 2 2; stroke-width: 1; }
+.cm-p50 { stroke: var(--ink-2); stroke-width: 1.5; }
+.cm-dot { stroke: var(--surface); stroke-width: 1.5; }
+.cm-dot.ok { fill: var(--ink); }
+.cm-dot.late { fill: var(--bad); }
+.cm-dot.na { fill: var(--surface); stroke: var(--ink-3); }
+.chart text.cm-late-label { fill: var(--bad); font-weight: 650; }
+@media (hover: hover) and (pointer: fine) { .cm-day:hover .cm-hit { fill: color-mix(in srgb, var(--ink) 5%, transparent); } }
+.cm-legend { flex-wrap: wrap; gap: 4px 12px; font-size: 11.5px; color: var(--ink-3); }
+.cm-key { display: inline-block; width: 10px; height: 10px; }
+.cm-key.band { width: 7px; height: 12px; border-radius: 2px; background: color-mix(in srgb, var(--ink-3) 22%, transparent); position: relative; }
+.cm-key.band::after { content: ""; position: absolute; left: -1px; right: -1px; top: 5px; height: 1.5px; background: var(--ink-2); }
+.cm-key.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
+.cm-key.dot.late { background: var(--bad); }
+
+.cm-facts { margin: 4px 0 0; padding: 0 0 0 16px; font-size: 12.5px; color: var(--ink-2); }
+.cm-facts li { margin: 2px 0; }
+
+.cm-form { margin: 8px 0 4px; padding: 10px; border-radius: 10px; background: var(--surface-2); display: grid; gap: 8px; }
+.cm-form .meta { margin: 0; }
+.cm-form-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.cm-form select, .cm-form input[type="time"] {
+  height: 32px; padding: 0 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 13px;
+}
+.cm-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; max-width: 280px; }
+.cm-week button {
+  height: 32px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink-2);
+  font: inherit; font-size: 12.5px; font-weight: 650; cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.cm-week button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.cm-btn {
+  height: 32px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.cm-btn.primary { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.cm-btn:disabled { opacity: .6; cursor: default; }
+.cm-btn:active:not(:disabled), .cm-week button:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .cm-week button { transition: none; } .cm-btn:active, .cm-week button:active { transform: none; } }

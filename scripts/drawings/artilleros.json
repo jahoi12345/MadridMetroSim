@@ -1,0 +1,222 @@
+{
+ "station_file": "frontend/lab/artilleros.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/artilleros.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   221,
+   390,
+   239,
+   406
+  ],
+  [
+   785,
+   391,
+   821,
+   427
+  ],
+  [
+   1071,
+   665,
+   1088,
+   682
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Vinateros, impares",
+   "px": [
+    90,
+    55
+   ],
+   "note": "north-west Accés: top of flight 11"
+  },
+  {
+   "name": "Vinateros, pares",
+   "px": [
+    76,
+    226
+   ],
+   "note": "south-west Accés: its stub (the flight is drawn cut short)"
+  },
+  {
+   "name": "Vinateros",
+   "px": [
+    1531,
+    514
+   ],
+   "note": "north-east Accés: top of flight 16"
+  },
+  {
+   "name": "Pico de Artilleros",
+   "px": [
+    1460,
+    683
+   ],
+   "note": "south-east Accés: its stub (the flight is drawn cut short)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -200.48,
+    -154.78
+   ],
+   "px": [
+    90,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Vinateros, impares along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 10.1 deg. That yaw (tilt 41.3 deg) is solved from the drawn track direction (0.934, 0.358) and the outer edge of the west corridor over the tracks (0.660, -0.751), which crosses the track at right angles, as at the other Line 9 stations. One per entrance, so it weighs as much as the entrances: the fit comes out at yaw 6.3 deg, tilt 34.3 deg (free, yaw 358.8, tilt 26.7, which puts the drawn east Accés 17-28 m from CRTM's; with the controls 10-16 m)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -206.03,
+    -122.62
+   ],
+   "px": [
+    76,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Vinateros, pares along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 10.1 deg. That yaw (tilt 41.3 deg) is solved from the drawn track direction (0.934, 0.358) and the outer edge of the west corridor over the tracks (0.660, -0.751), which crosses the track at right angles, as at the other Line 9 stations. One per entrance, so it weighs as much as the entrances: the fit comes out at yaw 6.3 deg, tilt 34.3 deg (free, yaw 358.8, tilt 26.7, which puts the drawn east Accés 17-28 m from CRTM's; with the controls 10-16 m)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    20.26,
+    22.33
+   ],
+   "px": [
+    1531,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Vinateros along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 10.1 deg. That yaw (tilt 41.3 deg) is solved from the drawn track direction (0.934, 0.358) and the outer edge of the west corridor over the tracks (0.660, -0.751), which crosses the track at right angles, as at the other Line 9 stations. One per entrance, so it weighs as much as the entrances: the fit comes out at yaw 6.3 deg, tilt 34.3 deg (free, yaw 358.8, tilt 26.7, which puts the drawn east Accés 17-28 m from CRTM's; with the controls 10-16 m)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    10.18,
+    58.89
+   ],
+   "px": [
+    1460,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Pico de Artilleros along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 10.1 deg. That yaw (tilt 41.3 deg) is solved from the drawn track direction (0.934, 0.358) and the outer edge of the west corridor over the tracks (0.660, -0.751), which crosses the track at right angles, as at the other Line 9 stations. One per entrance, so it weighs as much as the entrances: the fit comes out at yaw 6.3 deg, tilt 34.3 deg (free, yaw 358.8, tilt 26.7, which puts the drawn east Accés 17-28 m from CRTM's; with the controls 10-16 m)."
+  }
+ ],
+ "entrances_note": "North points up; the drawing's left end is the west (Paco de Lucía) end, the Juan de Bobadilla vestibule, whose upper Accés is Vinateros, impares and lower one Vinateros, pares (CRTM 32 m further south). At the east (Pico de Artilleros) vestibule the upper Accés is Vinateros and the lower one Pico de Artilleros (CRTM 37 m further south). No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Vinateros, impares",
+  "y_px": 55,
+  "note": "top of the north-west Accés flight (piece 11)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallW": {
+   "name": "Juan de Bobadilla vestibule (west)"
+  },
+  "landW": {
+   "name": "Landing between the west flights"
+  },
+  "ringW": {
+   "name": "West corridor over the tracks"
+  },
+  "hallE": {
+   "name": "Pico de Artilleros vestibule (east)"
+  },
+  "landE": {
+   "name": "Landing between the east flights"
+  },
+  "ringE": {
+   "name": "East corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallW",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hallW"
+  },
+  {
+   "comp": 12,
+   "top": "hallW",
+   "bottom": "landW"
+  },
+  {
+   "comp": 13,
+   "top": "landW",
+   "bottom": "ringW"
+  },
+  {
+   "comp": 14,
+   "top": "ringW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "ringW",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "hallE"
+  },
+  {
+   "comp": 18,
+   "top": "hallE",
+   "bottom": "landE"
+  },
+  {
+   "px": [
+    [
+     1166,
+     579
+    ],
+    [
+     1072,
+     618
+    ]
+   ],
+   "top": "landE",
+   "bottom": "ringE",
+   "note": "the flight from the east landing to the corridor, drawn as pieces 19 and 20 (cut by the watermark)"
+  },
+  {
+   "comp": 17,
+   "top": "ringE",
+   "bottom": "plat"
+  },
+  {
+   "comp": 21,
+   "top": "ringE",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (Albert tags the station 'profunda'). The drawing's own depths are used: rails and flight slopes agree (flights 28-33 deg), at 6.1 px per m, 1.03x the plan scale. Vestibules -5.6 m (west) and -4.4 m (east), landings -12.2/-12.4 m, corridors over the tracks -18.8/-20.9 m (6.7-8.8 m above the platforms, clear of the trains), platforms -27.6 m. All assumed from the drawing.",
+ "floors": {},
+ "exits": []
+}

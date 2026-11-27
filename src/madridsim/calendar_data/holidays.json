@@ -1,0 +1,1309 @@
+{
+ "source": "https://datos.madrid.es/dataset/300082-0-calendario_laboral/resource/300082-1-calendario_laboral-csv/download/calendario_laboral_2027.csv",
+ "dataset": "https://datos.madrid.es/api/3/action/package_show?id=300082-0-calendario_laboral",
+ "licence": "CC BY 4.0",
+ "attribution": "Calendario laboral, Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
+ "fetched": "2026-10-27",
+ "years": [
+  "2013",
+  "2027"
+ ],
+ "holidays": [
+  {
+   "date": "2013-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2013-01-07",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado de la Epifanía del Señor"
+  },
+  {
+   "date": "2013-03-18",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Traslado de la festividad de San José"
+  },
+  {
+   "date": "2013-03-28",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2013-03-29",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2013-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2013-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2013-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2013-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2013-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2013-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2013-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2013-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2013-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2013-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2014-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2014-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2014-04-17",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2014-04-18",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2014-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2014-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2014-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2014-06-19",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2014-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2014-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2014-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2014-11-10",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Traslado Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2014-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2014-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2014-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2015-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2015-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2015-03-19",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "San José"
+  },
+  {
+   "date": "2015-04-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2015-04-03",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2015-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2015-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2015-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2015-06-04",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Corpus Christi"
+  },
+  {
+   "date": "2015-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2015-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2015-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2015-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2015-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2015-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2015-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2016-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2016-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2016-03-24",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2016-03-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2016-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2016-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2016-05-15",
+   "type": "unknown",
+   "type_es": "",
+   "name": ""
+  },
+  {
+   "date": "2016-05-16",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Traslado San Isidro Labrador"
+  },
+  {
+   "date": "2016-07-25",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Santiago Apóstol"
+  },
+  {
+   "date": "2016-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2016-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2016-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2016-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2016-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2016-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2016-12-26",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del descanso del 25 de diciembre, Natividad del Señor"
+  },
+  {
+   "date": "2017-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2017-03-20",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Traslado de la festividad de San José"
+  },
+  {
+   "date": "2017-04-13",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2017-04-14",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2017-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2017-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2017-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2017-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2017-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2017-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2017-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2017-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2017-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2017-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2018-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2018-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2018-03-29",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2018-03-30",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2018-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2018-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2018-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2018-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2018-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2018-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2018-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2018-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2018-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2018-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2019-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2019-01-07",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado de la Epifanía del Señor"
+  },
+  {
+   "date": "2019-04-18",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2019-04-19",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2019-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2019-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2019-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2019-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2019-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2019-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2019-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Ntra. Sra. de la Almudena. Patrona de la ciudad"
+  },
+  {
+   "date": "2019-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2019-12-09",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado de la Inmaculada Concepción"
+  },
+  {
+   "date": "2019-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2020-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2020-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2020-04-09",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2020-04-10",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2020-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2020-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2020-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2020-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2020-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2020-11-02",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del día de Todos los Santos"
+  },
+  {
+   "date": "2020-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2020-12-07",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del día de la Constitución Española"
+  },
+  {
+   "date": "2020-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2020-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2021-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2021-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2021-03-19",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "San José"
+  },
+  {
+   "date": "2021-04-01",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2021-04-02",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2021-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2021-05-03",
+   "type": "regional",
+   "type_es": "Traslado de la fiesta de la Comunidad de Madrid",
+   "name": ""
+  },
+  {
+   "date": "2021-05-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2021-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2021-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2021-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2021-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2021-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2021-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2022-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2022-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2022-04-14",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2022-04-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2022-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": ""
+  },
+  {
+   "date": "2022-05-16",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Traslado de la festividad de San Isidro Labrador"
+  },
+  {
+   "date": "2022-07-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Santiago Apóstol"
+  },
+  {
+   "date": "2022-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2022-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2022-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2022-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2022-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2022-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2022-12-26",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del descanso del 25 de diciembre, Natividad del Señor"
+  },
+  {
+   "date": "2023-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2023-03-20",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado de la festividad de San José"
+  },
+  {
+   "date": "2023-04-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2023-04-07",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2023-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2023-05-02",
+   "type": "regional",
+   "type_es": "",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2023-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2023-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2023-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2023-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2023-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2023-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2023-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2023-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2024-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2024-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2024-03-28",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2024-03-29",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2024-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2024-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2024-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2024-07-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Santiago Apóstol"
+  },
+  {
+   "date": "2024-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2024-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2024-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2024-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2024-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2024-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2025-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2025-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2025-04-17",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2025-04-18",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2025-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2025-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2025-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2025-07-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Santiago Apóstol"
+  },
+  {
+   "date": "2025-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2025-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2025-11-10",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Traslado de la festividad de Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2025-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2025-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2025-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2026-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2026-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2026-04-02",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2026-04-03",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2026-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2026-05-02",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad de Madrid",
+   "name": "Dos de Mayo. Fiesta de la Comunidad de Madrid"
+  },
+  {
+   "date": "2026-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2026-08-15",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Asunción de la Virgen"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del día de Todos los Santos"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado del día de la Constitución Española"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Año Nuevo"
+  },
+  {
+   "date": "2027-01-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Epifanía del Señor"
+  },
+  {
+   "date": "2027-03-19",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad",
+   "name": "San José"
+  },
+  {
+   "date": "2027-03-25",
+   "type": "regional",
+   "type_es": "Festivo de la Comunidad",
+   "name": "Jueves Santo"
+  },
+  {
+   "date": "2027-03-26",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Viernes Santo"
+  },
+  {
+   "date": "2027-05-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta del Trabajo"
+  },
+  {
+   "date": "2027-05-15",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "San Isidro Labrador"
+  },
+  {
+   "date": "2027-08-16",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Traslado de Asunción de la Virgen"
+  },
+  {
+   "date": "2027-10-12",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2027-11-01",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Todos los Santos"
+  },
+  {
+   "date": "2027-11-09",
+   "type": "local",
+   "type_es": "Festivo local de la ciudad de Madrid",
+   "name": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2027-12-06",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Constitución Española"
+  },
+  {
+   "date": "2027-12-08",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2027-12-25",
+   "type": "national",
+   "type_es": "Festivo nacional",
+   "name": "Natividad del Señor"
+  }
+ ]
+}

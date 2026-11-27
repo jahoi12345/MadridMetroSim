@@ -1,0 +1,268 @@
+{
+  "station_file": "frontend/lab/plaza-eliptica.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/plaza_eliptica.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "6"
+  ],
+  "track_colours": {
+    "11": [
+      0,
+      128,
+      0
+    ]
+  },
+  "blank": [
+    [
+      1050,
+      195,
+      1185,
+      245
+    ],
+    [
+      60,
+      340,
+      80,
+      365
+    ],
+    [
+      1035,
+      420,
+      1058,
+      445
+    ],
+    [
+      1810,
+      282,
+      1835,
+      305
+    ],
+    [
+      1370,
+      190,
+      1395,
+      215
+    ],
+    [
+      1505,
+      205,
+      1530,
+      228
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Marcelo Usera - Ascensor",
+      "px": [
+        745,
+        236
+      ]
+    },
+    {
+      "name": "Plaza Elíptica - Ascensor",
+      "px": [
+        1333,
+        329
+      ]
+    },
+    {
+      "name": "Acceso intercambiador",
+      "px": [
+        1436,
+        88
+      ]
+    },
+    {
+      "name": "Marcelo Usera, impares",
+      "px": [
+        612,
+        238
+      ]
+    },
+    {
+      "name": "Avda. Oporto, pares",
+      "px": [
+        1522,
+        338
+      ]
+    },
+    {
+      "name": "Plaza Elíptica",
+      "px": [
+        1170,
+        385
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Marcelo Usera - Ascensor",
+    "y_px": 236
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "upper": {
+      "name": "Marcelo Usera entrance passage"
+    },
+    "hall6": {
+      "name": "Line 6 hall (Marcelo Usera)"
+    },
+    "plat6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    },
+    "tunnel": {
+      "name": "Line 6 - Line 11 passage"
+    },
+    "l11hall": {
+      "name": "Line 11 hall (Vía Lusitana)"
+    },
+    "hall3": {
+      "name": "Interchange Metro hall (level -3)"
+    },
+    "plat11": {
+      "name": "Line 11 platforms",
+      "track": "11"
+    },
+    "bus1": {
+      "name": "Bus station, level -1 (bays 1-10)"
+    },
+    "bus2": {
+      "name": "Bus station, level -2 (bays 11-20)"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall6",
+    "-2": "plat6",
+    "-3": "hall3"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        741,
+        750
+      ],
+      "top_px": 236,
+      "bottom_px": 319,
+      "top": "street",
+      "bottom": "hall6",
+      "weight": 2
+    },
+    {
+      "x_px": [
+        851,
+        861
+      ],
+      "top_px": 310,
+      "bottom_px": 456,
+      "top": "hall6",
+      "bottom": "plat6",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1327,
+        1339
+      ],
+      "top_px": 329,
+      "bottom_px": 398,
+      "top": "street",
+      "bottom": "l11hall",
+      "weight": 2
+    },
+    {
+      "x_px": [
+        1602,
+        1616
+      ],
+      "top_px": 301,
+      "bottom_px": 369,
+      "top": "hall3",
+      "bottom": "plat11",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1552,
+        1566
+      ],
+      "top_px": 262,
+      "bottom_px": 293,
+      "top": "bus2",
+      "bottom": "hall3",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1403,
+        1417
+      ],
+      "top_px": 382,
+      "bottom_px": 444,
+      "top": "l11hall",
+      "bottom": "plat11",
+      "weight": 1
+    },
+    {
+      "x_px": [
+        1429,
+        1443
+      ],
+      "top_px": 88,
+      "bottom_px": 188,
+      "top": "street",
+      "bottom": "bus2",
+      "weight": 1,
+      "note": "interchange lift; its break at y 118-122 is bus level -1's slab drawn in front, not a floor"
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "plat6",
+      "m": -19.7,
+      "source": "ASSUMED uniform scale: Albert's vertical scale taken as 1.85x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío), i.e. 10.9 px per real metre. The CRTM book gives Plaza Elíptica's level numbers but no elevations."
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 34,
+      "top": "upper",
+      "bottom": "hall6"
+    },
+    {
+      "comp": 29,
+      "top": "street",
+      "bottom": "upper"
+    },
+    {
+      "comp": 36,
+      "top": "hall6",
+      "bottom": "tunnel"
+    },
+    {
+      "comp": 35,
+      "top": "hall3",
+      "bottom": "plat11"
+    },
+    {
+      "comp": 37,
+      "top": "hall3",
+      "bottom": "plat11"
+    },
+    {
+      "comp": 30,
+      "top": "bus2",
+      "bottom": "hall3"
+    },
+    {
+      "comp": 28,
+      "top": "bus1",
+      "bottom": "bus2"
+    }
+  ],
+  "exits": [],
+  "fit_tracks_note": "Line 11's CRTM track disagrees with the entrances by ~14 m; the view is fitted on Line 6 and five entrances",
+  "depth_mode": "remap"
+}

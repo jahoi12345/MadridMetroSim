@@ -1,0 +1,466 @@
+{
+ "station": "garcia-noblejas",
+ "drawing_config": "scripts/drawings/garcia-noblejas.json",
+ "note": "Authored from Albert's 2D drawing 'García Noblejas' (2024; no 3D model). North points up-right. Two side platforms with a vestibule beyond each end. West (Pitis) end: the José Arcones Gil vestibule, then two short flights down to a corridor that crosses over the tracks; from it a flight goes down to the north platform (Sentido Estadio Metropolitano) and two flights with a landing go down to the south platform (Sentido Pitis). East end: the Hermanos García Noblejas vestibule, a flight down to a corridor crossing the tracks diagonally, a thin flight to the north platform and two flights with a landing to the south one. No lift is drawn or listed. Depths from the drawing alone (rails and stair slopes): vestibules -5.5 to -6 m, platforms -23.3 m; no published figure. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "José Arcones Gil vestibule",
+   "level": "hallW",
+   "pieces": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "midW",
+   "name": "Landing between the west vestibule's flights",
+   "level": "midW",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "corrW",
+   "name": "West corridor over the tracks",
+   "level": "corrW",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "landW",
+   "name": "Landing above the south platform's west end",
+   "level": "landW",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "García Noblejas vestibule",
+   "level": "hallE",
+   "pieces": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "corrE",
+   "name": "East corridor over the tracks",
+   "level": "corrE",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "landE",
+   "name": "Landing above the south platform's east end",
+   "level": "landE",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L7-ESTADIO",
+   "name": "Line 7 platform, Sentido Estadio Metropolitano (side, north)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L7-PITIS",
+   "name": "Line 7 platform, Sentido Pitis (side, south)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "midW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "midW"
+   },
+   "to": {
+    "floor": "corrW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "corrW"
+   },
+   "to": {
+    "floor": "L7-ESTADIO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "corrW"
+   },
+   "to": {
+    "floor": "landW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "landW"
+   },
+   "to": {
+    "floor": "L7-PITIS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hallE",
+    "px": [
+     1013,
+     434
+    ]
+   },
+   "to": {
+    "floor": "corrE",
+    "px": [
+     951,
+     474
+    ]
+   },
+   "note": "pieces 18 and 19, one flight cut by the watermark"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "corrE",
+    "px": [
+     900,
+     457
+    ]
+   },
+   "to": {
+    "floor": "L7-ESTADIO",
+    "px": [
+     864,
+     487
+    ]
+   },
+   "note": "thin flight drawn edge-on, not extracted as a piece"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "corrE"
+   },
+   "to": {
+    "floor": "landE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "landE",
+    "px": [
+     830,
+     561
+    ]
+   },
+   "to": {
+    "floor": "L7-PITIS",
+    "px": [
+     812,
+     551
+    ]
+   },
+   "note": "short flight drawn in the notch between the landing and the platform's end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "José Arcones Gil",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     170,
+     136
+    ]
+   },
+   "note": "flights 11 and 12 with a landing; the foot of 12"
+  },
+  {
+   "name": "Hermanos García Noblejas",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1163,
+     519
+    ]
+   },
+   "note": "the Accés flight drawn at the end of hall 9; its foot"
+  }
+ ],
+ "real_depths": {
+  "landA": {
+   "m": -3.14,
+   "source": "Depth validation 2026-11: -4.89 m rescaled to -3.14 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "hallW": {
+   "m": -3.86,
+   "source": "Depth validation 2026-11: -6.01 m rescaled to -3.86 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "midW": {
+   "m": -4.95,
+   "source": "Depth validation 2026-11: -7.70 m rescaled to -4.95 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "corrW": {
+   "m": -5.74,
+   "source": "Depth validation 2026-11: -8.93 m rescaled to -5.74 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "landW": {
+   "m": -10.44,
+   "source": "Depth validation 2026-11: -16.25 m rescaled to -10.44 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "hallE": {
+   "m": -3.5,
+   "source": "Depth validation 2026-11: -5.45 m rescaled to -3.50 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "corrE": {
+   "m": -9.81,
+   "source": "Depth validation 2026-11: -15.27 m rescaled to -9.81 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "landE": {
+   "m": -11.33,
+   "source": "Depth validation 2026-11: -17.63 m rescaled to -11.33 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "plat": {
+   "m": -15.0,
+   "source": "Depth validation 2026-11: -23.34 m rescaled to -15.00 m. Line 7 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/garcia-noblejas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/garcia_noblejas.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "landA",
+   "name": "Landing on the José Arcones Gil flights",
+   "m": -3.14
+  },
+  {
+   "id": "hallW",
+   "name": "José Arcones Gil vestibule",
+   "m": -3.86
+  },
+  {
+   "id": "midW",
+   "name": "Landing between the west vestibule's flights",
+   "m": -4.95
+  },
+  {
+   "id": "corrW",
+   "name": "West corridor over the tracks",
+   "m": -5.74
+  },
+  {
+   "id": "landW",
+   "name": "Landing above the west end of the south platform",
+   "m": -10.44
+  },
+  {
+   "id": "hallE",
+   "name": "García Noblejas vestibule",
+   "m": -3.5
+  },
+  {
+   "id": "corrE",
+   "name": "East corridor over the tracks",
+   "m": -9.81
+  },
+  {
+   "id": "landE",
+   "name": "Landing above the east end of the south platform",
+   "m": -11.33
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -15.0
+  }
+ ],
+ "entrance_names": [
+  "Hermanos García Noblejas",
+  "José Arcones Gil"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallW -> midW) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   1.1
+  ],
+  [
+   "link 1 (midW -> corrW) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   0.7
+  ],
+  [
+   "link 2 (corrW -> L7-ESTADIO) start",
+   0.8
+  ],
+  [
+   "link 2 end",
+   1.0
+  ],
+  [
+   "link 3 (corrW -> landW) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.4
+  ],
+  [
+   "link 4 (landW -> L7-PITIS) start",
+   0.4
+  ],
+  [
+   "link 4 end",
+   0.7
+  ],
+  [
+   "link 5 (hallE -> corrE) start",
+   0.6
+  ],
+  [
+   "link 5 end",
+   0.8
+  ],
+  [
+   "link 6 (corrE -> L7-ESTADIO) start",
+   0.9
+  ],
+  [
+   "link 6 end",
+   2.2
+  ],
+  [
+   "link 7 (corrE -> landE) start",
+   0.9
+  ],
+  [
+   "link 7 end",
+   1.1
+  ],
+  [
+   "link 8 (landE -> L7-PITIS) start",
+   1.0
+  ],
+  [
+   "link 8 end",
+   0.6
+  ],
+  [
+   "entrance José Arcones Gil",
+   1.7
+  ],
+  [
+   "entrance Hermanos García Noblejas",
+   0.6
+  ]
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "station": "san-fernando",
+ "drawing_config": "scripts/drawings/san-fernando.json",
+ "note": "Authored from Albert's 2D drawing 'San Fernando' (2026); no 3D model. Line 7 (MetroEste, 7b) with two side platforms. The vestibule (unpaid piece 0 with a void over the north platform, paid piece 1 past the barriers) is reached by the street lift at its west corner and the Gonzalo de Córdoba stairs (two flights over a landing). From the paid hall a long flight (piece 11) goes down to a mezzanine over the tracks (piece 4), with a flight down to each platform (pieces 13, 14). Lifts from the paid hall to each platform. Platforms come out ~60-70 m, short of the 90 m built: the drawing's scale is set by the two entrances, and 90 m platforms centred on CRTM's points cannot be fitted with the street lift where CRTM and OSM have it. Depths: no published figure; from the drawing at an assumed depth stretch (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -8.2,
+   "source": "From the drawing, not published: the street lift is drawn 151 px, 8.2 m at 18.4 depth px/m (ASSUMED: the 2.3x plan-scale stretch fitted at Barrio del Puerto and La Rambla; this drawing's flights alone give 0.89x, implausible)"
+  },
+  "mezz": {
+   "m": -11.1,
+   "source": "From the drawing: 42% of the way from the hall to the platforms, as the free fit of its flights places it"
+  },
+  "plat": {
+   "m": -15.2,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 128 px, 7.0 m at 18.4 px/m (ASSUMED stretch, as for the hall)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "level": "mezz",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north; towards Hospital del Henares)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    3,
+    6,
+    8
+   ],
+   "join_gap_px": 60,
+   "note": "three visible parts (under the hall's void, between the shafts, east of the mezzanine), joined where the shafts and the mezzanine are drawn in front"
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south; towards Estadio Metropolitano)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    5,
+    7,
+    9
+   ],
+   "join_gap_px": 60,
+   "note": "three visible parts (west of the front shaft, under stair 14, east of the mezzanine), joined where the shaft and the mezzanine are drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     566,
+     236
+    ]
+   },
+   "to": {
+    "floor": "L7-N",
+    "px": [
+     492,
+     268
+    ]
+   },
+   "note": "piece 13, whose lower half is hidden behind stair 11: from the mezzanine's north-west corner down to the north platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     364,
+     215
+    ]
+   },
+   "to": {
+    "floor": "L7-S"
+   },
+   "note": "front shaft, paid hall to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     438,
+     125
+    ]
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Gonzalo de Córdoba",
+   "to": {
+    "floor": "hall",
+    "px": [
+     282,
+     228
+    ]
+   },
+   "note": "pieces 12 and 10 (over the small landing, piece 2), from the unpaid hall's front edge by the void"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     232,
+     205
+    ]
+   },
+   "note": "the street lift at the unpaid hall's west corner"
+  }
+ ],
+ "authored_path": "scripts/authored/san-fernando.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_fernando.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -8.2
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "m": -11.1
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -15.2
+  }
+ ],
+ "entrance_names": [
+  "Gonzalo de Córdoba",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mezz) start",
+   0.7
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (mezz -> L7-N) start",
+   0.4
+  ],
+  [
+   "link 1 end",
+   0.4
+  ],
+  [
+   "link 2 (mezz -> L7-S) start",
+   0.9
+  ],
+  [
+   "link 2 end",
+   0.6
+  ],
+  [
+   "link 3 (hall -> L7-S) start",
+   1.0
+  ],
+  [
+   "link 3 lift foot",
+   1.0
+  ],
+  [
+   "link 4 (hall -> L7-N) start",
+   0.8
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "entrance Gonzalo de Córdoba",
+   0.8
+  ],
+  [
+   "entrance Ascensor",
+   0.5
+  ]
+ ]
+}

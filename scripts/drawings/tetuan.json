@@ -1,0 +1,34 @@
+{
+ "station_file": "frontend/lab/tetuan.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tetuan.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["1"],
+ "track_colours": {"1": [43, 182, 230]},
+ "blank": [[458, 140, 494, 177], [83, 400, 100, 417], [768, 77, 786, 95]],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "General Margallo", "px": [1022, 81], "note": "north-east Accés: top of the thin flight at the end of the long unpaid corridor (piece 0)"},
+  {"name": "Algodonales", "px": [66, 323], "note": "south-west Accés: top of flight 12"}
+ ],
+ "entrances_note": "North points up and right (the drawing's arrow). Two Accés, one at each end; CRTM's and OSM's entrances agree within 6 m and match them by position.",
+ "street_px": {"entrance": "General Margallo", "y_px": 81, "note": "top of the north-east Accés flight"},
+ "levels": {
+  "street": {"name": "Street"},
+  "hall": {"name": "Vestibules"},
+  "plat": {"name": "Line 1 platforms", "track": "1"}
+ },
+ "crtm_levels": {"-1": "hall", "-2": "plat"},
+ "lifts": [],
+ "stairs": [
+  {"px": [[1022, 81], [979, 97]], "top": "street", "bottom": "hall", "note": "north-east Accés, too thin to be a piece"},
+  {"px": [[66, 323], [147, 356]], "top": "street", "bottom": "hall", "note": "south-west Accés, flights 12 and 13 with the small landing between, as one"},
+  {"comp": 8, "top": "hall", "bottom": "plat"},
+  {"px": [[815, 153], [776, 205]], "top": "hall", "bottom": "plat", "note": "flights 9 and 10: one flight cut in two by the watermark"},
+  {"comp": 11, "top": "hall", "bottom": "plat"},
+  {"comp": 14, "top": "hall", "bottom": "plat"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/tetuan.json (real_depths): platforms 8 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

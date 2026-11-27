@@ -1,0 +1,26 @@
+// Textos en español compartidos por toda la interfaz.
+export default {
+  lang: { label: "Idioma", es: "Español", en: "English", switchTo: "Cambiar el idioma a {name}" },
+  mode: { metro: "Metro", metro_ligero: "Metro Ligero", cercanias: "Cercanías", emt: "Autobús", emtLong: "Autobús (EMT)", walk: "A pie" },
+  vehicle: { metro: "tren", metro_ligero: "tren", cercanias: "tren", emt: "autobús", other: "vehículo" },
+  min: "{n} min",
+  sec: "{n} s",
+  stops: { one: "{n} parada", other: "{n} paradas" },
+  changes: { one: "{n} transbordo", other: "{n} transbordos" },
+  days: { one: "{n} día", other: "{n} días" },
+  hours: { one: "{n} hora", other: "{n} horas" },
+  ago: { never: "nunca", s: "hace {n} s", min: "hace {n} min", h: "hace {n} h", days: "hace {n} días" },
+  bytes: { kb: "{n} KB", mb: "{n} MB", gb: "{n} GB" },
+  close: "Cerrar",
+  remove: "Quitar",
+  clear: "Borrar",
+  loading: "Cargando…",
+  retry: "Reintentar",
+  none: "–",
+  dismiss: "Descartar",
+  lineTitle: "Línea {line}",
+  hoursUnknown: "horario desconocido",
+  // El acceso de una salida (access_code de la API; su etiqueta en inglés es la alternativa).
+  exitAccess: { S: "sin escalones", A: "sin escalones (ascensor)", R: "acceso restringido", N: "con escalones", unknown: "desconocido" },
+  dayType: { weekday: "laborable", friday: "viernes", saturday: "sábado", sunday: "domingo / festivo" },
+};

@@ -1,0 +1,159 @@
+{
+ "station": "rivas-urbanizaciones",
+ "drawing_config": "scripts/drawings/rivas-urbanizaciones.json",
+ "note": "Authored from Albert's 2D drawing 'Rivas Urbanizaciones' (2024; no 3D model). North points up. Line 9's TFM section (9B). One island platform between the two tracks, in a cutting; at its north-west end a hall at street level over the tracks, with the gates, a flight and a lift down to the island's end. The Accés is the hall's open west end at street level. The view's yaw and scale are pinned by control points (a straight track and one entrance leave them free): a 115 m island, placed so that the drawn hall sits on OSM's station building.",
+ "real_depths": {
+  "hall": {
+   "m": -0.5,
+   "source": "CRTM puts the vestibule at level 0 and its entrance step-free, and Albert draws the Accés coming in level: about street level, -0.5 m so it is not counted as street (only the listed entrance is)"
+  },
+  "plat": {
+   "m": -6.5,
+   "source": "assumed, 6.0 m below the hall (see the drawing config's depth_note): enough for a hall standing over the far track; the drawing alone gives 3.7 m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall at street level (unpaid and paid, split by the gates)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L9-C",
+   "name": "Line 9 platform (island, both directions)",
+   "level": "plat",
+   "line": "9",
+   "px": [
+    [
+     214,
+     162
+    ],
+    [
+     243,
+     130
+    ],
+    [
+     839,
+     363
+    ],
+    [
+     810,
+     395
+    ]
+   ],
+   "note": "the island's drawn outline: piece 2 plus its north-west end, which the watermark and the step at the lift cut off as a separate small piece; the far corner there is hidden under the flight"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    2
+   ],
+   "sides": [],
+   "note": "rails only: the drawn island (9.2 m wide, as published 9 m) is the platform floor; the strip the rails alone would give between them is 11 m wide"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 3,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-C"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     206,
+     119
+    ]
+   },
+   "to": {
+    "floor": "L9-C"
+   },
+   "note": "the hall's lift shaft, down to the island's north-west end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº Ferrocarril",
+   "to": {
+    "floor": "hall",
+    "px": [
+     141,
+     86
+    ]
+   },
+   "note": "the Accés: the hall's open west end, at street level; CRTM's entrance point is about 45 m further north-west, joined by a level passage"
+  }
+ ],
+ "authored_path": "scripts/authored/rivas-urbanizaciones.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_urbanizaciones.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Hall (street level)",
+   "m": -0.5
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platform",
+   "m": -6.5
+  }
+ ],
+ "entrance_names": [
+  "Pº Ferrocarril"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L9-C) start",
+   2.1
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (hall -> L9-C) start",
+   0.6
+  ],
+  [
+   "link 1 lift foot",
+   2.0
+  ],
+  [
+   "entrance Pº Ferrocarril",
+   0.1
+  ]
+ ]
+}

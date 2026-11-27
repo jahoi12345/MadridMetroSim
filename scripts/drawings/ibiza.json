@@ -1,0 +1,142 @@
+{
+ "station_file": "frontend/lab/ibiza.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/ibiza.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   48,
+   547,
+   66,
+   565
+  ],
+  [
+   569,
+   436,
+   607,
+   474
+  ],
+  [
+   818,
+   792,
+   836,
+   810
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ibiza",
+   "px": [
+    554,
+    68
+   ],
+   "note": "the one Accés: top of flight 8"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    14.66,
+    28.25
+   ],
+   "px": [
+    554,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ibiza entrance along the direction the drawing shows as vertical, at its horizontal pixel. It pins the view's yaw at 52.3 deg, solved from the drawn track direction (0.936, 0.353) and the inner edge of the corridor over the tracks (-0.633, 0.774), which crosses the track at right angles (tilt then 42.8 deg, as at Pío XII, Concha Espina and Cruz del Rayo). With one entrance and a straight track the yaw is otherwise free. Fitted with the platform ends, the view comes out at yaw 48.5 deg, tilt 36 deg."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -37.84,
+    1.54
+   ],
+   "px": [
+    214,
+    0
+   ],
+   "note": "not an entrance: the far (east, Sentido Puerta de Arganda) platform's drawn north end, placed in plan on its centre line (3.65 m east of CRTM's platform point) 57.5 m north of that point, for a 115 m platform (Line 9: 6 cars of about 18 m). With the south end it sets the plan scale, which one entrance and a straight track leave free."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -20.6,
+    115.24
+   ],
+   "px": [
+    787,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn south end, 57.5 m south of CRTM's platform point"
+  }
+ ],
+ "entrances_note": "North points up-left. One Accés (CRTM 'Ibiza'), north-east of the platforms. No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Ibiza",
+  "y_px": 68,
+  "note": "top of the Accés flight (piece 8)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "land": {
+   "name": "Landing between the long flights"
+  },
+  "ring": {
+   "name": "Corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 10,
+   "top": "land",
+   "bottom": "ring"
+  },
+  {
+   "comp": 11,
+   "top": "ring",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "ring",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (Albert tags the station 'profunda'). From the drawing: with the rails the platforms come out at -22.7 m, from the stair slopes alone at -21.6 m (11.6-12.9 depth px per m, 2.0-2.2x the plan scale), so the drawing's depths are used as real ones. The corridor over the tracks is 6.4 m above the platforms.",
+ "floors": {},
+ "exits": []
+}

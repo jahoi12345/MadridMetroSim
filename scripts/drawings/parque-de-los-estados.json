@@ -1,0 +1,161 @@
+{
+ "station_file": "frontend/lab/parque-de-los-estados.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_de_los_estados.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   26,
+   184,
+   44,
+   202
+  ],
+  [
+   787,
+   260,
+   825,
+   298
+  ],
+  [
+   901,
+   478,
+   919,
+   496
+  ],
+  [
+   352,
+   202,
+   392,
+   246
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    309,
+    171.5
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    28.52,
+    52.54
+   ],
+   "px": [
+    309,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 310.4 deg, solved from the platforms' end edges (north platform's east end 15, -13.5 px; south platform's west end 14.2, -15 px) against their long edges (slope 0.3847) with CRTM's track bearing (tilt 37.8 deg). With one straight track the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    -11.14,
+    26.6
+   ],
+   "px": [
+    275.5,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (piece 3), on the platform's centre line 3.65 m south of CRTM's south point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    97.69,
+    -10.54
+   ],
+   "px": [
+    831.9,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (piece 6), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The north platform's west end is hidden under the hall."
+  }
+ ],
+ "entrances_note": "North points up-right. The tall shaft labelled Accés at the unpaid hall's front is the street lift (CRTM Ascensor); the flights labelled Accés at the hall's west end (piece 8) and north-east end (piece 7) are Avda. de los Estados and La Habana; they are drawn cut short, so they are left out of the fit (the fitted view puts their CRTM points within 5 and 40 px of the drawn tops). Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 171.5,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    299,
+    319
+   ],
+   "top_px": 171.5,
+   "bottom_px": 255.5,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corners of its top face and its foot at the unpaid hall's front edge, 84 px. Unweighted: it is tied to CRTM's lift position across the track"
+  },
+  {
+   "x_px": [
+    360,
+    380
+   ],
+   "top_px": 263.5,
+   "bottom_px": 350.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall's west edge to the south platform, front corners of its top face and its foot, 87 px"
+  },
+  {
+   "x_px": [
+    427,
+    447
+   ],
+   "top_px": 186.5,
+   "bottom_px": 204,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its top stub above the hall is drawn"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 9, 10) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.4,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/parque-de-los-estados.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 87 px above the platforms). Real depths are set in scripts/authored/parque-de-los-estados.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (12.8 px/m, 2.27x the plan scale)."
+}

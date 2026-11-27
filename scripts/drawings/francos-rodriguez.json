@@ -1,0 +1,185 @@
+{
+ "station_file": "frontend/lab/francos-rodriguez.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/francos_rodriguez.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   409,
+   135,
+   446,
+   172
+  ],
+  [
+   163,
+   380,
+   180,
+   397
+  ],
+  [
+   876,
+   622,
+   894,
+   639
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title",
+ "entrances_px": {
+  "Pablo Iglesias, pares - Francos Rodríguez": [
+   89,
+   50
+  ],
+  "Pablo Iglesias, impares - Francos Rodríguez": [
+   66,
+   138
+  ],
+  "Alejandro Rodríguez": [
+   686,
+   157
+  ],
+  "Ascensor": [
+   481,
+   229
+  ]
+ },
+ "entrances_note": "North points left. The two Accés stairs at the far left (pieces 21, 23) are the Pablo Iglesias pair (21, the upper one, is pares: further east), the upper-right Accés (piece 24) is Alejandro Rodríguez, the shaft labelled Accés is the street lift. Moguer is the Accés at the end of the corridor over the tracks (its stair is drawn from below), not used in the fit: its top isn't drawn.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 229,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "nw": {
+   "name": "Passage from the Pablo Iglesias entrances"
+  },
+  "ne": {
+   "name": "Landings below the Alejandro Rodríguez entrance",
+   "fixed_m": -5.8,
+   "source": "set by hand between the street and the vestibule (the slope rule alone put the landings below the vestibule they lead down to); drawn metres"
+  },
+  "hall": {
+   "name": "Vestibule and passage to Moguer"
+  },
+  "mezz": {
+   "name": "Mezzanine over the platforms"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    473,
+    490
+   ],
+   "top_px": 229,
+   "bottom_px": 365,
+   "top": "street",
+   "bottom": "mezz",
+   "weight": 1,
+   "note": "street lift (Ascensor), behind the vestibule's east arm, down to the mezzanine"
+  },
+  {
+   "x_px": [
+    616,
+    632
+   ],
+   "top_px": 479,
+   "bottom_px": 585,
+   "top": "mezz",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "front shaft: mezzanine to the south platform (top drawn above the floor)"
+  },
+  {
+   "x_px": [
+    665,
+    681
+   ],
+   "top_px": 422,
+   "bottom_px": 524,
+   "top": "mezz",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "back shaft: mezzanine to the north platform"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 24,
+   "top": "street",
+   "bottom": "ne"
+  },
+  {
+   "comp": 26,
+   "top": "ne",
+   "bottom": "hall"
+  },
+  {
+   "comp": 23,
+   "top": "street",
+   "bottom": "nw",
+   "note": "impares stair, with the small steps below it"
+  },
+  {
+   "comp": 25,
+   "top": "nw",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     365,
+     295
+    ],
+    [
+     437,
+     392
+    ]
+   ],
+   "top": "hall",
+   "bottom": "mezz",
+   "note": "pieces 27 and 28: one flight seen through a hole in the vestibule floor and below its edge"
+  },
+  {
+   "comp": 30,
+   "top": "mezz",
+   "bottom": "l7"
+  },
+  {
+   "comp": 32,
+   "top": "mezz",
+   "bottom": "l7"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -17.9,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Manuel Becerra, Mar de Cristal, Colonia Jardín). The plan scale here is 5.36 px/m, so 11.15 px per real metre; Line 7 is drawn ~200 px below the street, giving -17.9 m. The drawing's own fit (three lift shafts and the stair slopes) puts it at -45.4 m. The stretch also leaves the mezzanine 5.7 m above the platforms, about right for a bridge over the tracks."
+  }
+ ],
+ "depth_note": "No published depth found (es.wikipedia gives none; Albert tags the station 'profunda'). The drawing (three lift shafts, the rails, stair slopes) places the pieces; real depths are remapped from one ASSUMED anchor (see depth_anchors)."
+}

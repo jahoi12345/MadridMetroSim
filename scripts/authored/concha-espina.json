@@ -1,0 +1,193 @@
+{
+ "station": "concha-espina",
+ "drawing_config": "scripts/drawings/concha-espina.json",
+ "note": "Authored from Albert's 2D drawing 'Concha Espina' (2024; no 3D model). North points up-left. Two side platforms with a vestibule beyond each end, laid out as at Pío XII: at each end an Accés flight down to a vestibule with the gates, two flights with a landing down to a corridor crossing over the tracks beyond the platform ends, and from its two ends a flight along the track to each platform's end. No lift is drawn or listed (CRTM: not step-free). The view's yaw is pinned by a control point (a single straight track left it free).",
+ "floors": [
+  {
+   "id": "hallN",
+   "name": "Príncipe de Vergara vestibule",
+   "level": "hallN",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "landN",
+   "name": "Landing between the north flights",
+   "level": "landN",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "ringN",
+   "name": "North corridor over the tracks",
+   "level": "ringN",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hallS",
+   "name": "Plaza de Cataluña vestibule",
+   "level": "hallS",
+   "pieces": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "landS",
+   "name": "Landing between the south flights",
+   "level": "landS",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "ringS",
+   "name": "South corridor over the tracks",
+   "level": "ringS",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, east)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, west)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors. Piece 4 is the far (east) platform, Sentido Puerta de Arganda; piece 5 the near (west) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hallN"
+   },
+   "to": {
+    "floor": "landN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "landN"
+   },
+   "to": {
+    "floor": "ringN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hallS"
+   },
+   "to": {
+    "floor": "landS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "landS"
+   },
+   "to": {
+    "floor": "ringS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Príncipe de Vergara",
+   "to": {
+    "floor": "hallN",
+    "px": [
+     164,
+     122
+    ]
+   },
+   "note": "north Accés, flight 10; its foot"
+  },
+  {
+   "name": "Plaza de Cataluña",
+   "to": {
+    "floor": "hallS",
+    "px": [
+     1706,
+     701
+    ]
+   },
+   "note": "south Accés, flight 18; its foot"
+  }
+ ]
+}

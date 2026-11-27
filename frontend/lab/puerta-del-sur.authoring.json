@@ -1,0 +1,698 @@
+{
+ "station": "puerta-del-sur",
+ "drawing_config": "scripts/drawings/puerta-del-sur.json",
+ "note": "Authored from Albert's 2D drawing (Puerta del Sur 2021); no 3D model. Line 10 ends here on two side platforms (the south-east track is drawn 'via sense servei'); two halls bridge its tracks, the Alcalde Joaquín Vilumbrales hall at the north-east end (street lift and the two Avenida de la Libertad stairs) and the Olímpico Fernández Ochoa hall at the south-west end. Each line 10 platform runs on through ticket barriers into a transfer hall (pieces 5 and 8), from which two flights each go down to line 12's side platforms, which cross under line 10. Line 12's platforms are drawn only at their two ends; each is filled out between them.",
+ "real_depths": {
+  "l12": {
+   "m": -24.0,
+   "source": "ASSUMED, not published: the drawing's line 12 rails put it at -16.6 m, under 1 m below line 10 (-15.7 m), which it crosses beneath. Taken 8.3 m below line 10, the middle of what the drawing's stair slopes (6.7 m) and its line 12 lift shaft (9.4 m) give."
+  }
+ },
+ "floors": [
+  {
+   "id": "hallNE",
+   "name": "Alcalde Joaquín Vilumbrales hall (vestibule and paid side)",
+   "level": "hallNE",
+   "pieces": [
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "hallSW",
+   "name": "Olímpico Fernández Ochoa hall and corridor",
+   "level": "hallSW",
+   "pieces": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "L10-NW",
+   "name": "Line 10 platform (side, north-west)",
+   "level": "l10",
+   "line": "10",
+   "px": [
+    [
+     208,
+     486
+    ],
+    [
+     335,
+     409
+    ],
+    [
+     350,
+     370
+    ],
+    [
+     600,
+     220
+    ],
+    [
+     680,
+     186
+    ],
+    [
+     680,
+     218
+    ],
+    [
+     600,
+     267
+    ],
+    [
+     350,
+     417
+    ],
+    [
+     335,
+     426
+    ],
+    [
+     208,
+     503
+    ]
+   ],
+   "note": "outline along the drawn rails (pieces 14 and 3, joined under the south-west hall's bridge), from the buffer end to under the north-east hall where stair 17 and its lift land"
+  },
+  {
+   "id": "L10-SE",
+   "name": "Line 10 platform (side, south-east)",
+   "level": "l10",
+   "line": "10",
+   "px": [
+    [
+     245,
+     508
+    ],
+    [
+     390,
+     421
+    ],
+    [
+     420,
+     403
+    ],
+    [
+     600,
+     295
+    ],
+    [
+     680,
+     246
+    ],
+    [
+     680,
+     276
+    ],
+    [
+     600,
+     342
+    ],
+    [
+     420,
+     450
+    ],
+    [
+     390,
+     446
+    ],
+    [
+     245,
+     531
+    ]
+   ],
+   "note": "outline along the drawn rails (pieces 12 and 7), beside the track Albert marks out of service"
+  },
+  {
+   "id": "xferNW",
+   "name": "North-west transfer hall (line 10 to line 12)",
+   "level": "l10",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "xferSE",
+   "name": "South-east transfer hall (line 10 to line 12)",
+   "level": "l10",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L12-NE",
+   "name": "Line 12 platform (side, north-east)",
+   "level": "l12",
+   "line": "12",
+   "px": [
+    [
+     260,
+     250
+    ],
+    [
+     400,
+     320
+    ],
+    [
+     450,
+     356
+    ],
+    [
+     500,
+     394
+    ],
+    [
+     675,
+     493
+    ],
+    [
+     675,
+     517
+    ],
+    [
+     500,
+     418
+    ],
+    [
+     450,
+     380
+    ],
+    [
+     400,
+     344
+    ],
+    [
+     260,
+     274
+    ]
+   ],
+   "note": "outline along the drawn rails: the north-west end (piece 4) and south-east end (piece 11) are drawn, the middle is hidden under line 10; the two drawn rail runs are 10-20 px apart, so each end follows its own"
+  },
+  {
+   "id": "L12-SW",
+   "name": "Line 12 platform (side, south-west)",
+   "level": "l12",
+   "line": "12",
+   "px": [
+    [
+     260,
+     300
+    ],
+    [
+     400,
+     370
+    ],
+    [
+     450,
+     406
+    ],
+    [
+     500,
+     444
+    ],
+    [
+     675,
+     543
+    ],
+    [
+     675,
+     571
+    ],
+    [
+     500,
+     472
+    ],
+    [
+     450,
+     434
+    ],
+    [
+     400,
+     398
+    ],
+    [
+     260,
+     328
+    ]
+   ],
+   "note": "outline along the drawn rails: the ends (pieces 6 and 15) and the bit under the lift (piece 13) are drawn, the rest is hidden under line 10"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hallNE"
+   },
+   "to": {
+    "floor": "L10-NW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "hallNE"
+   },
+   "to": {
+    "floor": "L10-SE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hallSW",
+    "px": [
+     300,
+     380
+    ]
+   },
+   "to": {
+    "floor": "L10-NW",
+    "px": [
+     350,
+     397
+    ]
+   },
+   "width": 2,
+   "note": "thin flight from the south-west hall's north corner down to the north-west platform (too thin to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hallSW",
+    "px": [
+     372,
+     424
+    ]
+   },
+   "to": {
+    "floor": "L10-SE",
+    "px": [
+     424,
+     441
+    ]
+   },
+   "width": 2,
+   "note": "flight with the green arrow from the south-west hall down to the south-east platform (too thin to be a piece)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L10-NW",
+    "px": [
+     430,
+     345
+    ]
+   },
+   "to": {
+    "floor": "xferNW",
+    "px": [
+     415,
+     325
+    ]
+   },
+   "width": 6,
+   "note": "through the ticket barriers"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L10-SE",
+    "px": [
+     505,
+     395
+    ]
+   },
+   "to": {
+    "floor": "xferSE",
+    "px": [
+     525,
+     410
+    ]
+   },
+   "width": 6,
+   "note": "through the ticket barriers"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "xferNW"
+   },
+   "to": {
+    "floor": "L12-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "xferNW"
+   },
+   "to": {
+    "floor": "L12-SW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "xferSE"
+   },
+   "to": {
+    "floor": "L12-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "xferSE"
+   },
+   "to": {
+    "floor": "L12-SW"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallNE",
+    "px": [
+     607,
+     207
+    ]
+   },
+   "to": {
+    "floor": "L10-NW"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallNE",
+    "px": [
+     675,
+     240
+    ]
+   },
+   "to": {
+    "floor": "L10-SE"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L10-SE",
+    "px": [
+     458,
+     432
+    ]
+   },
+   "to": {
+    "floor": "L12-SW"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avenida de la Libertad, impares",
+   "to": {
+    "floor": "hallNE",
+    "px": [
+     693,
+     146
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hallNE",
+    "px": [
+     714,
+     241
+    ]
+   }
+  },
+  {
+   "name": "Avenida de la Libertad, pares",
+   "to": {
+    "floor": "hallNE",
+    "px": [
+     738,
+     251
+    ]
+   }
+  },
+  {
+   "name": "Olímpico Francisco Fernández Ochoa",
+   "to": {
+    "floor": "hallSW",
+    "px": [
+     146,
+     396
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/puerta-del-sur.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/puerta_del_sur.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallNE",
+   "name": "Alcalde Joaquín Vilumbrales hall (north-east, over line 10)",
+   "m": -9.24
+  },
+  {
+   "id": "hallSW",
+   "name": "Olímpico Fernández Ochoa hall (south-west bridge over line 10)",
+   "m": -6.59
+  },
+  {
+   "id": "l10",
+   "name": "Line 10 platforms and the line 12 transfer halls",
+   "m": -15.72
+  },
+  {
+   "id": "l12",
+   "name": "Line 12 platforms",
+   "m": -24.0
+  }
+ ],
+ "entrance_names": [
+  "Avenida de la Libertad, pares",
+  "Avenida de la Libertad, impares",
+  "Ascensor",
+  "Olímpico Francisco Fernández Ochoa"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallNE -> L10-NW) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (hallNE -> L10-SE) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   0.3
+  ],
+  [
+   "link 2 (hallSW -> L10-NW) start",
+   0.5
+  ],
+  [
+   "link 2 end",
+   0.2
+  ],
+  [
+   "link 3 (hallSW -> L10-SE) start",
+   0.3
+  ],
+  [
+   "link 3 end",
+   0.4
+  ],
+  [
+   "link 4 (L10-NW -> xferNW) start",
+   0.4
+  ],
+  [
+   "link 4 end",
+   1.3
+  ],
+  [
+   "link 5 (L10-SE -> xferSE) start",
+   0.4
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (xferNW -> L12-NE) start",
+   1.0
+  ],
+  [
+   "link 6 end",
+   0.4
+  ],
+  [
+   "link 7 (xferNW -> L12-SW) start",
+   0.9
+  ],
+  [
+   "link 7 end",
+   1.1
+  ],
+  [
+   "link 8 (xferSE -> L12-NE) start",
+   1.3
+  ],
+  [
+   "link 8 end",
+   2.6
+  ],
+  [
+   "link 9 (xferSE -> L12-SW) start",
+   1.3
+  ],
+  [
+   "link 9 end",
+   0.7
+  ],
+  [
+   "link 10 (hallNE -> L10-NW) start",
+   0.5
+  ],
+  [
+   "link 10 lift foot",
+   0.0
+  ],
+  [
+   "link 11 (hallNE -> L10-SE) start",
+   1.0
+  ],
+  [
+   "link 11 lift foot",
+   2.2
+  ],
+  [
+   "link 12 (L10-SE -> L12-SW) start",
+   1.1
+  ],
+  [
+   "link 12 lift foot",
+   0.0
+  ],
+  [
+   "entrance Avenida de la Libertad, impares",
+   0.2
+  ],
+  [
+   "entrance Ascensor",
+   2.0
+  ],
+  [
+   "entrance Avenida de la Libertad, pares",
+   0.5
+  ],
+  [
+   "entrance Olímpico Francisco Fernández Ochoa",
+   0.5
+  ]
+ ]
+}

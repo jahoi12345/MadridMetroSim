@@ -1,0 +1,190 @@
+{
+ "station_file": "frontend/lab/alto-del-arenal.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alto_del_arenal.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   566,
+   218,
+   602,
+   256
+  ],
+  [
+   18,
+   247,
+   38,
+   267
+  ],
+  [
+   680,
+   442,
+   700,
+   462
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Albufera, impares",
+   "px": [
+    322,
+    47
+   ],
+   "note": "north Accés: top of flight 11"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    51.2,
+    14.46
+   ],
+   "px": [
+    637,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east end (drawn u 637, between the two platforms' ends), 45 m east of a 90 m platform centred 15 m east of CRTM's platform points' midpoint, along CRTM's platform direction"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -26.29,
+    -31.31
+   ],
+   "px": [
+    188,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, 45 m west of the same centre"
+  }
+ ],
+ "street_px": {
+  "entrance": "Albufera, impares",
+  "y_px": 47,
+  "note": "top of flight 11"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "ring": {
+   "name": "Landing over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    138,
+    158
+   ],
+   "top_px": 98,
+   "bottom_px": 197,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift to the vestibule's west landing (piece 3)"
+  },
+  {
+   "x_px": [
+    300,
+    318
+   ],
+   "top_px": 197,
+   "bottom_px": 262,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "lift from the paid vestibule to the north platform"
+  },
+  {
+   "x_px": [
+    235,
+    253
+   ],
+   "top_px": 196,
+   "bottom_px": 344,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "lift from the vestibule to the south platform; its top is hidden behind the hall, so not used in the fit"
+  }
+ ],
+ "stairs": [
+  {
+   "px": [
+    [
+     322,
+     47
+    ],
+    [
+     232,
+     110
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "Albufera impares Accés, flights 11 and 12 with landing 0, as one"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "ring"
+  },
+  {
+   "px": [
+    [
+     437,
+     250
+    ],
+    [
+     356,
+     291
+    ]
+   ],
+   "top": "ring",
+   "bottom": "plat",
+   "note": "flight 15, partly hidden by flight 14"
+  },
+  {
+   "px": [
+    [
+     372,
+     322
+    ],
+    [
+     300,
+     357
+    ]
+   ],
+   "top": "ring",
+   "bottom": "plat",
+   "note": "flights 16 and 17: one flight cut by the watermark"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/alto-del-arenal.json (real_depths): platforms 20 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up. Albufera impares (north side of the avenue) is flight 11 and the only entrance used in the fit. With it and the straight track alone the scale ran loose (platforms 168 m), so two platform-end control points fix it: 90 m platforms centred 15 m east of CRTM's platform points' midpoint, where they and impares agree (0.1 m); the view comes out at a 30° tilt, Albert's usual. Albufera pares (south side) is taken to be flight 13, the other Accés label. The drawn street lift (shaft at u 148) is not where CRTM's Ascensor point is; the graph uses CRTM's point.",
+ "lifts_note": "The drawn lifts are not used in the level fit (weight 0): with them the fit made the whole station 2.6 m deep at 62 px/m."
+}

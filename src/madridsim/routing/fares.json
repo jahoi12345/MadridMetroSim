@@ -1,0 +1,68 @@
+{
+  "_about": "Madrid public transport fares (adult, ordinary) used by routing/fares.py. Edit the numbers here when the CRTM or Renfe change them; each section names its source. Checked 2026-11-11.",
+  "checked": "2026-11-11",
+  "currency": "EUR",
+  "sources": {
+    "bocm": "BOCM num. 311, 31 Dec 2025, CRTM resolution of 29 Dec 2025: 2026 prices (= second half of 2025), https://crtm.es/media/s1qi0nmo/bocm-20251231-precios_transporte.pdf",
+    "crtm_buscador": "CRTM fare finder, sencillos y 10 viajes (checked 2026-11-11; still shows the station ladder), https://crtm.es/billetes-y-tarifas/buscador/sencillos-y-10-viajes/",
+    "crtm_flat": "CRTM press release 10 Sep 2026: single Metro Zone A ticket 1.50 EUR whatever the number of stations, from October 2026, https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-tarifa-unica-de-1-5-euros-para-el-billete-sencillo-de-la-zona-a-de-metro-desde-octubre/",
+    "crtm_ml": "CRTM Metro Ligero / tranvia page (Parla tram, ML2/ML3, combined ticket), https://www.crtm.es/billetes-y-tarifas/billetes-y-abonos/metro-ligero-tranvia?idPestana=3",
+    "renfe": "Renfe Cercanias Madrid single tickets by number of zones (redtransporte.com tarifas 2026, cross-checked with other 2026 guides; Renfe's own page not fetched), https://www.redtransporte.com/madrid/precios-abonos.html",
+    "zones": "Cercanias station CRTM zones: es.wikipedia Anexo:Estaciones de Cercanias Madrid (zone icons), checked 2026-11-11; Metro and Metro Ligero zones come from the CRTM GTFS stops.txt zone_id"
+  },
+  "metro_zone_a": {
+    "_source": "crtm_flat (from 2026-10-01), bocm / crtm_buscador (before)",
+    "periods": [
+      {"from": "2026-10-01", "flat": 1.50},
+      {"from": "2023-01-01", "up_to_5": 1.50, "per_station_6_to_9": 0.10, "from_10": 2.00}
+    ]
+  },
+  "metro_b_single": {"_source": "bocm, crtm_buscador: MetroNorte, MetroEste, MetroSur (trips only outside Zone A)", "price": 1.50},
+  "tfm_single": {"_source": "bocm, crtm_buscador: Line 9 Puerta de Arganda - Arganda del Rey only", "price": 2.00,
+                 "stations": ["RIVAS URBANIZACIONES", "RIVAS FUTURA", "RIVAS VACIAMADRID", "LA POVEDA", "ARGANDA DEL REY"],
+                 "boundary": "PUERTA DE ARGANDA"},
+  "mlo_single": {"_source": "bocm, crtm_ml: Metro Ligero Oeste, ML2 and ML3 only", "price": 2.00, "lines": ["ML2", "ML3"]},
+  "parla_tram_single": {"_source": "crtm_ml: Tranvia de Parla, not valid with Metro tickets", "price": 1.30, "lines": ["ML4"]},
+  "combinado": {"_source": "bocm, crtm_buscador: Metro + MetroNorte/Este/Sur, TFM, ML1, ML2, ML3 in one trip", "price": 3.00},
+  "airport_supplement": {"_source": "crtm_buscador: with single and 10-trip Metro tickets; not with an Abono that includes Zone A",
+                         "price": 3.00, "stations": ["AEROPUERTO T1 T2 T3", "AEROPUERTO T 4"]},
+  "emt": {"_source": "bocm, crtm_buscador", "single": 1.50,
+          "transbus": {"price": 1.80, "window_min": 60, "_note": "Madrid Mobility 360 app: 1.50 + 0.30 for the first change, further changes free within an hour"},
+          "airport_express": {"lines": ["203"], "price": 5.00, "abono": false},
+          "free_lines": {"lines": ["SC1", "SC2"], "_source": "CRTM notice 9 Jan 2026: free buses replacing Line 6 on Sunday-Thursday nights"}},
+  "bicimad": {"_source": "bicimad.com/bicimad, Tarifa del contrato basico (pay per use, checked 2026-11-12): first 30 min 0.50, second 30 min 0.50, each further 30 min 3.00; a 10 EUR 30-day flat rate makes rides under 30 min free. Not covered by the Abono Transporte",
+              "fractions_min": 30, "first": 0.50, "second": 0.50, "after": 3.00},
+  "cercanias": {
+    "_source": "renfe: price by number of zones travelled; zones counted here from the CRTM rings (A=1, B1=2, ...), an estimate",
+    "by_zones": {"1": 1.70, "2": 1.70, "3": 1.85, "4": 2.60, "5": 3.40, "6": 4.05, "7": 5.50},
+    "station_zones": {
+      "Alcalá de Henares": "B3", "Alcalá de Henares-Universidad": "B3", "Alcobendas-San Sebastián de los Reyes": "B1",
+      "Alcorcón": "B1", "Alpedrete": "C1", "Aluche": "A", "Aranjuez": "C1", "Aravaca": "A", "Asamblea de Madrid-Entrevías": "A",
+      "Azuqueca": "E1", "Cercedilla": "C2", "Ciempozuelos": "B3", "Collado Mediano": "C1", "Colmenar Viejo": "B3",
+      "Coslada": "B1", "Cuatro Vientos": "A", "Delicias": "A", "Doce de Octubre": "A",
+      "El Barrial-Centro Comercial Pozuelo": "B1", "El Casar": "B1", "El Escorial": "C1", "El Goloso": "B1", "El Pozo": "A",
+      "Embajadores": "A", "Fuencarral": "A", "Fuenlabrada": "B2", "Fuente de la Mora": "A", "Galapagar-La Navata": "B3",
+      "Getafe-Centro": "B1", "Getafe-Industrial": "B1", "Getafe-Sector 3": "B1", "Guadalajara": "E1", "Humanes": "B3",
+      "La Garena": "B3", "La Serna-Fuenlabrada": "B2", "Laguna": "A", "Las Margaritas": "B1", "Las Matas": "B2",
+      "Las Retamas": "B1", "Las Rozas": "B2", "Las Zorreras-Navalquejigo": "C1", "Las Águilas": "A", "Leganés": "B1",
+      "Los Cotos": "C2", "Los Molinos-Guadarrama": "C2", "Los Negrales": "C1", "Madrid-Aeropuerto T4": "A",
+      "Madrid-Atocha Cercanías": "A", "Madrid-Chamartín-Clara Campoamor": "A", "Madrid-Nuevos Ministerios": "A",
+      "Madrid-Príncipe Pío": "A", "Madrid-Ramón y Cajal": "A", "Madrid-Recoletos": "A", "Madrid-Villaverde Alto": "A",
+      "Madrid-Villaverde Bajo": "A", "Maestra Justa Freire-Polidep. Aluche": "A", "Majadahonda": "B2", "Meco": "C1",
+      "Mirasierra-Paco de Lucía": "A", "Méndez Álvaro P.V.": "A", "Móstoles": "B2", "Móstoles-El Soto": "B2",
+      "Orcasitas": "A", "Parla": "B2", "Parque Polvoranca": "B1", "Pinar de las Rozas": "B2", "Pinto": "B2",
+      "Pirámides": "A", "Pitis": "A", "Pozuelo": "B1", "Puente Alcocer": "A", "Puerto de Navacerrada": "C2",
+      "Robledo de Chavela": "C2", "San Cristóbal Industrial": "A", "San Cristóbal de los Ángeles": "A",
+      "San Fernando de Henares": "B1", "San José de Valderas": "B1", "San Yago": "C1", "Santa Eugenia": "A",
+      "Santa María de la Alameda-Peguerinos": "C2", "Sol": "A", "Soto del Henares": "B2", "Torrejón de Ardoz": "B2",
+      "Torrelodones": "B3", "Tres Cantos": "B2", "Universidad Pontificia de Comillas": "B1", "Universidad-Cantoblanco": "B1",
+      "Valdebebas": "A", "Valdelasfuentes": "B1", "Valdemoro": "B3", "Vallecas": "A", "Vicálvaro": "A",
+      "Villalba de Guadarrama": "B3", "Zarzalejo": "C2", "Zarzaquemada": "B1"
+    }
+  },
+  "abono_30": {
+    "_source": "bocm: Abono Transporte 30 days, normal (26-64), with the 2026 discounts; an Abono for a zone covers it and every zone inside it",
+    "A": 32.70, "B1": 38.20, "B2": 43.20, "B3": 49.20, "C1": 49.20, "C2": 49.20, "E1": 66.30, "E2": 79.00
+  },
+  "zone_rings": ["A", "B1", "B2", "B3", "C1", "C2", "E1", "E2"]
+}

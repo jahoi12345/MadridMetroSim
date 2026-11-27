@@ -1,0 +1,129 @@
+{
+ "station_file": "frontend/lab/rivas-urbanizaciones.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_urbanizaciones.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   560,
+   115,
+   602,
+   157
+  ],
+  [
+   14,
+   145,
+   36,
+   167
+  ],
+  [
+   898,
+   364,
+   920,
+   386
+  ]
+ ],
+ "blank_note": "9b line badges beside the arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -7.25,
+    45.25
+   ],
+   "px": [
+    526.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the island platform's centre along the direction the drawing shows as vertical, at the platform's mid pixel. It pins the view's yaw at 18.9 deg, solved from the drawn track direction (0.932, 0.361) and the platform's drawn end edge (0.67, -0.74), which crosses the track at right angles (tilt then 40.9 deg; the same solve makes the island 9.4 m wide at 115 m long, against the 9 m published)."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -31.52,
+    -36.41
+   ],
+   "px": [
+    228.5,
+    0
+   ],
+   "note": "not an entrance: the island's drawn north-west end (the middle of its end edge; the far corner is hidden by the hall), placed on the centre line between CRTM's two tracks, 57.5 m from the platform's middle, for a 115 m platform (Comunidad de Madrid: the extension's platforms are 115 m long and 9 m wide). The middle is put 22 m south-east of CRTM's platform points so that the drawn hall, at the platform's north-west end, sits on OSM's station building over the tracks (along -58 to -26 m from CRTM's points; OSM's station node and CRTM's hall point are at -42 and -45 m)."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    42.94,
+    51.23
+   ],
+   "px": [
+    824.5,
+    0
+   ],
+   "note": "not an entrance: the island's drawn south-east end, 57.5 m the other way"
+  }
+ ],
+ "entrances_note": "North points up. One Accés (CRTM 'Pº Ferrocarril'), drawn at street level at the hall's west end and fading out into the street. It is not a fit point: CRTM's entrance is 103 m north-west of its platform points and 27 m to the south-west of the tracks, about 45 m beyond the drawn Accés (OSM's entrance node is 97 m along, on the tracks' line), so the walk from the street point to the hall is a level passage.",
+ "street_px": {
+  "entrance": "Pº Ferrocarril",
+  "crtm": [
+   0,
+   0
+  ],
+  "y_px": 192.5,
+  "note": "the hall is at street level (CRTM: vestibule NIVEL 0; no flight at the Accés). Set from the rails: the street level that puts the platform level (6.0 m below the hall, 1.05 m above the fitted rails) on them: crtm [0,0] at v 192.5. The lift's front-left edge then meets the hall floor at v 117, as drawn."
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall (street level)",
+   "fixed_m": 0.0,
+   "source": "street level: CRTM's vestibule is NIVEL 0 and the Accés has no flight"
+  },
+  "plat": {
+   "name": "Line 9 platform",
+   "track": "9",
+   "fixed_m": -6.0,
+   "source": "assumed (no published depth), see depth_note"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    199,
+    214
+   ],
+   "top_px": 117,
+   "bottom_px": 163,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 10,
+   "note": "the hall's lift down to the island's north-west end: its front-left edge meets the hall floor at v 117 (the cabin box stands 21 px above it) and the platform at v 163; weighted 10 so the depth scale follows it with the levels fixed by hand"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 3,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (Comunidad de Madrid: Rivas Urbanizaciones is 'semienterrada'). The hall is at street level (real depth -0.5 m, so that only the listed entrance counts as street, as at El Bercial). The island is set 6.0 m below it (real -6.5 m), an assumption: the drawing alone (the hall-to-platform lift, 46 px, and the one flight read at 30 deg, or Albert's usual ~2.1x depth stretch) gives only 3.7 m, too little for a hall that stands over the far track (it would leave about 3.7 m above the rail under the slab). 6.0 m leaves about 6 m over the rail. Depth scale used: 7.7 px per m, 1.28x the plan scale. The free fit with the rails collapses (79 px per m), so the levels are fixed by hand (fixed_m); placement needs only the pixel offsets.",
+ "floors": {},
+ "exits": []
+}

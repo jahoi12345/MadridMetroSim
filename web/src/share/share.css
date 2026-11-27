@@ -1,0 +1,87 @@
+/* Shared live ETA: the route card's "Share ETA" link and sheet (ShareTrip.jsx), and the page a link opens
+   (Viewer.jsx). Uses the app's colour tokens (styles.css). */
+.sh-trigger {
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; margin-left: 12px;
+  color: var(--ink-2); font-size: 12px; font-weight: 600; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px;
+}
+.sh-trigger .ico { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) and (pointer: fine) { .sh-trigger:hover { color: var(--ink); text-decoration-color: currentColor; } }
+.sh-trigger:focus-visible, .sh-btn:focus-visible, .sh-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.sh-backdrop {
+  position: fixed; inset: 0; z-index: 3000; display: flex; align-items: center; justify-content: center;
+  background: rgba(15, 17, 21, .38); padding: 16px;
+  animation: sh-fade var(--dur, 220ms) var(--ease-out, ease-out);
+}
+.sh-sheet {
+  width: min(420px, 100%); background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+  border-radius: 14px; box-shadow: var(--shadow); padding: 16px 18px 18px; outline: none;
+  animation: sh-rise var(--dur, 220ms) var(--ease-out, ease-out);
+}
+@media (max-width: 640px) {
+  .sh-backdrop { align-items: flex-end; padding: 0; }
+  .sh-sheet { width: 100%; border-radius: 16px 16px 0 0; padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .sh-backdrop, .sh-sheet { animation: none; } }
+@keyframes sh-fade { from { opacity: 0; } }
+@keyframes sh-rise { from { opacity: 0; transform: translateY(8px); } }
+.sh-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sh-head h2 { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -.01em; }
+.sh-close { border: 0; background: none; color: var(--ink-3); padding: 4px; border-radius: 8px; cursor: pointer; display: inline-flex; }
+.sh-close svg { width: 18px; height: 18px; }
+.sh-intro { margin: 6px 0 12px; color: var(--ink-2); font-size: 13px; text-wrap: pretty; }
+.sh-link { display: flex; gap: 8px; }
+.sh-link input {
+  flex: 1; min-width: 0; font: inherit; font-size: 13px; padding: 8px 10px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--ink);
+}
+.sh-btn {
+  border: 1px solid var(--border); background: var(--ink); color: var(--surface); font: inherit; font-size: 13px;
+  font-weight: 600; padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap;
+  transition: transform var(--dur-press, 160ms) var(--ease-out, ease-out);
+}
+.sh-btn:active { transform: scale(.97); }
+.sh-wide { width: 100%; margin-top: 8px; background: var(--surface-2); color: var(--ink); }
+.sh-note { margin: 12px 0 4px; font-size: 13px; color: var(--warn); }
+.sh-err { color: var(--bad); font-size: 13px; }
+.sh-sheet .meta { color: var(--ink-3); font-size: 12px; margin: 4px 0 0; }
+
+/* ---------- the viewer page ---------- */
+.shv { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+.shv-map { flex: 1 1 auto; min-height: 280px; }
+.shv-card {
+  flex: 0 0 auto; background: var(--surface); border-top: 1px solid var(--border); padding: 14px 16px 16px;
+  max-height: 55vh; overflow: auto; padding-bottom: calc(16px + env(safe-area-inset-bottom));
+}
+@media (min-width: 900px) {
+  .shv { flex-direction: row-reverse; }
+  .shv-card { width: 380px; max-height: none; border-top: 0; border-left: 1px solid var(--border); }
+}
+.shv-dest { margin: 0; font-size: 13px; color: var(--ink-3); font-weight: 600; }
+.shv-eta { display: flex; align-items: baseline; gap: 10px; margin: 4px 0 2px; flex-wrap: wrap; }
+.shv-eta .lbl { font-size: 13px; color: var(--ink-2); }
+.shv-eta .clock { font-size: 34px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.shv-eta .in { font-size: 14px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.shv-now { margin: 6px 0 2px; font-size: 15px; font-weight: 600; }
+.shv-src { margin: 2px 0 0; font-size: 12px; color: var(--ink-3); display: flex; align-items: center; gap: 6px; }
+.shv-src .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--idle); flex: none; }
+.shv-src.app .dot, .shv-src.live .dot { background: var(--good); }
+.shv-missed { margin: 8px 0 0; font-size: 13px; color: var(--warn); }
+.shv-steps { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--grid); }
+.shv-steps li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--grid); font-size: 13px; }
+.shv-steps li.done { color: var(--ink-3); }
+.shv-steps li.now { font-weight: 650; }
+.shv-steps .sw { width: 10px; height: 10px; border-radius: 3px; flex: none; background: var(--ink-3); }
+.shv-steps .tx { flex: 1; min-width: 0; }
+.shv-steps .tm { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.shv-foot { margin: 12px 0 0; font-size: 12px; color: var(--ink-3); }
+.shv-foot b { color: var(--ink-2); font-weight: 600; }
+.shv-msg { margin: auto; padding: 24px; text-align: center; color: var(--ink-2); max-width: 360px; }
+.shv-you {
+  width: 18px; height: 18px; border-radius: 50%; background: #1f6feb; border: 3px solid #fff;
+  box-shadow: 0 0 0 0 rgba(31, 111, 235, .5); animation: shv-pulse 2s infinite;
+}
+@keyframes shv-pulse { 70% { box-shadow: 0 0 0 14px rgba(31, 111, 235, 0); } 100% { box-shadow: 0 0 0 0 rgba(31, 111, 235, 0); } }
+@media (prefers-reduced-motion: reduce) { .shv-you { animation: none; } }
+.shv-flag { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; box-shadow: var(--shadow); }

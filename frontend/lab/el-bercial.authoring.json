@@ -1,0 +1,300 @@
+{
+ "station": "el-bercial",
+ "drawing_config": "scripts/drawings/el-bercial.json",
+ "note": "Authored from Albert's 2D drawing 'El Bercial' (2024); no 3D model. Line 12 (MetroSur) with two side platforms in a shallow box and a vestibule at about street level at their north-west end (CRTM: hall level 0, platforms -1): the access passage (labelled Accés, part of piece 1) comes in level from the street, through the ticket barriers onto a hall that bridges the tracks (piece 0). From the bridge one flight runs down along the track to each platform's outer landing (north-east: 6, south-west: 7), and a lift to each. No street lift is drawn (CRTM lists the entrance as step-free). Depths from the drawing (platforms -7.9 m); none is published. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "hall": {
+   "m": -0.5,
+   "source": "CRTM puts the vestibule at level 0 and its entrance step-free, and Albert draws the access passage coming in level: about street level, -0.5 m so it is not counted as street (only the listed entrance is)"
+  },
+  "plat": {
+   "m": -5.15,
+   "source": "Depth validation 2026-11: -7.90 m rescaled to -5.15 m. Line 12 platforms 5.15 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: 47 px below the hall (see scripts/drawings/el-bercial.json, front shaft) at 6.38 depth px per m, the scale the two platform flights give at 30 deg: 7.4 m, which clears the trains"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (access passage, barriers, and the hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "clip_px": [
+    [
+     268,
+     108
+    ],
+    [
+     297,
+     76
+    ],
+    [
+     340,
+     90
+    ],
+    [
+     400,
+     76
+    ],
+    [
+     455,
+     96
+    ],
+    [
+     372,
+     196
+    ],
+    [
+     308,
+     172
+    ],
+    [
+     316,
+     131
+    ],
+    [
+     310,
+     128
+    ],
+    [
+     271,
+     114
+    ]
+   ],
+   "note": "piece 1 also holds the north-east platform's west end, which touches the access passage in the drawing; the clip keeps only the passage"
+  },
+  {
+   "id": "L12-SW",
+   "name": "Line 12 platform (side, south-west; towards El Carrascal, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     173,
+     120
+    ],
+    [
+     734,
+     334
+    ],
+    [
+     724,
+     348
+    ],
+    [
+     506,
+     264
+    ],
+    [
+     488,
+     288
+    ],
+    [
+     438,
+     269
+    ],
+    [
+     456,
+     245
+    ],
+    [
+     163,
+     134
+    ]
+   ],
+   "note": "the drawn platform (pieces 2, 4, 5, split where the front shaft and its flight are drawn in front) as one outline: track edge 4.3 m from the track axis, 3.9 m wide, with its stair landing; 118 m between its drawn ends"
+  },
+  {
+   "id": "L12-NE",
+   "name": "Line 12 platform (side, north-east; towards Los Espartales, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     191,
+     97
+    ],
+    [
+     755,
+     313
+    ],
+    [
+     765,
+     299
+    ],
+    [
+     548,
+     216
+    ],
+    [
+     566,
+     192
+    ],
+    [
+     509,
+     171
+    ],
+    [
+     490,
+     194
+    ],
+    [
+     201,
+     84
+    ]
+   ],
+   "note": "the drawn platform (piece 3 and the west end in piece 1, track edge 2.6 m from the track axis, 4.0 m wide, with its stair landing), run on under the hall; 119 m"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 6,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-NE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-SW"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     341,
+     156
+    ]
+   },
+   "to": {
+    "floor": "L12-SW"
+   },
+   "note": "front shaft at the bridge's west corner (drawn at 319-339 px), to the south-west platform: placed just east of it, where the bridge above and the platform below both reach it"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     387,
+     104
+    ]
+   },
+   "to": {
+    "floor": "L12-NE"
+   },
+   "note": "back shaft at the bridge's north edge, to the north-east platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "El Bercial",
+   "to": {
+    "floor": "hall",
+    "px": [
+     285,
+     98
+    ]
+   },
+   "note": "the level access passage labelled Accés (drawn fading out); its drawn end lies 0.5 m from CRTM's vestibule point and 9 m from CRTM's entrance, joined by a level passage"
+  }
+ ],
+ "authored_path": "scripts/authored/el-bercial.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_bercial.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and bridge over the tracks (at about street level)",
+   "m": -0.5
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -5.15
+  }
+ ],
+ "entrance_names": [
+  "El Bercial"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-NE) start",
+   0.8
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (hall -> L12-SW) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   1.0
+  ],
+  [
+   "link 2 (hall -> L12-SW) start",
+   0.4
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L12-NE) start",
+   0.5
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance El Bercial",
+   0.2
+  ]
+ ]
+}

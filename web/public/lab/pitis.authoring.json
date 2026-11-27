@@ -1,0 +1,517 @@
+{
+ "station": "pitis",
+ "drawing_config": "scripts/drawings/pitis.json",
+ "note": "Authored from Albert's 2D drawing 'Pitis' (2021); no 3D model. Line 7's terminus: two side platforms, with the Metro hall bridging the tracks at their south-west end. A long flight rises from the Metro hall to the street hall, which has the street lift and the Camino de Peñagrande stairs; the Cercanías side of the street hall leads into the Renfe underpass, with a flight and a lift up to each Cercanías platform (the island for vías 1 and 3, and the vía 2 side platform). Depths ASSUMED from the drawing's lifts and stairs: Cercanías -2.0, street hall and underpass -7.7, Metro hall -12.4, Line 7 -18.4 m.",
+ "floors": [
+  {
+   "id": "C-island",
+   "name": "Cercanías island platform (vías 1 y 3)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "C-via2",
+   "name": "Cercanías side platform (vía 2) and its building",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Street hall (free side and Renfe barriers)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "underpass",
+   "name": "Renfe underpass under the Cercanías tracks",
+   "level": "hall",
+   "px": [
+    [
+     1286,
+     577
+    ],
+    [
+     1399,
+     387
+    ],
+    [
+     1354,
+     369
+    ],
+    [
+     1241,
+     410
+    ],
+    [
+     1207,
+     429
+    ],
+    [
+     1234,
+     445
+    ],
+    [
+     1272,
+     433
+    ],
+    [
+     1242,
+     559
+    ]
+   ],
+   "note": "hidden in the drawing (only the flights' tops and the shafts show). Drawn in plan along OSM's underpass footways (ways 692459274, 692459275, 1272823266, 1272823264) from the street hall to the feet of both platforms' flights and lifts, 4-6 m wide"
+  },
+  {
+   "id": "gloria",
+   "name": "Underpass branch to the Gloria Fuertes entrance",
+   "level": "hall",
+   "px": [
+    [
+     1296,
+     541
+    ],
+    [
+     1420,
+     568
+    ],
+    [
+     1410,
+     577
+    ],
+    [
+     1285,
+     550
+    ]
+   ],
+   "note": "not drawn: OSM's footway 245315661 (layer -1) from the underpass to the Gloria Fuertes entrance (node 2525344581), which is CRTM's 'RENFE' access"
+  },
+  {
+   "id": "mhall",
+   "name": "Metro hall over Line 7's tracks (free and paid sides)",
+   "level": "mhall",
+   "pieces": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "L7-far",
+   "name": "Line 7 platform (side, north-west)",
+   "level": "p7",
+   "line": "7",
+   "pieces": [
+    6
+   ],
+   "note": "its south-west end is hidden behind the Metro hall"
+  },
+  {
+   "id": "L7-near",
+   "name": "Line 7 platform (side, south-east)",
+   "level": "p7",
+   "line": "7",
+   "pieces": [
+    9,
+    8,
+    7
+   ],
+   "join_gap_px": 60
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "p7",
+   "pieces": [
+    6,
+    9
+   ],
+   "sides": [],
+   "note": "rails only: the strips built beside the rails miss the drawn platforms (the two rails read as one), so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mhall"
+   },
+   "note": "the long flight from the street hall down to the Metro hall"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "mhall"
+   },
+   "to": {
+    "floor": "L7-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "mhall"
+   },
+   "to": {
+    "floor": "L7-near"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mhall",
+    "px": [
+     1060,
+     852
+    ]
+   },
+   "to": {
+    "floor": "L7-near"
+   },
+   "note": "the tall shaft at the hall's west corner"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mhall",
+    "px": [
+     1127,
+     800
+    ]
+   },
+   "to": {
+    "floor": "L7-far"
+   },
+   "note": "the short shaft on the barrier line; its foot is hidden behind the hall"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall",
+    "px": [
+     1255,
+     585
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     1262,
+     562
+    ]
+   },
+   "note": "the street hall's Cercanías side runs on into the underpass"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "underpass",
+    "px": [
+     1292,
+     546
+    ]
+   },
+   "to": {
+    "floor": "gloria",
+    "px": [
+     1296,
+     546
+    ]
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-via2",
+    "px": [
+     1165,
+     486
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     1237,
+     433
+    ]
+   },
+   "note": "pieces 10 and 11: the flight in the vía 2 platform's opening, down to the underpass"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-via2",
+    "px": [
+     1317,
+     528
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-island",
+    "px": [
+     1290,
+     440
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     1356,
+     381
+    ]
+   },
+   "note": "the flight in the island platform's opening (too small to be a piece), down under the tracks"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-island",
+    "px": [
+     1376,
+     470
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1166,
+     660
+    ]
+   }
+  },
+  {
+   "name": "Camino de Peñagrande",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1238,
+     650
+    ]
+   },
+   "note": "the thin flight labelled Accés"
+  },
+  {
+   "name": "RENFE",
+   "to": {
+    "floor": "gloria",
+    "px": [
+     1412,
+     571
+    ]
+   },
+   "note": "NOT DRAWN: CRTM's 'RENFE' access (level -1) is 5 m from OSM's Gloria Fuertes entrance, whose street steps (way 445381010) come down into the Renfe underpass"
+  }
+ ],
+ "authored_path": "scripts/authored/pitis.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pitis.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías platforms",
+   "m": -1.99
+  },
+  {
+   "id": "hall",
+   "name": "Street hall and Cercanías underpass",
+   "m": -7.7
+  },
+  {
+   "id": "mhall",
+   "name": "Metro hall over Line 7's tracks",
+   "m": -12.38
+  },
+  {
+   "id": "p7",
+   "name": "Line 7 platforms",
+   "m": -18.42
+  }
+ ],
+ "entrance_names": [
+  "Camino de Peñagrande",
+  "RENFE",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mhall) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   1.2
+  ],
+  [
+   "link 1 (mhall -> L7-far) start",
+   1.2
+  ],
+  [
+   "link 1 end",
+   1.1
+  ],
+  [
+   "link 2 (mhall -> L7-near) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   0.7
+  ],
+  [
+   "link 3 (mhall -> L7-near) start",
+   1.9
+  ],
+  [
+   "link 3 lift foot",
+   3.0
+  ],
+  [
+   "link 4 (mhall -> L7-far) start",
+   0.2
+  ],
+  [
+   "link 4 lift foot",
+   1.0
+  ],
+  [
+   "link 5 (hall -> underpass) start",
+   0.4
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (underpass -> gloria) start",
+   0.3
+  ],
+  [
+   "link 6 end",
+   0.4
+  ],
+  [
+   "link 7 (C-via2 -> underpass) start",
+   0.4
+  ],
+  [
+   "link 7 end",
+   0.1
+  ],
+  [
+   "link 8 (C-via2 -> underpass) start",
+   0.5
+  ],
+  [
+   "link 8 lift foot",
+   0.0
+  ],
+  [
+   "link 9 (C-island -> underpass) start",
+   1.0
+  ],
+  [
+   "link 9 end",
+   0.1
+  ],
+  [
+   "link 10 (C-island -> underpass) start",
+   0.6
+  ],
+  [
+   "link 10 lift foot",
+   0.0
+  ],
+  [
+   "entrance Ascensor",
+   0.3
+  ],
+  [
+   "entrance Camino de Peñagrande",
+   0.6
+  ],
+  [
+   "entrance RENFE",
+   0.6
+  ]
+ ]
+}

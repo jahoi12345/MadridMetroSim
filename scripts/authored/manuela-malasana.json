@@ -1,0 +1,168 @@
+{
+ "station": "manuela-malasana",
+ "drawing_config": "scripts/drawings/manuela-malasana.json",
+ "note": "Authored from Albert's 2D drawing 'Manuela Malasaña' (2024); no 3D model. Line 12 (MetroSur) with two side platforms; one vestibule over their west end: the unpaid hall (piece 0) with the Plaza del Sol stairs (piece 4) and the street lift at its north-west, the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (north: piece 5, south: piece 6), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "real_depths": {
+  "hall": {
+   "m": -5.0,
+   "source": "Depth validation 2026-11: -6.90 m rescaled to -5.00 m. Line 12 platforms 10 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: the street lift (top to the hall) is drawn 82.5 px, 6.9 m at 12.0 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.21x the plan scale)"
+  },
+  "plat": {
+   "m": -10.0,
+   "source": "Depth validation 2026-11: -13.60 m rescaled to -10.00 m. Line 12 platforms 10 m below the street: Comunidad de Madrid, La Línea 12 (Metrosur), 'Diferencia cota calle-andén' (comunidad.madrid/node/73079). Before: From the drawing, not published: both platform lift shafts are drawn 80-80.5 px, 6.7 m below the hall at 12.0 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Loranca, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "pieces": [
+    2
+   ],
+   "note": "drawn from beside the north shaft (its west end) to the east tunnel mouth: 116 m"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Hospital de Móstoles, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "note": "the drawn platform's top face (piece 3: its edge lines v = 0.385 u + 170.9 and + 190.2 px, and the wider landing at the foot of stair 6), run on west from its drawn west end to the foot of the south lift shaft: stair 6 is drawn in front of the platform's west end, and the shaft, standing level with the north one at the north platform's west end, shows where it really ends.",
+   "px": [
+    [
+     266,
+     273.4
+    ],
+    [
+     830,
+     490.8
+    ],
+    [
+     817.4,
+     504.2
+    ],
+    [
+     368,
+     331.5
+    ],
+    [
+     350,
+     347
+    ],
+    [
+     344,
+     353
+    ],
+    [
+     312,
+     341
+    ],
+    [
+     312,
+     310.0
+    ],
+    [
+     253.4,
+     287.5
+    ]
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    2,
+    3
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 5,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 6,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     308,
+     160
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "north shaft at the paid hall's east edge, to the north platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     263,
+     212
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "south shaft at the paid hall's south edge, to the south platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Plaza del Sol",
+   "to": {
+    "floor": "hall",
+    "px": [
+     158,
+     152
+    ]
+   },
+   "note": "piece 4, into the unpaid hall's west end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     167,
+     150
+    ]
+   },
+   "note": "the street lift at the unpaid hall's back edge"
+  }
+ ]
+}

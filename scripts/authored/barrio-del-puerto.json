@@ -1,0 +1,140 @@
+{
+ "station": "barrio-del-puerto",
+ "drawing_config": "scripts/drawings/barrio-del-puerto.json",
+ "note": "Authored from Albert's 2D drawing 'Barrio del Puerto' (2026); no 3D model. Line 7 (MetroEste, 7b) with two side platforms under one vestibule at the west end. The vestibule (unpaid pieces 0 and 2, paid piece 1 past the barriers) has a void over the tracks; one flight (piece 7) goes down from the paid hall's east corner to the north platform and one (piece 9) from its south edge to the south platform. Street: the Avda. España stairs (piece 8) and the north-west street lift into the unpaid hall. Lifts from the hall to each platform. Depths: no published figure; set from the drawing's lifts at its fitted depth scale (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -7.8,
+   "source": "From the drawing, not published: the north-west street lift (top to the hall) is drawn 94 px, 7.8 m at 12.0 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.27x the plan scale; Albert usually stretches ~2.08x)"
+  },
+  "plat": {
+   "m": -15.3,
+   "source": "From the drawing, not published: the front shaft from the hall to the south platform is drawn 90 px, 7.5 m below the hall at 12.0 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north; towards Hospital del Henares)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    3
+   ],
+   "note": "only its part east of the hall is drawn; the part under the hall is hidden"
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south; towards Estadio Metropolitano)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    4,
+    5,
+    6
+   ],
+   "join_gap_px": 60,
+   "note": "three visible parts (under the hall's front edge, beside the front shaft, east of stair 9), joined across the gaps where the shaft and stair 9 are drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines too close together to be split, so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     340,
+     130
+    ]
+   },
+   "to": {
+    "floor": "L7-S"
+   },
+   "note": "front shaft, hall to the south platform (placed at the shaft's centre: its drawn bottom is its front corner)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     409,
+     102
+    ]
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "back shaft at the paid hall's north edge, hall to the north platform. Its foot is hidden, and the platform's part under the hall is not drawn, so the lift is placed ~3 m east of the drawn shaft, where the visible platform begins"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. España",
+   "to": {
+    "floor": "hall",
+    "px": [
+     256,
+     182
+    ]
+   },
+   "note": "piece 8, from the unpaid hall's south-west corner"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     292,
+     138
+    ]
+   },
+   "note": "the north-west street lift"
+  }
+ ]
+}

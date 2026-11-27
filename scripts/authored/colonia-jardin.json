@@ -1,0 +1,38 @@
+{
+ "station": "colonia-jardin",
+ "drawing_config": "scripts/drawings/colonia-jardin.json",
+ "note": "Authored from Albert's 2D drawing (Colonia Jardín 2021); no 3D model. Depths remapped from the drawing with one ASSUMED anchor (line 10 at -22 m; see the drawing config). Vestibule at the top with the three street accesses (west stair, street lift, Sedano stub at the east corner). One pink flight drops from the opening in the vestibule to the intermediate level, which also holds the Metro Ligero terminus: two tracks (ML2 purple, north; ML3 red, south) in a pit between two side platforms joined at their east end, beyond the lift shaft and gates. Two dark flights drop from the intermediate level to line 10: the west one to the north platform, the east one over the track to the south platform. Two lifts drop from the vestibule (behind gates) to the line 10 platforms, one to the intermediate level.",
+ "floors": [
+  {"id": "hall", "name": "Vestibule", "level": "hall", "pieces": [0, 1, 2]},
+  {"id": "mid", "name": "Intermediate vestibule (Metro side)", "level": "ml", "pieces": [4, 6]},
+  {"id": "ML2", "name": "Metro Ligero platform (side, north: ML2)", "level": "ml", "line": "ML2", "pieces": [3],
+   "clip_px": [[100, 250], [296, 250], [296, 352], [140, 310], [100, 299]]},
+  {"id": "ML3", "name": "Metro Ligero platform (side, south: ML3) and the platforms' east end", "level": "ml", "line": "ML3", "pieces": [3],
+   "clip_px": [[100, 299], [140, 310], [296, 352], [296, 250], [340, 250], [340, 400], [100, 400]]},
+  {"id": "L10-N", "name": "Line 10 platform (side, north: towards Tres Olivos)", "level": "l10", "line": "10", "pieces": [9, 8, 5]},
+  {"id": "L10-S", "name": "Line 10 platform (side, south: towards Puerta del Sur)", "level": "l10", "line": "10", "pieces": [11, 10, 7]}
+ ],
+ "platform_sets": [
+  {"line": "10", "level": "l10", "pieces": [9, 11], "sides": [], "note": "rails only (for the 3D page): the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "from": {"floor": "hall", "px": [503, 268]}, "to": {"floor": "mid", "px": [443, 357]},
+   "note": "the pink flight (piece 14, its top piece 13 seen through the opening): the Comunidad de Madrid describes it as one escalator flight below the vestibule"},
+  {"kind": "stairs", "from": {"floor": "mid", "px": [428, 383]}, "to": {"floor": "L10-N", "px": [468, 413]},
+   "note": "dark flight (not a piece) down to line 10's north platform"},
+  {"kind": "stairs", "from": {"floor": "mid", "px": [500, 380]}, "to": {"floor": "L10-S", "px": [560, 440]},
+   "note": "dark flight (not a piece) over the track down to line 10's south platform"},
+  {"kind": "passage", "from": {"floor": "ML3", "px": [312, 366]}, "to": {"floor": "mid", "px": [352, 376]}, "width": 4,
+   "note": "level passage through the gates behind the lift shaft, between the Metro Ligero platforms' east end and the Metro side"},
+  {"kind": "passage", "from": {"floor": "ML2", "px": [288, 346]}, "to": {"floor": "ML3", "px": [304, 353]}, "width": 3,
+   "note": "the two Metro Ligero side platforms are one floor joined round the end of the track pit"},
+  {"kind": "lift", "from": {"floor": "hall", "px": [347, 292]}, "to": {"floor": "mid"}, "note": "west lift, vestibule to the Metro Ligero level"},
+  {"kind": "lift", "from": {"floor": "hall", "px": [515, 266]}, "to": {"floor": "L10-N"}, "note": "vestibule (behind the gates) to line 10's north platform"},
+  {"kind": "lift", "from": {"floor": "hall", "px": [602, 274]}, "to": {"floor": "L10-S"}, "note": "vestibule (behind the east gates) to line 10's south platform"}
+ ],
+ "entrances": [
+  {"name": "Crta. Carabanchel - Aravaca", "to": {"floor": "hall", "px": [362, 282]}},
+  {"name": "Ascensor", "kind": "lift", "to": {"floor": "hall", "px": [562, 262]}},
+  {"name": "Sedano", "to": {"floor": "hall", "px": [604, 262]}}
+ ]
+}

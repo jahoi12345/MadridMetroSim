@@ -1,0 +1,487 @@
+{
+ "station": "cruz-del-rayo",
+ "drawing_config": "scripts/drawings/cruz-del-rayo.json",
+ "note": "Authored from Albert's 2D drawing 'Cruz del Rayo' (2024; no 3D model). North points up-left. Two side platforms with a vestibule beyond each end, laid out as at Pío XII and Concha Espina: at each end two Accés flights (both sides of Príncipe de Vergara) down to a vestibule with the gates, flights with landings (one landing at the north end, two at the south) down to a corridor crossing over the tracks beyond the platform ends, and from its two ends a flight along the track to each platform's end. No lift is drawn or listed (CRTM: not step-free). The few steps between the vestibule pieces (north-east Accés landing, south-east Accés landing, flight 23) are modelled level. Depths from the drawing (rails and stair slopes), no published figure: platforms -29.7 m.",
+ "floors": [
+  {
+   "id": "hallN",
+   "name": "Sánchez Pacheco vestibule (north)",
+   "level": "hallN",
+   "pieces": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "landN",
+   "name": "Landing between the north flights",
+   "level": "landN",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "ringN",
+   "name": "North corridor over the tracks",
+   "level": "ringN",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "hallS",
+   "name": "Príncipe de Vergara vestibule (south)",
+   "level": "hallS",
+   "pieces": [
+    9,
+    10,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "landS1",
+   "name": "Upper landing of the south flights",
+   "level": "landS1",
+   "pieces": [
+    11
+   ]
+  },
+  {
+   "id": "landS2",
+   "name": "Lower landing of the south flights",
+   "level": "landS2",
+   "pieces": [
+    13
+   ]
+  },
+  {
+   "id": "ringS",
+   "name": "South corridor over the tracks",
+   "level": "ringS",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, east)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, west)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    7
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2.5 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors. Piece 6 is the far (east) platform, Sentido Puerta de Arganda; piece 7 the near (west) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hallN"
+   },
+   "to": {
+    "floor": "landN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "landN"
+   },
+   "to": {
+    "floor": "ringN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "ringN"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "hallS"
+   },
+   "to": {
+    "floor": "landS1"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "landS1"
+   },
+   "to": {
+    "floor": "landS2"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "landS2"
+   },
+   "to": {
+    "floor": "ringS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "ringS"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Príncipe de Vergara, pares",
+   "crtm": [
+    15.3,
+    -220.34
+   ],
+   "to": {
+    "floor": "hallN",
+    "px": [
+     219,
+     104
+    ]
+   },
+   "note": "north-east Accés, flight 15; its foot"
+  },
+  {
+   "name": "Príncipe de Vergara, impares",
+   "crtm": [
+    -10.79,
+    -222.95
+   ],
+   "to": {
+    "floor": "hallN",
+    "px": [
+     127,
+     211
+    ]
+   },
+   "note": "north-west Accés, flight 16; its foot"
+  },
+  {
+   "name": "Príncipe de Vergara, pares",
+   "crtm": [
+    -14.89,
+    127.99
+   ],
+   "to": {
+    "floor": "hallS",
+    "px": [
+     1869,
+     690
+    ]
+   },
+   "note": "south-east Accés, flight 22; its foot"
+  },
+  {
+   "name": "Príncipe de Vergara, impares",
+   "crtm": [
+    -40.44,
+    125.74
+   ],
+   "to": {
+    "floor": "hallS",
+    "px": [
+     1779,
+     792
+    ]
+   },
+   "note": "south-west Accés, flight 28; its foot"
+  }
+ ],
+ "authored_path": "scripts/authored/cruz-del-rayo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cruz_del_rayo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallN",
+   "name": "Sánchez Pacheco vestibule (north)",
+   "m": -4.23
+  },
+  {
+   "id": "landN",
+   "name": "Landing between the north flights",
+   "m": -12.07
+  },
+  {
+   "id": "ringN",
+   "name": "North corridor over the tracks",
+   "m": -21.3
+  },
+  {
+   "id": "hallS",
+   "name": "Príncipe de Vergara vestibule (south)",
+   "m": -3.98
+  },
+  {
+   "id": "landS1",
+   "name": "Upper landing of the south flights",
+   "m": -8.97
+  },
+  {
+   "id": "landS2",
+   "name": "Lower landing of the south flights",
+   "m": -15.6
+  },
+  {
+   "id": "ringS",
+   "name": "South corridor over the tracks",
+   "m": -22.04
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -29.7
+  }
+ ],
+ "entrance_names": [
+  "Príncipe de Vergara, pares",
+  "Príncipe de Vergara, impares",
+  "Príncipe de Vergara, impares",
+  "Príncipe de Vergara, pares"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallN -> landN) start",
+   1.4
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (landN -> ringN) start",
+   1.4
+  ],
+  [
+   "link 1 end",
+   1.5
+  ],
+  [
+   "link 2 (ringN -> L9-ARGANDA) start",
+   1.4
+  ],
+  [
+   "link 2 end",
+   0.9
+  ],
+  [
+   "link 3 (ringN -> L9-PACO) start",
+   0.8
+  ],
+  [
+   "link 3 end",
+   1.0
+  ],
+  [
+   "link 4 (hallS -> landS1) start",
+   0.9
+  ],
+  [
+   "link 4 end",
+   2.8
+  ],
+  [
+   "link 5 (landS1 -> landS2) start",
+   0.5
+  ],
+  [
+   "link 5 end",
+   1.1
+  ],
+  [
+   "link 6 (landS2 -> ringS) start",
+   1.3
+  ],
+  [
+   "link 6 end",
+   0.6
+  ],
+  [
+   "link 7 (ringS -> L9-ARGANDA) start",
+   0.7
+  ],
+  [
+   "link 7 end",
+   1.4
+  ],
+  [
+   "link 8 (ringS -> L9-PACO) start",
+   0.8
+  ],
+  [
+   "link 8 end",
+   1.3
+  ],
+  [
+   "entrance Príncipe de Vergara, pares",
+   0.4
+  ],
+  [
+   "entrance Príncipe de Vergara, impares",
+   0.3
+  ],
+  [
+   "entrance Príncipe de Vergara, pares",
+   0.4
+  ],
+  [
+   "entrance Príncipe de Vergara, impares",
+   0.6
+  ]
+ ]
+}

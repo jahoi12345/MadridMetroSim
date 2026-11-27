@@ -1,0 +1,463 @@
+{
+ "station": "pinar-de-chamartin",
+ "drawing_config": "scripts/drawings/pinar-de-chamartin.json",
+ "note": "Authored from Albert's 2D drawing (Pinar de Chamartín 2020); no 3D model. Lines 1 and 4 both terminate here side by side on one level, as three platforms: line 1's arrival side platform (north, front of the drawing), a shared central departure platform (line 1 on one face, line 4 on the other, so a cross-platform change) and line 4's arrival side platform (south). One hall above them, reached from the Arturo Soria stairs (via a landing) and the street lift; flights from the hall's west end drop to each platform's west end, and three lifts serve the platforms. Metro Ligero 1 is a level above the hall (two platforms either side of its track and an unused track), joined to the hall by two flights and two lifts. The yellow blocks across the hall are ticket gates (not modelled).",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Main hall (with the ticket gates)",
+   "level": "hall",
+   "pieces": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Arturo Soria stair landing",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L1-side",
+   "name": "Line 1 arrival platform (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "L1-central",
+   "name": "Central platform: line 1 face (departures)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L4-central",
+   "name": "Central platform: line 4 face (departures)",
+   "level": "plat",
+   "line": "4",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L4-side",
+   "name": "Line 4 arrival platform (side, south)",
+   "level": "plat",
+   "line": "4",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "ML1-N",
+   "name": "Metro Ligero 1 platform beside the ML1 track",
+   "level": "ml1",
+   "line": "ML1",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "ML1-S",
+   "name": "Metro Ligero 1 platform beside the unused track",
+   "level": "ml1",
+   "line": "ML1",
+   "pieces": [
+    1
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "Arturo Soria landing down to the hall's west end"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-side"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-central"
+   },
+   "note": "mostly hidden under the hall; its foot shows at the central platform's west end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     316,
+     291
+    ]
+   },
+   "to": {
+    "floor": "L4-side",
+    "px": [
+     326,
+     312
+    ]
+   },
+   "note": "small flight under the hall's front edge to line 4's side platform (too small to be a piece); partly hidden"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ML1-N",
+    "px": [
+     498,
+     129
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     456,
+     250
+    ]
+   },
+   "note": "pieces 11 and 14 (one flight, cut by the ML1 rail drawn across it): its top meets the ML1 platform's west end behind the lift shaft"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "ML1-S"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     277,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L1-side"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     342,
+     236
+    ]
+   },
+   "to": {
+    "floor": "L1-central"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     409,
+     211
+    ]
+   },
+   "to": {
+    "floor": "L4-side"
+   },
+   "note": "foot hidden under the hall"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "ML1-N",
+    "px": [
+     512,
+     129
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "ML1-S",
+    "px": [
+     565,
+     149
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Arturo Soria",
+   "to": {
+    "floor": "land",
+    "px": [
+     104,
+     170
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     228,
+     289
+    ]
+   }
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    9,
+    10,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "4",
+   "level": "plat",
+   "pieces": [
+    8,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "authored_path": "scripts/authored/pinar-de-chamartin.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pinar_de_chamartin.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "land",
+   "name": "Arturo Soria stair landing",
+   "m": -9.83
+  },
+  {
+   "id": "ml1",
+   "name": "Metro Ligero (ML1) platforms",
+   "m": -5.89
+  },
+  {
+   "id": "hall",
+   "name": "Main hall",
+   "m": -14.36
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 and 4 platforms",
+   "m": -22.3
+  }
+ ],
+ "entrance_names": [
+  "Arturo Soria",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (land -> hall) start",
+   4.8
+  ],
+  [
+   "link 0 end",
+   1.6
+  ],
+  [
+   "link 1 (hall -> L1-side) start",
+   2.5
+  ],
+  [
+   "link 1 end",
+   1.1
+  ],
+  [
+   "link 2 (hall -> L1-central) start",
+   2.3
+  ],
+  [
+   "link 2 end",
+   4.2
+  ],
+  [
+   "link 3 (hall -> L4-side) start",
+   1.5
+  ],
+  [
+   "link 3 end",
+   3.9
+  ],
+  [
+   "link 4 (ML1-N -> hall) start",
+   3.4
+  ],
+  [
+   "link 4 end",
+   0.4
+  ],
+  [
+   "link 5 (ML1-S -> hall) start",
+   2.0
+  ],
+  [
+   "link 5 end",
+   1.1
+  ],
+  [
+   "link 6 (hall -> L1-side) start",
+   1.4
+  ],
+  [
+   "link 6 lift foot",
+   1.0
+  ],
+  [
+   "link 7 (hall -> L1-central) start",
+   1.4
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "link 8 (hall -> L4-side) start",
+   3.0
+  ],
+  [
+   "link 8 lift foot",
+   0.0
+  ],
+  [
+   "link 9 (ML1-N -> hall) start",
+   1.6
+  ],
+  [
+   "link 9 lift foot",
+   2.2
+  ],
+  [
+   "link 10 (ML1-S -> hall) start",
+   1.9
+  ],
+  [
+   "link 10 lift foot",
+   5.0
+  ],
+  [
+   "entrance Arturo Soria",
+   0.9
+  ],
+  [
+   "entrance Ascensor",
+   0.2
+  ]
+ ]
+}

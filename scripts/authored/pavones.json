@@ -1,0 +1,180 @@
+{
+ "station": "pavones",
+ "drawing_config": "scripts/drawings/pavones.json",
+ "note": "Authored from Albert's 2D drawing 'Pavones' (2024; no 3D model). North points up. Two side platforms under a vestibule that spans the tracks at mid-platform: the unpaid hall north of the tracks with the Hacienda de Pavones Accés (two flights) and the thin Terminal Autobuses Accés, the gates, and the paid hall over the tracks, with a flight down to the north platform's east half and two flights down to the south platform (one each way). Lifts: CRTM's street Ascensor is placed at its own point (4.9 m from the top of drawn shaft 9) and lands on the walkway over the tracks; shaft 9 goes on down to the south platform and shaft 2 from the paid hall down to the north platform. Not modelled: drawn shaft 1, a lift from the street beside the Hacienda Accés down to the north platform's west end (labelled Accés, but CRTM lists no lift there), and flight 12 by the gates, whose levels are unclear.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    0,
+    2,
+    3
+   ],
+   "note_join": "piece 3 is the unpaid hall beside the gates, cut off by the thin Accés flight drawn in front; the gates join it to the paid hall, piece 2"
+  },
+  {
+   "id": "hall-hidden",
+   "name": "Vestibule walkway behind shaft 9",
+   "level": "hall",
+   "px": [
+    [
+     408,
+     255
+    ],
+    [
+     440,
+     255
+    ],
+    [
+     440,
+     271
+    ],
+    [
+     408,
+     271
+    ]
+   ],
+   "note": "the west end of the walkway over the tracks, hidden by shaft 9 drawn in front, where flight 14 starts; outlined by hand to overlap the drawn walkway"
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, north)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    1,
+    5,
+    6
+   ],
+   "note_join": "one platform, cut by the vestibule drawn in front"
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, south)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4,
+    7,
+    8,
+    9
+   ],
+   "note_join": "one platform, cut by the vestibule, flights 14 and 15 and shaft 9 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors, as at the other Line 9 stations"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "hall-hidden"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     426,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L9-PACO"
+   },
+   "note": "shaft 9, from the walkway over the tracks down to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     552,
+     184
+    ]
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   },
+   "note": "shaft 2, from the paid hall's east arm down to the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Hacienda de Pavones, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     357,
+     133
+    ]
+   },
+   "note": "north-west Accés, flights 10 and 11; the foot of 11"
+  },
+  {
+   "name": "Terminal Autobuses",
+   "to": {
+    "floor": "hall",
+    "px": [
+     366,
+     216
+    ]
+   },
+   "note": "the thin Accés flight beside the gates; its foot"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     426,
+     262
+    ]
+   },
+   "note": "street lift at CRTM's point, landing on the walkway over the tracks where drawn shaft 9 stands (4.9 m away)"
+  }
+ ]
+}

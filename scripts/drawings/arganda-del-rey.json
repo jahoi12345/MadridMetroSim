@@ -1,0 +1,134 @@
+{
+ "station_file": "scripts/drawings/arganda-del-rey.station.json",
+ "station_file_note": "frontend/lab/arganda-del-rey.json with its Line 9 tracks densified and extended to the terminus end (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/arganda_del_rey.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   486,
+   155,
+   528,
+   197
+  ],
+  [
+   34,
+   407,
+   56,
+   430
+  ]
+ ],
+ "blank_note": "9b line badges beside the arrow and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -51.12,
+    -100.55
+   ],
+   "px": [
+    521.6,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the island's middle along the direction the drawing shows as vertical, at its mid pixel. It pins the view's yaw near 110 deg, solved from the drawn track direction (0.933, -0.359) and the island's drawn north-west end edge (0.651, 0.759), which crosses the track at right angles (tilt then 42 deg)."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -23.15,
+    -143.37
+   ],
+   "px": [
+    240.2,
+    0
+   ],
+   "note": "not an entrance: the island's drawn north-north-west end (middle of its end edge), on the centre line between CRTM's two tracks, 57.5 m from CRTM's platform points, for a 115 m platform (Comunidad de Madrid: the extension's platforms are 115 m long and 9 m wide; at that length the drawn island is 10 m wide)."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -4.05,
+    -29.97
+   ],
+   "px": [
+    803.0,
+    0
+   ],
+   "note": "not an entrance: the island's drawn south-south-east end, where the tracks end and the passage to the hall begins, 57.5 m the other way"
+  }
+ ],
+ "entrances_note": "North points down-left. One Accés (CRTM 'Pº de la Estación', step-free), at street level at the hall's far end. Not a fit point. The terminus has one track in service (the east face of the island, drawn purple); the west track is drawn white, 'via sense servei habitual'.",
+ "street_px": {
+  "entrance": "Pº de la Estación",
+  "crtm": [
+   0,
+   0
+  ],
+  "y_px": 70.1,
+  "note": "set from the rails: the street level that puts the platform level, 1.05 m above the fitted rail, at its fitted depth (crtm [0,0] at v 70.1)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall (street level)",
+   "fixed_m": 0.0,
+   "source": "street level: CRTM's vestibule NIVEL 0, the Accés level with the street"
+  },
+  "land": {
+   "name": "Landing between the flights",
+   "fixed_m": -4.85,
+   "source": "from the drawing: the two flights at 30 deg (free fit with the lift)"
+  },
+  "plat": {
+   "name": "Line 9 platform and passage",
+   "track": "9",
+   "fixed_m": -10.03,
+   "source": "from the drawing: the two flights at 30 deg and the lift's 73 px drop"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-1": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    917,
+    940
+   ],
+   "top_px": 95,
+   "bottom_px": 168,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 10,
+   "note": "the hall's lift down to the passage beyond the platform's end: its front-left edge meets the hall floor at v 95 and the passage at v 168; weighted 10 so the depth scale follows it with the levels fixed by hand"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 4,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 5,
+   "top": "land",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No published depth (Comunidad de Madrid calls it 'semienterrada' and also 'subterránea'; CRTM: platform NIVEL -1). From the drawing alone, self-consistent: the hall's two flights both run at 30 deg with the hall-to-passage lift's 73 px, giving a landing 4.85 m and the platform 10.0 m below the street hall. Depth scale 7.3 px per m, 1.29x the plan scale. The levels are fixed (fixed_m) at the free fit's values, shifted so the hall is at street level."
+}

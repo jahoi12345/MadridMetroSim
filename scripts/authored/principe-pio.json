@@ -1,0 +1,433 @@
+{
+  "station": "principe-pio",
+  "drawing_config": "scripts/drawings/principe-pio.json",
+  "note": "Authored from Albert's 2D drawing (no 3D model of Príncipe Pío). Hall and bus depths from the CRTM Plan de Intercambiadores (2009), p. 390; the Line 6/10 platform depth is placed between the two bus levels by the drawing.",
+  "floors": [
+    {
+      "id": "cercanias",
+      "name": "Cercanías terminal platforms and concourse",
+      "level": "upper",
+      "line": "C",
+      "pieces": [
+        0
+      ]
+    },
+    {
+      "id": "cercanias_low",
+      "name": "Cercanías through platform (towards Atocha)",
+      "level": "cerc_low",
+      "line": "C",
+      "pieces": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "hall3",
+      "name": "North-east hall",
+      "level": "upper",
+      "pieces": [
+        3
+      ]
+    },
+    {
+      "id": "landing2",
+      "name": "Paseo del Rey landing",
+      "level": "upper",
+      "pieces": [
+        2
+      ]
+    },
+    {
+      "id": "hall5",
+      "name": "Metro connection hall",
+      "level": "hall5",
+      "pieces": [
+        5,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "join_gap_px": 70
+    },
+    {
+      "id": "hall18",
+      "name": "Ramal hall",
+      "level": "hall18",
+      "pieces": [
+        18,
+        20,
+        21
+      ],
+      "join_gap_px": 70
+    },
+    {
+      "id": "R-plat",
+      "name": "Ramal platform",
+      "level": "hall18",
+      "line": "R",
+      "pieces": [
+        22,
+        24
+      ]
+    },
+    {
+      "id": "L10-n",
+      "name": "Shared platform (north): Line 10 side",
+      "level": "plat",
+      "line": "10",
+      "pieces": [
+        15
+      ]
+    },
+    {
+      "id": "L6-n",
+      "name": "Shared platform (north): Line 6 side",
+      "level": "plat",
+      "line": "6",
+      "pieces": [
+        15
+      ]
+    },
+    {
+      "id": "L10-s",
+      "name": "Shared platform (south): Line 10 side",
+      "level": "plat",
+      "line": "10",
+      "pieces": [
+        19
+      ]
+    },
+    {
+      "id": "L6-s",
+      "name": "Shared platform (south): Line 6 side",
+      "level": "plat",
+      "line": "6",
+      "pieces": [
+        19
+      ]
+    },
+    {
+      "id": "bus1",
+      "name": "Bus station, level -1",
+      "level": "bus1",
+      "pieces": [
+        16
+      ]
+    },
+    {
+      "id": "bus2",
+      "name": "Bus station, level -2",
+      "level": "bus2",
+      "pieces": [
+        23,
+        26,
+        28
+      ]
+    }
+  ],
+  "links": [
+    {
+      "kind": "stairs",
+      "piece": 32,
+      "from": {
+        "floor": "cercanias"
+      },
+      "to": {
+        "floor": "hall5"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 31,
+      "from": {
+        "floor": "hall3"
+      },
+      "to": {
+        "floor": "hall5"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 38,
+      "from": {
+        "floor": "hall5"
+      },
+      "to": {
+        "floor": "hall18"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 40,
+      "from": {
+        "floor": "hall5"
+      },
+      "to": {
+        "floor": "L6-n"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 41,
+      "from": {
+        "floor": "hall5"
+      },
+      "to": {
+        "floor": "L6-s"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 37,
+      "from": {
+        "floor": "hall5"
+      },
+      "to": {
+        "floor": "L6-s"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "hall18",
+        "px": [
+          1130,
+          1050
+        ]
+      },
+      "to": {
+        "floor": "L6-s",
+        "px": [
+          1180,
+          1105
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on: Ramal hall down to the west end of the platforms"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "landing2",
+        "px": [
+          2070,
+          580
+        ]
+      },
+      "to": {
+        "floor": "hall3",
+        "px": [
+          1975,
+          700
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "bus1",
+        "px": [
+          300,
+          935
+        ]
+      },
+      "to": {
+        "floor": "bus2",
+        "px": [
+          237,
+          1008
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "bus1",
+        "px": [
+          660,
+          1040
+        ]
+      },
+      "to": {
+        "floor": "bus2",
+        "px": [
+          600,
+          1113
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "bus1",
+        "px": [
+          640,
+          975
+        ]
+      },
+      "to": {
+        "floor": "hall18",
+        "px": [
+          860,
+          990
+        ]
+      },
+      "width": 4,
+      "note": "bus station to the Ramal hall: a ramp (CRTM p. 390 mentions a 6.5% ramp between the connection halls); my reading of the drawing"
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "hall18",
+        "px": [
+          900,
+          990
+        ]
+      },
+      "to": {
+        "floor": "R-plat",
+        "px": [
+          930,
+          1010
+        ]
+      },
+      "width": 3,
+      "note": "through the ticket barriers onto the Ramal platform"
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "hall5",
+        "px": [
+          1885,
+          739
+        ]
+      },
+      "to": {
+        "floor": "L6-s"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 30,
+      "from": {
+        "floor": "cercanias"
+      },
+      "to": {
+        "floor": "cercanias_low"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "cercanias",
+        "px": [
+          1400,
+          600
+        ]
+      },
+      "to": {
+        "floor": "cercanias_low",
+        "px": [
+          1362,
+          692
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on"
+    },
+    {
+      "kind": "stairs",
+      "piece": 35,
+      "from": {
+        "floor": "hall5"
+      },
+      "to": {
+        "floor": "cercanias_low"
+      }
+    }
+  ],
+  "entrances": [
+    {
+      "name": "Centro Comercial",
+      "crtm": [
+        -60.38,
+        -33.5
+      ],
+      "to": {
+        "floor": "bus1",
+        "px": [
+          395,
+          898
+        ]
+      }
+    },
+    {
+      "name": "Ascensor",
+      "kind": "lift",
+      "crtm": [
+        -3.78,
+        22.56
+      ],
+      "to": {
+        "floor": "bus1",
+        "px": [
+          692,
+          985
+        ]
+      }
+    },
+    {
+      "name": "Ascensor",
+      "kind": "lift",
+      "crtm": [
+        17.52,
+        29.11
+      ],
+      "to": {
+        "floor": "hall18",
+        "px": [
+          870,
+          980
+        ]
+      }
+    },
+    {
+      "name": "Arcadas",
+      "to": {
+        "floor": "hall5",
+        "px": [
+          1190,
+          795
+        ]
+      }
+    },
+    {
+      "name": "Paseo del Rey, impares",
+      "crtm": [
+        173.58,
+        -29.52
+      ],
+      "to": {
+        "floor": "landing2",
+        "px": [
+          2085,
+          560
+        ]
+      }
+    }
+  ]
+}

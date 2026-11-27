@@ -1,0 +1,155 @@
+{
+ "station_file": "frontend/lab/rivas-futura.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/rivas_futura.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   31,
+   91,
+   53,
+   113
+  ],
+  [
+   751,
+   100,
+   793,
+   142
+  ],
+  [
+   882,
+   352,
+   904,
+   374
+  ]
+ ],
+ "blank_note": "9b line badges beside the arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -33.45,
+    28.05
+   ],
+   "px": [
+    663.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the south-west platform's middle along the direction the drawing shows as vertical, at its mid pixel. It pins the view's yaw near 36 deg, solved from the drawn track direction (0.927, 0.375) and the platforms' drawn end edges (and the lift shafts' square tops), which cross the track at right angles (tilt about 42-48 deg). A straight track leaves the yaw otherwise free."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -32.77,
+    -56.82
+   ],
+   "px": [
+    503.8,
+    0
+   ],
+   "note": "not an entrance: the south-west platform's drawn north-north-west end (at the hall's front lift and escalator), placed 57.5 m from CRTM's platform points along the track, for a 115 m platform (Comunidad de Madrid / es.wikipedia: Line 9's platforms are 115 m). With the other end it sets the plan scale, 3.2 px per m; at that scale the drawn hall lands on OSM's station building (along 5-69 m from CRTM's points) and OSM's 'Marie Curie' entrance node at the hall's gates."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    13.35,
+    48.52
+   ],
+   "px": [
+    823.2,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn south-south-east end, 57.5 m the other way"
+  }
+ ],
+ "street_px": {
+  "entrance": "Concepción Arenal",
+  "crtm": [
+   -33.42,
+   -23.79
+  ],
+  "y_px": 238,
+  "note": "the plaza and hall at street level; crtm is the plan point under the front lift shaft's edge (iterated from its foot on the platform, u 565 v 298); its top meets the hall floor at v 238"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "plaza": {
+   "name": "Plaza (street level)",
+   "fixed_m": 0.0,
+   "source": "street level (CRTM: vestibule NIVEL 0; the Accés open onto the plaza)"
+  },
+  "hall": {
+   "name": "Hall over the tracks",
+   "fixed_m": 0.0,
+   "source": "street level (CRTM: vestibule NIVEL 0; the Accés open onto the plaza)"
+  },
+  "lower": {
+   "name": "Lower level (west public space and car park, platform level)",
+   "fixed_m": -13.53,
+   "source": "as drawn: the exterior lift's shaft (plaza edge v 166 to its foot v 227) and the big exterior flight (piece 9, at 30 deg) put the west lower area at the platforms' drawn level; the architects (Landínez + Rey) describe a two-level podium whose lower level holds the platforms and a public space with its own car park"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "source": "free fit: the front lift (60 px) and both hall-to-platform flights at 30 deg"
+  }
+ },
+ "crtm_levels": {
+  "0": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    564,
+    588
+   ],
+   "top_px": 238,
+   "bottom_px": 298,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "the hall's front shaft, down to the south-west platform"
+  },
+  {
+   "x_px": [
+    623,
+    647
+   ],
+   "top_px": 170,
+   "bottom_px": 230,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "the hall's back shaft, down to the north-east platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up-left. CRTM lists three entrances, all on vestibule 425 (one hall): Concepción Arenal (stairs; 'C/ Concepción Arenal 1, esquina Avda. Aurelio Álvarez'), Marie Curie (stairs; 'Frente C/ Marie Curie esquina C/ Concepción Arenal', Wikipedia: entry only) and Ascensor exterior (lift; 'nivel parking'). The station (architects Landínez + Rey, 2008) is a two-level podium in the slope: a single hall and a plaza at the upper level, the platforms and a west public space with a car park at the lower level, joined by an exterior flight and escalator (drawn pieces 9 and 11 = OSM steps 664094087, 27 m) and an exterior lift (OSM elevator 1347295178 at (-77, -88), the 'nivel parking' lift). OSM's station building (way 719397715) matches the drawn hall at this fit: its entrance node (6753599029, entrance=main, named 'Marie Curie') is 7 m from the drawn gates and its south-south-east face 4 m from the hall's end. CRTM's Marie Curie and Ascensor exterior points are WRONG for the doors: both carry the postal address 'Calle Marie Curie 5' and sit at that address on Calle Marie Curie, 150-230 m south-west of the station across Avenida de Aurelio Álvarez (24 m apart, on the street's sidewalk), not at anything built for the station; the real doors are the exterior flight/escalator and the exterior lift above, where network.EXIT_COORDS puts these two exits. Concepción Arenal's point is on the avenue's bridge over the tracks, the station's south end. None of the entrances is a fit point.",
+ "depth_note": "No published depth (CRTM: hall NIVEL 0, platforms NIVEL -2). From the drawing alone, self-consistent: the two hall-to-platform flights both run at 30 deg with the front lift's 60 px, putting the platforms 13.5 m below the hall (4.44 px per m, 1.38x the plan scale). The plan scale (3.2 px per m) comes from 115 m platforms and is CONFIRMED by OSM (2026-11-11 check): the drawn tracks come out 4.4 m apart (centre to centre; half the scale would give an impossible 2.2 m), the hall's gates sit 7 m from OSM's station-building entrance and its far end 4 m from the building's, and the exterior flight (piece 9) runs 23 m at 30 deg against OSM's 27 m steps in the same place and direction (27 deg for a 13.5 m rise). The drawn lifts and gates look large for that scale, but Albert draws shafts schematically. The drawn north-north-west deck runs about 45 m further than OSM's station area, so the exterior lift is placed at OSM's elevator, not the drawn shaft (which is 44 m further along the track). Doubt: OSM's other flight by the lift (steps 664094093) is only 12 m long, and the avenue's bridge over the tracks would sit better with a lower level about 7 m below the plaza; the drawing's reading (13.5 m) is kept."
+}

@@ -1,0 +1,139 @@
+{
+ "station_file": "scripts/drawings/duque-de-pastrana.station.json",
+ "station_file_note": "frontend/lab/duque-de-pastrana.json with each track given a vertex every 5 m (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/duque_de_pastrana.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   974,
+   188,
+   990,
+   204
+  ],
+  [
+   408,
+   229,
+   444,
+   266
+  ],
+  [
+   40,
+   516,
+   56,
+   532
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    -129.76,
+    54.05
+   ],
+   "px": [
+    485.55,
+    0
+   ]
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -173.6,
+    22.34
+   ],
+   "px": [
+    203.1,
+    0
+   ]
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    -59.22,
+    10.34
+   ],
+   "px": [
+    768.0,
+    0
+   ]
+  }
+ ],
+ "entrances_note": "Only control points are fitted: yaw 19.5 deg from the far platform's square west end (edges 40x-14 and 11x13 px: yaw 18.9-20.4, tilt 41-44 deg; the north arrow points up-left), and the near platform's drawn ends (u 203 and 768, without the landing bump at its east end) for a 115 m platform centred 3.65 m beyond CRTM's 'Sentido PACO DE LUCIA' point. The one way in, Mateo Inurria, is the flight labelled Accés (piece 6), its top at the left end.",
+ "street_px": {
+  "entrance": "Mateo Inurria",
+  "y_px": 95,
+  "note": "top of the flight labelled Accés (piece 6)",
+  "crtm": [
+   -14.11,
+   13.69
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule",
+   "fixed_m": -7.84
+  },
+  "land": {
+   "name": "Landing between the vestibule and the platforms",
+   "fixed_m": -11.79
+  },
+  "br": {
+   "name": "Bridge over the tracks",
+   "fixed_m": -12.91
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9",
+   "fixed_m": -20.13
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 8,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "land",
+   "bottom": "br"
+  },
+  {
+   "comp": 10,
+   "top": "br",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No published depth found, and no lifts. The flights alone do not fix the depth scale here (a free fit collapses it), so it is ASSUMED at 7.8 px/m, 1.43x the plan scale, the mean of the four Line 9 drawings of this batch that do fix it (Mirasierra 1.47, Paco de Lucía 1.41, Herrera Oria 1.37, Barrio del Pilar 1.48); at that scale each flight at 30 degrees gives the vestibule -7.8 m, the landing -11.8 m, the bridge -12.9 m and the platforms -20.1 m, and the two routes down (flight 8, and flights 9 and 10) agree to 0.1 m. street_px.crtm is the plan point under the drawn top of the Accés flight that puts the street level consistent with the rails at these heights."
+}

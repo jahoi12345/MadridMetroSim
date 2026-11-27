@@ -1,0 +1,38 @@
+{
+  "station_file": "frontend/lab/arguelles.json",
+  "model": "frontend/lab/models/arguelles.gltf",
+  "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+  "placement": {
+    "scale": 1.0,
+    "rotation_deg": 0.54,
+    "offset": [
+      29.13,
+      17.61
+    ],
+    "street_y": 6.5,
+    "source": "scripts/station_model_fit.py: model rails on CRTM tracks, median {'3': 1.1, '4': 15.6, '6': 1.6} m"
+  },
+  "track_lines": {
+    "867d6f": "6",
+    "faad00": "3",
+    "9f2f00": "4"
+  },
+  "depth_anchors": [
+    {
+      "model_y": -3.0,
+      "m": -9.5,
+      "source": "Line 4 platforms: the model as is (9.5 m; Metro's 1944 card for Argüelles IV gives 'Cota roja 10.46', rails, i.e. about 9.4 m to the platform)"
+    },
+    {
+      "model_y": -18.5,
+      "m": -16.5,
+      "source": "Line 6 mezzanine (the lifts' -25 m stop): moved up with Line 6 by 8.5 m; the levels between it and Line 4 are compressed"
+    },
+    {
+      "model_y": -28.5,
+      "m": -26.5,
+      "source": "Line 6 platforms: 26 m below the street (was 35 m in the model). Comunidad de Madrid, 'Línea 6 Príncipe Pío-Moncloa' works brochure (1995; comunidad.madrid/docs/assets/2019/06/03/15_comprimido.pdf, linked from node/73059; scanned, OCR'd): Argüelles station between PK 2+500 and 2+617, the Moncloa interchange from PK 2+993 with 'nivel de vía (cota 639)', design limits 'Pendiente máxima: 4%' and 'Acuerdo vertical de Kv mínimo: 2.000'. From Moncloa's rails the line can fall at most about 11.8 m in the 376 m to Argüelles, so Argüelles' rails are at or above about 627 m; Metro's 1944 cards for Argüelles' Line 3 and 4 put the street at 658.5-658.7 m, so the Line 6 platforms are at most about 30 m deep (the model had 35 m). The brochure also has sand 'sobre la clave (con un espesor de 10 a 20 m)' over the 8.05 m-high cavern. COAM Urbanismo no. 33 (c.1998) pp. 48-55, chart 'Desnivel calle andenes en estaciones de la línea 6' (labels legible at a 6x render) gives 26 m, which fits; used."
+    }
+  ],
+  "depth_anchors_note": "Depth validation 2026-11, third pass: Line 6 and its mezzanine move up 8.5 m together (the cavern keeps its shape); Lines 3 and 4 and the halls above Line 4 are unchanged."
+}

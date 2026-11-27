@@ -1,0 +1,255 @@
+{
+ "station": "parque-europa",
+ "drawing_config": "scripts/drawings/parque-europa.json",
+ "note": "Authored from Albert's 2D drawing 'Parque Europa' (2024); no 3D model. Line 12 (MetroSur) with two side platforms; one vestibule over their east end: the unpaid hall (piece 1), reached by the street lift and by the Francia flights (piece 7 down to a landing, piece 0, then piece 8), and past the barriers the paid hall (piece 2) bridging the tracks. One flight from the paid hall down to each platform (north: piece 9, south: piece 10), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "landing": {
+   "m": -4.0,
+   "source": "Assumed: half the hall's depth (the two Francia flights are drawn alike)"
+  },
+  "hall": {
+   "m": -7.9,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 101.5 px, 7.9 m at 12.8 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.27x the plan scale)"
+  },
+  "plat": {
+   "m": -14.8,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 87.5 px, 6.9 m below the hall at 12.8 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "landing",
+   "name": "Landing between the Francia flights",
+   "level": "landing",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, paid hall and bridge over the tracks)",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Fuenlabrada Central, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     150.0,
+     451.5
+    ],
+    [
+     135.0,
+     435.5
+    ],
+    [
+     414.0,
+     328.5
+    ],
+    [
+     396.5,
+     303.0
+    ],
+    [
+     443.0,
+     284.5
+    ],
+    [
+     461.0,
+     303.5
+    ],
+    [
+     537.0,
+     281.5
+    ],
+    [
+     699.0,
+     218.5
+    ],
+    [
+     714.5,
+     234.0
+    ]
+   ],
+   "note": "the drawn platform's top face (piece 4: edge lines v = -0.3846 u + 490.1 and + 508.1 px, its west end edge, and the wider part at the foot of stair 9); its east end, hidden under the hall, is set level with the south platform's"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Hospital de Fuenlabrada, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     182,
+     490.5
+    ],
+    [
+     168,
+     474.5
+    ],
+    [
+     732,
+     257.5
+    ],
+    [
+     747.5,
+     273
+    ],
+    [
+     666,
+     304.0
+    ],
+    [
+     666,
+     334
+    ],
+    [
+     646,
+     338
+    ],
+    [
+     646,
+     311.5
+    ],
+    [
+     628,
+     318.5
+    ],
+    [
+     530,
+     356.5
+    ],
+    [
+     518.5,
+     369
+    ],
+    [
+     519.5,
+     373
+    ],
+    [
+     533.5,
+     389
+    ],
+    [
+     525,
+     393.5
+    ],
+    [
+     487,
+     407.5
+    ],
+    [
+     464,
+     381.5
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 6, 5 and 3: edge lines v = -0.3846 u + 540.9 and + 559.7 px, end edges, the landing at the foot of stair 10), filled where the hall, stair 10 and the front shaft are drawn in front; plus a small landing at the front shaft's foot, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "landing"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     656,
+     248
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south edge, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     585,
+     199
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Francia",
+   "to": {
+    "floor": "landing",
+    "px": [
+     818,
+     112
+    ]
+   },
+   "note": "piece 7, down to the landing (piece 0); piece 8 goes on down to the hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     641,
+     176
+    ]
+   },
+   "note": "the street lift at the unpaid hall's north edge"
+  }
+ ]
+}

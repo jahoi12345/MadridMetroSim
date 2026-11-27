@@ -1,0 +1,233 @@
+{
+ "station_file": "frontend/lab/leganes-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/leganes_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   167,
+   185,
+   91
+  ]
+ },
+ "blank": [
+  [
+   972,
+   698,
+   991,
+   719
+  ],
+  [
+   1690,
+   919,
+   1711,
+   939
+  ],
+  [
+   749,
+   632,
+   790,
+   670
+  ],
+  [
+   1134,
+   543,
+   1185,
+   575
+  ],
+  [
+   1200,
+   526,
+   1230,
+   554
+  ],
+  [
+   1277,
+   713,
+   1331,
+   765
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers",
+ "entrances_px": [
+  {
+   "name": "west platform, north end",
+   "crtm": [
+    -27.06,
+    8.88
+   ],
+   "px": [
+    1085.35,
+    0
+   ],
+   "note": "not an entrance: the west (front) platform's drawn north end, on its centre line 3.65 m west of CRTM's ANDEN 1 track, for a 115 m platform (MetroSur platforms are 115 m, Comunidad de Madrid). Its position along the track is a least-squares fit of the drawn platform ends against the three street accesses (Avda. del Cobre flight, Virgen del Camino flight, east street lift; they then sit within 0.7-3.7 m): 42.6 m NNE of a platform centred on CRTM's platform point"
+  },
+  {
+   "name": "west platform, south end",
+   "crtm": [
+    -85.13,
+    108.12
+   ],
+   "px": [
+    1642.85,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn south end, 115 m on along CRTM's track"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    -127.06,
+    9.05
+   ],
+   "px": [
+    1085.35,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m from the platform's north end along the direction the drawing shows as vertical (yaw 89.9 deg, solved from the rails against the platform ends' cross edges, tilt 35.7 deg). The pair pins the yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    72.94,
+    8.71
+   ],
+   "px": [
+    1085.35,
+    0
+   ],
+   "note": "the other yaw control"
+  }
+ ],
+ "entrances_note": "North points left (the drawing's arrow). The Metro is drawn below the Cercanías (C-5), whose platforms are at grade. The flight labelled Accés into the upper vestibule's west end (piece 16) is Avda. del Cobre; the flight (piece 12) and tall lift labelled Accés beside the east Cercanías platform are Virgen del Camino and the Ascensor, down into the underpass under the Cercanías, which the drawing hides. Two platform-end control points and two yaw controls pin the view; only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 350,
+  "note": "front corner of the east street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías platforms (at grade)"
+  },
+  "upper": {
+   "name": "Upper vestibule and the Renfe connection (underpass level)"
+  },
+  "hall": {
+   "name": "Metro hall over the platforms"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "upper",
+  "-2": "hall",
+  "-3": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1264,
+    1283
+   ],
+   "top_px": 350,
+   "bottom_px": 410,
+   "top": "street",
+   "bottom": "upper",
+   "weight": 0,
+   "note": "east street lift (Ascensor) down to the hidden underpass, 60 px. Unweighted: tied to CRTM's lift position"
+  },
+  {
+   "x_px": [
+    1183,
+    1200
+   ],
+   "top_px": 497,
+   "bottom_px": 555,
+   "top": "cerc",
+   "bottom": "upper",
+   "weight": 1,
+   "note": "Renfe lift from the Renfe gates (piece 3) up to the west Cercanías platform: drawn in two parts, its foot at 555 px and the platform's surface where its head stands at 497 px, 58 px"
+  },
+  {
+   "x_px": [
+    1307,
+    1329
+   ],
+   "top_px": 638.75,
+   "bottom_px": 718.1,
+   "top": "upper",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "lift from the upper vestibule's south-east arm down to the Metro hall's unpaid part (piece 7), front corner of its top face to its foot, 79.4 px"
+  },
+  {
+   "x_px": [
+    1158,
+    1179
+   ],
+   "top_px": 714.75,
+   "bottom_px": 800,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: Metro paid hall to the west platform, 85.25 px"
+  },
+  {
+   "x_px": [
+    1218,
+    1239
+   ],
+   "top_px": 650,
+   "bottom_px": 688,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's east edge, to the east platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 17,
+   "top": "upper",
+   "bottom": "hall"
+  },
+  {
+   "comp": 18,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     1100,
+     456
+    ],
+    [
+     1158,
+     535
+    ]
+   ],
+   "top": "cerc",
+   "bottom": "upper",
+   "note": "pieces 14 and 15: one flight from the Renfe gates up through the opening in the west Cercanías platform"
+  }
+ ],
+ "stairs_note": "The street flights (pieces 16, 12) are left out of the placement fit (they tie to CRTM's street points); the free depth fit uses them",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -21.2,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/leganes-central.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

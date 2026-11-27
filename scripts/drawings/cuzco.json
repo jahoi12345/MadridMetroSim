@@ -1,0 +1,135 @@
+{
+ "station_file": "frontend/lab/cuzco.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuzco.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   856,
+   277,
+   893,
+   312
+  ],
+  [
+   1284,
+   258,
+   1302,
+   276
+  ],
+  [
+   51,
+   702,
+   69,
+   720
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Paseo Castellana, pares",
+   "px": [
+    1068,
+    98
+   ],
+   "note": "top of flight 5, the Accés up and left of the hall; at OSM's node 2937870467 (CRTM's point is 17 m east)",
+   "crtm": [
+    3.5,
+    5.8
+   ]
+  },
+  {
+   "name": "Paseo Castellana, impares",
+   "px": [
+    1203,
+    252
+   ],
+   "note": "top of flight 6, the Accés down and right of the hall; at OSM's node 2937870466 (CRTM's point is 10 m north)",
+   "crtm": [
+    -43.4,
+    4.7
+   ]
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    37.05,
+    27.59
+   ],
+   "px": [
+    1068,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the pares Accés in the plan direction the view draws straight down the page (yaw 123 deg). The straight track and two Accés left the tilt free (the free fit ran to 83 deg, a plan view); Albert draws the station's corridors square to the track, and the drawn angle between them (track 1 : -0.384, corridors 1 : 1.16-1.27) gives a 42-44 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "North points down and left (the drawing's arrow; its 'a Tres Olivos' label is at the other end). The platforms are north of the vestibule. Two Accés from one vestibule at the south end, one each side of the Castellana: the east one (pares) up and left. OSM's doors fit the drawing (within 4 px across the view) better than CRTM's points (pares 17 m off: 49-72 px), so the graph uses OSM's; both are within the 40 m match. A yaw control (below) fixes the view.",
+ "street_px": {
+  "entrance": "Paseo Castellana, pares",
+  "crtm": [
+   3.5,
+   5.8
+  ],
+  "y_px": 98,
+  "note": "top of flight 5"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "land": {
+   "name": "Landing over the tracks"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 5,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 6,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 7,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "land",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/cuzco.json (real_depths): platforms 22 m below the street from the COAM Urbanismo no. 33 Line 10 chart; the drawing only places the pieces.",
+ "floors": {},
+ "exits": []
+}

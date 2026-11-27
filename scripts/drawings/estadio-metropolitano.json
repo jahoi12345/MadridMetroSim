@@ -1,0 +1,167 @@
+{
+ "station_file": "frontend/lab/estadio-metropolitano.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estadio_metropolitano.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   102,
+   0
+  ]
+ },
+ "blank": [
+  [
+   280,
+   45,
+   294,
+   59
+  ],
+  [
+   247,
+   543,
+   281,
+   577
+  ],
+  [
+   287,
+   543,
+   321,
+   577
+  ],
+  [
+   1071,
+   702,
+   1085,
+   716
+  ],
+  [
+   800,
+   0,
+   1300,
+   440
+  ],
+  [
+   690,
+   440,
+   1300,
+   760
+  ]
+ ],
+ "blank_note": "line badges (orange 7 and 7b) beside the tunnel arrows and under the title; and, for the view fit only, Line 7's rails south-east of the central platform's middle and all of 7B's: CRTM's Line 7 tracks stop at its platform points and its 7B tracks run 24.6 m to the south-west of them, where the drawing has 7B about 12 m away, so only Line 7's north-west rails (and the stub beyond the vestibule) are fitted",
+ "entrances_px": [
+  {
+   "name": "Estadio Metropolitano",
+   "px": [
+    262,
+    190
+   ]
+  },
+  {
+   "name": "control point: central platform, south-east end",
+   "crtm": [
+    55.8,
+    41.0
+   ],
+   "px": [
+    1033,
+    560
+   ],
+   "note": "not an entrance. Line 7's straight track leaves the view's tilt and its scale along the track free, and the fit jumped between solutions (tilt 15-86 degrees). This places the drawn south-east end of the central platform 155 m along CRTM's Line 7 track from the Estadio Metropolitano entrance (at the vestibule's open west side), 5 m to its south-west. 155 m was chosen because it gives the view (yaw 358 degrees, tilt 40 degrees) in which the drawing's right angles (tracks against the station box's south-east end and the gate line) come out square in plan; longer distances flip the fit to a low tilt with a 150 m vestibule. Only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up. The vestibule's open west side (Accés) is the Estadio Metropolitano entrance (CRTM and OSM, 5 m apart); the corridor running south-west from the vestibule ends at the flight Albert marks exit only (Accés, només sortida, piece 10), which is CRTM's and OSM's Estocolmo. CRTM's and OSM's street lift (Ascensor) beside Estocolmo is not drawn. Estocolmo and the lift are left out of the view fit: the drawing shortens that corridor (OSM's tunnel footway way 456238773 runs about 110 m from the vestibule to Estocolmo).",
+ "street_px": {
+  "entrance": "Estadio Metropolitano",
+  "y_px": 190,
+  "note": "the vestibule's open west side; this only sets the zero of the drawn heights, which place the pieces in plan. Real depths are assumed (assumed_depths)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 and 7B platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    624,
+    655
+   ],
+   "top_px": 167,
+   "bottom_px": 235,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift to the north-east side platform"
+  },
+  {
+   "x_px": [
+    496,
+    527
+   ],
+   "top_px": 248,
+   "bottom_px": 316,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift to the central platform"
+  },
+  {
+   "x_px": [
+    429,
+    460
+   ],
+   "top_px": 290,
+   "bottom_px": 358,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "lift to the south-west side platform; its foot is hidden behind flight 9, so unweighted"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "hall",
+   "m": -6.0,
+   "weight": 1,
+   "source": "ASSUMED, see assumed_depths_note: one storey under the street"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "plat": -12.06
+ },
+ "assumed_depths_note": "ASSUMED: no published depth, and the drawing has no street-level reference (no lift or flight reaches the street except the exit-only Estocolmo flight, drawn cut short). The vestibule is put one storey under the street (-6 m: CRTM puts it at level -1 and the entrances at 0; OSM's Estocolmo lift is tagged level 0;-1, its corridors layer -1). The platforms keep the drawing's own height below it, 6.06 m (from the two lift shafts, weighted, and the three flights' slopes)."
+}

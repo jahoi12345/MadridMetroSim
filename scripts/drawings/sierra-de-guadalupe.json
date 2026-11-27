@@ -1,0 +1,160 @@
+{
+ "station_file": "frontend/lab/sierra-de-guadalupe.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vallecas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "drawing_note": "Albert's drawing 'Vallecas / Sierra de Guadalupe' shows the Cercanías station too; only the Metro part (and the interchange hall the street lift lands in) is modelled.",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   42,
+   212,
+   255
+  ]
+ },
+ "blank": [
+  [
+   790,
+   485,
+   830,
+   520
+  ],
+  [
+   380,
+   520,
+   400,
+   540
+  ],
+  [
+   800,
+   680,
+   820,
+   700
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Avda. de la Democracia - Arboleda",
+   "px": [
+    700,
+    598
+   ],
+   "note": "north Accés into the small Universidad vestibule (piece 7)"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -18.13,
+    -42.63
+   ],
+   "px": [
+    495,
+    0
+   ],
+   "note": "not an entrance: a control point, the Metro platforms' south (Valdecarros) end, drawn u 495, 45 m along CRTM's platform direction from a 90 m platform centred 25 m north of CRTM's platform points' midpoint"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -71.74,
+    -114.92
+   ],
+   "px": [
+    780,
+    0
+   ],
+   "note": "not an entrance: the platforms' north end, 45 m north of the same centre"
+  }
+ ],
+ "street_px": {
+  "entrance": "Avda. de la Democracia - Arboleda",
+  "y_px": 598,
+  "note": "top of the north Accés"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "rh": {
+   "name": "Interchange hall (Cercanías)",
+   "fixed_m": -2.0
+  },
+  "acc4": {
+   "name": "Avenida de la Democracia Accés landing",
+   "fixed_m": -2.0
+  },
+  "hall": {
+   "name": "Metro vestibule level: the unpaid corridor (piece 5) and the paid hall over the tracks (6)"
+  },
+  "uni": {
+   "name": "Universidad vestibule",
+   "fixed_m": -2.0
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    385,
+    405
+   ],
+   "top_px": 284,
+   "bottom_px": 396,
+   "top": "street",
+   "bottom": "rh",
+   "weight": 0,
+   "note": "the 'Ascensor exterior RENFE' street lift down to the interchange hall"
+  },
+  {
+   "x_px": [
+    495,
+    507
+   ],
+   "top_px": 362,
+   "bottom_px": 432,
+   "top": "rh",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "lift from the interchange hall down to the corridor"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 22,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 24,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 20,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 21,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/sierra-de-guadalupe.json (real_depths): platforms 14 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions (bar 'Vallecas Renfe'); the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points down-right. The view is fitted on the Metro rails, the Arboleda Accés (the small Universidad vestibule at the platforms' north end) and two platform-end controls, each listed 8 times so fit_view's robust loss doesn't drop them against the rails. Pinned-view scans found this placement (90 m platforms centred 25 m north of CRTM's platform points, yaw about 245°) with Arboleda 2 m off. Albert draws the corridor to the Cercanías interchange hall at a different scale from the Metro part: the Avenida de la Democracia Accés stays 22-56 m off at every placement. So it, the street lift and the Glorieta access are not fit points, and the graph starts them at CRTM's points.",
+ "levels_note": "Only the Metro flights (20, 21, 22, 24) and the rails are used in the level fit: the corridor, the Cercanías interchange hall and their lift are drawn at a different scale, and with them in, the fit put the hall below the platforms. The interchange hall, the Democracia Accés landing and the Universidad vestibule are held at -2.0 drawn metres (between street and vestibule), only to place them in plan; their real depths are in the authored file.",
+ "fit_tilt_deg": 30,
+ "fit_tilt_note": "Tilt held at Albert's usual 30° (station3d_drawing's optional fit_tilt_deg): the Metro part's fit points (the Arboleda Accés and two platform-end controls) lie nearly in line, which leaves yaw and tilt free; unheld, the fit ran to the 86° bound with the rails crosswise. Pinned scans at 25-35° all agree (Arboleda within 2.6 m, platform ends within 2 m at yaw about 245°)."
+}

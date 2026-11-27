@@ -1,0 +1,46 @@
+{
+  "station": "tribunal",
+  "drawing_config": "scripts/drawings/tribunal.json",
+  "note": "Authored from Albert's 'Tribunal (2021)' drawing, after the 2021 accessibility works (one street lift, two lifts from the Barceló hall down to a new distribution corridor, four lifts from there to the platforms). No 3D model exists.",
+  "floors": [
+    {"id": "hall", "name": "Barceló ticket hall", "level": "hall", "pieces": [0, 1, 2]},
+    {"id": "mezz", "name": "North corridor over Line 1", "level": "mezz", "pieces": [3, 4]},
+    {"id": "mezz_w", "name": "Landing over the tracks, top of the west platform stairs", "level": "mezz", "px": [[750, 186], [790, 168], [800, 182], [790, 202], [757, 206]]},
+    {"id": "south_hall", "name": "Fuencarral ticket hall", "level": "mezz", "pieces": [8, 7]},
+    {"id": "l1_west_corr", "name": "Passage from the west platform to its lift", "level": "l1", "pieces": [6], "clip_px": [[780, 262], [845, 255], [850, 302], [785, 310]]},
+    {"id": "l1_hook", "name": "Passage to the east platform's north end", "level": "l1", "pieces": [5], "clip_px": [[830, 212], [910, 212], [910, 242], [830, 242]]},
+    {"id": "passage", "name": "Passage under Line 1", "level": "lowa", "pieces": [9]},
+    {"id": "under_l1", "name": "Passage under Line 1 (hidden by the platforms)", "level": "lowa", "px": [[872, 322], [935, 303], [940, 333], [876, 350]]},
+    {"id": "dist", "name": "Lift distribution corridor", "level": "lowb", "pieces": [13, 11, 10]},
+    {"id": "l10_east", "name": "East end of the Line 10 south platform (lift and stairs from the distribution corridor)", "level": "l10", "pieces": [19]},
+    {"id": "landing", "name": "Landing on the way to Line 10", "level": "land", "pieces": [15]},
+    {"id": "deck", "name": "Footbridge over Line 10", "level": "deck", "pieces": [16, 18]}
+  ],
+  "platform_sets": [
+    {"line": "1", "level": "l1", "pieces": [5, 6, 12], "max_width": 5},
+    {"line": "10", "level": "l10", "pieces": [21, 23, 22, 20, 19, 17], "max_width": 7}
+  ],
+  "links": [
+    {"kind": "stairs", "from": {"floor": "hall", "px": [988, 68]}, "to": {"floor": "mezz", "px": [912, 152]}, "note": "pieces 24 and 25, one flight passing under the entrance walkway (piece 2)"},
+    {"kind": "stairs", "piece": 26, "from": {"floor": "mezz"}, "to": {"floor": "l1_hook"}},
+    {"kind": "stairs", "piece": 28, "from": {"floor": "mezz_w"}, "to": {"floor": "L1-high"}},
+    {"kind": "stairs", "piece": 30, "from": {"floor": "south_hall"}, "to": {"floor": "L1-low"}},
+    {"kind": "stairs", "from": {"floor": "L1-high", "px": [852, 267]}, "to": {"floor": "passage", "px": [867, 340]}, "note": "ASSUMED: hidden flight from the west platform down to the passage under the tracks (not drawn)"},
+    {"kind": "stairs", "from": {"floor": "L1-low", "px": [888, 262]}, "to": {"floor": "under_l1", "px": [901, 336]}, "note": "ASSUMED: hidden flight from the east platform down to the passage under the tracks (not drawn)"},
+    {"kind": "stairs", "piece": 31, "from": {"floor": "passage"}, "to": {"floor": "landing"}},
+    {"kind": "stairs", "piece": 33, "from": {"floor": "landing"}, "to": {"floor": "deck"}},
+    {"kind": "stairs", "piece": 35, "from": {"floor": "deck"}, "to": {"floor": "L10-high"}},
+    {"kind": "stairs", "piece": 36, "from": {"floor": "deck"}, "to": {"floor": "L10-low"}},
+    {"kind": "stairs", "piece": 34, "from": {"floor": "dist"}, "to": {"floor": "l10_east"}},
+    {"kind": "lift", "from": {"floor": "hall", "px": [1097, 118]}, "to": {"floor": "dist"}, "note": "the two distributor lifts"},
+    {"kind": "lift", "from": {"floor": "L1-low", "px": [927, 290]}, "to": {"floor": "under_l1"}},
+    {"kind": "lift", "from": {"floor": "l1_west_corr", "px": [784, 285]}, "to": {"floor": "passage"}},
+    {"kind": "lift", "from": {"floor": "dist", "px": [691, 395]}, "to": {"floor": "L10-high"}},
+    {"kind": "lift", "from": {"floor": "dist", "px": [763, 448]}, "to": {"floor": "l10_east"}}
+  ],
+  "entrances": [
+    {"name": "Fuencarral", "to": {"floor": "hall", "px": [975, 125]}},
+    {"name": "Tribunal de Cuentas", "to": {"floor": "south_hall", "px": [966, 315]}},
+    {"name": "Barceló - Ascensor", "kind": "lift", "to": {"floor": "hall", "px": [1001, 118]}}
+  ]
+}

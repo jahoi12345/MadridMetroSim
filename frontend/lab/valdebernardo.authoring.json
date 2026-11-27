@@ -1,0 +1,389 @@
+{
+ "station": "valdebernardo",
+ "drawing_config": "scripts/drawings/valdebernardo.json",
+ "note": "Authored from Albert's 2D drawing 'Valdebernardo' (2024; no 3D model). North points right. Two side platforms with a vestibule beyond each end. South: the Los Pinilla Accés (drawn cut short) to a landing, a short flight down to the vestibule with the gates, and a flight down to each platform's south end. North: the Raya Accés (two flights with a landing) and the street lift down to the unpaid hall, the gates, and a corridor crossing over the tracks with a flight and a lift down to each platform's north end. The street lift and the two platform lifts make the station step-free (CRTM: step-free by lift, north vestibule).",
+ "floors": [
+  {
+   "id": "landS",
+   "name": "Landing at the foot of the Los Pinilla Accés",
+   "level": "landS",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hallS",
+   "name": "South vestibule",
+   "level": "hallS",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landN",
+   "name": "Landing in the Raya Accés flights",
+   "level": "landN",
+   "pieces": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "hallN",
+   "name": "North vestibule and corridor over the tracks",
+   "level": "hallN",
+   "pieces": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, west)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3,
+    6
+   ],
+   "join_gap_px": 45,
+   "note_join": "piece 6 is the platform's north end, cut off by shaft 5 and the corridor drawn in front"
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, east)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4,
+    8
+   ],
+   "note_join": "piece 8 is the platform's north end, cut off by shaft 5 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3,
+    4,
+    6,
+    8
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors, as at the other Line 9 stations. Pieces 3 and 6 are the far (west) platform, Sentido Puerta de Arganda; pieces 4 and 8 the near (east) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "landS"
+   },
+   "to": {
+    "floor": "hallS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hallS"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hallS"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "landN"
+   },
+   "to": {
+    "floor": "hallN"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hallN",
+    "px": [
+     1013,
+     386
+    ]
+   },
+   "to": {
+    "floor": "L9-ARGANDA",
+    "px": [
+     925,
+     420
+    ]
+   },
+   "note": "one flight, drawn as pieces 14 and 16 (cut by the corridor drawn in front)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hallN"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallN",
+    "px": [
+     902,
+     352
+    ]
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   },
+   "note": "shaft 3, behind the corridor's west arm, down to the west platform's north end"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallN",
+    "px": [
+     844,
+     386
+    ]
+   },
+   "to": {
+    "floor": "L9-PACO"
+   },
+   "note": "shaft 5, from the corridor over the tracks down to the east platform's north end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Bulevar Indalecio Prieto - Los Pinilla",
+   "to": {
+    "floor": "landS",
+    "px": [
+     101,
+     41
+    ]
+   },
+   "note": "south Accés, drawn cut short; the landing beside its stub"
+  },
+  {
+   "name": "Bulevar Indalecio Prieto - Raya",
+   "to": {
+    "floor": "landN",
+    "px": [
+     1158,
+     462
+    ]
+   },
+   "note": "north Accés, flight 15; its foot"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hallN",
+    "px": [
+     1077,
+     413
+    ]
+   },
+   "note": "street lift, shaft 4; its foot in the unpaid hall"
+  }
+ ],
+ "authored_path": "scripts/authored/valdebernardo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdebernardo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "landS",
+   "name": "Landing at the top of the south vestibule's flight",
+   "m": -7.08
+  },
+  {
+   "id": "hallS",
+   "name": "South vestibule",
+   "m": -8.94
+  },
+  {
+   "id": "landN",
+   "name": "Landing in the north Accés flights",
+   "m": -5.09
+  },
+  {
+   "id": "hallN",
+   "name": "North vestibule and corridor over the tracks",
+   "m": -8.56
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -18.4
+  }
+ ],
+ "entrance_names": [
+  "Bulevar Indalecio Prieto - Raya",
+  "Ascensor",
+  "Bulevar Indalecio Prieto - Los Pinilla"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (landS -> hallS) start",
+   0.8
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (hallS -> L9-ARGANDA) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (hallS -> L9-PACO) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   1.2
+  ],
+  [
+   "link 3 (landN -> hallN) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.4
+  ],
+  [
+   "link 4 (hallN -> L9-ARGANDA) start",
+   0.6
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (hallN -> L9-PACO) start",
+   0.7
+  ],
+  [
+   "link 5 end",
+   1.2
+  ],
+  [
+   "link 6 (hallN -> L9-ARGANDA) start",
+   0.6
+  ],
+  [
+   "link 6 lift foot",
+   0.0
+  ],
+  [
+   "link 7 (hallN -> L9-PACO) start",
+   1.5
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "entrance Bulevar Indalecio Prieto - Los Pinilla",
+   0.5
+  ],
+  [
+   "entrance Bulevar Indalecio Prieto - Raya",
+   1.4
+  ],
+  [
+   "entrance Ascensor",
+   1.0
+  ]
+ ]
+}

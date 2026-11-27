@@ -1,0 +1,232 @@
+{
+ "station": "jarama",
+ "drawing_config": "scripts/drawings/jarama.json",
+ "note": "Authored from Albert's 2D drawing 'Jarama' (2026); no 3D model. Line 7 (MetroEste, 7b) with two side platforms; one vestibule over their south half: the unpaid hall (piece 0) with the Plaza de Guernica stairs and the street lift at its far end, the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (pieces 7 and 8), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -5.3,
+   "source": "From the drawing, not published: the street lift is drawn 79 px from its top to the hall, 5.3 m at the 14.8 depth px/m a free fit of the two platform flights at 30 degrees gives (2.3x the plan scale)"
+  },
+  "plat": {
+   "m": -11.6,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the west platform is drawn 93 px, 6.3 m below the hall at 14.8 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L7-E",
+   "name": "Line 7 platform (side, east; towards Hospital del Henares)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    2
+   ],
+   "note": "only its part beyond the hall is drawn; the rest is hidden under the hall"
+  },
+  {
+   "id": "L7-W",
+   "name": "Line 7 platform (side, west; towards Estadio Metropolitano)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    5,
+    4,
+    3
+   ],
+   "join_gap_px": 60,
+   "note": "visible parts joined across the gaps where its flight and the front shaft are drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-W"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     585,
+     208
+    ]
+   },
+   "to": {
+    "floor": "L7-W"
+   },
+   "note": "front shaft, paid hall to the west platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     505,
+     140
+    ]
+   },
+   "to": {
+    "floor": "L7-E"
+   },
+   "note": "back shaft at the paid hall's far edge, to the east platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Plaza de Guernica",
+   "to": {
+    "floor": "hall",
+    "px": [
+     745,
+     197
+    ]
+   },
+   "note": "piece 6, from the unpaid hall's south end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     751,
+     174
+    ]
+   },
+   "note": "the street lift beside the stairs"
+  }
+ ],
+ "authored_path": "scripts/authored/jarama.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/jarama.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -5.3
+  },
+  {
+   "id": "plat",
+   "name": "Line 7 platforms",
+   "m": -11.6
+  }
+ ],
+ "entrance_names": [
+  "Plaza de Guernica",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L7-E) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   1.4
+  ],
+  [
+   "link 1 (hall -> L7-W) start",
+   1.5
+  ],
+  [
+   "link 1 end",
+   1.5
+  ],
+  [
+   "link 2 (hall -> L7-W) start",
+   0.4
+  ],
+  [
+   "link 2 lift foot",
+   0.0
+  ],
+  [
+   "link 3 (hall -> L7-E) start",
+   1.9
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Plaza de Guernica",
+   0.5
+  ],
+  [
+   "entrance Ascensor",
+   0.5
+  ]
+ ]
+}

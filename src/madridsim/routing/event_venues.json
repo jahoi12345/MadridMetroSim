@@ -1,0 +1,26 @@
+{
+  "_about": "Big-event venues for routing/event_crowds.py: how big the crowd is and which stations take it. Venue keys are logger/events.VENUES. main: the stations most of the crowd uses (Metro station keys, or Cercanías station names); near: others within ~1 km. Capacities from Wikipedia (checked 2026-11-12); levels: major >= 30,000, moderate >= 10,000, light for trade fairs (spread over the day).",
+  "checked": "2026-11-12",
+  "rush": {
+    "in_before_min": 90, "in_after_min": 15,
+    "out_before_min": 10, "out_after_min": 60,
+    "day_in": ["09:00", "11:00"], "day_out": ["17:30", "20:00"]
+  },
+  "penalty_min": {
+    "major": {"main": 8, "near": 4, "through": 2},
+    "moderate": {"main": 4, "near": 2, "through": 1},
+    "light": {"main": 2, "near": 1, "through": 0}
+  },
+  "venues": {
+    "bernabeu": {"label": "Santiago Bernabéu", "capacity": 83186, "level": "major", "main": ["SANTIAGO BERNABEU"],
+                 "near": ["CUZCO", "NUEVOS MINISTERIOS", "CONCHA ESPINA", "COLOMBIA", "Madrid-Nuevos Ministerios"]},
+    "metropolitano": {"label": "Estadio Metropolitano", "capacity": 70692, "level": "major", "main": ["ESTADIO METROPOLITANO"], "near": ["LAS MUSAS"]},
+    "vallecas": {"label": "Portazgo", "capacity": 14708, "level": "moderate", "main": ["PORTAZGO"], "near": ["BUENOS AIRES", "NUEVA NUMANCIA"]},
+    "coliseum": {"label": "Los Espartales", "capacity": 16500, "level": "moderate", "main": ["LOS ESPARTALES"], "near": ["EL CASAR", "El Casar"]},
+    "butarque": {"label": "Julián Besteiro", "capacity": 12454, "level": "moderate", "main": ["JULIAN BESTEIRO"], "near": ["Zarzaquemada"]},
+    "movistar_arena": {"label": "Goya / O'Donnell", "capacity": 17453, "level": "moderate", "main": ["GOYA", "O DONNELL"],
+                       "near": ["MANUEL BECERRA", "LISTA", "PRINCIPE DE VERGARA"]},
+    "ifema": {"label": "Feria de Madrid", "capacity": null, "level": "light", "main": ["FERIA DE MADRID"], "near": ["CAMPO DE LAS NACIONES"]},
+    "ipm": {"label": "Feria de Madrid", "capacity": null, "level": "light", "main": ["FERIA DE MADRID"], "near": ["CAMPO DE LAS NACIONES"]}
+  }
+}

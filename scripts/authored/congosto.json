@@ -1,0 +1,36 @@
+{
+ "station": "congosto",
+ "drawing_config": "scripts/drawings/congosto.json",
+ "note": "Authored from Albert's 2D drawing 'Congosto' (2024; no 3D model). Two side platforms; one vestibule over their south-east half. Plaza de Congosto Accés: a flight, a landing and a short flight into the unpaid hall; Congosto Accés: one long flight; a street lift. Past the gates, two flights down to each platform and a lift to each.",
+ "real_depths": {
+  "plat": {"m": -11.0, "source": "Line 1 platforms 11 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart of 'desnivel entre calle y andenes' for the 1993-98 extensions, bar 'Congosto' (ends on the 11 m tick, about ±1 m). Drawing alone: -27.58 m"},
+  "l2": {"m": -2.55, "source": "Drawing fit -6.39 m scaled by 0.399, the factor that puts the platforms at the published depth."},
+  "hall": {"m": -5.88, "source": "Drawing fit -14.74 m scaled by 0.399. Agrees with the Comunidad de Madrid's project page (platform storey 3.88 m high under the vestibule, 1 m slab: vestibule floor about -6.1 m)."}
+ },
+ "floors": [
+  {"id": "l2", "name": "Plaza de Congosto Accés landing", "level": "l2", "pieces": [2]},
+  {"id": "hall", "name": "Vestibule", "level": "hall", "pieces": [4, 1],
+   "note_join": "4 is the unpaid hall with the Accés and the street lift, 1 the paid hall past the gates"},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, east)", "level": "plat", "line": "1", "pieces": [0, 5, 7, 9],
+   "note_join": "split by the flights and shafts drawn in front"},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west)", "level": "plat", "line": "1", "pieces": [3, 6, 8, 10],
+   "note_join": "split by the flights and shafts drawn in front"}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [0, 5, 7, 9, 3, 6, 8, 10], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 14, "from": {"floor": "l2"}, "to": {"floor": "hall"}},
+  {"kind": "stairs", "piece": 12, "from": {"floor": "hall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 13, "from": {"floor": "hall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 15, "from": {"floor": "hall"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 16, "from": {"floor": "hall"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "lift", "from": {"floor": "hall", "px": [571, 262]}, "to": {"floor": "L1-VALDECARROS"}, "note": "lift from the paid hall to the upper (Valdecarros) platform; its foot is hidden under the hall"},
+  {"kind": "lift", "from": {"floor": "hall", "px": [519, 305]}, "to": {"floor": "L1-PINAR"}, "note": "lift from the paid hall's front edge to the lower (Pinar) platform, placed over its drawn foot (519, 388)"}
+ ],
+ "entrances": [
+  {"name": "Plaza de Congosto", "to": {"floor": "l2", "px": [686, 208]}, "note": "flight 11; its foot on landing 2"},
+  {"name": "Congosto", "to": {"floor": "hall", "px": [717, 312]}, "note": "flight 17; its foot on hall 4"},
+  {"name": "Ascensor", "kind": "lift", "to": {"floor": "hall", "px": [638, 290]}, "note": "street lift at CRTM's point; its foot on hall 4"}
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "station_file": "scripts/drawings/bambu.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/bambu.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "fit_tracks_note": "OSM's Línea 1 ways (in the station file).",
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   175,
+   165,
+   215,
+   205
+  ],
+  [
+   30,
+   365,
+   50,
+   385
+  ],
+  [
+   685,
+   225,
+   705,
+   245
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "Bambú",
+   "px": [
+    735,
+    210
+   ],
+   "note": "the Accés: where its flight leaves the drawing (piece 2)"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    -60.98,
+    84.67
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south-west (Valdecarros) end, drawn u 160, 45 m along OSM's track from a 90 m platform centred 60 m SSW of the track point nearest the entrance"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -25.85,
+    1.81
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' north-east end, drawn u 610, 45 m from the same centre"
+  }
+ ],
+ "entrances_note": "North points up-right. One Accés at the north-east end with the street lift beside it, down a long unpaid corridor (piece 0) to the gates.",
+ "street_px": {
+  "entrance": "Bambú",
+  "crtm": [
+   0.1,
+   -2.0
+  ],
+  "y_px": 192,
+  "note": "top of the street lift's shaft, beside the Accés, taken at OSM's Bambú entrance node (the Accés itself runs off the drawing)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and corridor"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    664,
+    681
+   ],
+   "top_px": 192,
+   "bottom_px": 267,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift beside the Accés, to the corridor"
+  },
+  {
+   "x_px": [
+    553,
+    570
+   ],
+   "top_px": 152,
+   "bottom_px": 247,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift from the paid hall's front edge to the near (Valdecarros) platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth found (see the authored file).",
+ "floors": {},
+ "exits": [],
+ "fit_weight_note": "One Accés and a straight track: two platform-end controls (90 m platforms centred 60 m along OSM's track from the entrance, where they and the Accés agree within 0.3 m at yaw 330°, tilt 30°). Each point is listed 10 times so fit_view's robust loss doesn't drop them against the rails."
+}

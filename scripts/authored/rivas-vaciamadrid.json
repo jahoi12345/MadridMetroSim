@@ -1,0 +1,152 @@
+{
+ "station": "rivas-vaciamadrid",
+ "drawing_config": "scripts/drawings/rivas-vaciamadrid.json",
+ "note": "Authored from Albert's 2D drawing 'Rivas Vaciamadrid' (2024; no 3D model). North points up-right. Line 9's TFM section (9B). Two side platforms on a viaduct, 6.9 m above a hall at street level under it. From the hall a flight and a lift go up to the near (east-north-east) platform; a passage under the viaduct leads to the far side, where a flight runs up along the far platform and a lift rises to it. The underpass is hidden in the drawing (only its mouth beside the front lift shows) and drawn as a rectangle from the far flight's foot and the far shaft. No Renfe link is drawn (the Cercanías are not here). The view's yaw and scale are pinned by control points (115 m platforms centred on CRTM's points).",
+ "real_depths": {
+  "hall": {
+   "m": -0.5,
+   "source": "street level (CRTM: vestibule NIVEL 0, step-free entrance); -0.5 m so it is not counted as street (only the listed entrance is), as at El Bercial"
+  },
+  "plat": {
+   "m": 6.4,
+   "source": "from the drawing, 6.9 m above the hall (rails, front lift and the near flight agree)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall at street level under the viaduct (unpaid Accés and paid side, split by the gates)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "underpass",
+   "name": "Passage under the viaduct to the far side",
+   "level": "hall",
+   "px": [
+    [
+     437.6,
+     431.4
+    ],
+    [
+     319.9,
+     473.9
+    ],
+    [
+     221.8,
+     377.5
+    ],
+    [
+     339.4,
+     335.0
+    ]
+   ],
+   "note": "hidden in the drawing: a rectangle of ground under the viaduct (along the track 22-46 m from CRTM's points, from 17 m east of the tracks' middle to 16 m west), joining the hall (around and behind the front lift's shaft) to the far flight's foot and the far shaft"
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Arganda del Rey (side, east-north-east, near)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "L9-PUERTA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, west-south-west, far)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    0
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    0,
+    1
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as two lines about 4 m apart, too close for platform_sets to split, so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 6,
+   "from": {
+    "floor": "L9-ARGANDA"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L9-PUERTA",
+    "px": [
+     400,
+     261
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     328.8,
+     349.4
+    ]
+   },
+   "note": "the far flight: its top is drawn (piece 5, at the far platform's bulge), its lower part shows between the rails; the foot is placed one flight's run (12 m, as the near flight) down along the track, under the viaduct"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L9-ARGANDA",
+    "px": [
+     325,
+     388
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   },
+   "note": "front shaft, from the ground under the viaduct (the hall's part behind the shaft, hidden by it) up to the near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L9-PUERTA",
+    "px": [
+     257,
+     337
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   },
+   "note": "back shaft, standing on the far platform (its head drawn above it, its lower part hidden by the viaduct), down to the passage under the viaduct"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Wenceslao Garcia",
+   "to": {
+    "floor": "hall",
+    "px": [
+     385,
+     482
+    ]
+   },
+   "note": "the Accés, level from the street; CRTM's point is 38 m along the street to the south-south-east, joined by a level passage"
+  }
+ ]
+}

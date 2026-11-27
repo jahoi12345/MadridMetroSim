@@ -1,0 +1,532 @@
+{
+ "station": "manuel-becerra",
+ "drawing_config": "scripts/drawings/manuel-becerra.json",
+ "note": "Authored from Albert's 2D drawing (2020); no 3D model of Manuel Becerra. Both entrances come down to a free upper vestibule; stairs lead down to the ticket gates and the hall corridor, which goes west (a short flight) to the 1924 Line 2 vestibule over the tracks and east down two long flights and a cross passage to Line 6's three platforms. No lifts are drawn (CRTM: not step-free). No published depths: all depths are assumed: Albert's usual depth stretch for Line 6 and the halls, and the 1919-1944 era average (-9 m) for Line 2, which the drawing puts only ~1 m below the street.",
+ "floors": [
+  {
+   "id": "upper",
+   "name": "Upper vestibule (free area joining both entrances)",
+   "level": "upper",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Doctor Esquerdo entrance landing",
+   "level": "land",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Ticket hall (gates) and corridor",
+   "level": "hall",
+   "pieces": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "ring",
+   "name": "Line 2 vestibule over the tracks",
+   "level": "ring",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "c7",
+   "name": "Corridor to Line 6",
+   "level": "c7",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "m8",
+   "name": "Line 6 cross passage over the tracks",
+   "level": "m8",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "hall_w",
+   "name": "Hall corridor's west end (under the upper vestibule's bridge)",
+   "level": "hall",
+   "px": [
+    [
+     817,
+     120
+    ],
+    [
+     834,
+     120
+    ],
+    [
+     831,
+     132
+    ],
+    [
+     815,
+     132
+    ]
+   ]
+  },
+  {
+   "id": "L2-far",
+   "name": "Line 2 platform (side, far)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L2-near",
+   "name": "Line 2 platform (side, near)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L6-far",
+   "name": "Line 6 platform (side, far)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L6-mid",
+   "name": "Line 6 platform (between the tracks)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L6-near",
+   "name": "Line 6 platform (side, near)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    11
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "2",
+   "level": "l2",
+   "pieces": [
+    2,
+    5
+   ],
+   "max_width": 4,
+   "sides": [],
+   "note": "rails only: the strips built beside the rails sit several metres off the drawn platforms (L2) or stop short of the stair landings (L6), so the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    9,
+    10,
+    11
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the strips built beside the rails sit several metres off the drawn platforms (L2) or stop short of the stair landings (L6), so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "upper"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "upper"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ring",
+    "px": [
+     800,
+     99
+    ]
+   },
+   "to": {
+    "floor": "hall_w",
+    "px": [
+     820,
+     125
+    ]
+   },
+   "note": "stair piece 14; its foot is on a stub of the hall corridor that the extracted piece misses"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall_w",
+    "px": [
+     828,
+     126
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     853,
+     127
+    ]
+   },
+   "width": 4,
+   "note": "the corridor runs on under the upper vestibule's bridge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ring",
+    "px": [
+     636,
+     92
+    ]
+   },
+   "to": {
+    "floor": "L2-far",
+    "px": [
+     604,
+     124
+    ]
+   },
+   "note": "far platform up to the vestibule (not a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ring",
+    "px": [
+     630,
+     130
+    ]
+   },
+   "to": {
+    "floor": "L2-near",
+    "px": [
+     598,
+     155
+    ]
+   },
+   "note": "near platform up to the vestibule (not a piece)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "c7"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "c7"
+   },
+   "to": {
+    "floor": "m8"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "m8"
+   },
+   "to": {
+    "floor": "L6-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "m8"
+   },
+   "to": {
+    "floor": "L6-mid"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "m8"
+   },
+   "to": {
+    "floor": "L6-near"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "D. Ramón de la Cruz",
+   "to": {
+    "floor": "upper",
+    "px": [
+     938,
+     63
+    ]
+   }
+  },
+  {
+   "name": "Doctor Esquerdo",
+   "to": {
+    "floor": "land",
+    "px": [
+     822,
+     200
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/manuel-becerra.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_becerra.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "land",
+   "name": "Doctor Esquerdo entrance landing",
+   "m": -2.23
+  },
+  {
+   "id": "upper",
+   "name": "Upper vestibule (free area joining both entrances)",
+   "m": -4.04
+  },
+  {
+   "id": "hall",
+   "name": "Ticket hall (ticket gates) and corridor",
+   "m": -5.72
+  },
+  {
+   "id": "ring",
+   "name": "Line 2 vestibule over the tracks",
+   "m": -5.5
+  },
+  {
+   "id": "l2",
+   "name": "Line 2 platforms",
+   "m": -9.0
+  },
+  {
+   "id": "c7",
+   "name": "Corridor to Line 6",
+   "m": -13.55
+  },
+  {
+   "id": "m8",
+   "name": "Line 6 cross passage over the tracks",
+   "m": -20.88
+  },
+  {
+   "id": "l6",
+   "name": "Line 6 platforms",
+   "m": -25.4
+  }
+ ],
+ "entrance_names": [
+  "D. Ramón de la Cruz",
+  "Doctor Esquerdo"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (land -> upper) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (upper -> hall) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   1.0
+  ],
+  [
+   "link 2 (ring -> hall_w) start",
+   0.6
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (hall_w -> hall) start",
+   0.4
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (ring -> L2-far) start",
+   1.2
+  ],
+  [
+   "link 4 end",
+   0.7
+  ],
+  [
+   "link 5 (ring -> L2-near) start",
+   0.7
+  ],
+  [
+   "link 5 end",
+   0.9
+  ],
+  [
+   "link 6 (hall -> c7) start",
+   1.3
+  ],
+  [
+   "link 6 end",
+   1.2
+  ],
+  [
+   "link 7 (c7 -> m8) start",
+   1.9
+  ],
+  [
+   "link 7 end",
+   1.7
+  ],
+  [
+   "link 8 (m8 -> L6-far) start",
+   1.6
+  ],
+  [
+   "link 8 end",
+   1.6
+  ],
+  [
+   "link 9 (m8 -> L6-mid) start",
+   1.4
+  ],
+  [
+   "link 9 end",
+   1.8
+  ],
+  [
+   "link 10 (m8 -> L6-near) start",
+   1.3
+  ],
+  [
+   "link 10 end",
+   1.3
+  ],
+  [
+   "entrance D. Ramón de la Cruz",
+   0.1
+  ],
+  [
+   "entrance Doctor Esquerdo",
+   0.1
+  ]
+ ]
+}

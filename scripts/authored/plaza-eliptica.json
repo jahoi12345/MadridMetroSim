@@ -1,0 +1,412 @@
+{
+  "station": "plaza-eliptica",
+  "drawing_config": "scripts/drawings/plaza-eliptica.json",
+  "note": "Authored from Albert's 2D drawing (no 3D model). Depths: the drawing at an assumed uniform vertical scale (see the drawing config); the CRTM book gives this interchange's level numbers but no elevations.",
+  "floors": [
+    {
+      "id": "upper",
+      "name": "Marcelo Usera entrance passage",
+      "level": "upper",
+      "pieces": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hall6",
+      "name": "Line 6 hall (Marcelo Usera)",
+      "level": "hall6",
+      "pieces": [
+        10,
+        11,
+        16
+      ]
+    },
+    {
+      "id": "tunnel",
+      "name": "Line 6 - Line 11 passage",
+      "level": "tunnel",
+      "pieces": [
+        17,
+        21,
+        22,
+        24
+      ],
+      "join_gap_px": 50
+    },
+    {
+      "id": "l11hall",
+      "name": "Line 11 hall (Vía Lusitana)",
+      "level": "l11hall",
+      "pieces": [
+        18,
+        23
+      ]
+    },
+    {
+      "id": "hall3",
+      "name": "Interchange Metro hall",
+      "level": "hall3",
+      "pieces": [
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "bus1",
+      "name": "Bus station, level -1 (bays 1-10)",
+      "level": "bus1",
+      "pieces": [
+        0
+      ]
+    },
+    {
+      "id": "bus2",
+      "name": "Bus station, level -2 (bays 11-20)",
+      "level": "bus2",
+      "pieces": [
+        1
+      ]
+    },
+    {
+      "id": "L6-n",
+      "name": "Line 6 north side platform",
+      "level": "plat6",
+      "line": "6",
+      "pieces": [
+        15,
+        12
+      ],
+      "join_gap_px": 60
+    },
+    {
+      "id": "L6-c",
+      "name": "Line 6 centre platform",
+      "level": "plat6",
+      "line": "6",
+      "pieces": [
+        13
+      ]
+    },
+    {
+      "id": "L6-s",
+      "name": "Line 6 south side platform",
+      "level": "plat6",
+      "line": "6",
+      "pieces": [
+        19
+      ]
+    },
+    {
+      "id": "L11-n",
+      "name": "Line 11 north platform",
+      "level": "plat11",
+      "line": "11",
+      "pieces": [
+        6
+      ]
+    },
+    {
+      "id": "L11-s",
+      "name": "Line 11 south platform",
+      "level": "plat11",
+      "line": "11",
+      "pieces": [
+        9,
+        14,
+        20
+      ],
+      "join_gap_px": 50
+    },
+    {
+      "id": "l11low",
+      "name": "Line 11 lower passage (to the Plaza Elíptica lift)",
+      "level": "plat11",
+      "pieces": [
+        25
+      ]
+    }
+  ],
+  "links": [
+    {
+      "kind": "stairs",
+      "piece": 34,
+      "from": {
+        "floor": "upper"
+      },
+      "to": {
+        "floor": "hall6"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 36,
+      "from": {
+        "floor": "hall6"
+      },
+      "to": {
+        "floor": "tunnel"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "tunnel",
+        "px": [
+          1290,
+          412
+        ]
+      },
+      "to": {
+        "floor": "l11hall",
+        "px": [
+          1330,
+          398
+        ]
+      },
+      "width": 3,
+      "note": "my reading: the passage meets the Line 11 hall"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "l11hall",
+        "px": [
+          1330,
+          385
+        ]
+      },
+      "to": {
+        "floor": "hall3",
+        "px": [
+          1355,
+          375
+        ]
+      },
+      "width": 3,
+      "note": "my reading: Line 11 hall into the interchange hall"
+    },
+    {
+      "kind": "stairs",
+      "piece": 30,
+      "from": {
+        "floor": "bus2"
+      },
+      "to": {
+        "floor": "hall3"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 28,
+      "from": {
+        "floor": "bus1"
+      },
+      "to": {
+        "floor": "bus2"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "hall6",
+        "px": [
+          813,
+          352
+        ]
+      },
+      "to": {
+        "floor": "L6-n",
+        "px": [
+          767,
+          390
+        ]
+      },
+      "width": 2.5,
+      "note": "first of the three parallel stairs under the Line 6 hall"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "hall6",
+        "px": [
+          802,
+          373
+        ]
+      },
+      "to": {
+        "floor": "L6-c",
+        "px": [
+          753,
+          412
+        ]
+      },
+      "width": 2.5,
+      "note": "second parallel stair"
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "hall6",
+        "px": [
+          790,
+          395
+        ]
+      },
+      "to": {
+        "floor": "L6-s",
+        "px": [
+          742,
+          437
+        ]
+      },
+      "width": 2.5,
+      "note": "third parallel stair"
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "hall6",
+        "px": [
+          856,
+          314
+        ]
+      },
+      "to": {
+        "floor": "L6-s"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 35,
+      "from": {
+        "floor": "hall3"
+      },
+      "to": {
+        "floor": "L11-s"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 37,
+      "from": {
+        "floor": "L11-s"
+      },
+      "to": {
+        "floor": "l11low"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "hall3",
+        "px": [
+          1540,
+          330
+        ]
+      },
+      "to": {
+        "floor": "L11-n",
+        "px": [
+          1625,
+          322
+        ]
+      },
+      "width": 2.5,
+      "note": "UNCERTAIN: the north platform's way up is hidden under the hall; assumed a stair from the hall's east end to the platform's west end"
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "hall3",
+        "px": [
+          1609,
+          305
+        ]
+      },
+      "to": {
+        "floor": "line:11"
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "l11hall",
+        "px": [
+          1410,
+          386
+        ]
+      },
+      "to": {
+        "floor": "l11low"
+      }
+    }
+  ],
+  "entrances": [
+    {
+      "name": "Marcelo Usera, impares",
+      "to": {
+        "floor": "upper",
+        "px": [
+          632,
+          295
+        ]
+      }
+    },
+    {
+      "name": "Marcelo Usera - Ascensor",
+      "kind": "lift",
+      "to": {
+        "floor": "hall6",
+        "px": [
+          745,
+          318
+        ]
+      }
+    },
+    {
+      "name": "Plaza Elíptica",
+      "to": {
+        "floor": "tunnel",
+        "px": [
+          1205,
+          420
+        ]
+      }
+    },
+    {
+      "name": "Plaza Elíptica - Ascensor",
+      "kind": "lift",
+      "to": {
+        "floor": "l11hall",
+        "px": [
+          1333,
+          396
+        ]
+      }
+    },
+    {
+      "name": "Acceso intercambiador",
+      "kind": "lift",
+      "to": {
+        "floor": "bus2",
+        "px": [
+          1436,
+          186
+        ]
+      }
+    },
+    {
+      "name": "Avda. Oporto, pares",
+      "to": {
+        "floor": "hall3",
+        "px": [
+          1495,
+          372
+        ]
+      }
+    }
+  ]
+}

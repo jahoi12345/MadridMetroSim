@@ -1,0 +1,730 @@
+{
+ "station": "gran-via",
+ "drawing_config": "scripts/drawings/gran-via.json",
+ "note": "Authored from Albert's combined 'Gran Vía / Sol (2021)' drawing (his Gran Vía-only drawing is the 1970-2018 layout); only Gran Vía's part, ending at the Cercanías vestibule at the Gran Vía end of the passage to Sol. No 3D model exists.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Ticket hall",
+   "level": "hall",
+   "pieces": [
+    41,
+    44,
+    43,
+    38,
+    46
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine",
+   "level": "mezz",
+   "pieces": [
+    53,
+    55,
+    57,
+    49
+   ]
+  },
+  {
+   "id": "cercanias_hall",
+   "name": "Cercanías vestibule (passage to Sol)",
+   "level": "mezz",
+   "pieces": [
+    52,
+    47,
+    51
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "l1",
+   "pieces": [
+    59,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    70,
+    71,
+    73
+   ],
+   "max_width": 5
+  },
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    74,
+    75,
+    76,
+    77
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     505,
+     640
+    ]
+   },
+   "to": {
+    "floor": "mezz",
+    "px": [
+     470,
+     715
+    ]
+   },
+   "width": 3,
+   "note": "drawn side-on"
+  },
+  {
+   "kind": "stairs",
+   "piece": 109,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "line:1"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 105,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "line:1"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 108,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "line:1"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 112,
+   "from": {
+    "floor": "line:1"
+   },
+   "to": {
+    "floor": "line:5"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "line:1",
+    "px": [
+     302,
+     838
+    ]
+   },
+   "to": {
+    "floor": "L5-high",
+    "px": [
+     207,
+     904
+    ]
+   },
+   "note": "piece 113 down to the small deck at the platforms' west end, then the dark flight (not a piece) to the near Line 5 platform's end (piece 75). As 'piece': 113 to 'line:5' it snapped to the far platform, leaving this one lift-only"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     660,
+     724
+    ]
+   },
+   "to": {
+    "floor": "cercanias_hall",
+    "px": [
+     1003,
+     712
+    ]
+   },
+   "width": 5.5,
+   "note": "the 2021 tunnel to Sol (85 m x 5.5 m per Comunidad de Madrid); drawn with two sloped stretches (pieces 107, 104), modelled level"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     516,
+     676
+    ]
+   },
+   "to": {
+    "floor": "line:1"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     442,
+     646
+    ]
+   },
+   "to": {
+    "floor": "line:5"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "line:1",
+    "px": [
+     281,
+     828
+    ]
+   },
+   "to": {
+    "floor": "line:5"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Montera",
+   "to": {
+    "floor": "hall",
+    "px": [
+     445,
+     640
+    ]
+   }
+  },
+  {
+   "name": "Fuencarral",
+   "to": {
+    "floor": "hall",
+    "px": [
+     490,
+     632
+    ]
+   }
+  },
+  {
+   "name": "Gran Vía",
+   "to": {
+    "floor": "hall",
+    "px": [
+     575,
+     590
+    ]
+   }
+  },
+  {
+   "name": "Montera - Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     509,
+     628
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/gran-via.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/sol_gran_via.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Ticket hall",
+   "m": -9.84
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine",
+   "m": -12.83
+  },
+  {
+   "id": "l1",
+   "name": "Line 1 platforms",
+   "m": -20.0
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms",
+   "m": -24.64
+  }
+ ],
+ "entrance_names": [
+  "Fuencarral",
+  "Montera",
+  "Gran Vía",
+  "Montera - Ascensor",
+  "Montera - Ascensor nivel -4",
+  "Calle - Nivel -4",
+  "Cercanías"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> mezz) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (mezz -> line:1) start",
+   0.4
+  ],
+  [
+   "link 1 end",
+   10.7
+  ],
+  [
+   "link 2 (mezz -> line:1) start",
+   1.7
+  ],
+  [
+   "link 2 end",
+   1.0
+  ],
+  [
+   "link 3 (mezz -> line:1) start",
+   1.1
+  ],
+  [
+   "link 3 end",
+   3.6
+  ],
+  [
+   "link 4 (line:1 -> line:5) start",
+   0.5
+  ],
+  [
+   "link 4 end",
+   15.6
+  ],
+  [
+   "link 5 (line:1 -> L5-high) start",
+   3.3
+  ],
+  [
+   "link 5 end",
+   5.9
+  ],
+  [
+   "link 6 (mezz -> cercanias_hall) start",
+   0.6
+  ],
+  [
+   "link 6 end",
+   0.4
+  ],
+  [
+   "link 7 (hall -> line:1) start",
+   3.3
+  ],
+  [
+   "link 7 lift foot",
+   6.8
+  ],
+  [
+   "link 8 (hall -> line:5) start",
+   2.1
+  ],
+  [
+   "link 8 lift foot",
+   4.9
+  ],
+  [
+   "link 9 (line:1 -> line:5) start",
+   8.6
+  ],
+  [
+   "link 9 lift foot",
+   3.2
+  ],
+  [
+   "entrance Montera",
+   1.1
+  ],
+  [
+   "entrance Fuencarral",
+   0.3
+  ],
+  [
+   "entrance Gran Vía",
+   0.8
+  ],
+  [
+   "entrance Montera - Ascensor",
+   0.5
+  ]
+ ]
+}

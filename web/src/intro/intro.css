@@ -1,0 +1,44 @@
+/* The intro overlay. The stage takes the theme (var(--bg), var(--ink)), so it follows light and dark. */
+.intro { position: fixed; inset: 0; z-index: 3000; overflow: hidden; color: var(--ink); }
+.intro-bg { position: absolute; inset: 0; background: var(--bg); }
+.intro-svg, .intro-3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.intro-svg { overflow: visible; }
+.intro-3d { pointer-events: none; left: -25%; width: 150%; } /* wider than the screen: see rush.js OVERSCAN */
+
+/* SVG scene helpers: theme tokens as classes, because var() doesn't resolve in presentation attributes. */
+.intro-svg .ln { fill: none; stroke-linecap: butt; stroke-linejoin: round; }
+.intro-svg .i-ink { stroke: var(--ink); }
+.intro-svg .i-ink3 { stroke: var(--ink-3); }
+.intro-svg .i-bgstroke { stroke: var(--bg); }
+.intro-svg .i-fill-bg { fill: var(--bg); }
+.intro-svg .i-fill-ink { fill: var(--ink); }
+.intro-svg .i-fill-surface { fill: var(--surface); }
+.intro-svg .i-fill-surface2 { fill: var(--surface-2); }
+.intro-svg .i-text { fill: var(--ink); font-family: inherit; }
+.intro-svg .i-text3 { fill: var(--ink-3); font-family: inherit; }
+
+.intro-controls { position: absolute; right: 16px; top: 16px; display: flex; gap: 8px; z-index: 2; }
+.intro-skip, .intro-mute {
+  height: 32px; border-radius: 999px; cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600;
+  transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+}
+.intro-skip { padding: 0 14px; }
+.intro-mute { width: 32px; display: grid; place-items: center; padding: 0; }
+.intro-mute[aria-pressed="true"] { color: var(--ink-3); }
+.intro-skip:active, .intro-mute:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .intro-skip:hover, .intro-mute:hover { background: var(--surface-2); } }
+@media (prefers-reduced-motion: reduce) { .intro-skip:active, .intro-mute:active { transform: none; } }
+
+/* "Click to begin": browsers only let a page play sound after a click or key press. It sits over the opener's
+   empty first frame. */
+.intro-gate { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+.intro-begin {
+  display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 22px; border-radius: 999px; cursor: pointer; border: 0;
+  background: var(--ink); color: var(--surface); font: inherit; font-size: 15px; font-weight: 650;
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.intro-begin .ico { width: 18px; height: 18px; }
+.intro-begin:active { transform: scale(.97); }
+.intro-nosound { border: 0; background: none; color: var(--ink-3); font: inherit; font-size: 13px; cursor: pointer; padding: 6px 10px; text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .intro-nosound:hover { color: var(--ink); } }
+@media (prefers-reduced-motion: reduce) { .intro-begin:active { transform: none; } }

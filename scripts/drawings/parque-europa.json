@@ -1,0 +1,166 @@
+{
+ "station_file": "frontend/lab/parque-europa.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_europa.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   759,
+   224,
+   777,
+   242
+  ],
+  [
+   26,
+   480,
+   44,
+   498
+  ],
+  [
+   207,
+   244,
+   245,
+   282
+  ],
+  [
+   626,
+   186,
+   668,
+   230
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    641,
+    74.5
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -32.35,
+    20.67
+   ],
+   "px": [
+    641,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 34.3 deg, solved from the platforms' end edges (14.2, 14.8 px) against their long edges (slope -0.3846) with CRTM's track bearing (tilt 39.3 deg). With one straight track the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    -117.26,
+    -1.19
+   ],
+   "px": [
+    179.1,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (piece 6), on the platform's centre line 3.65 m south of CRTM's south point, placed where the drawing puts it relative to the Ascensor. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    -2.55,
+    6.92
+   ],
+   "px": [
+    735.5,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (piece 3, under the unpaid hall's front edge), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The north platform's east end is hidden under the hall."
+  }
+ ],
+ "entrances_note": "North points up-left. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the flights labelled Accés rising north-east from the unpaid hall (piece 8, a landing, piece 0, then piece 7) are Francia, left out of the fit (its CRTM point lands within 11 px of the drawn top of piece 7 anyway). Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 74.5,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "landing": {
+   "name": "Landing between the Francia flights",
+   "fixed_m": -3.2,
+   "note": "half the hall's drawn height (the two flights, pieces 7 and 8, are drawn alike); it only places the landing piece in plan"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    631,
+    651
+   ],
+   "top_px": 74.5,
+   "bottom_px": 176,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corners of its top face and its foot on the unpaid hall, 101.5 px. Unweighted: it is tied to CRTM's lift position across the track, which the rails need not agree with"
+  },
+  {
+   "x_px": [
+    646,
+    666
+   ],
+   "top_px": 250.5,
+   "bottom_px": 338,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall's south edge to the south platform, front corners of its top face and its foot, 87.5 px"
+  },
+  {
+   "x_px": [
+    579,
+    599
+   ],
+   "top_px": 174,
+   "bottom_px": 204,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its top stub above the hall is drawn"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights (pieces 9, 10) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -14.8,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/parque-europa.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth. Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 87.5 px above the platforms). Real depths are set in scripts/authored/parque-europa.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (12.8 px/m, 2.27x the plan scale)."
+}

@@ -1,0 +1,538 @@
+{
+ "station": "mostoles-central",
+ "drawing_config": "scripts/drawings/mostoles-central.json",
+ "note": "Authored from Albert's 2D drawing 'Móstoles Central' (2021); no 3D model. Line 12 (MetroSur) has two side platforms running south from under a vestibule (paid piece 9, unpaid piece 12) beside the Cercanías C-5 station, whose two platforms (line C) open at about street level onto the Renfe east hall (piece 1) and west hall (piece 7). A passage under the Cercanías, hidden in the drawing, joins them: a flight rises to it from the Metro's unpaid hall, stair 17 comes down to it from the east hall, and stair 21 and the Ascensor exterior RENFE 2 from the west hall. The tall Ascensor exterior RENFE 1 goes from the street straight down to the Metro vestibule. Depths ASSUMED (Albert's usual 2.08x depth stretch): platforms -19.3 m, vestibule -9.6 m, passage -2.7 m; the Renfe side -0.5 m. This is my reading of a complex drawing: see the notes on each link.",
+ "floors": [
+  {
+   "id": "vest",
+   "name": "Metro vestibule (paid and unpaid, with the landing at stair 22's head)",
+   "level": "mhall",
+   "pieces": [
+    9,
+    12,
+    13
+   ],
+   "join_gap_px": 45
+  },
+  {
+   "id": "upass",
+   "name": "Passage under the Cercanías",
+   "level": "upass",
+   "px": [
+    [
+     671,
+     289
+    ],
+    [
+     601,
+     441
+    ],
+    [
+     788,
+     414
+    ],
+    [
+     781,
+     406
+    ],
+    [
+     619,
+     439
+    ],
+    [
+     689,
+     291
+    ]
+   ],
+   "note": "hidden in the drawing: 4 m wide, from the foot of stair 17 (under the Renfe east hall) south to the top of the flight from the Metro, then west under the tracks to the Ascensor exterior RENFE 2"
+  },
+  {
+   "id": "L12-E",
+   "name": "Line 12 platform (side, east; towards Pradillo, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "pieces": [
+    6,
+    15,
+    16
+   ],
+   "hull": true,
+   "clip_px": [
+    [
+     522,
+     561
+    ],
+    [
+     159,
+     399
+    ],
+    [
+     361,
+     320
+    ],
+    [
+     724,
+     482
+    ]
+   ],
+   "note": "the drawn platform (visible south of the vestibule, piece 6, and under it, 15 and 16), cut to 115 m from its north end under the vestibule: drawn, it runs 143 m"
+  },
+  {
+   "id": "L12-W",
+   "name": "Line 12 platform (side, west; towards Universidad Rey Juan Carlos, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "pieces": [
+    5,
+    14
+   ],
+   "hull": true,
+   "clip_px": [
+    [
+     522,
+     561
+    ],
+    [
+     159,
+     399
+    ],
+    [
+     361,
+     320
+    ],
+    [
+     724,
+     482
+    ]
+   ],
+   "note": "as L12-E: pieces 5 and 14, cut to 115 m"
+  },
+  {
+   "id": "C-E",
+   "name": "Cercanías C-5 platform, east",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "C-W",
+   "name": "Cercanías C-5 platform, west",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "renfeE",
+   "name": "Renfe east hall",
+   "level": "cerc",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "renfeW",
+   "name": "Renfe west hall",
+   "level": "cerc",
+   "pieces": [
+    7
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     506,
+     450
+    ]
+   },
+   "to": {
+    "floor": "L12-E",
+    "px": [
+     452,
+     482
+    ]
+   },
+   "note": "the dark flight off the paid hall's west edge (not a piece), down to the east platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "L12-W"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     506,
+     434
+    ]
+   },
+   "to": {
+    "floor": "L12-E"
+   },
+   "note": "front shaft, paid hall to the east platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     560,
+     404
+    ]
+   },
+   "to": {
+    "floor": "L12-W"
+   },
+   "note": "back shaft, paid hall to the west platform; its foot is hidden, and it is placed 15 px east of the drawn shaft (536-555 px), over the platform's drawn part under the hall"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vest",
+    "px": [
+     570,
+     465
+    ]
+   },
+   "to": {
+    "floor": "upass",
+    "px": [
+     610,
+     440
+    ]
+   },
+   "note": "my reading: the flight drawn rising from the unpaid hall's east end (underside seen) to a landing below the Cercanías east platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfeE",
+    "px": [
+     722,
+     266
+    ]
+   },
+   "to": {
+    "floor": "upass",
+    "px": [
+     680,
+     290
+    ]
+   },
+   "note": "piece 17, drawn in a well in the east hall"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "renfeE",
+    "px": [
+     700,
+     305
+    ]
+   },
+   "to": {
+    "floor": "C-E",
+    "px": [
+     712,
+     305
+    ]
+   },
+   "note": "through the ticket gates between the east hall and the east platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfeW",
+    "px": [
+     805,
+     405
+    ]
+   },
+   "to": {
+    "floor": "upass",
+    "px": [
+     770,
+     418
+    ]
+   },
+   "note": "my reading: flight 21 and the small floors 10 and 11 at the west hall's south end go down to the passage, beside the Ascensor exterior RENFE 2"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "C-W",
+    "px": [
+     835,
+     300
+    ]
+   },
+   "to": {
+    "floor": "renfeW",
+    "px": [
+     840,
+     365
+    ]
+   },
+   "note": "my reading: from the west platform across flights 18 and 19 (taken as level) and the ticket gates into the west hall"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Goya",
+   "to": {
+    "floor": "renfeW",
+    "px": [
+     860,
+     395
+    ]
+   },
+   "note": "the west hall's open end (Accés)"
+  },
+  {
+   "name": "Paseo de la Estación",
+   "to": {
+    "floor": "renfeE",
+    "px": [
+     605,
+     330
+    ]
+   },
+   "note": "the east hall's open south end (Accés)"
+  },
+  {
+   "name": "Ascensor exterior RENFE 1",
+   "kind": "lift",
+   "to": {
+    "floor": "vest",
+    "px": [
+     596,
+     445
+    ]
+   },
+   "note": "the tall shaft by the east hall's south corner, down to the Metro vestibule"
+  },
+  {
+   "name": "Ascensor exterior RENFE 2",
+   "kind": "lift",
+   "to": {
+    "floor": "upass",
+    "px": [
+     785,
+     410
+    ]
+   },
+   "note": "the short shaft in the west hall, down to the passage under the tracks"
+  }
+ ],
+ "authored_path": "scripts/authored/mostoles-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mostoles_central.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías C-5 platforms and Renfe halls",
+   "m": -0.5
+  },
+  {
+   "id": "upass",
+   "name": "Passage under the Cercanías",
+   "m": -2.7
+  },
+  {
+   "id": "mhall",
+   "name": "Metro vestibule",
+   "m": -9.6
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -19.3
+  }
+ ],
+ "entrance_names": [
+  "Correspondencia RENFE",
+  "Goya",
+  "Ascensor exterior RENFE 2",
+  "Paseo de la Estación",
+  "Ascensor exterior RENFE 1"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (vest -> L12-E) start",
+   1.9
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (vest -> L12-W) start",
+   2.2
+  ],
+  [
+   "link 1 end",
+   0.3
+  ],
+  [
+   "link 2 (vest -> L12-E) start",
+   1.3
+  ],
+  [
+   "link 2 lift foot",
+   2.2
+  ],
+  [
+   "link 3 (vest -> L12-W) start",
+   0.3
+  ],
+  [
+   "link 3 lift foot",
+   1.0
+  ],
+  [
+   "link 4 (vest -> upass) start",
+   0.3
+  ],
+  [
+   "link 4 end",
+   0.5
+  ],
+  [
+   "link 5 (renfeE -> upass) start",
+   0.7
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (renfeE -> C-E) start",
+   1.5
+  ],
+  [
+   "link 6 end",
+   0.3
+  ],
+  [
+   "link 7 (renfeW -> upass) start",
+   0.5
+  ],
+  [
+   "link 7 end",
+   1.1
+  ],
+  [
+   "link 8 (C-W -> renfeW) start",
+   2.8
+  ],
+  [
+   "link 8 end",
+   0.2
+  ],
+  [
+   "entrance Goya",
+   2.5
+  ],
+  [
+   "entrance Paseo de la Estación",
+   0.5
+  ],
+  [
+   "entrance Ascensor exterior RENFE 1",
+   0.4
+  ],
+  [
+   "entrance Ascensor exterior RENFE 2",
+   0.7
+  ]
+ ]
+}

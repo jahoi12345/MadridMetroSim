@@ -1,0 +1,158 @@
+{
+ "station_file": "frontend/lab/reyes-catolicos.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/reyes_catolicos.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   428,
+   100,
+   467,
+   138
+  ],
+  [
+   748,
+   218,
+   766,
+   234
+  ],
+  [
+   40,
+   466,
+   58,
+   482
+  ],
+  [
+   100,
+   360,
+   385,
+   485
+  ],
+  [
+   700,
+   200,
+   760,
+   250
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels); the rails towards Tres Olivos (CRTM's track pieces here stop at the platform points; only the Hospital side is in the layer); and the rails beyond the vestibule, where CRTM's track curves",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -95.8,
+    -71.4
+   ],
+   "px": [
+    160,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint, for 90 m platforms (published at Montecarmelo and Las Tablas, taken as Metronorte's)"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    -9.97,
+    -44.4
+   ],
+   "px": [
+    610,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -21.26,
+    -82.38
+   ],
+   "px": [
+    385,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 385) in the direction the view draws straight down the page (yaw 52.3 deg). The straight track left the tilt free; pinned at 30-61 deg the rails fit best at 30 deg (3.4 px against 5.1-5.5), with this yaw"
+  }
+ ],
+ "entrances_note": "North points up and left. A stair Accés and a street lift beside the vestibule, at the platforms' Hospital end; past the gates a paid hall over the tracks, a flight and a lift to each platform. CRTM's entrance points are addresses (both Plaza de Toros 7) and are left out of the fit; the view comes from the platforms (90 m end controls on CRTM's track) and a yaw control.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -52.9,
+   -57.9
+  ],
+  "y_px": 232,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 372 there; published depth 14.5 m (rails 13.45 m down) at the lifts' scale (70 + 81 px for 14.5 m, 10.41 px/m) puts the street 140 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and hall over the tracks",
+   "fixed_m": -6.1,
+   "note": "the street lift (70 px) and the hall-to-platform lift (81 px) split the published 14.5 m 46:54"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -14.5,
+   "note": "published, Comunidad de Madrid 2007 brochure"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    678,
+    688
+   ],
+   "top_px": 237,
+   "bottom_px": 307,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    542,
+    552
+   ],
+   "top_px": 276,
+   "bottom_px": 357,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 14.5 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Reyes Católicos page: 'y una profundidad de 14,5 metros'.",
+ "floors": {},
+ "exits": []
+}

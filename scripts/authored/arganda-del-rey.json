@@ -1,0 +1,173 @@
+{
+ "station": "arganda-del-rey",
+ "drawing_config": "scripts/drawings/arganda-del-rey.json",
+ "note": "Authored from Albert's 2D drawing 'Arganda del Rey' (2024; no 3D model). North points down-left. Line 9's TFM terminus (9B). One island platform; only its east face is in regular service (the west track is drawn white, 'via sense servei habitual'), so it is one platform floor. Beyond the tracks' end a level passage leads on to the foot of two flights (with a landing) and a lift up to the hall at street level, whose far end is the Accés. The view's yaw and scale are pinned by control points: a 115 m island centred on CRTM's platform points (CRTM's track stops there, so its east track is extended straight on to the terminus for the fit). The drawn hall then sits on OSM's station building.",
+ "real_depths": {
+  "hall": {
+   "m": -0.5,
+   "source": "street level (CRTM: vestibule NIVEL 0, step-free entrance); -0.5 m so it is not counted as street (only the listed entrance is), as at El Bercial"
+  },
+  "land": {
+   "m": -5.35,
+   "source": "from the drawing, 4.85 m below the hall (see the drawing config's depth_note)"
+  },
+  "plat": {
+   "m": -10.53,
+   "source": "from the drawing, 10.0 m below the hall (see the drawing config's depth_note)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall at street level (unpaid Accés side and paid side, split by the gates)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Landing between the flights",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "passage",
+   "name": "Passage from the platform's end to the flights and the lift",
+   "level": "plat",
+   "pieces": [
+    3
+   ],
+   "clip_px": [
+    [
+     775,
+     100
+    ],
+    [
+     1040,
+     100
+    ],
+    [
+     1040,
+     300
+    ],
+    [
+     860,
+     300
+    ],
+    [
+     836,
+     231
+    ],
+    [
+     788,
+     175
+    ]
+   ],
+   "note": "piece 3 beyond the island's south-south-east end, where the tracks end"
+  },
+  {
+   "id": "L9-C",
+   "name": "Line 9 platform (island; east face in service, both directions)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3
+   ],
+   "clip_px": [
+    [
+     150,
+     100
+    ],
+    [
+     775,
+     100
+    ],
+    [
+     788,
+     175
+    ],
+    [
+     836,
+     231
+    ],
+    [
+     860,
+     300
+    ],
+    [
+     860,
+     470
+    ],
+    [
+     150,
+     470
+    ]
+   ],
+   "note": "piece 3 up to the island's south-south-east end"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3
+   ],
+   "sides": [],
+   "note": "rails only: one track is drawn in the line colour; the island is the drawn piece as a floor"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 4,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "land"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 5,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "passage"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     928,
+     97
+    ]
+   },
+   "to": {
+    "floor": "passage"
+   },
+   "note": "the hall's lift down to the passage"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº de la Estación",
+   "to": {
+    "floor": "hall",
+    "px": [
+     990,
+     60
+    ]
+   },
+   "note": "the Accés at the hall's far end, level from the street"
+  }
+ ]
+}

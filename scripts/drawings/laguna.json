@@ -1,0 +1,222 @@
+{
+  "station_file": "frontend/lab/laguna.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/laguna.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "6"
+  ],
+  "blank": [
+    [
+      1188,
+      314,
+      1210,
+      335
+    ],
+    [
+      1894,
+      781,
+      1915,
+      802
+    ],
+    [
+      695,
+      447,
+      736,
+      488
+    ]
+  ],
+  "blank_note": "line 6 badges beside the tunnel arrows and in the title",
+  "entrances_px": [
+    {
+      "name": "Alhambra, pares",
+      "px": [
+        1118,
+        54
+      ],
+      "note": "top of the long stair beside the lift shafts (piece 16)"
+    },
+    {
+      "name": "Alhambra, impares",
+      "px": [
+        1350,
+        120
+      ],
+      "note": "top of the short stair at the right (piece 17)"
+    },
+    {
+      "name": "Ascensor nº1",
+      "px": [
+        1090,
+        62
+      ],
+      "note": "top of the first of the three street lift shafts"
+    },
+    {
+      "name": "Ascensor nº2",
+      "px": [
+        1101,
+        69
+      ]
+    },
+    {
+      "name": "Ascensor nº3",
+      "px": [
+        1113,
+        77
+      ]
+    },
+    {
+      "name": "control point: C-5 track, west",
+      "crtm": [
+        -159.8,
+        23.7
+      ],
+      "px": [
+        148,
+        490
+      ],
+      "note": "not an entrance: line 6's track is one straight line, which leaves the view's tilt free, and the fit then turns the C-5 platforms about 28 degrees off OSM's C-5 tunnel (way 1427591193). This point on that tunnel's centre line is placed where a scratch fit that also matched the drawing's red C-5 rails to OSM's track puts it (the builder can't fit a line named C); only its horizontal position is used"
+    },
+    {
+      "name": "control point: C-5 track, east",
+      "crtm": [
+        -31.5,
+        -2.9
+      ],
+      "px": [
+        1034,
+        131
+      ],
+      "note": "not an entrance: line 6's track is one straight line, which leaves the view's tilt free, and the fit then turns the C-5 platforms about 28 degrees off OSM's C-5 tunnel (way 1427591193). This point on that tunnel's centre line is placed where a scratch fit that also matched the drawing's red C-5 rails to OSM's track puts it (the builder can't fit a line named C); only its horizontal position is used"
+    }
+  ],
+  "entrances_note": "North arrow points up-left. The three blue shafts under the left 'Accés' are the street lifts nº1-3 (CRTM's three lifts sit in a row 2.3 m apart, nº1 northmost). The long stair beside them (piece 16) is Alhambra pares, 8 m east of the lifts in CRTM; the short stair on the right (piece 17) is Alhambra impares, about 35 m further east and 15 m south. Correspondencia RENFE (CRTM level -1) is the internal gate line to the Cercanías, not a street entrance.",
+  "street_px": {
+    "entrance": "Ascensor nº2",
+    "y_px": 69,
+    "note": "top of the middle street lift shaft"
+  },
+  "levels": {
+    "street": {
+      "name": "Street (calle Alhambra)"
+    },
+    "acc": {
+      "name": "Alhambra access vestibule"
+    },
+    "hall": {
+      "name": "Long hall: Cercanías vestibule and bridge over the C-5 tracks, Metro corridor"
+    },
+    "low": {
+      "name": "Line 6 vestibule (ticket gates) over the platforms' north end"
+    },
+    "plat": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    },
+    "cplat": {
+      "name": "Cercanías C-5 platforms"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "low",
+    "-3": "plat"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        1080,
+        1105
+      ],
+      "top_px": 68,
+      "bottom_px": 282,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "street lifts nº1 and nº2: their feet are drawn on the corridor beside the stair from the Alhambra vestibule"
+    },
+    {
+      "x_px": [
+        1105,
+        1130
+      ],
+      "top_px": 89,
+      "bottom_px": 332,
+      "top": "street",
+      "bottom": "low",
+      "weight": 0,
+      "note": "street lift nº3: drawn 29 px longer than nº1-2, which would put the line 6 vestibule 3 m below the corridor; line 6's rails and the platform stairs put it level with the corridor instead, so unweighted"
+    },
+    {
+      "x_px": [
+        1263,
+        1288
+      ],
+      "top_px": 403,
+      "bottom_px": 468,
+      "top": "low",
+      "bottom": "plat",
+      "weight": 0,
+      "note": "vestibule to the west side platform (ANDEN 2); unweighted: the shaft is drawn 65 px tall, but line 6's rails and the three platform flights (all about 38 px) agree on a smaller drop, so the shaft probably rises above the vestibule floor"
+    },
+    {
+      "x_px": [
+        1403,
+        1428
+      ],
+      "top_px": 303,
+      "bottom_px": 370,
+      "top": "low",
+      "bottom": "plat",
+      "weight": 0,
+      "note": "vestibule to the east side platform (ANDEN 1); unweighted: the shaft is drawn 65 px tall, but line 6's rails and the three platform flights (all about 38 px) agree on a smaller drop, so the shaft probably rises above the vestibule floor"
+    }
+  ],
+  "depth_anchors": [],
+  "depth_note": "No published depth found for Laguna (the CRTM book PDFs and plan_int.pdf don't mention it; Adif's 2026 platform-lengthening contract says only that the Cercanías station is underground). Depths come from the drawing alone: the street lifts nº1-2 (street to corridor), line 6's rails and the stair slopes. Line 6 comes out at -26.5 m, a little below the 18-25 m usual for stations of its era (opened 1983), so no anchor was needed. The Cercanías platforms come out at -30.4 m, below line 6.",
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 16,
+      "top": "street",
+      "bottom": "acc"
+    },
+    {
+      "comp": 18,
+      "top": "acc",
+      "bottom": "hall"
+    },
+    {
+      "comp": 27,
+      "top": "low",
+      "bottom": "plat"
+    },
+    {
+      "comp": 25,
+      "top": "low",
+      "bottom": "plat"
+    },
+    {
+      "comp": 21,
+      "top": "low",
+      "bottom": "plat"
+    },
+    {
+      "comp": 20,
+      "top": "hall",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 24,
+      "top": "hall",
+      "bottom": "cplat"
+    },
+    {
+      "comp": 23,
+      "top": "hall",
+      "bottom": "cplat"
+    }
+  ],
+  "exits": [],
+  "stair_notes": "Pieces 22 and 26 (hall -> landing -> line 6 vestibule) are left out of the fit: the drawing puts the corridor and the vestibule at nearly the same height (the street lifts and line 6's rails agree on that), so their slopes would only pull the levels apart. The landing between them (piece 11) is placed at the vestibule's level."
+}

@@ -1,0 +1,122 @@
+{
+ "station_file": "scripts/drawings/hospital-del-henares.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_del_henares.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   307,
+   105,
+   345,
+   143
+  ],
+  [
+   565,
+   407,
+   583,
+   425
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor exterior",
+   "px": [
+    503,
+    220
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "Hospital del Henares",
+   "px": [
+    642,
+    305
+   ],
+   "note": "top of the last flight (piece 9), labelled Accés"
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés at the unpaid hall is the street lift (CRTM 'Ascensor exterior'; OSM's elevator node is 1.1 m from CRTM's point); the flights from the unpaid hall (pieces 11 and 10, split where the shaft is drawn in front) over a landing (piece 5) up to the far Accés label (piece 9) are the Hospital del Henares stairs. The drawing and CRTM disagree here: CRTM puts the stairs' street point 55 m from the lift, the drawing about 25 m. With the platforms' ends as control points (90 m centred on CRTM's platform points, as at La Rambla, Jarama and Henares) the fitter only finds degenerate views (tilt 4-12 deg at 15 px/m, or 86 deg), so the two entrances are used as drawn: yaw 7 deg, tilt 65 deg, 6.4 px/m, rails within 1.3 px, entrances within 14 m. OSM's Line 7 tracks are no check here: they simply end at the station node, 92 m from CRTM's platform points.",
+ "street_px": {
+  "entrance": "Ascensor exterior",
+  "y_px": 220,
+  "note": "top of the street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    495,
+    512
+   ],
+   "top_px": 220,
+   "bottom_px": 347,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor), to the unpaid hall: 127 px drawn. Unweighted: against the rails (through CRTM's lift position) it pulls the platform level off the drawn rails"
+  },
+  {
+   "x_px": [
+    389,
+    406
+   ],
+   "top_px": 299,
+   "bottom_px": 395,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform"
+  },
+  {
+   "x_px": [
+    440,
+    457
+   ],
+   "top_px": 239,
+   "bottom_px": 264,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the north platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -15.1,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/hospital-del-henares.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth (MetroEste; this station opened February 2008). Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 96 px above the platforms). A free fit of the two platform flights gives 11.0 depth px/m (1.72x the plan scale), but this view's tilt (65 deg) is atypical, so the real depths (scripts/authored/hospital-del-henares.json) use the 2.3x stretch fitted at the other MetroEste stations: 14.7 px/m.",
+ "floors": {},
+ "exits": [],
+ "station_file_note": "frontend/lab/hospital-del-henares.json with only CRTM's southern (in-service) track (see that file's note)"
+}

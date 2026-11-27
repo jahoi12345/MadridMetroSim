@@ -1,0 +1,285 @@
+{
+  "station_file": "frontend/lab/principe-pio.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/principe_pio.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "6",
+    "10"
+  ],
+  "track_colours": {
+    "10": [
+      0,
+      0,
+      212
+    ]
+  },
+  "depth_mode": "remap",
+  "blank": [
+    [
+      860,
+      735,
+      1040,
+      785
+    ],
+    [
+      1945,
+      745,
+      1985,
+      780
+    ],
+    [
+      1955,
+      812,
+      1990,
+      840
+    ],
+    [
+      940,
+      1138,
+      975,
+      1168
+    ],
+    [
+      1072,
+      1172,
+      1105,
+      1200
+    ],
+    [
+      1395,
+      1110,
+      1435,
+      1140
+    ],
+    [
+      55,
+      20,
+      90,
+      45
+    ],
+    [
+      1955,
+      925,
+      1990,
+      950
+    ]
+  ],
+  "entrances_px": [
+    {
+      "name": "Centro Comercial",
+      "crtm": [
+        -60.38,
+        -33.5
+      ],
+      "px": [
+        331,
+        758
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        -3.78,
+        22.56
+      ],
+      "px": [
+        692,
+        812
+      ]
+    },
+    {
+      "name": "Ascensor",
+      "crtm": [
+        17.52,
+        29.11
+      ],
+      "px": [
+        870,
+        913
+      ]
+    },
+    {
+      "name": "Arcadas",
+      "px": [
+        1215,
+        807
+      ]
+    },
+    {
+      "name": "Paseo del Rey, impares",
+      "crtm": [
+        173.58,
+        -29.52
+      ],
+      "px": [
+        2044,
+        412
+      ]
+    }
+  ],
+  "street_px": {
+    "entrance": "Ascensor",
+    "crtm": [
+      -3.78,
+      22.56
+    ],
+    "y_px": 812
+  },
+  "levels": {
+    "street": {
+      "name": "Street (Plaza de la Estación)"
+    },
+    "upper": {
+      "name": "Cercanías level"
+    },
+    "cerc_low": {
+      "name": "Cercanías through platform (towards Atocha)"
+    },
+    "hall5": {
+      "name": "Metro connection hall"
+    },
+    "hall18": {
+      "name": "Ramal hall"
+    },
+    "plat": {
+      "name": "Line 6 and 10 platforms",
+      "track": "6",
+      "lines": [
+        "10"
+      ]
+    },
+    "bus1": {
+      "name": "Bus station, level -1"
+    },
+    "bus2": {
+      "name": "Bus station, level -2"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall18",
+    "-2": "plat"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        681,
+        704
+      ],
+      "top_px": 812,
+      "bottom_px": 1159,
+      "top": "street",
+      "bottom": "bus2",
+      "weight": 2
+    },
+    {
+      "x_px": [
+        681,
+        704
+      ],
+      "top_px": 812,
+      "bottom_px": 990,
+      "top": "street",
+      "bottom": "bus1",
+      "weight": 2,
+      "note": "the tall lift's upper part, drawn down to where it passes through bus level -1"
+    },
+    {
+      "x_px": [
+        859,
+        882
+      ],
+      "top_px": 913,
+      "bottom_px": 983,
+      "top": "street",
+      "bottom": "hall18",
+      "weight": 2
+    },
+    {
+      "x_px": [
+        1874,
+        1897
+      ],
+      "top_px": 735,
+      "bottom_px": 896,
+      "top": "hall5",
+      "bottom": "plat",
+      "weight": 1
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "hall5",
+      "m": -2.6,
+      "source": "CRTM Plan de Intercambiadores (2009), p. 390: Metro connection hall +587.74, plaza +590.35"
+    },
+    {
+      "level": "hall18",
+      "m": -3.7,
+      "source": "CRTM (2009), p. 390: Ramal (Ópera branch) hall +586.68"
+    },
+    {
+      "level": "bus1",
+      "m": -7.5,
+      "source": "CRTM (2009), p. 390: bus level -1 at +582.85"
+    },
+    {
+      "level": "bus2",
+      "m": -13.6,
+      "source": "CRTM (2009), p. 390: bus level -2 at +576.75"
+    }
+  ],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 38,
+      "top": "hall5",
+      "bottom": "hall18"
+    },
+    {
+      "comp": 40,
+      "top": "hall5",
+      "bottom": "plat"
+    },
+    {
+      "comp": 41,
+      "top": "hall5",
+      "bottom": "plat"
+    },
+    {
+      "comp": 32,
+      "top": "upper",
+      "bottom": "hall5"
+    },
+    {
+      "comp": 36,
+      "top": "street",
+      "bottom": "bus1"
+    },
+    {
+      "comp": 30,
+      "top": "upper",
+      "bottom": "cerc_low"
+    },
+    {
+      "px": [
+        [
+          1400,
+          600
+        ],
+        [
+          1362,
+          692
+        ]
+      ],
+      "top": "upper",
+      "bottom": "cerc_low",
+      "note": "drawn side-on"
+    },
+    {
+      "comp": 35,
+      "top": "hall5",
+      "bottom": "cerc_low"
+    }
+  ],
+  "exits": []
+}

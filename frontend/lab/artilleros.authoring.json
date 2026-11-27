@@ -1,0 +1,426 @@
+{
+ "station": "artilleros",
+ "drawing_config": "scripts/drawings/artilleros.json",
+ "note": "Authored from Albert's 2D drawing 'Artilleros' (2024; no 3D model). North points up. Two side platforms with a vestibule beyond each end, laid out as at the other Line 9 stations: at each end two Accés flights down to a vestibule with the gates, two flights with a landing down to a corridor that crosses over the tracks beyond the platform ends, and from its two ends a flight down along the track to each platform's end. No lift is drawn or listed (CRTM: not step-free). The lower Accés at each end is drawn cut short (the entrance stair runs from CRTM's street point).",
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "Juan de Bobadilla vestibule (west)",
+   "level": "hallW",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "landW",
+   "name": "Landing between the west flights",
+   "level": "landW",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "ringW",
+   "name": "West corridor over the tracks",
+   "level": "ringW",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "Pico de Artilleros vestibule (east)",
+   "level": "hallE",
+   "pieces": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the east flights",
+   "level": "landE",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "ringE",
+   "name": "East corridor over the tracks",
+   "level": "ringE",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, north)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, south)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    5,
+    10
+   ],
+   "note_join": "piece 10 is the platform's east end, cut off by flight 21 drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    4,
+    5,
+    10
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors, as at the other Line 9 stations. Piece 4 is the far (north) platform, Sentido Puerta de Arganda; pieces 5 and 10 the near (south) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "landW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "landW"
+   },
+   "to": {
+    "floor": "ringW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "landE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "landE",
+    "px": [
+     1166,
+     579
+    ]
+   },
+   "to": {
+    "floor": "ringE",
+    "px": [
+     1072,
+     618
+    ]
+   },
+   "note": "one flight, drawn as pieces 19 and 20 (cut by the watermark)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Vinateros, impares",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     114,
+     119
+    ]
+   },
+   "note": "north-west Accés, flight 11; its foot"
+  },
+  {
+   "name": "Vinateros, pares",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     92,
+     218
+    ]
+   },
+   "note": "south-west Accés, drawn cut short; the floor beside its stub"
+  },
+  {
+   "name": "Vinateros",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1489,
+     562
+    ]
+   },
+   "note": "north-east Accés, flight 16; its foot"
+  },
+  {
+   "name": "Pico de Artilleros",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1462,
+     672
+    ]
+   },
+   "note": "south-east Accés, drawn cut short; the floor beside its stub"
+  }
+ ],
+ "authored_path": "scripts/authored/artilleros.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/artilleros.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallW",
+   "name": "Juan de Bobadilla vestibule (west)",
+   "m": -5.56
+  },
+  {
+   "id": "landW",
+   "name": "Landing between the west flights",
+   "m": -12.18
+  },
+  {
+   "id": "ringW",
+   "name": "West corridor over the tracks",
+   "m": -18.8
+  },
+  {
+   "id": "hallE",
+   "name": "Pico de Artilleros vestibule (east)",
+   "m": -4.43
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the east flights",
+   "m": -12.38
+  },
+  {
+   "id": "ringE",
+   "name": "East corridor over the tracks",
+   "m": -20.88
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -27.62
+  }
+ ],
+ "entrance_names": [
+  "Vinateros, impares",
+  "Vinateros, pares",
+  "Vinateros",
+  "Pico de Artilleros"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallW -> landW) start",
+   1.0
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (landW -> ringW) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   1.3
+  ],
+  [
+   "link 2 (ringW -> L9-ARGANDA) start",
+   1.7
+  ],
+  [
+   "link 2 end",
+   0.8
+  ],
+  [
+   "link 3 (ringW -> L9-PACO) start",
+   1.1
+  ],
+  [
+   "link 3 end",
+   1.2
+  ],
+  [
+   "link 4 (hallE -> landE) start",
+   0.8
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (landE -> ringE) start",
+   0.5
+  ],
+  [
+   "link 5 end",
+   0.5
+  ],
+  [
+   "link 6 (ringE -> L9-ARGANDA) start",
+   0.9
+  ],
+  [
+   "link 6 end",
+   0.5
+  ],
+  [
+   "link 7 (ringE -> L9-PACO) start",
+   0.7
+  ],
+  [
+   "link 7 end",
+   0.9
+  ],
+  [
+   "entrance Vinateros, impares",
+   0.4
+  ],
+  [
+   "entrance Vinateros, pares",
+   0.2
+  ],
+  [
+   "entrance Vinateros",
+   0.5
+  ],
+  [
+   "entrance Pico de Artilleros",
+   0.4
+  ]
+ ]
+}

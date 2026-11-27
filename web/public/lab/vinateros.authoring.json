@@ -1,0 +1,410 @@
+{
+ "station": "vinateros",
+ "drawing_config": "scripts/drawings/vinateros.json",
+ "note": "Authored from Albert's 2D drawing 'Vinateros' (2024; no 3D model). North points up. Two side platforms with a vestibule beyond each end, laid out as at the other Line 9 stations of this batch: at each end two Accés flights down to a vestibule with the gates, a flight (east: two, with a landing) down to a corridor crossing over the tracks beyond the platform ends, and from its two ends a flight down along the track to each platform's end. No lift is drawn or listed (CRTM: not step-free). The small landing in the south-east Accés flights is not modelled (the entrance stair runs straight from the street point). DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "Arroyo Belincoso vestibule (west)",
+   "level": "hallW",
+   "pieces": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "ringW",
+   "name": "West corridor over the tracks",
+   "level": "ringW",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "Vinateros vestibule (east)",
+   "level": "hallE",
+   "pieces": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the east flights",
+   "level": "landE",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "ringE",
+   "name": "East corridor over the tracks",
+   "level": "ringE",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, north)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L9-PACO",
+   "name": "Line 9 platform, Sentido Paco de Lucía (side, south)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    4
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as single lines about 2 m apart, too close to set platforms beside, so the platforms are the drawn pieces as floors. Piece 3 is the far (north) platform, Sentido Puerta de Arganda; piece 4 the near (south) one, Sentido Paco de Lucía"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "ringW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "ringW"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "landE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "landE"
+   },
+   "to": {
+    "floor": "ringE"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-ARGANDA"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "ringE"
+   },
+   "to": {
+    "floor": "L9-PACO"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Vinateros, pares",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     213,
+     145
+    ]
+   },
+   "note": "west Accés beside the track, flight 10; its foot"
+  },
+  {
+   "name": "Arroyo Belincoso",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     330,
+     198
+    ]
+   },
+   "note": "west Accés below the vestibule (thin flight); its foot"
+  },
+  {
+   "name": "Vinateros, impares",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1470,
+     391
+    ]
+   },
+   "note": "north-east Accés, flight 13; its foot"
+  },
+  {
+   "name": "Corregidor José de Pasamonte",
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1423,
+     512
+    ]
+   },
+   "note": "south-east Accés, flight 18 and a short lower flight; the foot of the lower one"
+  }
+ ],
+ "real_depths": {
+  "hallW": {
+   "m": -6.54,
+   "source": "Depth validation 2026-11: -4.85 m rescaled to -6.54 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "ringW": {
+   "m": -15.09,
+   "source": "Depth validation 2026-11: -11.18 m rescaled to -15.09 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "hallE": {
+   "m": -6.17,
+   "source": "Depth validation 2026-11: -4.57 m rescaled to -6.17 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "landE": {
+   "m": -12.33,
+   "source": "Depth validation 2026-11: -9.14 m rescaled to -12.33 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "ringE": {
+   "m": -18.55,
+   "source": "Depth validation 2026-11: -13.75 m rescaled to -18.55 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "plat": {
+   "m": -28.0,
+   "source": "Depth validation 2026-11: -20.75 m rescaled to -28.00 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  },
+  "landSE": {
+   "m": -3.78,
+   "source": "Depth validation 2026-11: -2.80 m rescaled to -3.78 m. Line 9 platforms 28 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m). Before: from the drawing"
+  }
+ },
+ "authored_path": "scripts/authored/vinateros.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vinateros.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hallW",
+   "name": "Arroyo Belincoso vestibule (west)",
+   "m": -6.54
+  },
+  {
+   "id": "ringW",
+   "name": "West corridor over the tracks",
+   "m": -15.09
+  },
+  {
+   "id": "hallE",
+   "name": "Vinateros vestibule (east)",
+   "m": -6.17
+  },
+  {
+   "id": "landE",
+   "name": "Landing between the east flights",
+   "m": -12.33
+  },
+  {
+   "id": "ringE",
+   "name": "East corridor over the tracks",
+   "m": -18.55
+  },
+  {
+   "id": "landSE",
+   "name": "Landing in the south-east Accés flights",
+   "m": -3.78
+  },
+  {
+   "id": "plat",
+   "name": "Line 9 platforms",
+   "m": -28.0
+  }
+ ],
+ "entrance_names": [
+  "Vinateros, impares",
+  "Corregidor José de Pasamonte",
+  "Vinateros, pares",
+  "Arroyo Belincoso"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hallW -> ringW) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.6
+  ],
+  [
+   "link 1 (ringW -> L9-ARGANDA) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   0.6
+  ],
+  [
+   "link 2 (ringW -> L9-PACO) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   1.2
+  ],
+  [
+   "link 3 (hallE -> landE) start",
+   0.9
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (landE -> ringE) start",
+   0.7
+  ],
+  [
+   "link 4 end",
+   0.4
+  ],
+  [
+   "link 5 (ringE -> L9-ARGANDA) start",
+   0.4
+  ],
+  [
+   "link 5 end",
+   0.8
+  ],
+  [
+   "link 6 (ringE -> L9-PACO) start",
+   1.0
+  ],
+  [
+   "link 6 end",
+   1.1
+  ],
+  [
+   "entrance Vinateros, pares",
+   0.3
+  ],
+  [
+   "entrance Arroyo Belincoso",
+   0.4
+  ],
+  [
+   "entrance Vinateros, impares",
+   0.6
+  ],
+  [
+   "entrance Corregidor José de Pasamonte",
+   0.4
+  ]
+ ]
+}

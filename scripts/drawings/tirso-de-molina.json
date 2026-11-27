@@ -1,0 +1,134 @@
+{
+ "station_file": "frontend/lab/tirso-de-molina.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/tirso_de_molina.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   515,
+   118,
+   555,
+   158
+  ],
+  [
+   122,
+   68,
+   141,
+   87
+  ],
+  [
+   799,
+   360,
+   817,
+   378
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Conde de Romanones",
+   "px": [
+    53,
+    91
+   ],
+   "note": "west Accés: top of flight 12"
+  },
+  {
+   "name": "Magdalena",
+   "px": [
+    677,
+    232
+   ],
+   "note": "east Accés: top of flight 15"
+  }
+ ],
+ "entrances_note": "North points up. One Accés at each end; CRTM's and OSM's points agree within 11 m. The straight track leaves the view's tilt loosely held (rails fit 3.3-4.1 px from 16 to 50 deg); the free fit (16 deg) is kept. Magdalena's stair top is drawn 35-60 px above where any tilt puts the street: the east end's street is higher (Magdalena rises towards Antón Martín).",
+ "street_px": {
+  "entrance": "Conde de Romanones",
+  "y_px": 91,
+  "note": "top of flight 12"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "whall": {
+   "name": "West vestibule (Conde de Romanones)"
+  },
+  "eland": {
+   "name": "East landing at the foot of the Magdalena Accés"
+  },
+  "ehall": {
+   "name": "East vestibule (Magdalena), south of the tracks"
+  },
+  "ebridge": {
+   "name": "East bridge over the tracks to the north platform",
+   "fixed_m": -2.1,
+   "note": "drawn height pinned (fixed_m) at the east landing's: held only by flights 17 and 18, the fit ran it off to its bound. Its real depth is in the authored file."
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "whall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 12,
+   "top": "street",
+   "bottom": "whall"
+  },
+  {
+   "comp": 13,
+   "top": "whall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "whall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "eland"
+  },
+  {
+   "comp": 16,
+   "top": "eland",
+   "bottom": "ehall"
+  },
+  {
+   "comp": 18,
+   "top": "ebridge",
+   "bottom": "ehall"
+  },
+  {
+   "comp": 17,
+   "top": "ebridge",
+   "bottom": "plat"
+  },
+  {
+   "comp": 19,
+   "top": "ehall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/tirso-de-molina.json (real_depths): platforms 9 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

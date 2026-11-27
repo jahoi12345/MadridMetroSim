@@ -1,0 +1,180 @@
+{
+ "station_file": "frontend/lab/alcorcon-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alcorcon_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   167,
+   185,
+   91
+  ]
+ },
+ "blank": [
+  [
+   196,
+   232,
+   232,
+   268
+  ],
+  [
+   566,
+   425,
+   582,
+   441
+  ],
+  [
+   52,
+   796,
+   68,
+   812
+  ],
+  [
+   876,
+   38,
+   892,
+   54
+  ]
+ ],
+ "entrances_px": [
+  {
+   "name": "Ascensor exterior",
+   "px": [
+    535,
+    366
+   ],
+   "note": "the tall street lift labelled Accés, into the Metro vestibule"
+  },
+  {
+   "name": "Ascensor exterior RENFE",
+   "px": [
+    396,
+    273
+   ],
+   "note": "the street lift at the west end of the Renfe north hall, down to the passage under the Cercanías (OSM's elevator node 11819533702 is 20 m east of CRTM's point; the drawing agrees with CRTM)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -11.81,
+    -22.4
+   ],
+   "px": [
+    535,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m due north of the Ascensor exterior, at its horizontal pixel. It pins the view's yaw at 0 deg, as the north arrow and the square top face of that lift shaft both show (a symmetric diamond, edges 12x-8 and 12x8 px: yaw 359.6, tilt 41.8 deg). With one straight track the tilt is otherwise free."
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor exterior",
+  "y_px": 366,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías C-5 platforms and Renfe halls",
+   "fixed_m": -0.5
+  },
+  "mhall": {
+   "name": "Metro vestibule and passage under the Cercanías"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "mhall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    524,
+    547
+   ],
+   "top_px": 366,
+   "bottom_px": 462,
+   "top": "street",
+   "bottom": "mhall",
+   "weight": 1,
+   "note": "street lift (Ascensor exterior) into the Metro vestibule"
+  },
+  {
+   "x_px": [
+    385,
+    407
+   ],
+   "top_px": 273,
+   "bottom_px": 351,
+   "top": "street",
+   "bottom": "mhall",
+   "weight": 1,
+   "note": "street lift (Ascensor exterior RENFE) at the Renfe north hall's west end, down to the passage under the Cercanías"
+  },
+  {
+   "x_px": [
+    437,
+    459
+   ],
+   "top_px": 459,
+   "bottom_px": 505,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the north platform; its foot is hidden"
+  },
+  {
+   "x_px": [
+    511,
+    534
+   ],
+   "top_px": 509,
+   "bottom_px": 588,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 14,
+   "top": "mhall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "mhall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up. Only the two street lifts are used: the entrance flights are drawn cut short. Avda. Móstoles is the flight from the walkway south of the Cercanías (piece 3, where the drawing's Accés fades out) down to the Metro vestibule (pieces 11 and 13, one flight seen either side of the street lift); Avda. Móstoles-Navalcarnero the long flight at the vestibule's east end (piece 12); Avda. Móstoles-Bailén the thin flight off its south edge (piece 15); C/ Berlín Hospital the flight at the west end of the passage under the Cercanías; C/ Berlín por 2º vestíbulo renfe the steps at the Renfe north hall's north corner.",
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "mhall",
+   "m": -6.3,
+   "weight": 1,
+   "source": "From the drawing, not published: its lift shafts (street to vestibule 96 px, vestibule to the south platform 79 px) and the two platform flights' slopes alone give 13.85 depth px per m (2.97x the plan scale), so the vestibule -6.3 m and the platforms -12.0 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the drawing's depth scale falls to 2.4 px/m, because Albert draws the Metro vestibule well south of the street lift and the tracks (CRTM and OSM agree on the track)."
+  },
+  {
+   "level": "plat",
+   "m": -12.0,
+   "weight": 1,
+   "source": "From the drawing, not published: its lift shafts (street to vestibule 96 px, vestibule to the south platform 79 px) and the two platform flights' slopes alone give 13.85 depth px per m (2.97x the plan scale), so the vestibule -6.3 m and the platforms -12.0 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the drawing's depth scale falls to 2.4 px/m, because Albert draws the Metro vestibule well south of the street lift and the tracks (CRTM and OSM agree on the track)."
+  }
+ ],
+ "assumed_depths": {
+  "cerc": -0.5
+ },
+ "depth_note": "cerc is ASSUMED -0.5 m: OpenStreetMap has the Renfe side at level 0 (corridors 1272827139, 1272827151) and the passages to the Metro at level -1; taken just below the street, as at El Casar."
+}

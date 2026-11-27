@@ -1,0 +1,21 @@
+{
+  "station_file": "frontend/lab/alonso-martinez.json",
+  "model": "frontend/lab/models/alonso_martinez.gltf",
+  "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+  "placement": {
+    "scale": 1.0,
+    "rotation_deg": 309.93,
+    "offset": [
+      19.38,
+      -53.79
+    ],
+    "street_y": 5.0,
+    "source": "scripts/station_model_fit.py: model rails on CRTM tracks, median {'4': 1.5, '5': 0.4, '10': 0.7} m"
+  },
+  "track_lines": {
+    "508302": "5",
+    "001d65": "10",
+    "9f2f00": "4"
+  },
+  "depth_anchors": []
+}

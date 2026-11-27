@@ -1,0 +1,143 @@
+{
+ "station_file": "frontend/lab/henares.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/henares.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   399,
+   123,
+   437,
+   161
+  ],
+  [
+   701,
+   238,
+   719,
+   256
+  ],
+  [
+   26,
+   448,
+   45,
+   467
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    666,
+    52
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "control point: platforms' west end",
+   "crtm": [
+    -94.2,
+    53.26
+   ],
+   "px": [
+    211,
+    440
+   ],
+   "note": "45 m from the mean of CRTM's two platform points along CRTM's track; the drawn platforms' far ends"
+  },
+  {
+   "name": "control point: platforms' east end",
+   "crtm": [
+    -8.11,
+    27.01
+   ],
+   "px": [
+    675,
+    288
+   ],
+   "note": "45 m the other way; where the drawn platforms end at the tunnel mouth under the hall"
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the flight beside it (pieces 7 and 6, split where the shaft is drawn in front), rising from the unpaid hall's north end to the other Accés label, is the Algorta stairs. The stair's drawn top is cut short, so it is not used in the fit. Instead the platforms' ends are control points: MetroEste platforms are 90 m (es.wikipedia, Línea 7), and CRTM's platform points sit near the middle of their platforms at the other authored stations (33-78% along, mostly ~50%).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 52,
+  "note": "top of the street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    657,
+    675
+   ],
+   "top_px": 52,
+   "bottom_px": 145,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor), to the unpaid hall: 93 px drawn. Unweighted: against the rails (through CRTM's lift position) it pulls the platform level off the drawn rails"
+  },
+  {
+   "x_px": [
+    586,
+    604
+   ],
+   "top_px": 249,
+   "bottom_px": 345,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform"
+  },
+  {
+   "x_px": [
+    528,
+    546
+   ],
+   "top_px": 182,
+   "bottom_px": 207,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the north platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [],
+ "stairs_note": "The platform flights are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives the depth scale used for the real depths (see depth_note).",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.4,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/henares.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "depth_note": "No published depth (MetroEste, opened May 2007). Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 96 px above the platforms). Real depths are set in scripts/authored/henares.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (14.1 px/m, 2.4x the plan scale; Albert usually stretches ~2.08x).",
+ "floors": {},
+ "exits": []
+}

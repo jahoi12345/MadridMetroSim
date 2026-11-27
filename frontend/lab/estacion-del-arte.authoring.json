@@ -1,0 +1,341 @@
+{
+ "station": "estacion-del-arte",
+ "drawing_config": "scripts/drawings/estacion-del-arte.json",
+ "note": "Authored from Albert's 2D drawing 'Estación del Arte' (2024; no 3D model; the station was called Atocha until 2019). North points up. A shallow station: two side platforms, with the halls at platform level. West: the Atocha Accés (Plaza del Emperador Carlos V) and a long unpaid corridor to the gates, then a curved corridor onto the south platform and flight 9 up to a bridge over the tracks with flight 8 down to the north platform. East: the Ministerio Accés and hall, gates, then the north platform's end directly, and the south platform by a flight up to a landing over the tracks and a few steps down. No lifts.",
+ "real_depths": {
+  "wbridge": {
+   "m": -1.8,
+   "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear the bridge over the tracks. The drawing puts it at about street level (+0.69 m drawn), which the 5 m station can't have."
+  },
+  "ebridge": {
+   "m": -1.8,
+   "source": "As the west bridge: 3.2 m above the platforms. Drawing -0.06 m."
+  },
+  "plat": {
+   "m": -5.0,
+   "source": "Line 1 platforms 5 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)', bar 'Atocha' (this station's name until 2019; today's Atocha is the chart's 'Atocha-Renfe', 9 m). Read off the bars, about ±1 m; bars fall on whole metres. Drawing alone: -4.12 m (street from the Ministerio Accés)"
+  }
+ },
+ "floors": [
+  {
+   "id": "wcorr",
+   "name": "West corridor (Atocha), unpaid",
+   "level": "plat",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "wbridge",
+   "name": "West bridge over the tracks",
+   "level": "wbridge",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "east",
+   "name": "East hall (Ministerio)",
+   "level": "plat",
+   "pieces": [
+    5,
+    6,
+    7
+   ],
+   "note_join": "6 and 5 the paid area at the north platform's end, 7 the unpaid hall past the gates"
+  },
+  {
+   "id": "ebridge",
+   "name": "East landing over the tracks (not a drawn-colour piece)",
+   "level": "ebridge",
+   "px": [
+    [
+     799,
+     314
+    ],
+    [
+     816,
+     309
+    ],
+    [
+     818,
+     330
+    ],
+    [
+     803,
+     335
+    ]
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south), with the curved corridor from the west gates",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    2,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "wcorr",
+    "px": [
+     306,
+     198
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR",
+    "px": [
+     318,
+     203
+    ]
+   },
+   "note": "the west gates"
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "L1-PINAR"
+   },
+   "to": {
+    "floor": "wbridge"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "wbridge"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     826,
+     293
+    ]
+   },
+   "to": {
+    "floor": "east",
+    "px": [
+     838,
+     289
+    ]
+   },
+   "note": "the north platform's east end into the paid area (a step is drawn)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L1-PINAR",
+    "px": [
+     764,
+     334
+    ]
+   },
+   "to": {
+    "floor": "ebridge",
+    "px": [
+     804,
+     320
+    ]
+   },
+   "note": "the flight up from the south platform's east end (too small to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "ebridge",
+    "px": [
+     811,
+     314
+    ]
+   },
+   "to": {
+    "floor": "east",
+    "px": [
+     816,
+     304
+    ]
+   },
+   "note": "the few steps down from the landing to the paid area (drawn as a small flight)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Atocha",
+   "to": {
+    "floor": "wcorr",
+    "px": [
+     101,
+     184
+    ]
+   },
+   "note": "west Accés; its foot on corridor 3"
+  },
+  {
+   "name": "Ministerio",
+   "to": {
+    "floor": "east",
+    "px": [
+     963,
+     332
+    ]
+   },
+   "note": "flight 10; its foot on hall 7"
+  }
+ ],
+ "authored_path": "scripts/authored/estacion-del-arte.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estacion_del_arte.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "wbridge",
+   "name": "West bridge over the tracks",
+   "m": -1.8
+  },
+  {
+   "id": "ebridge",
+   "name": "East landing over the tracks",
+   "m": -1.8
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms, with the corridors and halls at their level",
+   "m": -5.0
+  }
+ ],
+ "entrance_names": [
+  "Atocha",
+  "Ministerio"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (wcorr -> L1-PINAR) start",
+   0.5
+  ],
+  [
+   "link 0 end",
+   0.5
+  ],
+  [
+   "link 1 (L1-PINAR -> wbridge) start",
+   0.7
+  ],
+  [
+   "link 1 end",
+   1.2
+  ],
+  [
+   "link 2 (wbridge -> L1-VALDECARROS) start",
+   0.5
+  ],
+  [
+   "link 2 end",
+   0.2
+  ],
+  [
+   "link 3 (L1-VALDECARROS -> east) start",
+   2.8
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (L1-PINAR -> ebridge) start",
+   0.7
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (ebridge -> east) start",
+   0.3
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "entrance Atocha",
+   1.6
+  ],
+  [
+   "entrance Ministerio",
+   0.5
+  ]
+ ]
+}

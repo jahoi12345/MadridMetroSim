@@ -1,0 +1,189 @@
+{
+ "station_file": "frontend/lab/casa-del-reloj.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/casa_del_reloj.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   375,
+   116,
+   412,
+   154
+  ],
+  [
+   27,
+   454,
+   44,
+   471
+  ],
+  [
+   802,
+   187,
+   819,
+   204
+  ],
+  [
+   568,
+   202,
+   607,
+   241
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    731.5,
+    189.4
+   ],
+   "note": "the street lift labelled Accés (shaft centre)"
+  },
+  {
+   "name": "Avda. de Gibraltar, impares",
+   "px": [
+    820,
+    69
+   ],
+   "note": "street end of the north-west flight (piece 9)"
+  },
+  {
+   "name": "Casa del Reloj",
+   "px": [
+    887,
+    145
+   ],
+   "note": "street end of the south-east flight (piece 10)"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    28.99,
+    102.94
+   ],
+   "px": [
+    731.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m south of the Ascensor along the direction the drawing shows as vertical (yaw 336.2 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    -51.71,
+    -80.06
+   ],
+   "px": [
+    731.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m north of the Ascensor along the direction the drawing shows as vertical (yaw 336.2 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  }
+ ],
+ "entrances_note": "North points up-right (the drawing's arrow). The tall shaft labelled Accés is the street lift (CRTM Ascensor); of the two flights rising from the unpaid hall's north-east end, the back one (piece 9) is Avda. de Gibraltar impares and the front one (piece 10) Casa del Reloj. Two yaw controls pin the view's yaw; the three entrances set the scale (platforms 114-119 m). Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 189.4,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    721,
+    742
+   ],
+   "top_px": 189.4,
+   "bottom_px": 275.6,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corner of its top face to its foot at the unpaid hall, 86 px. Unweighted: it is tied to CRTM's lift position, which the drawn rails need not agree with; the hall is placed against the platforms by the front shaft"
+  },
+  {
+   "x_px": [
+    623,
+    643
+   ],
+   "top_px": 287.4,
+   "bottom_px": 373.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform, front corner of its top face to its foot, 86 px"
+  },
+  {
+   "x_px": [
+    559,
+    580
+   ],
+   "top_px": 214.4,
+   "bottom_px": 234,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -14.0,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/casa-del-reloj.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

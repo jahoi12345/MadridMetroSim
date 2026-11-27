@@ -1,0 +1,217 @@
+{
+  "station_file": "frontend/lab/manuel-becerra.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/manuel_becerra.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "2",
+    "6"
+  ],
+  "blank": [
+    [
+      26,
+      106,
+      48,
+      129
+    ],
+    [
+      893,
+      148,
+      916,
+      171
+    ],
+    [
+      935,
+      318,
+      979,
+      362
+    ],
+    [
+      973,
+      318,
+      1020,
+      362
+    ],
+    [
+      1348,
+      266,
+      1372,
+      290
+    ],
+    [
+      695,
+      681,
+      718,
+      705
+    ]
+  ],
+  "blank_note": "the line badges (red 2s, grey 6s)",
+  "entrances_px": [
+    {
+      "name": "D. Ramón de la Cruz",
+      "px": [
+        966,
+        38
+      ]
+    },
+    {
+      "name": "Doctor Esquerdo",
+      "px": [
+        855,
+        184
+      ]
+    }
+  ],
+  "entrances_note": "Two Accés, matching CRTM's two entrances. North arrow points up-right: the upper Accés (stair piece 12) is the northern one, D. Ramón de la Cruz; the lower one (dark flight) is the southern one, Doctor Esquerdo",
+  "street_px": {
+    "entrance": "D. Ramón de la Cruz",
+    "y_px": 38,
+    "note": "top of the upper entrance stair (piece 12)"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "land": {
+      "name": "Doctor Esquerdo entrance landing"
+    },
+    "upper": {
+      "name": "Upper vestibule (free area joining both entrances)"
+    },
+    "hall": {
+      "name": "Ticket hall (ticket gates) and corridor"
+    },
+    "ring": {
+      "name": "Line 2 vestibule over the tracks"
+    },
+    "l2": {
+      "name": "Line 2 platforms",
+      "track": "2"
+    },
+    "c7": {
+      "name": "Corridor to Line 6"
+    },
+    "m8": {
+      "name": "Line 6 cross passage over the tracks"
+    },
+    "l6": {
+      "name": "Line 6 platforms",
+      "track": "6"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l6"
+  },
+  "lifts": [],
+  "depth_anchors": [
+    {
+      "level": "l6",
+      "m": -25.4,
+      "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Chamartín and Plaza Elíptica), i.e. 7.28 px per real metre here. Line 6 is drawn ~185 px below the street. The drawing's own stair-slope fit gives 5.44 px/m and Line 6 at -34 m."
+    }
+  ],
+  "depth_note": "No published depth found (web search, the CRTM PDFs, Metro's 2022 tender for Line 6's platform vault). No lift shafts are drawn: the drawing's depths come from rails and stair slopes, and all real depths here are assumed (see depth_anchors and assumed_depths).",
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 12,
+      "top": "street",
+      "bottom": "upper"
+    },
+    {
+      "comp": 13,
+      "top": "upper",
+      "bottom": "hall"
+    },
+    {
+      "comp": 16,
+      "top": "land",
+      "bottom": "upper"
+    },
+    {
+      "comp": 14,
+      "top": "ring",
+      "bottom": "hall"
+    },
+    {
+      "comp": 15,
+      "top": "hall",
+      "bottom": "c7"
+    },
+    {
+      "comp": 17,
+      "top": "c7",
+      "bottom": "m8"
+    },
+    {
+      "comp": 18,
+      "top": "m8",
+      "bottom": "l6"
+    },
+    {
+      "comp": 19,
+      "top": "m8",
+      "bottom": "l6"
+    },
+    {
+      "comp": 20,
+      "top": "m8",
+      "bottom": "l6"
+    },
+    {
+      "px": [
+        [
+          855,
+          184
+        ],
+        [
+          822,
+          205
+        ]
+      ],
+      "top": "street",
+      "bottom": "land",
+      "width": 3,
+      "note": "Doctor Esquerdo entrance stair, dark underside"
+    },
+    {
+      "px": [
+        [
+          636,
+          92
+        ],
+        [
+          604,
+          124
+        ]
+      ],
+      "top": "ring",
+      "bottom": "l2",
+      "width": 3,
+      "note": "far Line 2 platform up to the vestibule (not a piece)"
+    },
+    {
+      "px": [
+        [
+          630,
+          130
+        ],
+        [
+          598,
+          155
+        ]
+      ],
+      "top": "ring",
+      "bottom": "l2",
+      "width": 3,
+      "note": "near Line 2 platform up to the vestibule (not a piece)"
+    }
+  ],
+  "exits": [],
+  "depth_mode": "remap",
+  "assumed_depths": {
+    "l2": -9.0,
+    "ring": -5.5
+  },
+  "assumed_depths_note": "ASSUMED. Line 2: the drawing puts its rails only ~2 m below the street (platform at -0.9 m), which is impossible for a train; -9 m is the UPM thesis's average depth for Madrid stations built 1919-1944 (as used at Callao; Manuel Becerra's Line 2 opened 1924 and is described as very shallow). Line 2 vestibule (over the tracks): the drawing's height above the Line 2 platforms (4.6 drawn m, 3.5 m at the assumed scale) added to -9 m, which puts it level with the ticket hall (-5.7 m), as the short flight between them suggests."
+}

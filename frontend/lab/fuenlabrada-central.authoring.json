@@ -1,0 +1,429 @@
+{
+ "station": "fuenlabrada-central",
+ "drawing_config": "scripts/drawings/fuenlabrada-central.json",
+ "note": "Authored from Albert's 2D drawing 'Fuenlabrada Central' (2021); no 3D model. Line 12 (MetroSur) with two side platforms under the Metro vestibule at their east half: the unpaid hall (piece 7), reached by the tall street lift and by flight 18 from the Renfe underpass, and past the barriers the paid hall (piece 8). A thin flight from the paid hall's south-west edge down to the south platform, and a flight from its north edge to the north platform whose top alone is drawn; a lift to each. The Renfe link: the Pº de la Estación stairs come down to the underpass's east end (pieces 4 and 5), and flight 17 climbs from the underpass to the Cercanías C-5 platform beside the Metro (piece 0, OSM's 'Vías 1-3'), at grade. Left out: the other two Cercanías platforms (pieces 1 and 2), reached by an underpass the drawing hides (the openings in piece 0 with flights 15 and 16 go down into it too); the Renfe-side accesses Paseo de Roma and Ascensor exterior RENFE, which reach the underpass by hidden passages; and CRTM's 'Correspondencia RENFE' (the underpass itself, not a street entrance). Depths ASSUMED (see real_depths).",
+ "real_depths": {
+  "cerc": {
+   "m": -0.5,
+   "source": "At grade: OSM's Cercanías platforms match the drawn pieces at street level; set 0.5 m below the street, as at Coslada Central, El Casar and Príncipe Pío, so the builder does not treat the platforms as street"
+  },
+  "under": {
+   "m": -5.5,
+   "source": "Assumed: an underpass under at-grade tracks (about 5 m of cover); the drawing places it only by its flights' slopes"
+  },
+  "hall": {
+   "m": -11.6,
+   "source": "Assumed, not published: the tall street lift is drawn 139.5 px, 11.6 m at 12.0 depth px/m, i.e. 2.3x the plan scale (the stretch the neighbouring MetroSur drawings' flights give; this drawing's own give 1.55x)"
+  },
+  "plat": {
+   "m": -18.7,
+   "source": "Assumed, not published: the platform lift shafts are drawn 82-87.5 px, 7.1 m below the hall at 12.0 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "C-near",
+   "name": "Cercanías C-5 platform (the one beside the Metro; OSM's 'Vías 1-3')",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ],
+   "note": "the long platform nearest the Metro (piece 0); half its drawn area falls inside OSM's 'Vías 1-3' platform at grade"
+  },
+  {
+   "id": "under",
+   "name": "Renfe underpass (its east part, south of the tracks)",
+   "level": "under",
+   "pieces": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Parque de los Estados, sentit antihorari, a Getafe)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     431.3,
+     685.4
+    ],
+    [
+     946,
+     818.9
+    ],
+    [
+     933.7,
+     827.8
+    ],
+    [
+     419,
+     694.3
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 6, 10 and 11: edge lines v = 0.2594 u + 573.5 and + 585.6 px, and its end edges), filled where the hall and the lift shafts are drawn in front"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Parque Europa, sentit horari, a Móstoles)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     401,
+     707.5
+    ],
+    [
+     917.5,
+     842
+    ],
+    [
+     905,
+     851.5
+    ],
+    [
+     800,
+     824.2
+    ],
+    [
+     800,
+     843
+    ],
+    [
+     781,
+     838
+    ],
+    [
+     781,
+     819.3
+    ],
+    [
+     686,
+     795.5
+    ],
+    [
+     672,
+     790.5
+    ],
+    [
+     652,
+     804.5
+    ],
+    [
+     622.5,
+     797
+    ],
+    [
+     637.5,
+     785
+    ],
+    [
+     635,
+     781.5
+    ],
+    [
+     389,
+     717.6
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 9, 12 and 13: edge lines v = 0.2594 u + 604.5 and + 616.7 px, end edges, and the landing at the foot of the thin flight), filled where the hall and shafts are drawn in front; plus a small landing at the front shaft's foot, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    6,
+    9,
+    11,
+    13
+   ],
+   "sides": [],
+   "note": "rails only (the two tracks are drawn as one band): the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-near",
+    "px": [
+     572,
+     529
+    ]
+   },
+   "to": {
+    "floor": "under",
+    "px": [
+     528,
+     598
+    ]
+   },
+   "note": "piece 17: its top runs on up under the platform's front edge, so it is placed on the platform just behind the drawn top"
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "under"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     732.5,
+     755
+    ]
+   },
+   "to": {
+    "floor": "L12-S",
+    "px": [
+     656,
+     802
+    ]
+   },
+   "note": "the thin flight from a notch in the paid hall's south-west edge down to the south platform's landing (too thin to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     795,
+     709
+    ]
+   },
+   "to": {
+    "floor": "L12-N",
+    "px": [
+     720,
+     764
+    ]
+   },
+   "note": "ASSUMED: only the top of this flight is drawn, at the paid hall's north edge (785-804, 703-714 px); its foot, hidden behind the hall, is placed on the north platform as far west as the south flight's"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     790.5,
+     752
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the paid hall's south edge, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     848,
+     712
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north-east corner, to the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº de la Estación",
+   "to": {
+    "floor": "under",
+    "px": [
+     667,
+     612
+    ]
+   },
+   "note": "the thin flight labelled Accés, from the underpass's east end"
+  },
+  {
+   "name": "Ascensor no acceso independiente",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     725.5,
+     697
+    ]
+   },
+   "note": "the tall street lift, down to the Metro's unpaid hall"
+  }
+ ],
+ "authored_path": "scripts/authored/fuenlabrada-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/fuenlabrada_central.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "cerc",
+   "name": "Cercanías platforms (at grade)",
+   "m": -0.5
+  },
+  {
+   "id": "under",
+   "name": "Renfe underpass",
+   "m": -5.5
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule",
+   "m": -11.6
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -18.7
+  }
+ ],
+ "entrance_names": [
+  "Correspondencia RENFE",
+  "Paseo de Roma",
+  "Ascensor exterior RENFE",
+  "Pº de la Estación",
+  "Ascensor no acceso independiente"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (C-near -> under) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   0.5
+  ],
+  [
+   "link 1 (under -> hall) start",
+   1.3
+  ],
+  [
+   "link 1 end",
+   1.5
+  ],
+  [
+   "link 2 (hall -> L12-S) start",
+   0.7
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (hall -> L12-N) start",
+   0.5
+  ],
+  [
+   "link 3 end",
+   0.3
+  ],
+  [
+   "link 4 (hall -> L12-S) start",
+   2.0
+  ],
+  [
+   "link 4 lift foot",
+   0.0
+  ],
+  [
+   "link 5 (hall -> L12-N) start",
+   2.8
+  ],
+  [
+   "link 5 lift foot",
+   0.0
+  ],
+  [
+   "entrance Pº de la Estación",
+   0.1
+  ],
+  [
+   "entrance Ascensor no acceso independiente",
+   0.8
+  ]
+ ]
+}

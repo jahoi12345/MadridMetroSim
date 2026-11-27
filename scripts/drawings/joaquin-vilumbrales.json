@@ -1,0 +1,141 @@
+{
+ "station_file": "frontend/lab/joaquin-vilumbrales.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/joaquin_vilumbrales.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   670,
+   262,
+   709,
+   298
+  ],
+  [
+   96,
+   302,
+   113,
+   318
+  ],
+  [
+   911,
+   481,
+   928,
+   497
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "Avenida de la Libertad, impares",
+   "px": [
+    240,
+    68
+   ],
+   "note": "the Accés up and left of the hall (flight 3)"
+  },
+  {
+   "name": "Avenida de la Libertad, pares",
+   "px": [
+    135,
+    184
+   ],
+   "note": "the Accés left of the hall (flight 4)"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    366,
+    0
+   ],
+   "note": "street lift (u only)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -60.11,
+    -26.54
+   ],
+   "px": [
+    366,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the street lift in the direction the view draws straight down the page (yaw 283 deg). The straight track and three close entrances left the tilt free (the free fit ran to 86 deg); the hall's sides drawn square to the track (track 1 : 0.252, hall edge 1 : -1.16) give a 32.7 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "The drawing's north arrow points up, but CRTM's track (which the drawn rails fit) runs north-north-east to Tres Olivos, drawn to the lower right: in this view north is to the right. One vestibule at the platform's south-west end, with two stair Accés and a street lift, named by their position across the view (east is down). A yaw control fixes the view (below).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 130,
+  "note": "top of the street lift's shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 10 island platform",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    358,
+    375
+   ],
+   "top_px": 132,
+   "bottom_px": 213,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1
+  },
+  {
+   "x_px": [
+    343,
+    360
+   ],
+   "top_px": 240,
+   "bottom_px": 320,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 3,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 4,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 5,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. See scripts/authored/joaquin-vilumbrales.json.",
+ "floors": {},
+ "exits": []
+}

@@ -1,0 +1,609 @@
+{
+ "station": "chamartin",
+ "drawing_config": "scripts/drawings/chamartin.json",
+ "note": "Authored from Albert's 2D drawing (no 3D model of Chamartín). No published depths: Line 1's depth is derived from the drawing with Albert's typical depth stretch (see the drawing config); the other levels follow from the drawing. The Cercanías/main-line platforms are not drawn (only stairs up to them), so they are left out.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Ticket hall",
+   "level": "hall",
+   "pieces": [
+    11,
+    15,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Line 10 mezzanine",
+   "level": "mezz",
+   "pieces": [
+    17
+   ]
+  },
+  {
+   "id": "l10_level",
+   "name": "Line 10 platform level",
+   "level": "l10",
+   "pieces": [
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "l1mid",
+   "name": "Landing above Line 1",
+   "level": "l1mid",
+   "pieces": [
+    28,
+    29,
+    30
+   ],
+   "join_gap_px": 80
+  },
+  {
+   "id": "l1_level",
+   "name": "Line 1 platform level",
+   "level": "l1",
+   "pieces": [
+    32,
+    33,
+    34,
+    35
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "l10",
+   "pieces": [
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "max_width": 5,
+   "sides": [
+    "low",
+    "high"
+   ]
+  },
+  {
+   "line": "1",
+   "level": "l1",
+   "pieces": [
+    32,
+    33,
+    34,
+    35
+   ],
+   "max_width": 5,
+   "sides": [
+    "low",
+    "high"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 51,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "l10_level"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 48,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 49,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 53,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "l10_level"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 56,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "l10_level"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 57,
+   "from": {
+    "floor": "l10_level"
+   },
+   "to": {
+    "floor": "l1mid"
+   }
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "l10_level",
+    "px": [
+     395,
+     650
+    ]
+   },
+   "to": {
+    "floor": "l1_level",
+    "px": [
+     345,
+     785
+    ]
+   },
+   "width": 3,
+   "note": "two escalators (green marks), drawn side-on"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "l1mid",
+    "px": [
+     530,
+     705
+    ]
+   },
+   "to": {
+    "floor": "l1_level",
+    "px": [
+     578,
+     762
+    ]
+   },
+   "width": 3,
+   "note": "drawn side-on"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "l1mid",
+    "px": [
+     562,
+     700
+    ]
+   },
+   "to": {
+    "floor": "l1_level",
+    "px": [
+     612,
+     792
+    ]
+   },
+   "width": 3,
+   "note": "drawn side-on"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     466,
+     486
+    ]
+   },
+   "to": {
+    "floor": "l1_level"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     398,
+     452
+    ]
+   },
+   "to": {
+    "floor": "l1_level"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     356,
+     410
+    ]
+   },
+   "to": {
+    "floor": "l1_level"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Chamartín",
+   "to": {
+    "floor": "hall",
+    "px": [
+     818,
+     468
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     797,
+     478
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/chamartin.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/chamartin.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Ticket hall",
+   "m": -5.14
+  },
+  {
+   "id": "mezz",
+   "name": "Line 10 mezzanine",
+   "m": -9.68
+  },
+  {
+   "id": "l10",
+   "name": "Line 10 platforms",
+   "m": -13.53
+  },
+  {
+   "id": "l1mid",
+   "name": "Landing above Line 1",
+   "m": -14.8
+  },
+  {
+   "id": "l1",
+   "name": "Line 1 platforms",
+   "m": -26.12
+  }
+ ],
+ "entrance_names": [
+  "Chamartín",
+  "RENFE",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> l10_level) start",
+   1.2
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (hall -> mezz) start",
+   1.4
+  ],
+  [
+   "link 1 end",
+   9.6
+  ],
+  [
+   "link 2 (hall -> mezz) start",
+   0.6
+  ],
+  [
+   "link 2 end",
+   1.1
+  ],
+  [
+   "link 3 (hall -> l10_level) start",
+   7.7
+  ],
+  [
+   "link 3 end",
+   2.2
+  ],
+  [
+   "link 4 (mezz -> l10_level) start",
+   2.4
+  ],
+  [
+   "link 4 end",
+   0.6
+  ],
+  [
+   "link 5 (l10_level -> l1mid) start",
+   1.7
+  ],
+  [
+   "link 5 end",
+   17.4
+  ],
+  [
+   "link 6 (l10_level -> l1_level) start",
+   1.3
+  ],
+  [
+   "link 6 end",
+   0.5
+  ],
+  [
+   "link 7 (l1mid -> l1_level) start",
+   5.8
+  ],
+  [
+   "link 7 end",
+   0.4
+  ],
+  [
+   "link 8 (l1mid -> l1_level) start",
+   4.8
+  ],
+  [
+   "link 8 end",
+   4.3
+  ],
+  [
+   "link 9 (hall -> l1_level) start",
+   1.0
+  ],
+  [
+   "link 9 lift foot",
+   8.1
+  ],
+  [
+   "link 10 (hall -> l1_level) start",
+   1.1
+  ],
+  [
+   "link 10 lift foot",
+   0.0
+  ],
+  [
+   "link 11 (hall -> l1_level) start",
+   1.0
+  ],
+  [
+   "link 11 lift foot",
+   3.6
+  ],
+  [
+   "entrance Chamartín",
+   3.7
+  ],
+  [
+   "entrance Ascensor",
+   2.7
+  ]
+ ]
+}

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station Author</title>
+  <style>
+    :root {
+      --bg: #0f1217; --surface: #171b22; --border: #2a303b; --ink: #e8eaee; --ink-2: #b3b9c4; --ink-3: #7c8492; --accent: #ff4fd8; --warn: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 13px/1.4 system-ui, -apple-system, sans-serif; }
+    #app { display: grid; grid-template-columns: 340px 1fr; height: 100%; }
+    #side { overflow: auto; border-right: 1px solid var(--border); padding: 12px 14px; background: var(--surface); }
+    #stage { position: relative; overflow: hidden; cursor: crosshair; }
+    canvas { position: absolute; inset: 0; }
+    h1 { font-size: 16px; margin: 0 0 2px; }
+    h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); margin: 14px 0 6px; }
+    .meta { color: var(--ink-3); font-size: 12px; }
+    .row { display: flex; gap: 6px; align-items: center; margin: 6px 0; flex-wrap: wrap; }
+    button, select, input { font: inherit; color: var(--ink); background: #232935; border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; }
+    button { cursor: pointer; }
+    button.on { border-color: var(--accent); color: var(--accent); }
+    input[type=text] { width: 100%; }
+    .list { display: flex; flex-direction: column; gap: 3px; }
+    .item { display: flex; gap: 6px; align-items: center; padding: 4px 6px; border-radius: 6px; border: 1px solid transparent; cursor: pointer; }
+    .item:hover { background: #1f2430; }
+    .item.sel { border-color: var(--accent); }
+    .item .sw { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+    .item .grow { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .item .x { color: var(--ink-3); padding: 0 4px; }
+    .warn { color: var(--warn); }
+    #tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 4px 7px; font-size: 12px; transform: translate(12px, 12px); }
+    #hint { position: absolute; left: 12px; bottom: 12px; background: color-mix(in srgb, var(--surface) 90%, transparent); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; color: var(--ink-2); max-width: 70%; }
+    [hidden] { display: none !important; }
+    @media (max-width: 700px) { #app { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; } }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div id="side">
+      <h1 id="title">Loading…</h1>
+      <div class="meta">Author a station's walking graph on Albert's drawing. Scroll to zoom, right-drag or space-drag to pan.</div>
+
+      <h2>Tool</h2>
+      <div class="row" id="tools">
+        <button data-tool="pieces" class="on">Pieces</button>
+        <button data-tool="outline">Outline</button>
+        <button data-tool="link">Link</button>
+        <button data-tool="entrance">Entrance</button>
+      </div>
+      <div id="tool-link" hidden>
+        <div class="row">
+          <select id="link-kind"><option>stairs</option><option>escalator</option><option>lift</option><option>passage</option></select>
+          <select id="link-from"></select> → <select id="link-to"></select>
+        </div>
+        <div class="meta">Click a stair piece, or click the start point then the end point. For a lift, click its top first.</div>
+      </div>
+      <div id="tool-entrance" hidden>
+        <div class="row"><select id="ent-name"></select> <select id="ent-kind"><option value="">stairs</option><option value="lift">lift</option></select></div>
+        <div class="row">to <select id="ent-floor"></select></div>
+        <div class="meta">Click where the entrance stairs (or lift) reach that floor.</div>
+      </div>
+
+      <h2>Floors <button id="add-floor" style="float:right">+ Floor</button></h2>
+      <div id="floor-form" class="row" hidden>
+        <input type="text" id="floor-id" placeholder="id, e.g. hall">
+        <input type="text" id="floor-name" placeholder="name">
+        <select id="floor-level"></select>
+        <button id="floor-ok">Add</button>
+      </div>
+      <div class="list" id="floors"></div>
+
+      <h2>Platforms (from rails) <button id="add-ps" style="float:right">+ Line</button></h2>
+      <div class="list" id="psets"></div>
+
+      <h2>Links</h2>
+      <div class="list" id="links"></div>
+
+      <h2>Entrances</h2>
+      <div class="list" id="ents"></div>
+
+      <h2>Last build</h2>
+      <div id="snaps" class="meta"></div>
+
+      <h2>Save</h2>
+      <div class="row"><button id="download">Download JSON</button> <button id="copy">Copy</button></div>
+      <div class="meta">Save it as <code id="save-path"></code>, then rebuild:<br><code>uv run --with pillow --with scipy --with scikit-image python scripts/station_graph_authored.py <span id="save-path2"></span></code></div>
+    </div>
+    <div id="stage">
+      <canvas id="view"></canvas>
+      <div id="tip" hidden></div>
+      <div id="hint"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    const $ = (s) => document.querySelector(s);
+    const station = new URLSearchParams(location.search).get("station") || "cuatro-caminos";
+    const auth = await fetch(`./${station}.authoring.json`).then((r) => r.json());
+    const EDITOR_ONLY = ["authored_path", "drawing", "levels", "entrance_names", "pieces", "snaps"];
+    $("#title").textContent = `${station} · authoring`;
+    $("#save-path").textContent = auth.authored_path;
+    $("#save-path2").textContent = auth.authored_path;
+
+    // ---------- images: Albert's drawing (shown) and the piece label image (read) ----------
+    const load = (src, cross) => new Promise((ok, bad) => { const i = new Image(); if (cross) i.crossOrigin = cross; i.onload = () => ok(i); i.onerror = bad; i.src = src; });
+    const [drawing, labelsImg] = await Promise.all([load(auth.drawing), load(`./${station}.pieces.png`)]);
+    const W = labelsImg.width, H = labelsImg.height;
+    const lc = Object.assign(document.createElement("canvas"), { width: W, height: H }).getContext("2d", { willReadFrequently: true });
+    lc.drawImage(labelsImg, 0, 0);
+    const lab = lc.getImageData(0, 0, W, H).data;
+    const pieceAt = (x, y) => {
+      if (x < 0 || y < 0 || x >= W || y >= H) return -1;
+      const i = (Math.floor(y) * W + Math.floor(x)) * 4;
+      return lab[i] * 256 + lab[i + 1] - 1;
+    };
+
+    // ---------- colours per level ----------
+    const PALETTE = ["#e6194b", "#3cb44b", "#4363d8", "#f58231", "#911eb4", "#46f0f0", "#f032e6", "#bcf60c", "#008080", "#9a6324", "#800000", "#aaffc3"];
+    const levelColour = Object.fromEntries(auth.levels.map((l, i) => [l.id, PALETTE[i % PALETTE.length]]));
+    const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+
+    // ---------- view: zoom and pan ----------
+    const cv = $("#view"), ctx = cv.getContext("2d");
+    let scale = 1, ox = 0, oy = 0;
+    function fit() {
+      const r = $("#stage").getBoundingClientRect();
+      cv.width = r.width * devicePixelRatio; cv.height = r.height * devicePixelRatio;
+      cv.style.width = `${r.width}px`; cv.style.height = `${r.height}px`;
+    }
+    function home() { const r = $("#stage").getBoundingClientRect(); scale = Math.min(r.width / W, r.height / H) * 0.98; ox = (r.width - W * scale) / 2; oy = (r.height - H * scale) / 2; }
+    const toImg = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left - ox) / scale, (e.clientY - r.top - oy) / scale]; };
+
+    // ---------- overlay of floors (pieces tinted by level) ----------
+    const overlay = Object.assign(document.createElement("canvas"), { width: W, height: H });
+    const octx = overlay.getContext("2d");
+    function rebuildOverlay() {
+      const colourOfPiece = new Map();
+      for (const f of auth.floors) for (const p of f.pieces || []) colourOfPiece.set(p, levelColour[f.level]);
+      for (const ps of auth.platform_sets || []) for (const p of ps.pieces) if (!colourOfPiece.has(p)) colourOfPiece.set(p, "#ffffff");
+      const img = octx.createImageData(W, H);
+      const sel = selected?.type === "floor" ? new Set(auth.floors[selected.i].pieces || []) : selected?.type === "pset" ? new Set(auth.platform_sets[selected.i].pieces) : new Set();
+      const cache = new Map();
+      for (let i = 0, k = 0; i < lab.length; i += 4, k += 4) {
+        const id = lab[i] * 256 + lab[i + 1] - 1;
+        if (id < 0) continue;
+        const hex = colourOfPiece.get(id);
+        if (!hex && !sel.has(id)) continue;
+        let c = cache.get(hex);
+        if (!c) { c = rgb(hex || "#ffffff"); cache.set(hex, c); }
+        img.data[k] = c[0]; img.data[k + 1] = c[1]; img.data[k + 2] = c[2]; img.data[k + 3] = sel.has(id) ? 170 : 90;
+      }
+      octx.putImageData(img, 0, 0);
+    }
+
+    // ---------- drawing ----------
+    let selected = null, pending = [], hover = -1;
+    function draw() {
+      ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+      ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, cv.width, cv.height);
+      ctx.setTransform(devicePixelRatio * scale, 0, 0, devicePixelRatio * scale, devicePixelRatio * ox, devicePixelRatio * oy);
+      ctx.imageSmoothingEnabled = scale < 2;
+      ctx.drawImage(drawing, 0, 0);
+      ctx.drawImage(overlay, 0, 0);
+      const lw = 2 / scale;
+      // Outline floors and clip outlines.
+      auth.floors.forEach((f, i) => {
+        for (const [poly, dash] of [[f.px, false], [f.clip_px, true]]) {
+          if (!poly) continue;
+          ctx.beginPath(); poly.forEach(([x, y], k) => (k ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath();
+          ctx.setLineDash(dash ? [6 / scale, 4 / scale] : []);
+          ctx.strokeStyle = levelColour[f.level]; ctx.lineWidth = (selected?.type === "floor" && selected.i === i ? 3 : 1.5) * lw; ctx.stroke();
+          if (!dash) { ctx.fillStyle = levelColour[f.level] + "40"; ctx.fill(); }
+        }
+      });
+      ctx.setLineDash([]);
+      // Links and entrances.
+      auth.links.forEach((l, i) => {
+        const sel = selected?.type === "link" && selected.i === i;
+        ctx.strokeStyle = sel ? "#ff4fd8" : "#111111"; ctx.fillStyle = ctx.strokeStyle; ctx.lineWidth = (sel ? 4 : 2.5) * lw;
+        if (l.piece !== undefined) { label(`${i}`, centreOf(l.piece), sel); return; }
+        const a = l.from.px, b = l.to.px;
+        if (!b) {  // a lift placed by its top only
+          ctx.beginPath(); ctx.arc(a[0], a[1], 6 / scale, 0, 7); ctx.stroke();
+          label(`${i} lift`, [a[0], a[1] - 12 / scale], sel);
+          return;
+        }
+        ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.stroke();
+        for (const q of [a, b]) { ctx.beginPath(); ctx.arc(q[0], q[1], 4 / scale, 0, 7); ctx.fill(); }
+        label(`${i}`, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], sel);
+      });
+      auth.entrances.forEach((e, i) => {
+        const sel = selected?.type === "ent" && selected.i === i;
+        const [x, y] = e.to.px;
+        ctx.fillStyle = sel ? "#ff4fd8" : "#0a7a3a";
+        ctx.beginPath(); ctx.moveTo(x, y - 9 / scale); ctx.lineTo(x + 7 / scale, y + 5 / scale); ctx.lineTo(x - 7 / scale, y + 5 / scale); ctx.fill();
+        label(e.name, [x + 8 / scale, y - 8 / scale], sel);
+      });
+      // In-progress clicks.
+      if (pending.length) {
+        ctx.strokeStyle = "#ff4fd8"; ctx.lineWidth = 2 * lw;
+        ctx.beginPath(); pending.forEach(([x, y], k) => (k ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke();
+        for (const q of pending) { ctx.beginPath(); ctx.arc(q[0], q[1], 3 / scale, 0, 7); ctx.fillStyle = "#ff4fd8"; ctx.fill(); }
+      }
+    }
+    const centres = new Map();
+    function centreOf(piece) {
+      if (!centres.has(piece)) {
+        let sx = 0, sy = 0, n = 0;
+        for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) if (pieceAt(x, y) === piece) { sx += x; sy += y; n++; }
+        centres.set(piece, n ? [sx / n, sy / n] : [0, 0]);
+      }
+      return centres.get(piece);
+    }
+    function label(text, [x, y], sel) {
+      ctx.font = `${12 / scale}px system-ui`;
+      const w = ctx.measureText(text).width + 8 / scale;
+      ctx.fillStyle = sel ? "#ff4fd8" : "rgba(15,18,23,.85)"; ctx.fillRect(x - w / 2, y - 9 / scale, w, 16 / scale);
+      ctx.fillStyle = "#ffffff"; ctx.textAlign = "center"; ctx.fillText(text, x, y + 3 / scale);
+    }
+
+    // ---------- side lists ----------
+    const floorIds = () => [...auth.floors.map((f) => f.id), ...[...new Set((auth.platform_sets || []).map((p) => `line:${p.line}`))]];
+    function fillSelects() {
+      const opts = floorIds().map((id) => `<option>${id}</option>`).join("");
+      for (const id of ["#link-from", "#link-to", "#ent-floor"]) { const v = $(id).value; $(id).innerHTML = opts; if (v) $(id).value = v; }
+      $("#floor-level").innerHTML = auth.levels.map((l) => `<option value="${l.id}">${l.name} (${l.id}${l.m != null ? `, ${l.m} m` : ""})</option>`).join("");
+      $("#ent-name").innerHTML = auth.entrance_names.map((n) => `<option>${n}</option>`).join("");
+    }
+    function item(text, colour, type, i, list) {
+      const d = document.createElement("div");
+      d.className = `item${selected?.type === type && selected.i === i ? " sel" : ""}`;
+      d.innerHTML = `<span class="sw" style="background:${colour}"></span><span class="grow"></span><span class="x" title="Delete">✕</span>`;
+      d.querySelector(".grow").textContent = text;
+      d.onclick = (e) => {
+        if (e.target.classList.contains("x")) { list.splice(i, 1); selected = null; } else selected = selected?.type === type && selected.i === i ? null : { type, i };
+        refresh();
+      };
+      return d;
+    }
+    function refresh() {
+      $("#floors").replaceChildren(...auth.floors.map((f, i) => item(`${f.id} · ${f.level}${f.pieces ? ` · pieces ${f.pieces.join(",")}` : " · outline"}${f.clip_px ? " (clipped)" : ""}`, levelColour[f.level], "floor", i, auth.floors)));
+      $("#psets").replaceChildren(...(auth.platform_sets || []).map((p, i) => item(`Line ${p.line} · ${p.level} · pieces ${p.pieces.join(",")}${p.sides ? ` · sides ${p.sides.join("/")}` : ""}`, "#ffffff", "pset", i, auth.platform_sets)));
+      $("#links").replaceChildren(...auth.links.map((l, i) => item(`${i}: ${l.kind} ${l.from.floor} → ${l.to.floor}${l.piece !== undefined ? ` (piece ${l.piece})` : ""}`, "#111111", "link", i, auth.links)));
+      $("#ents").replaceChildren(...auth.entrances.map((e, i) => item(`${e.name}${e.kind === "lift" ? " (lift)" : ""} → ${e.to.floor}`, "#0a7a3a", "ent", i, auth.entrances)));
+      const bad = (auth.snaps || []).filter(([, m]) => m > 3);
+      $("#snaps").innerHTML = bad.length ? bad.map(([n, m]) => `<div class="warn">${n}: moved ${m} m</div>`).join("") + `<div>Link ends that had to move over 3 m to reach their floor (from the last build).</div>` : "No link end moved more than 3 m.";
+      fillSelects(); rebuildOverlay(); draw(); hint();
+    }
+
+    // ---------- tools ----------
+    let tool = "pieces";
+    function hint() {
+      const sel = selected ? { floor: "floor", pset: "platform line", link: "link", ent: "entrance" }[selected.type] : null;
+      $("#hint").textContent = {
+        pieces: sel === "floor" || sel === "platform line" ? `Click pieces to add them to (or remove them from) the selected ${sel}.` : "Select a floor or platform line on the left, then click pieces to add or remove them.",
+        outline: selected?.type === "floor" ? `Click corners of an outline for ${auth.floors[selected.i].id}; Enter sets it as the floor's outline, C as its clip (pieces kept only inside). Esc cancels.` : "Select a floor first.",
+        link: pending.length ? "Now click the end point." : "Click a stair piece, or a start point.",
+        entrance: "Click where the entrance reaches its floor.",
+      }[tool];
+    }
+    for (const b of document.querySelectorAll("#tools button")) b.onclick = () => {
+      tool = b.dataset.tool; pending = [];
+      for (const o of document.querySelectorAll("#tools button")) o.classList.toggle("on", o === b);
+      $("#tool-link").hidden = tool !== "link"; $("#tool-entrance").hidden = tool !== "entrance";
+      draw(); hint();
+    };
+    let dragging = null, space = false;
+    addEventListener("keydown", (e) => {
+      if (e.code === "Space") space = true;
+      if (e.key === "Escape") { pending = []; draw(); hint(); }
+      if (tool === "outline" && selected?.type === "floor" && pending.length >= 3 && (e.key === "Enter" || e.key.toLowerCase() === "c")) {
+        const f = auth.floors[selected.i];
+        const poly = pending.map(([x, y]) => [Math.round(x), Math.round(y)]);
+        if (e.key === "Enter") { delete f.pieces; delete f.clip_px; f.px = poly; } else f.clip_px = poly;
+        pending = []; refresh();
+      }
+    });
+    addEventListener("keyup", (e) => { if (e.code === "Space") space = false; });
+    cv.addEventListener("contextmenu", (e) => e.preventDefault());
+    cv.addEventListener("pointerdown", (e) => {
+      if (e.button === 2 || e.button === 1 || space) { dragging = [e.clientX, e.clientY, ox, oy]; return; }
+      const [x, y] = toImg(e);
+      const piece = pieceAt(x, y);
+      if (tool === "pieces" && selected && (selected.type === "floor" || selected.type === "pset") && piece >= 0) {
+        const obj = selected.type === "floor" ? auth.floors[selected.i] : auth.platform_sets[selected.i];
+        obj.pieces = obj.pieces || [];
+        const k = obj.pieces.indexOf(piece);
+        if (k >= 0) obj.pieces.splice(k, 1); else obj.pieces.push(piece);
+        if (selected.type === "floor") delete obj.px;
+        refresh();
+      } else if (tool === "outline" && selected?.type === "floor") {
+        pending.push([x, y]); draw();
+      } else if (tool === "link") {
+        const from = $("#link-from").value, to = $("#link-to").value, kind = $("#link-kind").value;
+        if (!pending.length && piece >= 0 && auth.pieces[piece]?.kind === "stairs" && kind !== "lift") {
+          auth.links.push({ kind, piece, from: { floor: from }, to: { floor: to } });
+          refresh();
+        } else {
+          pending.push([x, y]);
+          if (pending.length === 2) {
+            const [a, b] = pending.map(([u, v]) => [Math.round(u), Math.round(v)]);
+            auth.links.push({ kind, from: { floor: from, px: a }, to: { floor: to, px: b }, ...(kind === "lift" ? {} : { width: 3 }) });
+            pending = []; refresh();
+          } else { draw(); hint(); }
+        }
+      } else if (tool === "entrance") {
+        const e2 = { name: $("#ent-name").value, to: { floor: $("#ent-floor").value, px: [Math.round(x), Math.round(y)] } };
+        if ($("#ent-kind").value) e2.kind = "lift";
+        const k = auth.entrances.findIndex((q) => q.name === e2.name);
+        if (k >= 0) auth.entrances[k] = e2; else auth.entrances.push(e2);
+        refresh();
+      }
+    });
+    addEventListener("pointermove", (e) => {
+      if (dragging) { ox = dragging[2] + e.clientX - dragging[0]; oy = dragging[3] + e.clientY - dragging[1]; draw(); return; }
+      if (e.target !== cv) { $("#tip").hidden = true; return; }
+      const [x, y] = toImg(e);
+      const piece = pieceAt(x, y);
+      const tip = $("#tip");
+      if (piece >= 0) {
+        const users = [...auth.floors.filter((f) => (f.pieces || []).includes(piece)).map((f) => f.id), ...(auth.platform_sets || []).filter((p) => p.pieces.includes(piece)).map((p) => `line ${p.line} platforms`)];
+        tip.textContent = `piece ${piece} (${auth.pieces[piece]?.kind}) · ${users.length ? users.join(", ") : "unused"} · px ${Math.round(x)}, ${Math.round(y)}`;
+      } else tip.textContent = `px ${Math.round(x)}, ${Math.round(y)}`;
+      const r = $("#stage").getBoundingClientRect();
+      tip.style.left = `${e.clientX - r.left}px`; tip.style.top = `${e.clientY - r.top}px`; tip.hidden = false;
+    });
+    addEventListener("pointerup", () => { dragging = null; });
+    cv.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+      const k = Math.exp(-e.deltaY * 0.0015);
+      ox = mx - (mx - ox) * k; oy = my - (my - oy) * k; scale *= k; draw();
+    }, { passive: false });
+
+    // ---------- adding floors and platform lines ----------
+    $("#add-floor").onclick = () => { $("#floor-form").hidden = !$("#floor-form").hidden; };
+    $("#floor-ok").onclick = () => {
+      const id = $("#floor-id").value.trim();
+      if (!id || floorIds().includes(id)) return;
+      auth.floors.push({ id, name: $("#floor-name").value.trim() || id, level: $("#floor-level").value, pieces: [] });
+      selected = { type: "floor", i: auth.floors.length - 1 };
+      $("#floor-id").value = ""; $("#floor-name").value = ""; $("#floor-form").hidden = true;
+      refresh();
+    };
+    $("#add-ps").onclick = () => {
+      const line = prompt("Line number (as in the drawing's track colour), e.g. 6");
+      if (!line) return;
+      const level = prompt(`Level id for its platforms (one of: ${auth.levels.map((l) => l.id).join(", ")})`);
+      if (!auth.levels.some((l) => l.id === level)) return;
+      (auth.platform_sets = auth.platform_sets || []).push({ line: line.trim(), level, pieces: [], max_width: 5 });
+      selected = { type: "pset", i: auth.platform_sets.length - 1 };
+      refresh();
+    };
+
+    // ---------- save ----------
+    const output = () => JSON.stringify(Object.fromEntries(Object.entries(auth).filter(([k]) => !EDITOR_ONLY.includes(k))), null, 2);
+    $("#download").onclick = () => {
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([output()], { type: "application/json" })), download: auth.authored_path.split("/").pop() });
+      a.click();
+    };
+    $("#copy").onclick = async () => { await navigator.clipboard.writeText(output()); $("#copy").textContent = "Copied"; setTimeout(() => ($("#copy").textContent = "Copy"), 1200); };
+
+    addEventListener("resize", () => { fit(); draw(); });
+    fit(); home(); refresh();
+    window.__author = { auth, pieceAt }; // for debugging
+  </script>
+</body>
+</html>

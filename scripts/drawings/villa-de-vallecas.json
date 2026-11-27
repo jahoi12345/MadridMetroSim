@@ -1,0 +1,208 @@
+{
+ "station_file": "scripts/drawings/villa-de-vallecas.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/villa_de_vallecas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "fit_tracks_note": "CRTM's layers have no Line 1 track here; the station file adds OSM's two Línea 1 ways.",
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   565,
+   188,
+   602,
+   225
+  ],
+  [
+   28,
+   254,
+   46,
+   272
+  ],
+  [
+   686,
+   448,
+   704,
+   466
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Pº Federico García Lorca",
+   "px": [
+    373,
+    84
+   ],
+   "note": "north-east Accés: top of flight 12"
+  },
+  {
+   "name": "platform end south",
+   "crtm": [
+    14.98,
+    103.92
+   ],
+   "px": [
+    646,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' south (Valdecarros) end, drawn u 646 between the two platforms' ends: 45 m along OSM's track from a 90 m platform centred 40 m south of CRTM's platform points' midpoint"
+  },
+  {
+   "name": "platform end north",
+   "crtm": [
+    -5.73,
+    16.33
+   ],
+   "px": [
+    200,
+    0
+   ],
+   "note": "not an entrance: the platforms' north end, 45 m north of the same centre"
+  }
+ ],
+ "street_px": {
+  "entrance": "Pº Federico García Lorca",
+  "y_px": 84,
+  "note": "top of flight 12"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "l3": {
+   "name": "Sierra Vieja Accés landing"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mez": {
+   "name": "Landing over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    258,
+    278
+   ],
+   "top_px": 52,
+   "bottom_px": 140,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift to the unpaid hall"
+  },
+  {
+   "x_px": [
+    318,
+    338
+   ],
+   "top_px": 138,
+   "bottom_px": 258,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "lift from the paid hall to the north platform (its top is drawn above the hall)"
+  },
+  {
+   "x_px": [
+    265,
+    285
+   ],
+   "top_px": 200,
+   "bottom_px": 352,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "lift from the paid hall to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "px": [
+    [
+     373,
+     84
+    ],
+    [
+     282,
+     112
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "north-east Accés: flights 12 and 13 with landing 0, as one"
+  },
+  {
+   "px": [
+    [
+     86,
+     160
+    ],
+    [
+     132,
+     160
+    ]
+   ],
+   "top": "street",
+   "bottom": "l3",
+   "note": "Sierra Vieja Accés first flight"
+  },
+  {
+   "px": [
+    [
+     138,
+     152
+    ],
+    [
+     183,
+     182
+    ]
+   ],
+   "top": "l3",
+   "bottom": "hall",
+   "note": "Sierra Vieja Accés second flight (cut by the watermark)"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "mez"
+  },
+  {
+   "comp": 15,
+   "top": "mez",
+   "bottom": "plat"
+  },
+  {
+   "comp": 17,
+   "top": "mez",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "mez",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/villa-de-vallecas.json (real_depths): platforms 22 m below the street from the COAM Urbanismo no. 33 chart of the 1993-98 extensions (bar 'Sierra Gador', this station's project name); the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": [],
+ "entrances_note": "North points up in the drawing, but the line here runs nearly north-south (OSM), so the view is turned (yaw 42°). The view is fitted on OSM's track, Pº Federico García Lorca (flight 12) and two platform-end control points: 90 m platforms centred 40 m south of CRTM's platform points, the one placement where they and García Lorca agree (0.0 m) at Albert's usual 30° tilt. With all three entrances and no controls the fit ran to an 86° tilt. Sierra Vieja (the west Accés) and the Ascensor are not fit points: the graph starts them at CRTM's points (see the authored file)."
+}

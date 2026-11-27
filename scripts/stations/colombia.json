@@ -1,0 +1,20 @@
+{
+  "station_file": "frontend/lab/colombia.json",
+  "model": "frontend/lab/models/colombia.gltf",
+  "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+  "placement": {
+    "scale": 1.0,
+    "rotation_deg": 0.29,
+    "offset": [
+      -3.58,
+      31.39
+    ],
+    "street_y": 17.0,
+    "source": "scripts/station_model_fit.py: model rails on CRTM tracks, median {'8': 1.1, '9': 1.1} m"
+  },
+  "track_lines": {
+    "d46195": "8",
+    "570741": "9"
+  },
+  "depth_anchors": []
+}

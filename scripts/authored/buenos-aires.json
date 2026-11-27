@@ -1,0 +1,177 @@
+{
+ "station": "buenos-aires",
+ "drawing_config": "scripts/drawings/buenos-aires.json",
+ "note": "Authored from Albert's 2D drawing 'Buenos Aires' (2024; no 3D model). Two side platforms under Avenida de la Albufera, with one vestibule well west of them. Pío Felipe Accés: a flight, a landing and a short flight into the vestibule; Buenos Aires Accés: a flight, a landing and a short flight. Past the gates a flight down to a ring-shaped landing over the tracks, then a long flight down from it to each platform's west end. No lifts (CRTM: not step-free).",
+ "real_depths": {
+  "plat": {
+   "m": -18.0,
+   "source": "Line 1 platforms 18 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart of 'desnivel entre calle y andenes' for the 1993-98 extensions, bar 'Buenos Aires' (read off the bar: it ends on the 18 m tick, about ±1 m). Drawing alone: -19.99 m"
+  },
+  "l0": {
+   "m": -4.57,
+   "source": "Drawing fit -5.08 m scaled by 0.900, the factor that puts the platforms at the published depth."
+  },
+  "l2": {
+   "m": -4.02,
+   "source": "Drawing fit -4.46 m scaled by 0.900."
+  },
+  "hall": {
+   "m": -6.42,
+   "source": "Drawing fit -7.13 m scaled by 0.900."
+  },
+  "mid": {
+   "m": -11.06,
+   "source": "Drawing fit -12.28 m scaled by 0.900; 6.9 m above the platforms where it crosses the tracks."
+  }
+ },
+ "floors": [
+  {
+   "id": "l0",
+   "name": "Pío Felipe Accés landing",
+   "level": "l0",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "l2",
+   "name": "Buenos Aires Accés landing",
+   "level": "l2",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    1,
+    3
+   ],
+   "note_join": "1 is the unpaid hall, 3 the paid hall past the gates"
+  },
+  {
+   "id": "mid",
+   "name": "Ring-shaped landing over the tracks",
+   "level": "mid",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "l0"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "l2",
+    "px": [
+     86,
+     206
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     160,
+     226
+    ]
+   },
+   "note": "two short flights (the first cut by the watermark, then flight 11) with a small landing between, as one, from landing 2 into the vestibule"
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "mid"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "mid"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pío Felipe",
+   "to": {
+    "floor": "l0",
+    "px": [
+     162,
+     102
+    ]
+   },
+   "note": "flight 7; its foot on landing 0"
+  },
+  {
+   "name": "Buenos Aires",
+   "to": {
+    "floor": "l2",
+    "px": [
+     50,
+     196
+    ]
+   },
+   "note": "flight 9; its foot on landing 2"
+  }
+ ]
+}

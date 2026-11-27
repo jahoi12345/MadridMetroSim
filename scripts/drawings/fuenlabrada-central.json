@@ -1,0 +1,173 @@
+{
+ "station_file": "scripts/drawings/fuenlabrada-central.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/fuenlabrada_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   167,
+   185,
+   91
+  ]
+ },
+ "blank": [
+  [
+   272,
+   693,
+   292,
+   713
+  ],
+  [
+   885,
+   528,
+   924,
+   566
+  ],
+  [
+   965,
+   837,
+   983,
+   855
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor no acceso independiente",
+   "px": [
+    725.5,
+    560
+   ],
+   "note": "top of the tall street lift beside the Pº de la Estación stairs"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    9.45,
+    47.4
+   ],
+   "px": [
+    725.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from that lift along the direction the drawing shows as vertical, at its horizontal pixel. It pins the view's yaw at 349.1 deg, solved from the Line 12 platforms' end edges (14.5, -10.5 px) against their long edges (slope 0.2594) with CRTM's platform bearing (20 deg; tilt 25.7 deg). With one straight track (CRTM's bends at the platforms, so a straight calibration copy is fitted: see the station file) the yaw and tilt are otherwise free."
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -59.59,
+    -6.49
+   ],
+   "px": [
+    425.5,
+    0
+   ],
+   "note": "not an entrance: the north Line 12 platform's drawn west end (piece 6), on the platform's centre line 3.65 m north of CRTM's north point, placed where the drawing puts it relative to the lift. With the east end it sets the plan scale, which nothing else fixes."
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    48.45,
+    32.91
+   ],
+   "px": [
+    939.2,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn east end (piece 11), 115 m on along CRTM's track (MetroSur platforms are 115 m, Comunidad de Madrid). The south platform is drawn the same length (530 px)."
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft beside the Accés label east of the Renfe underpass is taken as CRTM's 'Ascensor no acceso independiente' (street to the Metro's unpaid hall); the thin flight labelled Accés rising from the underpass's east end is Pº de la Estación, drawn cut short, so it is left out of the fit. Three made-up control points pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor no acceso independiente",
+  "y_px": 560,
+  "note": "front corner of the tall lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías platforms (at grade)",
+   "fixed_m": -0.5
+  },
+  "under": {
+   "name": "Renfe underpass"
+  },
+  "hall": {
+   "name": "Metro vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    712,
+    739
+   ],
+   "top_px": 560,
+   "bottom_px": 699.5,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "tall street lift: front corners of its top face and its foot on the Metro's unpaid hall, 139.5 px. Unweighted: it is tied to CRTM's lift position across the track"
+  },
+  {
+   "x_px": [
+    781,
+    800
+   ],
+   "top_px": 755,
+   "bottom_px": 842.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform, 87.5 px"
+  },
+  {
+   "x_px": [
+    839,
+    858
+   ],
+   "top_px": 710,
+   "bottom_px": 792,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "back shaft: paid hall to the north platform, 82 px"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 18,
+   "top": "under",
+   "bottom": "hall"
+  },
+  {
+   "comp": 17,
+   "top": "cerc",
+   "bottom": "under"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -18.7,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/fuenlabrada-central.json (assumed, not published); here it only fixes the depth scale, which does not affect the Metro's placement"
+  }
+ ],
+ "stairs_note": "Flights 18 (underpass to Metro hall) and 17 (Cercanías platform to underpass) are slope constraints: they place the underpass level, which nothing else in the drawing measures.",
+ "depth_note": "No published depth. Placement of the Metro levels comes from the rails (platform level 1.05 m above them) and the two platform lift shafts (hall 82-87.5 px above the platforms); the underpass from the slopes of flights 17 and 18. A free fit gives 8.1 px/m (1.55x the plan scale), so the real depths in scripts/authored/fuenlabrada-central.json assume 2.3x the plan scale (12.0 px/m), the stretch Manuela Malasaña's, Loranca's and Parque Europa's flights give. The Cercanías platforms are at grade (OSM's platforms match the pieces at that level)."
+}

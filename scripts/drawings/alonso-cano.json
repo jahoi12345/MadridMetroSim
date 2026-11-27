@@ -1,0 +1,167 @@
+{
+ "station_file": "frontend/lab/alonso-cano.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/alonso_cano.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   301,
+   105,
+   338,
+   142
+  ],
+  [
+   700,
+   193,
+   717,
+   210
+  ],
+  [
+   13,
+   445,
+   30,
+   462
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "José Abascal - Alonso Cano",
+   "px": [
+    790,
+    63
+   ],
+   "crtm": [
+    70.4,
+    8.6
+   ],
+   "note": "OSM's position (subway_entrance node); CRTM's is 19 m further east, which with the other two stretches the drawing's platforms to ~160 m"
+  },
+  {
+   "name": "José Abascal - Ponzano",
+   "px": [
+    570,
+    145
+   ],
+   "crtm": [
+    40.9,
+    6.5
+   ],
+   "note": "OSM's position; CRTM's is 10 m west"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    506,
+    146
+   ],
+   "crtm": [
+    20.4,
+    4.4
+   ],
+   "note": "OSM's street lift (subway_entrance + elevator); CRTM's is 17 m west"
+  }
+ ],
+ "entrances_note": "North points up-left, so east is up-right. The far-right Accés stair (piece 10) is José Abascal - Alonso Cano, the Accés stair beside piece 11 is José Abascal - Ponzano, the shaft labelled Accés is the street lift. All three are fitted at OSM's positions: CRTM's points are 10-19 m off and spread them half as far again as OSM and the drawing do.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 146,
+  "note": "top of the street lift shaft",
+  "crtm": [
+   20.4,
+   4.4
+  ]
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "corr": {
+   "name": "Passage from the Alonso Cano entrance",
+   "fixed_m": -9.0,
+   "source": "set by hand (drawn metres): one flight (piece 10, ~33 px tall) below the street; the slope rule alone put it 82 px down, deeper than the drawing shows"
+  },
+  "hall": {
+   "name": "Vestibule and mezzanine over the tracks"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    498,
+    515
+   ],
+   "top_px": 146,
+   "bottom_px": 291,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    386,
+    403
+   ],
+   "top_px": 308,
+   "bottom_px": 374,
+   "top": "hall",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "front shaft: mezzanine to the south platform"
+  },
+  {
+   "x_px": [
+    290,
+    306
+   ],
+   "top_px": 254,
+   "bottom_px": 312,
+   "top": "hall",
+   "bottom": "l7",
+   "weight": 0,
+   "note": "back shaft: mezzanine to the north platform (foot hidden)"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "corr"
+  },
+  {
+   "comp": 12,
+   "top": "corr",
+   "bottom": "hall"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -17.9,
+   "weight": 1,
+   "source": "ASSUMED, not published. Alonso Cano opened in 1998 on the cut-and-cover Gregorio Marañón-Canal extension (Canal is assumed at -21.5 m, Gregorio Marañón at -16 m, the UPM thesis's post-1995 average). Line 7 is drawn ~172 px below the street and the mezzanine over the tracks ~47 px above the platforms, so the mezzanine clears the trains (about 5 m above the platform) only if the platforms are at least ~17 m down; Albert's usual 2.08x depth stretch would give -13.4 m and leave it ~3.6 m above the platform, too low under the catenary. The drawing's own fit gives -47 m."
+  }
+ ],
+ "depth_note": "No published depth found. The drawing (street lift, the rails, the entrance flights) places the pieces; the flights down to the platforms (13, 14, drawn at ~47 degrees) are left out of the fit. Real depths are remapped from one ASSUMED anchor (see depth_anchors)."
+}

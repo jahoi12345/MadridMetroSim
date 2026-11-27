@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station 3D (prototype)</title>
+  <style>
+    :root {
+      --bg: #0f1217; --surface: #171b22; --border: #2a303b; --ink: #e8eaee; --ink-2: #b3b9c4; --ink-3: #7c8492;
+      --hall: #c9c2b0; --lift: #3ccf8e; --stairs: #e8eaee;
+      --floor: #d8d8e0; --stair: #f4e0d4; --escalator: #e89b6c; --bus: #6f8fb8;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, sans-serif; }
+    #view { position: fixed; inset: 0; }
+    #labels { position: fixed; inset: 0; pointer-events: none; }
+    .panel {
+      position: fixed; top: 16px; left: 16px; width: min(330px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow: auto;
+      background: color-mix(in srgb, var(--surface) 92%, transparent); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .panel h1 { font-size: 17px; margin: 0 0 2px; }
+    .meta { color: var(--ink-3); font-size: 12px; }
+    .row { display: flex; align-items: center; gap: 8px; margin: 8px 0; flex-wrap: wrap; }
+    .chip { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; font-weight: 700; font-size: 12px; }
+    .key { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-2); }
+    .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+    label { font-size: 13px; color: var(--ink-2); display: flex; align-items: center; gap: 6px; }
+    input[type=range] { flex: 1; }
+    button, select { font: inherit; color: var(--ink); background: #232935; border: 1px solid var(--border); border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+    select { flex: 1; min-width: 0; }
+    details { margin-top: 10px; }
+    summary { cursor: pointer; color: var(--ink-2); font-size: 12px; }
+    details p { font-size: 12px; color: var(--ink-3); margin: 6px 0; }
+    .lbl {
+      font-size: 11px; padding: 2px 7px; border-radius: 9px; white-space: nowrap; background: rgba(15, 18, 23, 0.82);
+      border: 1px solid var(--border); color: var(--ink); transform: translateY(-14px);
+    }
+    .lbl.small { font-size: 10px; color: var(--ink-2); }
+    .lbl.level { background: none; border: 0; color: var(--ink-3); font-size: 11px; }
+    .tip {
+      position: fixed; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px 9px; font-size: 12px; max-width: 260px; transform: translate(12px, 12px);
+    }
+    [hidden] { display: none !important; }
+    @media (max-width: 600px) { .panel { top: auto; bottom: 12px; left: 12px; max-height: 42vh; } }
+  </style>
+</head>
+<body>
+  <div id="view"></div>
+  <div id="labels"></div>
+  <div class="panel">
+    <h1 id="title">Loading…</h1>
+    <div class="meta">3D prototype · drag to orbit, scroll to zoom, right-drag to pan</div>
+    <div class="row" id="lines"></div>
+    <div class="row">
+      <label for="source">Model</label>
+      <select id="source"></select>
+    </div>
+    <div class="row" id="keys"></div>
+    <div class="row" id="schematic-row" hidden>
+      <label><input type="checkbox" id="show-schematic"> Also show the CRTM sketch</label>
+    </div>
+    <label>Depth ×<input type="range" id="ex" min="0.25" max="3" step="0.25" value="1"><span id="ex-val">1</span></label>
+    <div class="row">
+      <label><input type="checkbox" id="show-streets" checked> Streets</label>
+      <label><input type="checkbox" id="show-labels" checked> Labels</label>
+      <button id="reset">Reset view</button>
+    </div>
+    <div id="walk" hidden>
+      <div class="row"><b style="font-size:13px">Walking times</b></div>
+      <div class="row"><label for="walk-from">From</label><select id="walk-from"></select></div>
+      <div class="row"><label for="walk-to">To</label><select id="walk-to"></select></div>
+      <div class="row">
+        <label><input type="checkbox" id="walk-lifts"> Allow lifts</label>
+        <label><input type="checkbox" id="walk-surface"> Show walkable surface</label>
+      </div>
+      <p class="meta" id="walk-result"></p>
+    </div>
+    <p class="meta" id="credit" hidden></p>
+    <details>
+      <summary>What's real and what's assumed</summary>
+      <p><b>From CRTM open data:</b> where each entrance, ticket hall and platform is (one point each), which hall each entrance leads to, each platform's floor level, and the track.</p>
+      <p data-source="albert" hidden><b>Albert's 3D model:</b> corridors, stairs, escalators and lifts as he modelled them. It is placed on the map by matching its tracks and an entrance to the CRTM positions (each within <span id="fit-err"></span> m). Depth is as he modelled it, which may not be exact.</p>
+      <p data-source="drawing" hidden><b>Traced from Albert's drawing:</b> floors, stairs and lifts cut out of his 2D station drawing by colour and lifted into 3D. The view is fitted to the CRTM tracks and entrances; each level's depth comes from the lift shafts, the tracks and <span id="drawing-anchor"></span>. Stairs between levels are straight flights; entrance stairs are extended to the street at 30°. The glTF model is not used.</p>
+      <p data-source="authored" hidden><b>Hand-authored from Albert's drawing:</b> floors are pieces of his 2D drawing assigned to levels by hand; platforms are straight strips beside each line's rails as drawn; stairs, escalators and lifts are links between named floors, so they always meet them. The view and depths come from the drawing's calibration. The glTF model is not used.</p>
+      <p data-source="osm" hidden><b>OpenStreetMap model:</b> corridors, stairs, escalators, lifts and platforms as mapped in OpenStreetMap, with a fixed width (OSM has no widths). Each floor's height comes from <span id="osm-levels-src"></span>. Where a stair or escalator had no floor tag, its floors are inferred from what it connects to. Track positions are OSM's.</p>
+      <p><b>CRTM sketch (assumed):</b> depth from the floor number only (24 m per level at 1×), platform lengths, hall sizes and the dashed hall-to-platform links (nearest hall).</p>
+      <p>Streets © OpenStreetMap contributors. Station data: CRTM.</p>
+    </details>
+  </div>
+  <div class="tip" id="tip" hidden></div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module">
+    import * as THREE from "three";
+    import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+    import { CSS2DRenderer, CSS2DObject } from "three/addons/renderers/CSS2DRenderer.js";
+    import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+    const SCHEMATIC_LEVEL_M = 24; // metres per floor level in the CRTM sketch at 1×
+    const PLATFORM_LEN = { 1: 90, 2: 60, 6: 115 }; // approximate, metres
+    const DEFAULT_PLATFORM_LEN = 90;
+    const HALL_SIZE = [34, 4, 16];
+    const SLAB_M = 0.8; // thickness of floors in the traced and OSM models
+    const STREET_W = { primary: 16, secondary: 12, tertiary: 9, residential: 6, unclassified: 6, living_street: 5, pedestrian: 5 };
+    const GROUND_R = 340;
+    // Albert's models colour parts by kind; the hover tip names them from the colour. Keys are the
+    // material colours as stored in the file (linear), which Three.js converts to sRGB for display.
+    const MODEL_PARTS = {
+      b5b5c4: "Floor (hall or platform level)", e7c4ad: "Stairs or escalator", d6d6d6: "Passage",
+      aac8ff: "Lift", ff9a00: "Ticket barriers", "2386b8": "Line 1 track", be0607: "Line 2 track", "867d6f": "Line 6 track",
+    };
+    const MODEL_KEYS = { b5b5c4: "Floor", e7c4ad: "Stairs / escalator", d6d6d6: "Passage", aac8ff: "Lift", ff9a00: "Ticket barriers" };
+    const BUILT_KEYS = { "var(--floor)": "Floor / passage", "var(--stair)": "Stairs", "var(--escalator)": "Escalator", "var(--lift)": "Lift" };
+    const SKETCH_KEYS = { "var(--hall)": "Ticket hall", "var(--stairs)": "Stairs entrance", "var(--lift)": "Lift" };
+    const shown = (linearHex) => `#${new THREE.Color().setHex(parseInt(linearHex, 16), THREE.LinearSRGBColorSpace).getHexString()}`;
+
+    const $ = (s) => document.querySelector(s);
+    const params = new URLSearchParams(location.search);
+    const station = params.get("station") || "cuatro-caminos";
+    const optional = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [data, modelInfo, drawing, osm, graph, authored, authoredGraph] = await Promise.all([
+      fetch(`./${station}.json`).then((r) => r.json()),
+      optional(`./${station}.model.json`), optional(`./${station}.drawing.json`), optional(`./${station}.osm.json`),
+      optional(`./${station}.graph.json`), optional(`./${station}.authored.json`), optional(`./${station}.authored.graph.json`),
+    ]);
+    const SOURCES = [
+      ["albert", "Albert's 3D model (glTF)", modelInfo],
+      ["authored", "Hand-authored from Albert's drawing", authored],
+      ["drawing", "Traced from Albert's drawing", drawing],
+      ["osm", "OpenStreetMap", osm],
+      ["sketch", "CRTM sketch only", true],
+    ].filter((s) => s[2]);
+    $("#source").innerHTML = SOURCES.map(([k, name]) => `<option value="${k}">${name}</option>`).join("");
+    $("#source").value = SOURCES.some((s) => s[0] === params.get("model")) ? params.get("model") : SOURCES[0][0];
+    const source = () => $("#source").value;
+    // The traced and OSM models share a shape: levels in metres, level names, CRTM floor numbers in metres.
+    const built = () => ({ drawing, osm, authored })[source()] || null;
+    // The walking graph that goes with the shown model (Albert's glTF, or the hand-authored one).
+    const walkGraph = () => ({ albert: graph, authored: authoredGraph })[source()] || null;
+
+    // ---------- renderer, camera, controls ----------
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    $("#view").appendChild(renderer.domElement);
+    const labels = new CSS2DRenderer({ element: $("#labels") });
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color("#0f1217");
+    const camera = new THREE.PerspectiveCamera(40, 1, 1, 5000);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.maxPolarAngle = Math.PI * 0.95;
+
+    scene.add(new THREE.HemisphereLight("#dfe8ff", "#30281f", 1.6));
+    const sun = new THREE.DirectionalLight("#ffffff", 1.4);
+    sun.position.set(-200, 400, 150);
+    scene.add(sun);
+
+    // ---------- helpers ----------
+    const lineColor = (l) => data.lines[l]?.color || "#888888";
+    const title = (s) => s.toLowerCase().replace(/(^|[\s(])\p{L}/gu, (m) => m.toUpperCase());
+    const pickables = [];
+    const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v.slice(4, -1)).trim();
+
+    // Height of a CRTM floor level: from the shown model, otherwise the sketch's fixed spacing.
+    function depth(level, ex) {
+      if (!level) return 0;
+      if (source() === "albert" && modelInfo.level_y[level] !== undefined)
+        return (modelInfo.level_y[level] - modelInfo.street_y) * modelInfo.scale * ex;
+      const b = built();
+      if (b && b.crtm_level_m[level] !== undefined) return b.crtm_level_m[level] * ex;
+      return level * SCHEMATIC_LEVEL_M * ex;
+    }
+
+    function mat(color, extra = {}) {
+      return new THREE.MeshStandardMaterial({ color, roughness: 0.7, metalness: 0.05, ...extra });
+    }
+
+    function label(text, pos, cls = "lbl") {
+      const el = document.createElement("div");
+      el.className = cls;
+      el.innerHTML = text;
+      const o = new CSS2DObject(el);
+      o.position.copy(pos);
+      return o;
+    }
+
+    // A flat strip of width w along [[x, z], ...] at height y (streets).
+    function ribbon(pts, w, y) {
+      const pos = [], idx = [];
+      pts.forEach((p, i) => {
+        const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)];
+        const n = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+        const nx = (-(b[1] - a[1]) / n) * (w / 2), nz = ((b[0] - a[0]) / n) * (w / 2);
+        pos.push(p[0] + nx, y, p[1] + nz, p[0] - nx, y, p[1] - nz);
+        if (i) { const k = 2 * i; idx.push(k - 2, k - 1, k, k - 1, k + 1, k); }
+      });
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+      g.setIndex(idx);
+      g.computeVertexNormals();
+      return g;
+    }
+
+    // A solid beam of width w and thickness t from a to b (top surface on the a-b line): stairs, corridors.
+    function beam(a, b, w, t, material) {
+      const len = a.distanceTo(b);
+      const m = new THREE.Mesh(new THREE.BoxGeometry(w, t, len + 0.01), material);
+      m.position.copy(a).lerp(b, 0.5).add(new THREE.Vector3(0, -t / 2, 0));
+      m.lookAt(b.clone().add(new THREE.Vector3(0, -t / 2, 0)));
+      return m;
+    }
+
+    // A floor slab: plan outline [[x, z], ...] with holes, top surface at height y.
+    function slab(outline, holes, y, material) {
+      const shape = new THREE.Shape(outline.map(([x, z]) => new THREE.Vector2(x, z)));
+      for (const h of holes) shape.holes.push(new THREE.Path(h.map(([x, z]) => new THREE.Vector2(x, z))));
+      const g = new THREE.ExtrudeGeometry(shape, { depth: SLAB_M, bevelEnabled: false });
+      g.rotateX(Math.PI / 2); // shape (x, z) -> plan; extrusion goes down from y = 0
+      g.translate(0, y, 0);
+      return new THREE.Mesh(g, material);
+    }
+
+    function tube(points, radius, material) {
+      const curve = new THREE.CatmullRomCurve3(points);
+      return new THREE.Mesh(new THREE.TubeGeometry(curve, Math.max(8, points.length * 4), radius, 10), material);
+    }
+
+    function dashed(a, b, color) {
+      const g = new THREE.BufferGeometry().setFromPoints([a, b]);
+      const l = new THREE.Line(g, new THREE.LineDashedMaterial({ color, dashSize: 3, gapSize: 2.5, transparent: true, opacity: 0.8 }));
+      l.computeLineDistances();
+      return l;
+    }
+
+    // ---------- ground and streets ----------
+    const ground = new THREE.Mesh(
+      new THREE.CircleGeometry(GROUND_R, 64).rotateX(-Math.PI / 2),
+      new THREE.MeshBasicMaterial({ color: "#2a3140", transparent: true, opacity: 0.35, depthWrite: false, side: THREE.DoubleSide }),
+    );
+    scene.add(ground);
+    const streets = new THREE.Group();
+    const streetMat = new THREE.MeshBasicMaterial({ color: "#46505f", transparent: true, opacity: 0.4, depthWrite: false, side: THREE.DoubleSide });
+    for (const s of data.streets) {
+      if (s.points.length < 2) continue;
+      streets.add(new THREE.Mesh(ribbon(s.points, (STREET_W[s.kind] || 6) * 0.6, 0.05), streetMat));
+    }
+    scene.add(streets);
+
+    // ---------- Albert's model, placed on the map with the fitted scale, rotation and offset ----------
+    let model = null;
+    if (modelInfo) {
+      const gltf = await new GLTFLoader().loadAsync(`./${modelInfo.file}`);
+      const inner = gltf.scene;
+      inner.position.y = -modelInfo.street_y; // street level at y = 0
+      inner.traverse((o) => {
+        if (o.name.startsWith(modelInfo.hide_nodes_prefix)) o.visible = false;
+        if (o.isMesh && o.visible) {
+          const hex = o.material.color.getHexString(THREE.LinearSRGBColorSpace);
+          o.userData.part = MODEL_PARTS[hex] || "Station structure";
+          o.material.side = THREE.DoubleSide;
+        }
+      });
+      model = new THREE.Group();
+      model.add(inner);
+      model.rotation.y = -THREE.MathUtils.degToRad(modelInfo.rotation_deg);
+      model.position.set(modelInfo.offset[0], 0, modelInfo.offset[1]);
+      scene.add(model);
+      $("#fit-err").textContent = Math.ceil(Math.max(...modelInfo.fit.residuals_m));
+    }
+
+    // ---------- traced and OSM models ----------
+    const builtGroup = new THREE.Group();
+    scene.add(builtGroup);
+    const tint = (hex, k) => `#${new THREE.Color(css("var(--floor)")).lerp(new THREE.Color(hex), k).getHexString()}`;
+    const metres = (y) => `${Math.round(-y)} m below street`;
+
+    function buildDrawing(ex) {
+      const floorMat = mat(css("var(--floor)"));
+      for (const f of drawing.floors) {
+        const color = f.line ? tint(lineColor(f.line), 0.35) : css("var(--floor)");
+        const m = slab(f.outline, f.holes, f.y * ex, f.line ? mat(color) : floorMat);
+        m.userData.info = `<b>${drawing.level_names[f.level]}</b><br>${metres(f.y)}<br><span style="opacity:.7">Piece ${f.piece} of the drawing</span>`;
+        pickables.push(m);
+        builtGroup.add(m);
+      }
+      const stairMat = mat(css("var(--stair)"));
+      for (const s of drawing.stairs) {
+        const a = new THREE.Vector3(s.a[0], s.a[1] * ex, s.a[2]), b = new THREE.Vector3(s.b[0], s.b[1] * ex, s.b[2]);
+        const m = beam(a, b, s.width, 0.6, stairMat);
+        const run = Math.hypot(s.b[0] - s.a[0], s.b[2] - s.a[2]), rise = Math.abs(s.b[1] - s.a[1]);
+        m.userData.info = `<b>${s.exit ? "Entrance stairs" : "Stairs"}</b> · ${drawing.level_names[s.from]} → ${drawing.level_names[s.to]}<br>`
+          + `${rise.toFixed(1)} m rise over ${run.toFixed(0)} m (${Math.round(THREE.MathUtils.radToDeg(Math.atan2(rise, run)))}°)`
+          + `${s.exit ? "<br><span style=\"opacity:.7\">Extended to the street at 30°</span>" : ""}`;
+        pickables.push(m);
+        builtGroup.add(m);
+      }
+      for (const l of drawing.lifts) {
+        const top = l.top * ex, bottom = l.bottom * ex;
+        const m = new THREE.Mesh(new THREE.BoxGeometry(2.5, Math.max(top - bottom, 1), 2.5), mat(css("var(--lift)"), { transparent: true, opacity: 0.85 }));
+        m.position.set(l.x, (top + bottom) / 2, l.z);
+        m.userData.info = `<b>Lift</b><br>${Math.round(-l.top)}–${Math.round(-l.bottom)} m below street`;
+        pickables.push(m);
+        builtGroup.add(m);
+      }
+    }
+
+    const OSM_STYLE = {
+      corridor: { w: 4, color: "var(--floor)", name: "Corridor or hall" },
+      footway: { w: 2.5, color: "var(--floor)", name: "Walkway" },
+      stairs: { w: 2.5, color: "var(--stair)", name: "Stairs" },
+      escalator: { w: 1.6, color: "var(--escalator)", name: "Escalator" },
+      platform: { w: 4.5, name: "Platform" },
+      bus_platform: { w: 3, color: "var(--bus)", name: "Bus bay" },
+    };
+    const osmLevel = (l) => (l === 0 ? "street" : `level ${l}`);
+    function buildOsm(ex) {
+      for (const w of osm.ways) {
+        const levels = w.levels.map(Number);
+        // Bus roads and street-level paths aren't part of the station and only clutter it.
+        if (w.kind === "bus_road" || (w.kind === "footway" && levels.every((l) => osm.levels[l] >= 0))) continue;
+        const parts = [];
+        if (w.kind === "lift") {
+          const ys = levels.map((l) => osm.levels[l] * ex), top = Math.max(...ys), bottom = Math.min(...ys);
+          const m = new THREE.Mesh(new THREE.BoxGeometry(2.5, Math.max(top - bottom, 1), 2.5), mat(css("var(--lift)"), { transparent: true, opacity: 0.85 }));
+          m.position.set(w.points[0][0], (top + bottom) / 2, w.points[0][1]);
+          parts.push(m);
+        } else {
+          const s = OSM_STYLE[w.kind];
+          const color = w.kind === "platform" ? tint(lineColor(w.line), 0.5) : css(s.color);
+          // The bus station floor covers the metro below it, so it's see-through.
+          const material = w.kind === "bus_platform" ? mat(color, { transparent: true, opacity: 0.3, depthWrite: false }) : mat(color);
+          const pts = w.points.map((p) => new THREE.Vector3(p[0], p[1] * ex, p[2]));
+          // Areas (closed ways: bus islands, halls) are filled slabs; everything else is a path of beams.
+          if (w.closed) parts.push(slab(w.points.map((p) => [p[0], p[2]]), [], w.points[0][1] * ex, material));
+          else for (let i = 1; i < pts.length; i++) if (pts[i].distanceTo(pts[i - 1]) > 0.05) parts.push(beam(pts[i - 1], pts[i], s.w, w.kind === "stairs" || w.kind === "escalator" ? 0.6 : SLAB_M, material));
+        }
+        const s = OSM_STYLE[w.kind] || { name: "Lift" };
+        const floors = levels.length > 1 ? `${osmLevel(Math.max(...levels))} → ${osmLevel(Math.min(...levels))}` : osmLevel(levels[0]);
+        const ms = levels.map((l) => Math.round(-osm.levels[l]));
+        const info = `<b>${w.kind === "platform" ? `Line ${w.line} platform` : s.name}</b>${w.name ? ` · ${w.name}` : ""}<br>`
+          + `${floors} · ${ms.length > 1 ? `${Math.max(0, Math.min(...ms))}–${Math.max(...ms)}` : ms[0]} m below street<br>`
+          + `<span style="opacity:.7">OSM way ${w.id}${w.inferred ? " · floor inferred" : ""}</span>`;
+        for (const m of parts) { m.userData.info = info; pickables.push(m); builtGroup.add(m); }
+      }
+    }
+
+    // ---------- station layers (rebuilt when the depth or the model changes) ----------
+    const common = new THREE.Group(), sketch = new THREE.Group();
+    scene.add(common, sketch);
+    const center = new THREE.Vector3();
+
+    function build(ex) {
+      for (const g of [common, sketch, builtGroup]) for (const c of [...g.children]) { g.remove(c); c.geometry?.dispose(); }
+      pickables.length = 0;
+      const src = source(), b = built();
+      const withModel = src !== "sketch";
+      if (model) {
+        model.visible = src === "albert";
+        model.scale.set(modelInfo.scale, modelInfo.scale * ex, modelInfo.scale);
+        if (model.visible) model.traverse((o) => { if (o.isMesh && o.visible) pickables.push(o); });
+      }
+      if (src === "drawing") buildDrawing(ex);
+      if (src === "authored") buildAuthored(ex);
+      if (src === "osm") buildOsm(ex);
+      sketch.visible = !withModel || $("#show-schematic").checked;
+      $("#schematic-row").hidden = !withModel;
+      const keys = src === "albert" ? Object.entries(MODEL_KEYS).map(([hex, name]) => [shown(hex), name])
+        : withModel ? Object.entries(BUILT_KEYS) : Object.entries(SKETCH_KEYS);
+      $("#keys").innerHTML = keys.map(([c, name]) => `<span class="key"><i class="sw" style="background:${c}"></i>${name}</span>`).join("");
+      for (const el of document.querySelectorAll("[data-source]")) el.hidden = el.dataset.source !== src;
+      const credit = { albert: modelInfo?.credit, drawing: drawing?.source, authored: authored?.source, osm: osm && `Indoor layout © OpenStreetMap contributors (ODbL). Floor heights: ${osm.levels_source}.` }[src];
+      $("#credit").hidden = !credit;
+      $("#credit").textContent = credit || "";
+      const v = (pos, level) => new THREE.Vector3(pos[0], depth(level, ex), pos[1]);
+
+      // Track at each line's platform depth (beyond the station it shows where the tunnels go). OSM has its own track.
+      const trackY = (t) => (src === "drawing" && drawing.track_y[t.line] !== undefined ? drawing.track_y[t.line] * ex : depth(t.level, ex) - 1.5);
+      // The traced model can carry its own track for a line whose CRTM track is wrong (Moncloa's line 3).
+      const ownTracks = src === "drawing" ? (drawing.tracks || []).map((t) => ({ ...t, y: (drawing.track_y[t.line] ?? drawing.track_y[Object.keys(drawing.track_y)[0]]) * ex }))
+        : src === "authored" ? (authored.tracks || []).map((t) => ({ ...t, y: t.y * ex })) : [];
+      const ownLines = new Set(ownTracks.map((t) => t.line));
+      const tracks = src === "osm" ? osm.tracks.map((t) => ({ line: t.line, y: osm.track_y * ex, points: t.points }))
+        : [...data.tracks.filter((t) => !ownLines.has(t.line)).map((t) => ({ ...t, y: trackY(t) })),
+          ...ownTracks];
+      for (const t of tracks) {
+        const pts = t.points.map((p) => new THREE.Vector3(p[0], t.y, p[1]));
+        if (pts.length >= 2) common.add(tube(pts, src === "sketch" ? 1.4 : 0.8, mat(lineColor(t.line), { roughness: 0.5, emissive: lineColor(t.line), emissiveIntensity: 0.45 })));
+      }
+
+      // Sketch platforms: a slab along the track, coloured by line.
+      for (const p of data.platforms) {
+        const len = PLATFORM_LEN[p.line] || DEFAULT_PLATFORM_LEN;
+        const m = new THREE.Mesh(new THREE.BoxGeometry(p.island ? 8 : 4, 1.2, len), mat(lineColor(p.line), { emissive: lineColor(p.line), emissiveIntensity: 0.25 }));
+        m.position.copy(v(p.pos, p.level));
+        if (p.dir) m.rotation.y = Math.atan2(p.dir[0], p.dir[1]);
+        const dest = p.name.replace(/^sentido\s+/i, "→ ");
+        m.userData.info = `<b>Line ${p.line}</b> · ${title(dest)}<br>Level ${p.level}${p.island ? " · island platform" : ""}<br>${p.access || ""}`;
+        if (sketch.visible) pickables.push(m);
+        sketch.add(m);
+      }
+      // One label per line, at the middle of its platforms (the model's own platforms where it has them).
+      for (const line of new Set(data.platforms.map((p) => p.line))) {
+        const ps = data.platforms.filter((p) => p.line === line);
+        let at = ps.reduce((acc, p) => acc.add(v(p.pos, p.level)), new THREE.Vector3()).divideScalar(ps.length);
+        let deep = -depth(ps[0].level, ex) / ex;
+        const own = src === "authored" ? authored.floors.filter((f) => f.line === line).flatMap((f) => f.outline[0].map(([x, z]) => [x, f.y, z]))
+          : src === "osm" ? osm.ways.filter((w) => w.kind === "platform" && w.line === line).flatMap((w) => w.points)
+          : src === "drawing" ? drawing.floors.filter((f) => f.line === line).flatMap((f) => f.outline.map(([x, z]) => [x, f.y, z])) : [];
+        if (own.length) {
+          at = own.reduce((acc, p) => acc.add(new THREE.Vector3(p[0], p[1] * ex, p[2])), new THREE.Vector3()).divideScalar(own.length);
+          deep = -at.y / ex;
+        }
+        common.add(label(`<span class="chip" style="background:${lineColor(line)};color:#fff">${line}</span> Line ${line} · ${withModel ? (deep < 0 ? `${Math.round(-deep)} m up` : `${Math.round(deep)} m down`) : `level ${ps[0].level}`}`, at));
+      }
+
+      // Ticket halls (sketch boxes; the label stays with the models too).
+      const halls = new Map();
+      for (const h of data.halls) {
+        const m = new THREE.Mesh(new THREE.BoxGeometry(...HALL_SIZE), mat("#c9c2b0", { transparent: true, opacity: 0.9 }));
+        m.position.copy(v(h.pos, h.level));
+        m.userData.info = `<b>${h.name} ticket hall</b><br>Level ${h.level} · open ${h.hours}<br>${h.access || ""}`;
+        if (sketch.visible) pickables.push(m);
+        halls.set(h.id, m.position);
+        sketch.add(m);
+        common.add(label(`${h.name} hall`, m.position));
+      }
+
+      // Entrances: a marker at street level (all modes); in the sketch, a shaft and passage to the hall.
+      for (const e of data.entrances) {
+        const color = e.lift ? "#3ccf8e" : "#e8eaee";
+        const top = v(e.pos, 0), hall = halls.get(e.hall);
+        const bottom = hall ? new THREE.Vector3(top.x, hall.y, top.z) : top;
+        const marker = new THREE.Mesh(new THREE.BoxGeometry(5, 2, 5), mat(color));
+        marker.position.copy(top).add(new THREE.Vector3(0, 1, 0));
+        marker.userData.info = `<b>${e.name}</b><br>${e.lift ? "Lift" : "Stairs"} to the ${data.halls.find((h) => h.id === e.hall)?.name ?? "?"} hall<br>${e.access || ""}`;
+        pickables.push(marker);
+        common.add(marker);
+        if (hall) {
+          sketch.add(tube([top, bottom], 1.1, mat(color)));
+          sketch.add(tube([bottom, hall], 1.1, mat(color, { transparent: true, opacity: 0.7 })));
+        }
+        common.add(label(e.name, marker.position, "lbl small"));
+      }
+
+      // Sketch only: each platform to its nearest hall (assumed).
+      for (const p of data.platforms) {
+        const to = v(p.pos, p.level);
+        let best = null;
+        for (const pos of halls.values()) if (!best || pos.distanceTo(to) < best.distanceTo(to)) best = pos;
+        if (best) sketch.add(dashed(best, to, "#9aa3b2"));
+      }
+
+      // Level markers on the side: the model's named levels, or the CRTM floor numbers.
+      const all = [...data.platforms, ...data.halls, ...data.entrances];
+      const xs = all.map((o) => o.pos[0]), zs = all.map((o) => o.pos[1]);
+      const side = Math.min(...xs) - 90, mid = (Math.min(...zs) + Math.max(...zs)) / 2;
+      const levels = [...new Set([0, ...data.platforms.map((p) => p.level), ...data.halls.map((h) => h.level)])].sort((a, b) => b - a);
+      const named = b ? Object.entries(b.level_names).filter(([l]) => b.levels[l] !== undefined && !/landing|underpass|passage/i.test(b.level_names[l])) : null;
+      const marks = named
+        ? named.map(([l, name]) => [b.levels[l] * ex, b.levels[l] === 0 ? name : `${name} · ${Math.round(-b.levels[l])} m`])
+        : levels.map((l) => [depth(l, ex), l === 0 ? "Street" : `Level ${l}${withModel ? ` · ${Math.round(-depth(l, ex) / ex)} m` : ""}`]);
+      for (const [y, text] of marks) {
+        common.add(label(text, new THREE.Vector3(side, y, mid), "lbl level"));
+        common.add(new THREE.Line(
+          new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(side + 10, y, mid), new THREE.Vector3(side + 40, y, mid)]),
+          new THREE.LineBasicMaterial({ color: "#4a5262" }),
+        ));
+      }
+      center.set((Math.min(...xs) + Math.max(...xs)) / 2, Math.min(...marks.map((m) => m[0])) / 2, mid);
+      // Walking times only make sense on a model whose floors match the graph (Albert's, for now).
+      $("#walk").hidden = !walkGraph();
+      fillWalkOptions();
+      buildWalk(ex);
+    }
+
+    // ---------- walking graph: routes and times between entrances and platforms ----------
+    const walkGroup = new THREE.Group();
+    scene.add(walkGroup);
+    // The graph's heights are real depths; Albert's model stretches depth, so map them back onto it when it's shown.
+    function graphY(real, ex) {
+      if (source() !== "albert" || !graph) return real * ex;  // other models are drawn at real depth
+      const pts = [[modelInfo.street_y, 0], ...graph.assumptions.depth_anchors.map((a) => [a.model_y, a.m])].sort((a, b) => a[1] - b[1]);
+      let my;
+      if (real <= pts[0][1]) my = pts[0][0] + (real - pts[0][1]) / modelInfo.scale;
+      else if (real >= pts[pts.length - 1][1]) my = pts[pts.length - 1][0] + (real - pts[pts.length - 1][1]) / modelInfo.scale;
+      else for (let i = 1; i < pts.length; i++) if (real <= pts[i][1]) { const t = (real - pts[i - 1][1]) / (pts[i][1] - pts[i - 1][1]); my = pts[i - 1][0] + t * (pts[i][0] - pts[i - 1][0]); break; }
+      return (my - modelInfo.street_y) * modelInfo.scale * ex;
+    }
+    const walkName = (id) => {
+      const g = walkGraph();
+      const p = g.platforms.find((q) => q.id === id);
+      const nameOf = (pid) => g === authoredGraph && authored.floors.find((f) => f.id === pid)?.name;
+      const authoredName = nameOf(id);
+      if (p && authoredName) {
+        // Two platforms with one name (e.g. both side platforms of a line): letter them in order.
+        const same = g.platforms.filter((q) => nameOf(q.id) === authoredName);
+        return same.length > 1 ? `${authoredName} ${"ABCDEFGH"[same.indexOf(p)]}` : authoredName;
+      }
+      if (p) return `Line ${p.line} platform ${p.id.split("-")[1]}`;
+      const e = g.entrances.find((q) => q.id === id);
+      return e.name ? `${e.name}${e.lift ? " (lift)" : ""}` : `Street lift ${id}`;
+    };
+    const fmt = (s) => (s >= 60 ? `${Math.floor(s / 60)} min ${Math.round(s % 60)} s` : `${Math.round(s)} s`);
+    function buildWalk(ex) {
+      for (const c of [...walkGroup.children]) { walkGroup.remove(c); c.geometry?.dispose(); }
+      const graph = walkGraph();
+      if (!graph || $("#walk").hidden) return;
+      if ($("#walk-surface").checked) {
+        const colours = { floor: "#9fb0c8", passage: "#c8c8c8", stairs: "#e7c4ad", escalator: "#e89b6c", street: "#3ccf8e" };
+        const pos = [], col = [];
+        graph.nodes.forEach(([x, z, y], i) => {
+          pos.push(x, graphY(y, ex) + 0.3, z);
+          const c = new THREE.Color(colours[graph.node_kind[i]] || "#ffffff");
+          col.push(c.r, c.g, c.b);
+        });
+        const g = new THREE.BufferGeometry();
+        g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+        g.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
+        walkGroup.add(new THREE.Points(g, new THREE.PointsMaterial({ size: 0.7, vertexColors: true })));
+      }
+      const r = graph.routes.find((q) => q.from === $("#walk-from").value && q.to === $("#walk-to").value);
+      const mode = $("#walk-lifts").checked ? "any" : "no_lift";
+      const route = r && r[mode];
+      if (!route) { $("#walk-result").textContent = "No route found."; return; }
+      const pts = route.path.map(([x, z, y]) => new THREE.Vector3(x, graphY(y, ex) + 1.2, z));
+      const path = new THREE.CurvePath();
+      for (let i = 1; i < pts.length; i++) path.add(new THREE.LineCurve3(pts[i - 1], pts[i]));
+      walkGroup.add(new THREE.Mesh(new THREE.TubeGeometry(path, Math.max(16, pts.length * 3), 0.9, 8), mat("#ff4fd8", { emissive: "#ff4fd8", emissiveIntensity: 0.6 })));
+      for (const [p, c] of [[pts[0], "#ffffff"], [pts[pts.length - 1], "#ff4fd8"]]) {
+        const m = new THREE.Mesh(new THREE.SphereGeometry(2.2, 16, 12), mat(c, { emissive: c, emissiveIntensity: 0.5 }));
+        m.position.copy(p);
+        walkGroup.add(m);
+      }
+      $("#walk-result").innerHTML = `<b>${fmt(route.seconds)}</b> · ${Math.round(route.metres)} m walked · ${Math.round(route.up_m)} m up, ${Math.round(route.down_m)} m down`
+        + `${route.uses_lift ? " · uses a lift" : ""}<br>Estimate from the walking graph (speeds in its assumptions).`;
+    }
+    let optionsFor = null;
+    function fillWalkOptions() {
+      const graph = walkGraph();
+      if (!graph || optionsFor === graph) return;
+      optionsFor = graph;
+      const ids = [...graph.entrances.map((e) => e.id), ...graph.platforms.map((p) => p.id)];
+      const opts = ids.map((id) => `<option value="${id}">${walkName(id)}</option>`).join("");
+      $("#walk-from").innerHTML = opts;
+      $("#walk-to").innerHTML = opts;
+      $("#walk-from").value = graph.platforms[0].id;
+      $("#walk-to").value = graph.platforms.find((p) => p.line !== graph.platforms[0].line)?.id ?? ids[1];
+    }
+    for (const id of ["#walk-from", "#walk-to", "#walk-lifts", "#walk-surface"]) $(id).addEventListener("change", () => buildWalk(+$("#ex").value));
+
+    // ---------- hand-authored model ----------
+    function buildAuthored(ex) {
+      for (const f of authored.floors) {
+        const material = mat(f.line ? tint(lineColor(f.line), 0.5) : css("var(--floor)"));
+        for (const ring of f.outline) {
+          if (ring.length < 3) continue;
+          const m = slab(ring, [], f.y * ex, material);
+          m.userData.info = `<b>${f.name || authored.level_names[f.level] || f.id}</b><br>${metres(f.y)}<br><span style="opacity:.7">${f.id}</span>`;
+          pickables.push(m);
+          builtGroup.add(m);
+        }
+      }
+      const colours = { stairs: css("var(--stair)"), escalator: css("var(--escalator)"), passage: css("var(--floor)") };
+      for (const l of authored.links) {
+        if (l.kind === "lift") {
+          const top = l.top * ex, bottom = l.bottom * ex;
+          const m = new THREE.Mesh(new THREE.BoxGeometry(2.5, Math.max(top - bottom, 1), 2.5), mat(css("var(--lift)"), { transparent: true, opacity: 0.85 }));
+          m.position.set(l.x, (top + bottom) / 2, l.z);
+          m.userData.info = `<b>Lift</b><br>${Math.round(-l.top)}–${Math.round(-l.bottom)} m below street`;
+          pickables.push(m);
+          builtGroup.add(m);
+          continue;
+        }
+        const a = new THREE.Vector3(l.a[0], l.a[2] * ex, l.a[1]), b = new THREE.Vector3(l.b[0], l.b[2] * ex, l.b[1]);
+        if (a.distanceTo(b) < 0.1) continue;
+        const m = beam(a, b, l.width, 0.6, mat(colours[l.kind] || css("var(--stair)")));
+        const run = Math.hypot(l.b[0] - l.a[0], l.b[1] - l.a[1]), rise = Math.abs(l.b[2] - l.a[2]);
+        m.userData.info = `<b>${l.entrance ? `Entrance stairs · ${l.entrance}` : l.kind[0].toUpperCase() + l.kind.slice(1)}</b><br>${rise.toFixed(1)} m rise over ${run.toFixed(0)} m`;
+        pickables.push(m);
+        builtGroup.add(m);
+      }
+    }
+
+    // ---------- view ----------
+    function resetView() {
+      controls.target.copy(center);
+      camera.position.copy(center).add(new THREE.Vector3(-170, 85, 160));
+      controls.update();
+    }
+    function resize() {
+      const w = innerWidth, h = innerHeight;
+      renderer.setSize(w, h);
+      labels.setSize(w, h);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+
+    // ---------- UI ----------
+    $("#title").textContent = data.station;
+    document.title = `${data.station} 3D (prototype)`;
+    $("#lines").innerHTML = Object.entries(data.lines)
+      .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
+      .map(([l, c]) => `<span class="chip" style="background:${c.color};color:${c.text_color}">${l}</span>`).join("");
+    if (drawing) $("#drawing-anchor").textContent = drawing.fit.depth_anchors.map((a) => a.source).join("; ") || "nothing else";
+    if (osm) $("#osm-levels-src").textContent = osm.levels_source;
+    const rebuild = () => build(+$("#ex").value);
+    $("#ex").addEventListener("input", (e) => { $("#ex-val").textContent = e.target.value; rebuild(); });
+    $("#source").addEventListener("change", () => {
+      const u = new URL(location.href);
+      u.searchParams.set("model", source());
+      history.replaceState(null, "", u);
+      rebuild();
+      resetView();
+    });
+    $("#show-schematic").addEventListener("change", rebuild);
+    $("#show-streets").addEventListener("change", (e) => { streets.visible = ground.visible = e.target.checked; });
+    $("#show-labels").addEventListener("change", (e) => { $("#labels").hidden = !e.target.checked; });
+    $("#reset").addEventListener("click", resetView);
+
+    const ray = new THREE.Raycaster(), pointer = new THREE.Vector2(), tip = $("#tip"), box = new THREE.Box3();
+    renderer.domElement.addEventListener("pointermove", (e) => {
+      pointer.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+      ray.setFromCamera(pointer, camera);
+      const hit = ray.intersectObjects(pickables, false)[0];
+      tip.hidden = !hit;
+      if (!hit) return;
+      const o = hit.object;
+      if (o.userData.part) {
+        box.setFromObject(o);
+        const ex = +$("#ex").value;
+        const top = Math.round(-box.max.y / ex), bottom = Math.round(-box.min.y / ex);
+        tip.innerHTML = `<b>${o.userData.part}</b><br>${top === bottom ? `${top} m` : `${Math.max(0, top)}–${bottom} m`} below street (as drawn)<br><span style="opacity:.7">Albert Guillaumes's model</span>`;
+      } else tip.innerHTML = o.userData.info;
+      tip.style.left = `${e.clientX}px`;
+      tip.style.top = `${e.clientY}px`;
+    });
+    renderer.domElement.addEventListener("pointerleave", () => { tip.hidden = true; });
+
+    addEventListener("resize", resize);
+    resize();
+    rebuild();
+    resetView();
+    window.__station3d = { scene, camera, controls, data, model, drawing, osm, graph, builtGroup, rebuild }; // for debugging
+
+    renderer.setAnimationLoop(() => {
+      controls.update();
+      renderer.render(scene, camera);
+      labels.render(scene, camera);
+    });
+  </script>
+</body>
+</html>

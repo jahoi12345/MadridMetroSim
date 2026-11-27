@@ -1,0 +1,114 @@
+{
+  "station_file": "frontend/lab/sol.json",
+  "model": "frontend/lab/models/sol.gltf",
+  "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+  "placement": {
+    "scale": 1.0,
+    "rotation_deg": 359.05,
+    "offset": [
+      31.46,
+      -170.11
+    ],
+    "street_y": 20.0,
+    "source": "scripts/station_model_fit.py: model rails on CRTM tracks, median {'3': 4.5, '1': 1.5, '2': 0.8} m"
+  },
+  "track_lines": {
+    "2386b8": "1",
+    "faad00": "3",
+    "be0607": "2",
+    "cc0301": "C"
+  },
+  "depth_anchors": [
+    {
+      "model_y": 8.0,
+      "m": -12.0,
+      "source": "Puerta del Sol street (the model's 'Acces' labels, see street_marks): kept where it was"
+    },
+    {
+      "model_y": -2.0,
+      "m": -19.0,
+      "source": "Line 2 platforms: 7.0 m below Puerta del Sol (was 10.0 m in the model). Metro de Madrid museum, 'Estaciones con historia' sheet ficha-sol.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-sol.pdf), station data cards (c.1944, updated 1958): Sol I (Line 1) 'Cota de carriles 635.02', 'Cota roja 14.24'; Sol II (Line 2) 641.24 and 8.02; Sol III (Line 3, before the 2004-06 rebuild) 634.55 and 14.71. All three give the same street, 649.26 m. Platforms taken as about 1.05 m above the rail head."
+    },
+    {
+      "model_y": -9.0,
+      "m": -25.2,
+      "source": "Line 1 platforms: 13.2 m below Puerta del Sol (was 17.0 m in the model). Metro de Madrid museum, 'Estaciones con historia' sheet ficha-sol.pdf (museosmetromadrid.es/wp-content/uploads/2024/10/ficha-sol.pdf), station data cards (c.1944, updated 1958): Sol I (Line 1) 'Cota de carriles 635.02', 'Cota roja 14.24'; Sol II (Line 2) 641.24 and 8.02; Sol III (Line 3, before the 2004-06 rebuild) 634.55 and 14.71. All three give the same street, 649.26 m. Platforms taken as about 1.05 m above the rail head. COAM Urbanismo no. 33 (c.1998) gives L1 11, L2 5, L3 11 m, shallower still. Line 3 (model 2 m under Line 1) is interpolated to about 14.8 m; the 1944 card's old Line 3 was 13.7 m, level with Line 1, as es.wikipedia says of today's."
+    },
+    {
+      "model_y": -27.0,
+      "m": -40.0,
+      "source": "Cercanías platforms: about 28 m below Puerta del Sol (was 35 m in the model). J. M. Rodríguez Ortiz et al., 'Nueva estación de cercanías de Puerta del Sol-Gran Vía', Revista de Obras Públicas no. 3511 (June 2010) pp. 71-84 (quickclick.es/rop/pdf/publico/2010/2010_junio_3511_06.pdf): 'El recubrimiento de terreno sobre clave es de unos 13 m a la entrada de la caverna (bajo la Puerta del Sol)'; the cavern's 'altura interior máxima en el eje de 14,45 m' (the project section: 15.53 m high, side walls 8 m 'sobre el nivel de andén'). 13 m cover + about 1 m of crown lining + 14.45 m gives about 28 m (±1.5 m)."
+    }
+  ],
+  "depth_anchors_note": "Depth validation 2026-11, third pass: the model was 3-4 m deeper than Metro's own station cards on Lines 1 and 2 and about 7 m deeper than the 2010 Cercanías cavern paper; anchors rescale it between Puerta del Sol's street, Line 2, Line 1 and the Cercanías platforms (Line 3 is interpolated).",
+  "track_lines_note": "cc0301: the model's red Renfe Cercanias track (C3/C4, Sol tunnel) at -48 m, running north from Puerta del Sol under Calle del Carmen/Montera -> line \"C\" (added 2026-10-27).",
+  "street_marks": [
+    {
+      "pos": [
+        -26.3,
+        33.5
+      ],
+      "height": -12.0,
+      "radius_m": 12.0,
+      "label": "Text.003",
+      "entrance": "Carretas",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    },
+    {
+      "pos": [
+        -4.0,
+        -26.0
+      ],
+      "height": -12.0,
+      "radius_m": 12.0,
+      "label": "Text.006",
+      "entrance": "Carmen",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    },
+    {
+      "pos": [
+        33.7,
+        -18.8
+      ],
+      "height": -12.0,
+      "radius_m": 12.0,
+      "label": "Text.005",
+      "entrance": "Alcala",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    },
+    {
+      "pos": [
+        42.4,
+        5.8
+      ],
+      "height": -11.0,
+      "radius_m": 12.0,
+      "label": "Text.004",
+      "entrance": "RENFE (glass entrance, Puerta del Sol)",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    },
+    {
+      "pos": [
+        -126.4,
+        26.7
+      ],
+      "height": -14.0,
+      "radius_m": 12.0,
+      "label": "Text.001",
+      "entrance": "Mayor",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    },
+    {
+      "pos": [
+        -111.4,
+        32.6
+      ],
+      "height": -14.0,
+      "radius_m": 12.0,
+      "label": "Text.002",
+      "entrance": "Ascensor (Mayor)",
+      "source": "Albert's 'Acces' text label in sol.gltf at the top of this entrance's stairs (the model follows the terrain: its Gran Via end is at street_y, Puerta del Sol lower)"
+    }
+  ],
+  "street_marks_note": "Only labels that sit within 17 m of one CRTM entrance. Left out: the label at (-96.6,-51.4) (-14 m), equally near CRTM Preciados (street) and Centro Comercial (level -1), so its stairs can't be named safely; the lift at (23,-12) (label Text.007), which no CRTM lift entrance is near. Those exits keep the CRTM estimate."
+}

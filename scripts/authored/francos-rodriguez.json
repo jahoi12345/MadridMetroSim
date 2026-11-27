@@ -1,0 +1,261 @@
+{
+ "station": "francos-rodriguez",
+ "drawing_config": "scripts/drawings/francos-rodriguez.json",
+ "note": "Authored from Albert's 2D drawing (Francos Rodríguez 2024; no 3D model). North points left. Two side platforms. The vestibule (piece 3) is reached from the two Pablo Iglesias entrances by a passage (piece 1) and a flight (25), and from Alejandro Rodríguez by landings (2, 4) and short flights; a corridor (10, 13) runs from it across the tracks to the Moguer stair. One flight (27/28, seen through a hole in the vestibule floor) goes down to the mezzanine bridging the tracks (5, 7 unpaid; 8 beyond the barriers), which the street lift reaches directly. From the mezzanine two flights (30, 32) and a lift go down to the west platform, and two flights (29, 31) and a lift to a landing behind the east platform's middle (12, 14). Piece 0 (a landing inside the pares entrance stair) is left out. Depths are remapped from an ASSUMED Line 7 depth.",
+ "floors": [
+  {
+   "id": "nw",
+   "name": "Passage from the Pablo Iglesias entrances",
+   "level": "nw",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "ne",
+   "name": "Landings below the Alejandro Rodríguez entrance",
+   "level": "ne",
+   "pieces": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and corridor to Moguer",
+   "level": "hall",
+   "pieces": [
+    3,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Mezzanine over the tracks",
+   "level": "mezz",
+   "pieces": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "east-landing",
+   "name": "Landing behind the east platform",
+   "level": "l7",
+   "pieces": [
+    12,
+    14
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "l7",
+   "pieces": [
+    6,
+    9,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "nw"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "ne"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     365,
+     295
+    ]
+   },
+   "to": {
+    "floor": "mezz",
+    "px": [
+     437,
+     392
+    ]
+   },
+   "note": "pieces 27 and 28: one flight, seen through a hole in the vestibule floor and below its edge"
+  },
+  {
+   "kind": "stairs",
+   "piece": 30,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "L7-high"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     588,
+     499
+    ]
+   },
+   "to": {
+    "floor": "L7-high",
+    "px": [
+     550,
+     540
+    ]
+   },
+   "note": "piece 32: its top is hidden under the mezzanine's front edge, so it is placed from the edge"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     658,
+     444
+    ]
+   },
+   "to": {
+    "floor": "east-landing",
+    "px": [
+     680,
+     477
+    ]
+   },
+   "note": "piece 29"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     637,
+     482
+    ]
+   },
+   "to": {
+    "floor": "east-landing",
+    "px": [
+     650,
+     510
+    ]
+   },
+   "note": "piece 31"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     624,
+     483
+    ]
+   },
+   "to": {
+    "floor": "L7-high"
+   },
+   "note": "front shaft, mezzanine to the west platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     673,
+     426
+    ]
+   },
+   "to": {
+    "floor": "L7-low"
+   },
+   "note": "back shaft, mezzanine to the east platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pablo Iglesias, pares - Francos Rodríguez",
+   "to": {
+    "floor": "nw",
+    "px": [
+     158,
+     140
+    ]
+   }
+  },
+  {
+   "name": "Pablo Iglesias, impares - Francos Rodríguez",
+   "to": {
+    "floor": "nw",
+    "px": [
+     150,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Alejandro Rodríguez",
+   "to": {
+    "floor": "ne",
+    "px": [
+     667,
+     222
+    ]
+   }
+  },
+  {
+   "name": "Moguer",
+   "to": {
+    "floor": "hall",
+    "px": [
+     442,
+     495
+    ]
+   },
+   "crtm": [
+    -29.6,
+    -13.3
+   ],
+   "note": "street point from OSM (subway_entrance node); CRTM's is 29 m east, on the far side of the tracks from the corridor's end where the drawing puts this stair"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "mezz",
+    "px": [
+     481,
+     368
+    ]
+   }
+  }
+ ]
+}

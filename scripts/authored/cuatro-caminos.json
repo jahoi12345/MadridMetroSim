@@ -1,0 +1,475 @@
+{
+  "station": "cuatro-caminos",
+  "drawing_config": "scripts/drawings/cuatro-caminos.json",
+  "note": "Authored from Albert's 2D drawing only (not his glTF), as a test of the method against the glTF walking graph.",
+  "real_depths": {
+    "l6": {
+      "m": -49.0,
+      "source": "Metro de Madrid: Line 6 at Cuatro Caminos is 49 m deep (same figure as the glTF graph uses)"
+    }
+  },
+  "floors": [
+    {
+      "id": "bm_corridor",
+      "name": "Bravo Murillo passage",
+      "level": "c0",
+      "pieces": [
+        0
+      ]
+    },
+    {
+      "id": "rv_corridor",
+      "name": "Reina Victoria passage",
+      "level": "c0",
+      "pieces": [
+        4
+      ]
+    },
+    {
+      "id": "west_junction",
+      "name": "West junction",
+      "level": "hall",
+      "pieces": [
+        3
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Central hall",
+      "level": "hall",
+      "pieces": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "maudes_hall",
+      "name": "Maudes hall",
+      "level": "hall",
+      "pieces": [
+        8
+      ]
+    },
+    {
+      "id": "landing6",
+      "name": "Landing",
+      "level": "c6",
+      "pieces": [
+        6
+      ]
+    },
+    {
+      "id": "landing9",
+      "name": "Landing",
+      "level": "c9",
+      "pieces": [
+        9
+      ]
+    },
+    {
+      "id": "landing12",
+      "name": "Landing",
+      "level": "c12",
+      "pieces": [
+        12
+      ]
+    },
+    {
+      "id": "underpass",
+      "name": "Maudes underpass",
+      "level": "c11",
+      "pieces": [
+        11
+      ]
+    },
+    {
+      "id": "mezz",
+      "name": "Line 6 mezzanine",
+      "level": "mezz",
+      "pieces": [
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "id": "l1_level",
+      "name": "Line 1/2 platform level",
+      "level": "l1",
+      "pieces": [
+        7
+      ]
+    }
+  ],
+  "links": [
+    {
+      "kind": "stairs",
+      "piece": 25,
+      "from": {
+        "floor": "bm_corridor"
+      },
+      "to": {
+        "floor": "west_junction"
+      }
+    },
+    {
+      "kind": "stairs",
+      "from": {
+        "floor": "rv_corridor",
+        "px": [
+          374,
+          283
+        ]
+      },
+      "to": {
+        "floor": "west_junction",
+        "px": [
+          393,
+          268
+        ]
+      },
+      "width": 3,
+      "note": "drawn side-on (no top face)"
+    },
+    {
+      "kind": "stairs",
+      "piece": 28,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:1"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 33,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "l1_level"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 34,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "l1_level"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 35,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "l1_level"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 32,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "landing6"
+      }
+    },
+    {
+      "kind": "escalator",
+      "from": {
+        "floor": "landing6",
+        "px": [
+          668,
+          330
+        ]
+      },
+      "to": {
+        "floor": "landing9",
+        "px": [
+          570,
+          377
+        ]
+      },
+      "width": 3
+    },
+    {
+      "kind": "escalator",
+      "piece": 36,
+      "from": {
+        "floor": "landing9"
+      },
+      "to": {
+        "floor": "landing12"
+      }
+    },
+    {
+      "kind": "escalator",
+      "piece": 41,
+      "from": {
+        "floor": "landing12"
+      },
+      "to": {
+        "floor": "mezz"
+      }
+    },
+    {
+      "kind": "escalator",
+      "piece": 42,
+      "from": {
+        "floor": "mezz"
+      },
+      "to": {
+        "floor": "line:6"
+      }
+    },
+    {
+      "kind": "escalator",
+      "piece": 43,
+      "from": {
+        "floor": "mezz"
+      },
+      "to": {
+        "floor": "line:6"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 37,
+      "from": {
+        "floor": "maudes_hall"
+      },
+      "to": {
+        "floor": "line:1"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 39,
+      "from": {
+        "floor": "line:1"
+      },
+      "to": {
+        "floor": "underpass"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 38,
+      "from": {
+        "floor": "line:1"
+      },
+      "to": {
+        "floor": "underpass"
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "hall",
+        "px": [
+          990,
+          284
+        ]
+      },
+      "to": {
+        "floor": "l1_level",
+        "px": [
+          990,
+          344
+        ]
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "mezz",
+        "px": [
+          543,
+          584
+        ]
+      },
+      "to": {
+        "floor": "line:6",
+        "px": [
+          543,
+          720
+        ]
+      }
+    },
+    {
+      "kind": "lift",
+      "from": {
+        "floor": "mezz",
+        "px": [
+          692,
+          608
+        ]
+      },
+      "to": {
+        "floor": "line:6",
+        "px": [
+          692,
+          750
+        ]
+      }
+    },
+    {
+      "kind": "passage",
+      "from": {
+        "floor": "line:2",
+        "px": [
+          912,
+          392
+        ]
+      },
+      "to": {
+        "floor": "l1_level",
+        "px": [
+          944,
+          399
+        ]
+      },
+      "width": 3,
+      "note": "level walkway round the end of the line 2 track"
+    },
+    {
+      "kind": "stairs",
+      "piece": 27,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:1"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 30,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:1"
+      }
+    },
+    {
+      "kind": "stairs",
+      "piece": 31,
+      "from": {
+        "floor": "hall"
+      },
+      "to": {
+        "floor": "line:1"
+      }
+    }
+  ],
+  "entrances": [
+    {
+      "name": "Bravo Murillo",
+      "to": {
+        "floor": "bm_corridor",
+        "px": [
+          95,
+          135
+        ]
+      }
+    },
+    {
+      "name": "Reina Victoria, pares",
+      "to": {
+        "floor": "rv_corridor",
+        "px": [
+          250,
+          300
+        ]
+      }
+    },
+    {
+      "name": "Reina Victoria, impares",
+      "to": {
+        "floor": "rv_corridor",
+        "px": [
+          370,
+          280
+        ]
+      }
+    },
+    {
+      "name": "Santa Engracia",
+      "to": {
+        "floor": "hall",
+        "px": [
+          770,
+          215
+        ]
+      }
+    },
+    {
+      "name": "Ascensor exterior",
+      "kind": "lift",
+      "to": {
+        "floor": "hall",
+        "px": [
+          765,
+          262
+        ]
+      }
+    },
+    {
+      "name": "Maudes",
+      "to": {
+        "floor": "maudes_hall",
+        "px": [
+          1775,
+          345
+        ]
+      }
+    }
+  ],
+  "platform_sets": [
+    {
+      "line": "1",
+      "level": "l1",
+      "pieces": [
+        5,
+        7
+      ],
+      "max_width": 5
+    },
+    {
+      "line": "2",
+      "level": "l1",
+      "pieces": [
+        7,
+        10
+      ],
+      "max_width": 5,
+      "sides": [
+        "low",
+        "mid"
+      ]
+    },
+    {
+      "line": "6",
+      "level": "l6",
+      "pieces": [
+        13,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_width": 5
+    }
+  ]
+}

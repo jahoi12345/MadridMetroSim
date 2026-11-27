@@ -1,0 +1,206 @@
+{
+ "station_file": "frontend/lab/valdebernardo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdebernardo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   80,
+   162,
+   98,
+   180
+  ],
+  [
+   656,
+   199,
+   694,
+   237
+  ],
+  [
+   1091,
+   501,
+   1109,
+   519
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Bulevar Indalecio Prieto - Los Pinilla",
+   "px": [
+    86,
+    45
+   ],
+   "note": "south Accés: its stub (drawn cut short)"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    1077,
+    330
+   ],
+   "note": "north street lift: shaft 4"
+  },
+  {
+   "name": "Bulevar Indalecio Prieto - Raya",
+   "px": [
+    1182,
+    408
+   ],
+   "note": "north Accés: top of flight 15"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    34.2,
+    -6.99
+   ],
+   "px": [
+    638.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the midpoint of the west platform's centre line (3.65 m west of CRTM's Sentido Puerta de Arganda point) along the direction the drawing shows as vertical, for a yaw of 257.3 deg. That yaw (tilt 41.9 deg) is solved from the drawn track direction (0.934, 0.358) and the north corridor's edges across it (0.652, -0.759), which meet the track at right angles."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -21.77,
+    56.75
+   ],
+   "px": [
+    354.0,
+    0
+   ],
+   "note": "not an entrance: the west (far) platform's drawn south end, placed in plan on its centre line 57.5 m south of the midpoint, for a 115 m platform (Line 9: 6 cars of about 18 m)"
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    12.14,
+    -53.14
+   ],
+   "px": [
+    923.0,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn north end (piece 6, beyond shaft 5), 57.5 m north of the midpoint"
+  }
+ ],
+ "entrances_note": "North points right; the drawing's left end is the south (Paco de Lucía) end, with the Los Pinilla Accés; the north end has the Raya Accés and the street lift (shaft 4, labelled Accés).",
+ "street_px": {
+  "entrance": "Bulevar Indalecio Prieto - Raya",
+  "y_px": 408,
+  "note": "top of the north Accés flight (piece 15)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "landS": {
+   "name": "Landing at the top of the south vestibule's flight"
+  },
+  "hallS": {
+   "name": "South vestibule"
+  },
+  "landN": {
+   "name": "Landing in the north Accés flights"
+  },
+  "hallN": {
+   "name": "North vestibule and corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallN",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "top": "street",
+   "bottom": "hallN",
+   "x_px": [
+    1068,
+    1085
+   ],
+   "top_px": 330,
+   "bottom_px": 415,
+   "weight": 0,
+   "note": "shaft 4, the street lift"
+  },
+  {
+   "top": "hallN",
+   "bottom": "plat",
+   "x_px": [
+    836,
+    852
+   ],
+   "top_px": 384,
+   "bottom_px": 475,
+   "weight": 0,
+   "note": "shaft 5, corridor over the tracks to the east platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "landS",
+   "bottom": "hallS"
+  },
+  {
+   "comp": 12,
+   "top": "hallS",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hallS",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "landN"
+  },
+  {
+   "comp": 18,
+   "top": "landN",
+   "bottom": "hallN"
+  },
+  {
+   "px": [
+    [
+     1013,
+     386
+    ],
+    [
+     925,
+     420
+    ]
+   ],
+   "top": "hallN",
+   "bottom": "plat",
+   "note": "flight from the corridor over the tracks down to the west platform's north end, drawn as pieces 14 and 16 (cut by the corridor drawn in front)"
+  },
+  {
+   "comp": 17,
+   "top": "hallN",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. From the drawing: the rails and the seven flights agree (all at 30 deg) at 5.7 px per m, 1.01x the plan scale: south vestibule -8.9 m (its Accés landing -7.1 m), north Accés landing -5.1 m, north vestibule and corridor over the tracks -8.6 m, platforms -18.4 m. The lift shafts are left out of the depth fit: drawn, they are 1.6-1.7x as tall as the flights beside them make the same drops (as at Pavones). All depths assumed from the drawing.",
+ "floors": {},
+ "exits": []
+}

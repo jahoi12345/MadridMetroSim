@@ -1,0 +1,296 @@
+{
+ "station": "juan-de-la-cierva",
+ "drawing_config": "scripts/drawings/juan-de-la-cierva.json",
+ "note": "Authored from Albert's 2D drawing 'Juan de la Cierva' (2024); no 3D model. Line 12 (MetroSur) with two side platforms and one vestibule at their south-west end: an unpaid hall (piece 0) where the two Avenida de España flights (6, impares; 7, pares) and the street lift come down, the ticket barriers, then a paid hall that bridges the tracks (piece 1). From the bridge's north-east edge one flight runs down along the track to each platform's outer landing (north-west: 8, south-east: 9), and a lift to each. Depths from the drawing (hall -9.3 m, platforms -16.3 m); none is published.",
+ "real_depths": {
+  "hall": {
+   "m": -9.3,
+   "source": "From the drawing, not published: 64 px below the street (the street lift's 99 px less its ~35 px kiosk; the two cut-short Avenida de España flights already rise 55-56 px at 30 deg) at 6.9 depth px per m, the scale the two platform flights give at 30 deg"
+  },
+  "plat": {
+   "m": -16.3,
+   "source": "From the drawing, not published: 48 px below the hall (see scripts/drawings/juan-de-la-cierva.json, front shaft) at 6.9 depth px per m: 7.0 m, which clears the trains"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, barriers, and the paid hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L12-NW",
+   "name": "Line 12 platform (side, north-west; towards El Casar, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     286,
+     241
+    ],
+    [
+     849,
+     454
+    ],
+    [
+     861,
+     440
+    ],
+    [
+     562,
+     327
+    ],
+    [
+     585,
+     301
+    ],
+    [
+     536,
+     282
+    ],
+    [
+     513,
+     308
+    ],
+    [
+     298,
+     227
+    ]
+   ],
+   "note": "the drawn platform (piece 3, track edge 3.2 m from the track axis, 4.3 m wide, with its stair landing), run on south-west under the hall to the south-east platform's drawn end: 115 m. Its south-west part is hidden under the hall."
+  },
+  {
+   "id": "L12-SE",
+   "name": "Line 12 platform (side, south-east; towards Getafe Central, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     267,
+     262
+    ],
+    [
+     831,
+     475
+    ],
+    [
+     820,
+     488
+    ],
+    [
+     520,
+     374
+    ],
+    [
+     498,
+     400
+    ],
+    [
+     449,
+     382
+    ],
+    [
+     471,
+     356
+    ],
+    [
+     256,
+     274
+    ]
+   ],
+   "note": "the drawn platform (pieces 2, 4, 5, split where the front shaft and its flight are drawn in front) as one outline: track edge 3.4 m from the track axis, 3.8 m wide, with its stair landing; 115 m between its drawn ends"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-NW"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-SE"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     345,
+     272
+    ]
+   },
+   "to": {
+    "floor": "L12-SE"
+   },
+   "note": "front shaft at the bridge's south-west corner (drawn at 324-344 px), to the south-east platform: placed at the shaft's east edge on the bridge; a 2.5 m level passage joins its foot to the platform's outer edge (Albert draws the shaft standing just beyond the platform)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     398,
+     213
+    ]
+   },
+   "to": {
+    "floor": "L12-NW"
+   },
+   "note": "back shaft behind the street lift, at the bridge's north-west edge, to the north-west platform's part under the hall; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de España, impares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     272,
+     144
+    ]
+   },
+   "note": "piece 6, the flight labelled Accés on the north-west side; its foot on the unpaid hall"
+  },
+  {
+   "name": "Avda. de España, pares",
+   "to": {
+    "floor": "hall",
+    "px": [
+     201,
+     224
+    ]
+   },
+   "note": "piece 7, the flight labelled Accés on the south-east side; its foot on the unpaid hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     377,
+     192
+    ]
+   },
+   "note": "the street lift labelled Accés; its foot lands 2.5 m from CRTM's Ascensor"
+  }
+ ],
+ "authored_path": "scripts/authored/juan-de-la-cierva.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/juan_de_la_cierva.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and bridge over the tracks",
+   "m": -9.3
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -16.3
+  }
+ ],
+ "entrance_names": [
+  "Avda. de España, pares",
+  "Avda. de España, impares",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-NW) start",
+   0.7
+  ],
+  [
+   "link 0 end",
+   0.7
+  ],
+  [
+   "link 1 (hall -> L12-SE) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (hall -> L12-SE) start",
+   1.2
+  ],
+  [
+   "link 2 lift foot",
+   1.4
+  ],
+  [
+   "link 3 (hall -> L12-NW) start",
+   0.4
+  ],
+  [
+   "link 3 lift foot",
+   0.0
+  ],
+  [
+   "entrance Avda. de España, impares",
+   0.3
+  ],
+  [
+   "entrance Avda. de España, pares",
+   0.4
+  ],
+  [
+   "entrance Ascensor",
+   0.4
+  ]
+ ]
+}

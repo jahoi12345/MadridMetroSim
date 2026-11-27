@@ -1,0 +1,257 @@
+{
+ "station": "mar-de-cristal",
+ "drawing_config": "scripts/drawings/mar-de-cristal.json",
+ "note": "Authored from Albert's 2D drawing (Mar de Cristal 2021); no 3D model. Three levels (Comunidad de Madrid): vestibule on top, line 4's two side platforms, line 8's two side platforms lowest. Depths ASSUMED (Albert's usual 2.08x depth stretch; see the drawing config). The vestibule has a long north corridor to Mar Adriático, a south corridor to Arequipa and a west arm to the Glorieta stair and street lift. Each L4 platform has its own flight down from the vestibule; both L8 platforms are reached by flights from L4's west (near) platform. Left out: piece 11 (a slab under L4's near platform whose role is unclear), piece 3 (a small slab behind L4's far platform) and the shaft at x 397-411 (L4 far platform down to an undrawn point at L8 level).",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule, with the north corridor and the south and west arms",
+   "level": "hall",
+   "pieces": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L4-far",
+   "name": "Line 4 platform (east side, drawn far)",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    6,
+    4,
+    5
+   ],
+   "join_gap_px": 60,
+   "join_note": "the platform runs on behind stair 17, the lift shafts and the vestibule arm"
+  },
+  {
+   "id": "L4-near",
+   "name": "Line 4 platform (west side, near)",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    10,
+    9,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "L8-N",
+   "name": "Line 8 platform (north side)",
+   "level": "l8",
+   "line": "8",
+   "pieces": [
+    12
+   ]
+  },
+  {
+   "id": "L8-S",
+   "name": "Line 8 platform (south side) and its corridor to stair 19",
+   "level": "l8",
+   "line": "8",
+   "pieces": [
+    13,
+    14
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "4",
+   "level": "l4",
+   "pieces": [
+    6,
+    10
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "8",
+   "level": "l8",
+   "pieces": [
+    12,
+    13
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L4-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     556,
+     172
+    ]
+   },
+   "to": {
+    "floor": "L4-near",
+    "px": [
+     501,
+     249
+    ]
+   },
+   "note": "stair piece 18; its top is hidden behind stair 17 and the lift shaft, assumed to reach the vestibule's south-west corner"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L4-near",
+    "px": [
+     188,
+     282
+    ]
+   },
+   "to": {
+    "floor": "L8-N",
+    "px": [
+     170,
+     393
+    ]
+   },
+   "note": "stair piece 20, from L4's near platform's north end down to L8's north platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "L4-near"
+   },
+   "to": {
+    "floor": "L8-S"
+   },
+   "note": "rises from L8's south-side corridor (piece 14) to an opening in L4's near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     620,
+     80
+    ]
+   },
+   "to": {
+    "floor": "L4-far"
+   },
+   "note": "vestibule to L4 far platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     557,
+     145
+    ]
+   },
+   "to": {
+    "floor": "L4-near"
+   },
+   "note": "vestibule to L4 near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L4-near",
+    "px": [
+     319,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L8-S"
+   },
+   "note": "L4 to L8"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L4-near",
+    "px": [
+     176,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L8-N"
+   },
+   "note": "L4 to L8 (foot hidden behind stair 20)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L4-far",
+    "px": [
+     224,
+     195
+    ]
+   },
+   "to": {
+    "floor": "L8-N"
+   },
+   "note": "L4 far platform's north end to L8 north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Mar Adriático",
+   "to": {
+    "floor": "hall",
+    "px": [
+     206,
+     116
+    ]
+   }
+  },
+  {
+   "name": "Gta. Mar de Cristal",
+   "to": {
+    "floor": "hall",
+    "px": [
+     603,
+     262
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     641,
+     211
+    ]
+   }
+  },
+  {
+   "name": "Arequipa",
+   "to": {
+    "floor": "hall",
+    "px": [
+     903,
+     142
+    ]
+   }
+  }
+ ]
+}

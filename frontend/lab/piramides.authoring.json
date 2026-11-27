@@ -1,0 +1,689 @@
+{
+ "station": "piramides",
+ "drawing_config": "scripts/drawings/piramides.json",
+ "note": "Authored from Albert's 2D drawing 'Pirámides' (2020); no 3D model. Line 5 has two side platforms: the west (Paseo de las Acacias) end has the original vestibule; the east end has the 1999 connection to the Cercanías: a gallery with the Metro vestibule over the tracks, two parallel 30-degree tunnels down to the platforms, and escalators up 5.10 m to RENFE's general vestibule (not drawn). The Pasillo Verde Cercanías platforms are included as line C. Depths: Line 5 platforms -21 m, Metro vestibule -11 m, RENFE vestibule -5.9 m (Comunidad de Madrid, works of 1999); the Acacias levels and the Cercanías platforms are remapped from the drawing between them.",
+ "floors": [
+  {
+   "id": "renfe",
+   "name": "RENFE general vestibule (not drawn: a small floor at the top of the escalators)",
+   "level": "renfe",
+   "px": [
+    [
+     272,
+     266
+    ],
+    [
+     304,
+     266
+    ],
+    [
+     304,
+     283
+    ],
+    [
+     272,
+     283
+    ]
+   ]
+  },
+  {
+   "id": "vest",
+   "name": "Metro vestibule (foot of the RENFE escalators)",
+   "level": "hall",
+   "px": [
+    [
+     250,
+     297
+    ],
+    [
+     292,
+     295
+    ],
+    [
+     294,
+     318
+    ],
+    [
+     250,
+     318
+    ]
+   ]
+  },
+  {
+   "id": "gallery",
+   "name": "Gallery over the tracks joining the two tunnels",
+   "level": "hall",
+   "px": [
+    [
+     250,
+     257
+    ],
+    [
+     273,
+     251
+    ],
+    [
+     321,
+     306
+    ],
+    [
+     300,
+     317
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Interchange hall over the Cercanías (gate line)",
+   "level": "hall",
+   "pieces": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "bridge7",
+   "name": "East footbridge over the Cercanías tracks",
+   "level": "hall",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "bridge9",
+   "name": "West footbridge over the Cercanías tracks",
+   "level": "hall",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "C-S",
+   "name": "Cercanías platform (south, Vía 1)",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "C-N",
+   "name": "Cercanías platform (north, Vía 2)",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    12,
+    14
+   ]
+  },
+  {
+   "id": "acac",
+   "name": "Paseo de las Acacias vestibule",
+   "level": "acac",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Acacias landing above the platforms",
+   "level": "land",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L5-S",
+   "name": "Line 5 platform (south, drawn upper; sentido Casa de Campo)",
+   "level": "plat",
+   "line": "5",
+   "pieces": [
+    3
+   ],
+   "note": "drawn piece rather than a rail-side strip: the strips came out 9-20 m from the drawn stair feet"
+  },
+  {
+   "id": "L5-N",
+   "name": "Line 5 platform (north, drawn lower; sentido Alameda de Osuna)",
+   "level": "plat",
+   "line": "5",
+   "pieces": [
+    4
+   ],
+   "note": "drawn piece rather than a rail-side strip"
+  }
+ ],
+ "links": [
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     287,
+     281
+    ]
+   },
+   "to": {
+    "floor": "vest",
+    "px": [
+     281,
+     314
+    ]
+   },
+   "width": 5,
+   "note": "stair 22: the two escalators (5.10 m) between RENFE's general vestibule and the Metro vestibule; timed as a flight"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "vest",
+    "px": [
+     284,
+     300
+    ]
+   },
+   "to": {
+    "floor": "gallery",
+    "px": [
+     290,
+     296
+    ]
+   },
+   "width": 3,
+   "note": "through the small gate line beside the escalators into the gallery"
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "gallery"
+   },
+   "to": {
+    "floor": "L5-S"
+   },
+   "note": "south tunnel (30 degrees, 10 m) to the south platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "gallery"
+   },
+   "to": {
+    "floor": "L5-N"
+   },
+   "note": "north tunnel (30 degrees, 10 m) to the north platform"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall",
+    "px": [
+     284,
+     334
+    ]
+   },
+   "to": {
+    "floor": "bridge9",
+    "px": [
+     311,
+     337
+    ]
+   },
+   "width": 3,
+   "note": "hall's paid side to the west footbridge (the area between is drawn but not a piece)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall",
+    "px": [
+     286,
+     330
+    ]
+   },
+   "to": {
+    "floor": "gallery",
+    "px": [
+     306,
+     314
+    ]
+   },
+   "width": 3,
+   "note": "hall's paid side to the gallery's lower end (my reading: the light area under the gallery's end)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall",
+    "px": [
+     202,
+     316
+    ]
+   },
+   "to": {
+    "floor": "bridge7",
+    "px": [
+     182,
+     316
+    ]
+   },
+   "width": 3,
+   "note": "hall to the east footbridge over the short pink flight between them; modelled level"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     266,
+     340
+    ]
+   },
+   "to": {
+    "floor": "C-S",
+    "px": [
+     272,
+     354
+    ]
+   },
+   "width": 2,
+   "note": "small flight from the hall down to the south Cercanías platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     282,
+     340
+    ]
+   },
+   "to": {
+    "floor": "C-S",
+    "px": [
+     288,
+     355
+    ]
+   },
+   "width": 2,
+   "note": "second small flight to the south Cercanías platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "bridge7"
+   },
+   "to": {
+    "floor": "C-N"
+   },
+   "note": "east footbridge down to the north Cercanías platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bridge9",
+    "px": [
+     274,
+     371
+    ]
+   },
+   "to": {
+    "floor": "C-N",
+    "px": [
+     240,
+     381
+    ]
+   },
+   "note": "west footbridge down to the north Cercanías platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "acac"
+   },
+   "to": {
+    "floor": "land"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "land",
+    "px": [
+     742,
+     177
+    ]
+   },
+   "to": {
+    "floor": "L5-S",
+    "px": [
+     688,
+     229
+    ]
+   },
+   "note": "piece 18 to the south platform's west end; its drawn foot sits just past the platform piece's end, so the foot is placed on the platform's end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "land",
+    "px": [
+     764,
+     203
+    ]
+   },
+   "to": {
+    "floor": "L5-N",
+    "px": [
+     721,
+     250
+    ]
+   },
+   "note": "pieces 19 and 20, one flight split by the rails drawn across it, to the north platform's west end"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Pº de las Acacias, impares",
+   "to": {
+    "floor": "acac",
+    "px": [
+     932,
+     86
+    ]
+   }
+  },
+  {
+   "name": "Pº de las Acacias, pares",
+   "to": {
+    "floor": "acac",
+    "px": [
+     968,
+     130
+    ]
+   }
+  },
+  {
+   "name": "Acceso RENFE",
+   "to": {
+    "floor": "renfe",
+    "px": [
+     285,
+     272
+    ]
+   },
+   "note": "street stairs into RENFE's general vestibule (not drawn)"
+  },
+  {
+   "name": "Ascensor exterior RENFE",
+   "kind": "lift",
+   "to": {
+    "floor": "renfe",
+    "px": [
+     285,
+     272
+    ]
+   },
+   "note": "the exterior lift; in reality it also stops at the Metro vestibule"
+  }
+ ],
+ "authored_path": "scripts/authored/piramides.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/piramides.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "renfe",
+   "name": "RENFE general vestibule (not drawn)",
+   "m": -5.9
+  },
+  {
+   "id": "hall",
+   "name": "Metro vestibule, gallery and Cercanías footbridges",
+   "m": -11.0
+  },
+  {
+   "id": "cplat",
+   "name": "Cercanías platforms (Pasillo Verde)",
+   "m": -15.15
+  },
+  {
+   "id": "plat",
+   "name": "Line 5 platforms",
+   "m": -21.0
+  },
+  {
+   "id": "acac",
+   "name": "Paseo de las Acacias vestibule",
+   "m": -7.91
+  },
+  {
+   "id": "land",
+   "name": "Acacias landing above the platforms",
+   "m": -14.64
+  }
+ ],
+ "entrance_names": [
+  "Pº de las Acacias, pares",
+  "Pº de las Acacias, impares",
+  "Correspondencia RENFE",
+  "Acceso RENFE",
+  "Ascensor exterior RENFE"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (renfe -> vest) start",
+   0.2
+  ],
+  [
+   "link 0 end",
+   0.4
+  ],
+  [
+   "link 1 (vest -> gallery) start",
+   0.6
+  ],
+  [
+   "link 1 end",
+   0.6
+  ],
+  [
+   "link 2 (gallery -> L5-S) start",
+   0.3
+  ],
+  [
+   "link 2 end",
+   0.8
+  ],
+  [
+   "link 3 (gallery -> L5-N) start",
+   0.7
+  ],
+  [
+   "link 3 end",
+   1.1
+  ],
+  [
+   "link 4 (hall -> bridge9) start",
+   0.4
+  ],
+  [
+   "link 4 end",
+   0.3
+  ],
+  [
+   "link 5 (hall -> gallery) start",
+   2.0
+  ],
+  [
+   "link 5 end",
+   0.3
+  ],
+  [
+   "link 6 (hall -> bridge7) start",
+   0.3
+  ],
+  [
+   "link 6 end",
+   0.5
+  ],
+  [
+   "link 7 (hall -> C-S) start",
+   1.1
+  ],
+  [
+   "link 7 end",
+   0.9
+  ],
+  [
+   "link 8 (hall -> C-S) start",
+   1.2
+  ],
+  [
+   "link 8 end",
+   1.2
+  ],
+  [
+   "link 9 (bridge7 -> C-N) start",
+   0.5
+  ],
+  [
+   "link 9 end",
+   1.0
+  ],
+  [
+   "link 10 (bridge9 -> C-N) start",
+   0.2
+  ],
+  [
+   "link 10 end",
+   1.7
+  ],
+  [
+   "link 11 (acac -> land) start",
+   1.4
+  ],
+  [
+   "link 11 end",
+   1.0
+  ],
+  [
+   "link 12 (land -> L5-S) start",
+   1.5
+  ],
+  [
+   "link 12 end",
+   0.6
+  ],
+  [
+   "link 13 (land -> L5-N) start",
+   1.0
+  ],
+  [
+   "link 13 end",
+   0.5
+  ],
+  [
+   "entrance Pº de las Acacias, impares",
+   1.1
+  ],
+  [
+   "entrance Pº de las Acacias, pares",
+   0.7
+  ],
+  [
+   "entrance Acceso RENFE",
+   0.1
+  ],
+  [
+   "entrance Ascensor exterior RENFE",
+   0.1
+  ]
+ ]
+}

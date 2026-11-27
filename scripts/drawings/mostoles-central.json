@@ -1,0 +1,183 @@
+{
+ "station_file": "frontend/lab/mostoles-central.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/mostoles_central.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   167,
+   185,
+   91
+  ]
+ },
+ "blank": [
+  [
+   348,
+   232,
+   384,
+   268
+  ],
+  [
+   64,
+   281,
+   80,
+   297
+  ],
+  [
+   751,
+   581,
+   767,
+   597
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor exterior RENFE 1",
+   "px": [
+    631,
+    333
+   ],
+   "note": "the tall shaft beside the Renfe east hall's south corner"
+  },
+  {
+   "name": "Ascensor exterior RENFE 2",
+   "px": [
+    785,
+    380
+   ],
+   "note": "the short shaft in the Renfe west hall"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    29.31,
+    -53.42
+   ],
+   "px": [
+    631,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor exterior RENFE 1 along the direction the drawing shows as vertical, at its horizontal pixel. It pins the view's yaw at 206 deg, from the square top face of the Metro hall's front lift shaft (edges 11x5 and 11x-4.5 px: yaw 206, tilt 26 deg, side ratio 1.04 predicted vs 0.98 drawn); the north arrow points down."
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor exterior RENFE 1",
+  "y_px": 333,
+  "note": "top of the tall street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías C-5 platforms and Renfe halls",
+   "fixed_m": -0.5,
+   "source": "ASSUMED: the Renfe halls open onto the street (the drawing's Accés fade out at their ends, and both street lifts start from them); taken just below the street, as at El Casar"
+  },
+  "upass": {
+   "name": "Passage under the Cercanías"
+  },
+  "mhall": {
+   "name": "Metro vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "upass",
+  "-2": "mhall",
+  "-3": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    622,
+    641
+   ],
+   "top_px": 333,
+   "bottom_px": 424,
+   "top": "street",
+   "bottom": "mhall",
+   "weight": 1,
+   "note": "tall street lift (Ascensor exterior RENFE 1) down to the Metro vestibule's level"
+  },
+  {
+   "x_px": [
+    492,
+    511
+   ],
+   "top_px": 432,
+   "bottom_px": 524,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: Metro hall to the near platform"
+  },
+  {
+   "x_px": [
+    536,
+    555
+   ],
+   "top_px": 379,
+   "bottom_px": 411,
+   "top": "mhall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: Metro hall to the far platform; its foot is hidden"
+  },
+  {
+   "x_px": [
+    776,
+    793
+   ],
+   "top_px": 380,
+   "bottom_px": 406,
+   "top": "street",
+   "bottom": "upass",
+   "weight": 1,
+   "note": "short street lift (Ascensor exterior RENFE 2) in the Renfe west hall, down to the passage under the tracks"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 22,
+   "top": "mhall",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     445,
+     455
+    ],
+    [
+     470,
+     483
+    ]
+   ],
+   "top": "mhall",
+   "bottom": "plat",
+   "note": "the dark flight at the Metro hall's west end, down to the east platform (not a piece)"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -19.3,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Manuel Becerra, Mar de Cristal, Colonia Jardín). The plan scale here is 4.61 px/m, so 9.6 px per real metre; Line 12 is drawn ~186 px below the street, giving -19.3 m. The drawing's own fit (rails, lifts and the two platform flights) gives 4.6 px/m and -40 m, implausible for MetroSur's bored tunnels."
+  }
+ ],
+ "assumed_depths": {
+  "cerc": -0.5
+ },
+ "depth_note": "The Metro vestibule (-9.6 m) and the passage under the Cercanías (-2.7 m) are remapped from the drawing in proportion to the platforms' assumed depth. cerc is ASSUMED -0.5 m (see its level)."
+}

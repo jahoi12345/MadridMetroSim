@@ -1,0 +1,295 @@
+{
+ "station": "parque-de-lisboa",
+ "drawing_config": "scripts/drawings/parque-de-lisboa.json",
+ "note": "Authored from Albert's 2D drawing 'Parque Lisboa' (2024); no 3D model. Line 12 (MetroSur) with two side platforms under one vestibule at the west end, which carries a bridge over the tracks at its east end. Avda. de Leganés stairs (piece 9) and the street lift come down into the vestibule's west part; past the barriers the bridge has two flights down to each platform (north: 10, 11; south: 12, 13). Lifts from the vestibule to each platform. Depths from the drawing alone (rails, the front lift shaft and the stair slopes); none is published.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid west part, paid hall and bridge over the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; towards Puerta del Sur, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     802,
+     453
+    ],
+    [
+     244,
+     247
+    ],
+    [
+     256,
+     233
+    ],
+    [
+     813,
+     439
+    ]
+   ],
+   "note": "a 4.3 m strip (MetroSur platforms are 4-4.3 m wide, Comunidad de Madrid) along the drawn platform's track edge (pieces 3, 5, 7, 8, 6.2 m south of the track axis), from its drawn west end to its east end: 115 m. Albert draws it 7.7-10 m wide."
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; towards Alcorcón Central, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     829,
+     419
+    ],
+    [
+     272,
+     213
+    ],
+    [
+     283,
+     198
+    ],
+    [
+     841,
+     405
+    ]
+   ],
+   "note": "a 4.3 m strip along the drawn platform's track edge (pieces 4 and 6, 0.1 m south of the track axis). Drawn only east of the hall; its west part is hidden under the hall, so it is run on west to the south platform's west end, 115 m in all"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     540,
+     227
+    ]
+   },
+   "to": {
+    "floor": "L12-N",
+    "px": [
+     470,
+     262
+    ]
+   },
+   "note": "piece 10 is only the top of this flight; the rest runs down behind the bridge to the north platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     357,
+     200
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft, hall to the south platform: placed over its drawn foot on the platform (357, 305 px; 214 px at hall level), moved 14 px (about 4 m) north onto the 4.3 m platform strip, since the drawing's platform is wider than the real one"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     417,
+     178
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the hall's north edge, to the north platform; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Avda. de Leganés",
+   "to": {
+    "floor": "hall",
+    "px": [
+     190,
+     174
+    ]
+   },
+   "note": "piece 9"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     289,
+     200
+    ]
+   },
+   "note": "the street lift labelled Accés"
+  }
+ ],
+ "authored_path": "scripts/authored/parque-de-lisboa.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_lisboa.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and bridge over the tracks",
+   "m": -3.39
+  },
+  {
+   "id": "plat",
+   "name": "Line 12 platforms",
+   "m": -12.78
+  }
+ ],
+ "entrance_names": [
+  "Avda. de Leganés",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L12-N) start",
+   0.9
+  ],
+  [
+   "link 0 end",
+   2.3
+  ],
+  [
+   "link 1 (hall -> L12-S) start",
+   1.0
+  ],
+  [
+   "link 1 end",
+   2.7
+  ],
+  [
+   "link 2 (hall -> L12-S) start",
+   0.6
+  ],
+  [
+   "link 2 end",
+   0.5
+  ],
+  [
+   "link 3 (hall -> L12-N) start",
+   0.4
+  ],
+  [
+   "link 3 end",
+   0.8
+  ],
+  [
+   "link 4 (hall -> L12-S) start",
+   0.3
+  ],
+  [
+   "link 4 lift foot",
+   1.4
+  ],
+  [
+   "link 5 (hall -> L12-N) start",
+   0.6
+  ],
+  [
+   "link 5 lift foot",
+   1.4
+  ],
+  [
+   "entrance Avda. de Leganés",
+   1.0
+  ],
+  [
+   "entrance Ascensor",
+   1.7
+  ]
+ ]
+}

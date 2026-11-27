@@ -1,0 +1,215 @@
+{
+ "station_file": "frontend/lab/avenida-de-la-ilustracion.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/avenida_de_la_ilustracion.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   187,
+   215,
+   227,
+   255
+  ],
+  [
+   722,
+   195,
+   742,
+   216
+  ],
+  [
+   34,
+   449,
+   55,
+   469
+  ]
+ ],
+ "blank_note": "line 7 badges in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    421,
+    80
+   ],
+   "note": "the tall shaft labelled Accés"
+  },
+  {
+   "name": "Islas Cíes",
+   "px": [
+    461,
+    84
+   ],
+   "note": "top of the flight labelled Accés (piece 13)"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -27.67,
+    -57.57
+   ],
+   "px": [
+    110.0,
+    420.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    31.4,
+    41.1
+   ],
+   "px": [
+    670.0,
+    201.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    -37.97,
+    -51.41
+   ],
+   "px": [
+    140.0,
+    455.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  },
+  {
+   "name": "control point: platform end",
+   "crtm": [
+    21.1,
+    47.26
+   ],
+   "px": [
+    700.0,
+    242.0
+   ],
+   "note": "not an entrance: the end of a drawn Line 7 platform, matched to a point 57.5 m along the track from the middle of CRTM's two platform points and 6 m to its side (115 m platforms either side of two tracks). Line 7's single straight track leaves the view's tilt free; only the horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points left. The tall shaft labelled Accés is the street lift, the flight labelled Accés (piece 13) the Islas Cíes stairs.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 80,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "l1": {
+   "name": "First landing of the Islas Cíes stairs"
+  },
+  "l0": {
+   "name": "Second landing of the Islas Cíes stairs"
+  },
+  "vest": {
+   "name": "Upper vestibule"
+  },
+  "hall": {
+   "name": "Hall over Line 7's tracks"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    412,
+    430
+   ],
+   "top_px": 80,
+   "bottom_px": 270,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    636,
+    656
+   ],
+   "top_px": 200,
+   "bottom_px": 300,
+   "top": "hall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "the shaft at the hall's east end: which floors it serves is unclear, so unweighted"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 13,
+   "top": "street",
+   "bottom": "l1"
+  },
+  {
+   "comp": 12,
+   "top": "l1",
+   "bottom": "l0"
+  },
+  {
+   "comp": 14,
+   "top": "l0",
+   "bottom": "vest"
+  },
+  {
+   "comp": 15,
+   "top": "vest",
+   "bottom": "hall"
+  },
+  {
+   "comp": 17,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 19,
+   "top": "hall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 20,
+   "top": "hall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -31.8,
+   "weight": 1,
+   "source": "ASSUMED: the drawing's lifts and stairs alone (rails left out of the depth fit, which squeezes the hall and platforms to 3 m apart), at Albert's usual depth stretch (2.08 x the plan scale, as at Manuel Becerra, Mar de Cristal and Pinar de Chamartín). Albert tags the station 'profunda' (deep). No published depth found."
+  }
+ ],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "l1": -8.69,
+  "l0": -16.72,
+  "vest": -19.63,
+  "hall": -25.58
+ },
+ "assumed_depths_note": "ASSUMED, as for Line 7 (see its anchor): the lifts and stairs alone at Albert's usual depth stretch. The plan positions come from the fit with the rails.",
+ "view_note": "Fitted to CRTM's Line 7 track, the two entrances and four platform-end control points (traced: the far platform's east end is not a piece); rails within 4.1 px, entrances and controls within 0.1 m."
+}

@@ -1,0 +1,42 @@
+{
+ "station_file": "frontend/lab/garcia-noblejas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/garcia_noblejas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["7"],
+ "track_colours": {"7": [255, 128, 45]},
+ "blank": [[611, 251, 645, 285], [155, 279, 169, 293], [938, 548, 952, 562]],
+ "blank_note": "line badges (orange 7) under the title and beside the tunnel arrows",
+ "entrances_px": {"José Arcones Gil": [192, 53], "Hermanos García Noblejas": [1210, 494]},
+ "entrances_note": "North points up-right. The west Accés (flights 11 and 12, Pitis end) is José Arcones Gil, the east one (the flight drawn in the end of hall 9, Estadio Metropolitano end) is Hermanos García Noblejas, as CRTM's and OSM's points lie. No lift is drawn or listed.",
+ "street_px": {"entrance": "José Arcones Gil", "y_px": 53, "note": "top of the west Accés flight (piece 11) as drawn"},
+ "levels": {
+  "street": {"name": "Street"},
+  "landA": {"name": "Landing on the José Arcones Gil flights"},
+  "hallW": {"name": "José Arcones Gil vestibule"},
+  "midW": {"name": "Landing between the west vestibule's flights"},
+  "corrW": {"name": "West corridor over the tracks"},
+  "landW": {"name": "Landing above the west end of the south platform"},
+  "hallE": {"name": "García Noblejas vestibule"},
+  "corrE": {"name": "East corridor over the tracks"},
+  "landE": {"name": "Landing above the east end of the south platform"},
+  "plat": {"name": "Line 7 platforms", "track": "7"}
+ },
+ "crtm_levels": {"-1": "hallW", "-2": "plat"},
+ "lifts": [],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {"comp": 11, "top": "street", "bottom": "landA"},
+  {"comp": 12, "top": "landA", "bottom": "hallW"},
+  {"comp": 15, "top": "hallW", "bottom": "midW"},
+  {"comp": 13, "top": "midW", "bottom": "corrW"},
+  {"comp": 14, "top": "corrW", "bottom": "plat"},
+  {"comp": 16, "top": "corrW", "bottom": "landW"},
+  {"comp": 17, "top": "landW", "bottom": "plat"},
+  {"px": [[1210, 494], [1163, 519]], "top": "street", "bottom": "hallE", "width": 3, "note": "the east Accés flight, drawn cut short at the end of hall 9"},
+  {"px": [[1013, 434], [951, 474]], "top": "hallE", "bottom": "corrE", "width": 3, "note": "pieces 18 and 19, one flight cut by the watermark"},
+  {"px": [[900, 457], [864, 487]], "top": "corrE", "bottom": "plat", "width": 3, "note": "thin flight from the east corridor down to the north platform's east end (not extracted)"},
+  {"comp": 20, "top": "corrE", "bottom": "landE"}
+ ],
+ "exits": []
+}

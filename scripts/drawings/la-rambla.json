@@ -1,0 +1,143 @@
+{
+ "station_file": "frontend/lab/la-rambla.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/la_rambla.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   247,
+   151,
+   39
+  ]
+ },
+ "blank": [
+  [
+   380,
+   108,
+   417,
+   145
+  ],
+  [
+   855,
+   126,
+   874,
+   144
+  ],
+  [
+   24,
+   395,
+   42,
+   413
+  ]
+ ],
+ "blank_note": "7b line badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    744,
+    82
+   ],
+   "note": "top of the street lift"
+  },
+  {
+   "name": "control point: platforms' west end",
+   "crtm": [
+    -99.58,
+    -48.75
+   ],
+   "px": [
+    216,
+    380
+   ],
+   "note": "45 m west of the mean of CRTM's two platform points along CRTM's track; drawn west ends of the two platforms (200 and 232 px)"
+  },
+  {
+   "name": "control point: platforms' east end",
+   "crtm": [
+    -16.22,
+    -14.84
+   ],
+   "px": [
+    675,
+    240
+   ],
+   "note": "45 m east of the same point; where the drawn platforms end at the tunnel mouth"
+  }
+ ],
+ "entrances_note": "North points up-left. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the long flight (piece 6) rising from the unpaid hall's east end is the Honduras stairs, cut short, so its top is not used in the fit. With the two entrances alone the fitter settles on yaw 242 deg (misses both by 12 m) or, weighted, on 3.8 px/m, which makes the platforms 96-134 m. Instead the platforms' ends are control points: MetroEste platforms are 90 m (es.wikipedia, Línea 7), and CRTM's platform points sit near the middle of their platforms at the other authored stations (33-78% along, mostly ~50%). Fit: yaw 60 deg, rails within 2.3 px, control points within 0.3 m.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 82,
+  "note": "top of the street lift"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    735,
+    753
+   ],
+   "top_px": 82,
+   "bottom_px": 160,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor), to the unpaid hall: 78 px drawn. Unweighted: against the rails (through CRTM's lift position) it pulls the platform level off the drawn rails"
+  },
+  {
+   "x_px": [
+    565,
+    583
+   ],
+   "top_px": 207,
+   "bottom_px": 300,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south-east platform"
+  },
+  {
+   "x_px": [
+    508,
+    526
+   ],
+   "top_px": 140,
+   "bottom_px": 166,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: paid hall to the north-west platform; its foot is hidden behind the hall"
+  }
+ ],
+ "stairs": [],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -11.9,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/la-rambla.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ],
+ "stairs_note": "The platform flights (pieces 7, 8) are not slope constraints here: placement needs only the pixel offsets between levels (rails, front shaft). A free fit with them gives 14.4 depth px/m (2.31x the plan scale), used for the real depths.",
+ "depth_note": "No published depth (Wikipedia, Comunidad de Madrid, urbanrail; MetroEste opened May 2007). Placement comes from the rails (platform level 1.05 m above them) and the front shaft (hall 93 px above the platforms). Real depths are set in scripts/authored/la-rambla.json (real_depths), from the lifts at the depth scale a free fit with the two platform flights gives (14.4 px/m, 2.31x the plan scale)."
+}

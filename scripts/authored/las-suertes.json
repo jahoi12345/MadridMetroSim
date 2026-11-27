@@ -1,0 +1,152 @@
+{
+ "station": "las-suertes",
+ "drawing_config": "scripts/drawings/las-suertes.json",
+ "note": "Authored from Albert's 2D drawing 'Las Suertes' (2024; no 3D model). The 2007 Ensanche de Vallecas design (as La Gavia and Valdecarros): two side platforms; one Accés and a street lift side by side at the end of a long unpaid corridor; past the gates a paid hall over the tracks with flights to each platform (two to the near one) and a lift to each.",
+ "real_depths": {
+  "plat": {
+   "m": -11.5,
+   "source": "No published figure found (Comunidad de Madrid project pages cover Line 1 only to Congosto; es.wikipedia and news searched). From the drawn flights at the standard 30° slope: the Accés flight (run 10.6 m) puts the vestibule at -6.1 m and the platform flights (run 9.1-9.7 m) about 5.4 m lower. ASSUMED. The same design at La Gavia fits -11.54 m. The plain drawing fit (lift shafts) gives -20.91 m."
+  },
+  "hall": {
+   "m": -6.1,
+   "source": "From the Accés flight at a 30° slope (see plat). ASSUMED; the drawing fit gives -10.14 m."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule over the tracks",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall with the Accés and the street lift, 1 the paid hall past the gates"
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, near)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "note_join": "split by the lift shaft and flights drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, far)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    2,
+    5
+   ],
+   "note_join": "partly hidden behind the vestibule"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 11,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     325,
+     250
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   },
+   "note": "lift from the paid hall to the far platform (its foot is hidden behind the hall)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     278,
+     300
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   },
+   "note": "lift from the paid hall's front edge to the near platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Cañada del Santísimo",
+   "to": {
+    "floor": "hall",
+    "px": [
+     318,
+     150
+    ]
+   },
+   "note": "flight 8; its foot on hall 0"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     324,
+     126
+    ]
+   },
+   "note": "street lift; its foot on hall 0"
+  }
+ ]
+}

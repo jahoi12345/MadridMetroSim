@@ -1,0 +1,987 @@
+{
+ "station": "embajadores",
+ "drawing_config": "scripts/drawings/embajadores.json",
+ "note": "Authored from Albert's combined 'Embajadores / Acacias (2021)' drawing (no 3D model): Embajadores (Line 3, and the Cercanías C5 platforms as line C) and Acacias (Line 5), joined by the ~280 m passage. No published depths were found (CRTM PDFs, BOE, web): every level is the drawing's own fit (L3 -5.4, L5 -10.2, Cercanías -20.3 m), with L5 and Cercanías pinned by their OSM platform ends (see the drawing config). Not modelled: stair 44 in the paid hall's opening (where it lands is unclear), the shaft at x 534-563 (its floors are unclear), and CRTM's 'Correspondencia RENFE' (an internal level -3 access).",
+ "floors": [
+  {
+   "id": "hall_s",
+   "name": "South hall (Embajadores and lift entrances)",
+   "level": "l3",
+   "pieces": [
+    11
+   ]
+  },
+  {
+   "id": "paid_w",
+   "name": "Paid hall beside Line 3's west platform",
+   "level": "l3",
+   "pieces": [
+    12,
+    16,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "nhall",
+   "name": "North passage over Line 3 (Ronda de Valencia)",
+   "level": "nhall",
+   "pieces": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "under",
+   "name": "Passage under Line 3",
+   "level": "under",
+   "pieces": [
+    25
+   ]
+  },
+  {
+   "id": "corr",
+   "name": "Corridor towards Cercanías",
+   "level": "corr",
+   "pieces": [
+    14
+   ]
+  },
+  {
+   "id": "mezz",
+   "name": "Cercanías vestibule",
+   "level": "mezz",
+   "pieces": [
+    26
+   ]
+  },
+  {
+   "id": "mezz2",
+   "name": "Cercanías lower vestibule",
+   "level": "mezz2",
+   "pieces": [
+    27
+   ]
+  },
+  {
+   "id": "pas",
+   "name": "Passage to Acacias and Acacias east hall",
+   "level": "pas",
+   "pieces": [
+    7,
+    6
+   ]
+  },
+  {
+   "id": "atop",
+   "name": "Acacias west hall",
+   "level": "atop",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "aland",
+   "name": "Acacias west landing",
+   "level": "aland",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L3-W",
+   "name": "Line 3 platform (west side)",
+   "level": "l3",
+   "line": "3",
+   "pieces": [
+    12,
+    17,
+    21
+   ],
+   "clip_px": [
+    [
+     287,
+     765
+    ],
+    [
+     335,
+     795
+    ],
+    [
+     382,
+     820
+    ],
+    [
+     421,
+     845
+    ],
+    [
+     454,
+     870
+    ],
+    [
+     486,
+     895
+    ],
+    [
+     514,
+     920
+    ],
+    [
+     538,
+     945
+    ],
+    [
+     558,
+     970
+    ],
+    [
+     574,
+     995
+    ],
+    [
+     584,
+     1015
+    ],
+    [
+     616,
+     1015
+    ],
+    [
+     606,
+     995
+    ],
+    [
+     590,
+     970
+    ],
+    [
+     570,
+     945
+    ],
+    [
+     546,
+     920
+    ],
+    [
+     518,
+     895
+    ],
+    [
+     486,
+     870
+    ],
+    [
+     453,
+     845
+    ],
+    [
+     414,
+     820
+    ],
+    [
+     367,
+     795
+    ],
+    [
+     319,
+     765
+    ]
+   ],
+   "note": "drawn pieces as the platform, clipped to a 32 px band beside the drawn rails: piece 12 is also the paid hall. The rail-side strips of platform_sets came out straight across the curve and on the wrong side"
+  },
+  {
+   "id": "L3-E",
+   "name": "Line 3 platform (east side)",
+   "level": "l3",
+   "line": "3",
+   "pieces": [
+    13,
+    18,
+    23
+   ]
+  },
+  {
+   "id": "L5-S",
+   "name": "Line 5 platform (south side, Acacias)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    8,
+    9,
+    4
+   ],
+   "note": "drawn pieces: the rail-side strips both landed on the near platform (only one rail line found)"
+  },
+  {
+   "id": "L5-N",
+   "name": "Line 5 platform (north side, Acacias)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    10,
+    5
+   ]
+  },
+  {
+   "id": "C-S",
+   "name": "Cercanías platform (south side)",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    31,
+    30,
+    28
+   ],
+   "note": "drawn pieces (split by the shafts and stairs drawn in front, joined across those gaps); platform_sets can't take line C",
+   "join_gap_px": 140
+  },
+  {
+   "id": "C-N",
+   "name": "Cercanías platform (north side)",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    33,
+    32,
+    29
+   ],
+   "join_gap_px": 140
+  }
+ ],
+ "platform_sets": [],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "paid_w",
+    "px": [
+     787,
+     800
+    ]
+   },
+   "to": {
+    "floor": "pas",
+    "px": [
+     845,
+     808
+    ]
+   },
+   "width": 4,
+   "note": "the ramp (dark, underside) from the end of the paid hall's corridor up into the passage to Acacias"
+  },
+  {
+   "kind": "stairs",
+   "piece": 40,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "L5-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "pas",
+    "px": [
+     2045,
+     385
+    ]
+   },
+   "to": {
+    "floor": "L5-N",
+    "px": [
+     1995,
+     482
+    ]
+   },
+   "note": "pieces 39, 9 and 41: from the east hall over the near platform down to the far one"
+  },
+  {
+   "kind": "stairs",
+   "piece": 34,
+   "from": {
+    "floor": "atop"
+   },
+   "to": {
+    "floor": "aland"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "aland",
+    "px": [
+     2335,
+     205
+    ]
+   },
+   "to": {
+    "floor": "L5-S",
+    "px": [
+     2262,
+     292
+    ]
+   },
+   "note": "pieces 35 and 37 with their small landing"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "aland",
+    "px": [
+     2400,
+     215
+    ]
+   },
+   "to": {
+    "floor": "L5-N",
+    "px": [
+     2440,
+     318
+    ]
+   },
+   "note": "pieces 36, 3 and 38"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L3-E",
+    "px": [
+     310,
+     851
+    ]
+   },
+   "to": {
+    "floor": "under",
+    "px": [
+     360,
+     960
+    ]
+   },
+   "note": "pieces 47 and 49 (one flight; the passage 19 is drawn in front)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L3-E",
+    "px": [
+     407,
+     869
+    ]
+   },
+   "to": {
+    "floor": "under"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "nhall",
+    "px": [
+     478,
+     945
+    ]
+   },
+   "to": {
+    "floor": "under",
+    "px": [
+     472,
+     968
+    ]
+   },
+   "note": "dark flight (not a piece) from the north passage down onto the passage under Line 3 (piece 25)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "nhall",
+    "px": [
+     605,
+     928
+    ]
+   },
+   "to": {
+    "floor": "L3-W",
+    "px": [
+     585,
+     975
+    ]
+   },
+   "note": "dark flight (not a piece) down to the west platform's north end"
+  },
+  {
+   "kind": "stairs",
+   "piece": 45,
+   "from": {
+    "floor": "paid_w"
+   },
+   "to": {
+    "floor": "corr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 46,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "corr",
+    "px": [
+     740,
+     880
+    ]
+   },
+   "to": {
+    "floor": "mezz"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 50,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "C-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz",
+    "px": [
+     752,
+     1020
+    ]
+   },
+   "to": {
+    "floor": "C-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 51,
+   "from": {
+    "floor": "mezz"
+   },
+   "to": {
+    "floor": "mezz2"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 52,
+   "from": {
+    "floor": "mezz2"
+   },
+   "to": {
+    "floor": "C-N"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "mezz2",
+    "px": [
+     862,
+     1068
+    ]
+   },
+   "to": {
+    "floor": "C-N"
+   },
+   "note": "shaft drawn at x 827-856 beside the lower vestibule's west end; placed at that end"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mezz2",
+    "px": [
+     1045,
+     1062
+    ]
+   },
+   "to": {
+    "floor": "C-N",
+    "px": [
+     1150,
+     1150
+    ]
+   },
+   "note": "thin dark flight (not a piece) across the tracks to the north platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Embajadores",
+   "to": {
+    "floor": "hall_s",
+    "px": [
+     582,
+     758
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall_s",
+    "px": [
+     689,
+     752
+    ]
+   }
+  },
+  {
+   "name": "Ronda de Valencia",
+   "to": {
+    "floor": "nhall",
+    "px": [
+     292,
+     893
+    ]
+   }
+  },
+  {
+   "name": "Acceso RENFE Embajadores",
+   "to": {
+    "floor": "mezz",
+    "px": [
+     720,
+     995
+    ]
+   },
+   "note": "CRTM gives this (level -3) at (29.8, -34.3); OSM's north street entrance is at (21.8, -28.5). Modelled as the north flights (dark, not pieces) from the street straight down to the Cercanías vestibule"
+  },
+  {
+   "name": "Pº Esperanza",
+   "to": {
+    "floor": "atop",
+    "px": [
+     2310,
+     128
+    ]
+   },
+   "note": "Acacias' only CRTM entrance (in scripts/drawings/embajadores.station.json at its CRTM position, converted to this frame: (-329.16, 151.06))"
+  }
+ ],
+ "authored_path": "scripts/authored/embajadores.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/embajadores_acacias.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "nhall",
+   "name": "North hall over Line 3 (Ronda de Valencia passage)",
+   "m": -3.43
+  },
+  {
+   "id": "l3",
+   "name": "Line 3 platforms and the south hall",
+   "m": -5.36
+  },
+  {
+   "id": "corr",
+   "name": "Corridor towards Cercanías",
+   "m": -5.99
+  },
+  {
+   "id": "under",
+   "name": "Passage under Line 3",
+   "m": -12.48
+  },
+  {
+   "id": "mezz",
+   "name": "Cercanías vestibule",
+   "m": -13.15
+  },
+  {
+   "id": "mezz2",
+   "name": "Cercanías lower vestibule (over the platforms)",
+   "m": -12.79
+  },
+  {
+   "id": "cplat",
+   "name": "Cercanías platforms",
+   "m": -20.33
+  },
+  {
+   "id": "pas",
+   "name": "Passage to Acacias and Acacias east hall",
+   "m": -9.3
+  },
+  {
+   "id": "atop",
+   "name": "Acacias west hall (Pº Esperanza)",
+   "m": -4.77
+  },
+  {
+   "id": "aland",
+   "name": "Acacias west landing",
+   "m": -6.26
+  },
+  {
+   "id": "l5",
+   "name": "Line 5 platforms (Acacias)",
+   "m": -10.18
+  }
+ ],
+ "entrance_names": [
+  "Correspondencia RENFE",
+  "Acceso RENFE Embajadores",
+  "Embajadores",
+  "Ronda de Valencia",
+  "ficticio embajadores-salida acacias,utms acacias",
+  "Ascensor",
+  "Pº Esperanza"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (paid_w -> pas) start",
+   0.3
+  ],
+  [
+   "link 0 end",
+   0.3
+  ],
+  [
+   "link 1 (pas -> L5-S) start",
+   2.5
+  ],
+  [
+   "link 1 end",
+   1.6
+  ],
+  [
+   "link 2 (pas -> L5-N) start",
+   0.3
+  ],
+  [
+   "link 2 end",
+   0.3
+  ],
+  [
+   "link 3 (atop -> aland) start",
+   1.2
+  ],
+  [
+   "link 3 end",
+   1.8
+  ],
+  [
+   "link 4 (aland -> L5-S) start",
+   0.5
+  ],
+  [
+   "link 4 end",
+   1.4
+  ],
+  [
+   "link 5 (aland -> L5-N) start",
+   0.6
+  ],
+  [
+   "link 5 end",
+   0.4
+  ],
+  [
+   "link 6 (L3-E -> under) start",
+   0.5
+  ],
+  [
+   "link 6 end",
+   0.3
+  ],
+  [
+   "link 7 (L3-E -> under) start",
+   1.6
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "link 8 (nhall -> under) start",
+   2.6
+  ],
+  [
+   "link 8 end",
+   2.9
+  ],
+  [
+   "link 9 (nhall -> L3-W) start",
+   1.1
+  ],
+  [
+   "link 9 end",
+   0.5
+  ],
+  [
+   "link 10 (paid_w -> corr) start",
+   3.2
+  ],
+  [
+   "link 10 end",
+   1.5
+  ],
+  [
+   "link 11 (corr -> mezz) start",
+   1.6
+  ],
+  [
+   "link 11 end",
+   2.2
+  ],
+  [
+   "link 12 (corr -> mezz) start",
+   2.3
+  ],
+  [
+   "link 12 lift foot",
+   0.0
+  ],
+  [
+   "link 13 (mezz -> C-S) start",
+   1.4
+  ],
+  [
+   "link 13 end",
+   1.7
+  ],
+  [
+   "link 14 (mezz -> C-S) start",
+   2.6
+  ],
+  [
+   "link 14 lift foot",
+   0.0
+  ],
+  [
+   "link 15 (mezz -> mezz2) start",
+   2.0
+  ],
+  [
+   "link 15 end",
+   1.6
+  ],
+  [
+   "link 16 (mezz2 -> C-N) start",
+   1.1
+  ],
+  [
+   "link 16 end",
+   1.4
+  ],
+  [
+   "link 17 (mezz2 -> C-N) start",
+   1.1
+  ],
+  [
+   "link 17 lift foot",
+   8.2
+  ],
+  [
+   "link 18 (mezz2 -> C-N) start",
+   0.3
+  ],
+  [
+   "link 18 end",
+   2.9
+  ],
+  [
+   "entrance Embajadores",
+   0.4
+  ],
+  [
+   "entrance Ascensor",
+   0.4
+  ],
+  [
+   "entrance Ronda de Valencia",
+   1.8
+  ],
+  [
+   "entrance Acceso RENFE Embajadores",
+   2.6
+  ],
+  [
+   "entrance Pº Esperanza",
+   0.7
+  ]
+ ]
+}

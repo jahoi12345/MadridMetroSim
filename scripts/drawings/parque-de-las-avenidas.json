@@ -1,0 +1,164 @@
+{
+ "station_file": "frontend/lab/parque-de-las-avenidas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_de_las_avenidas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   663,
+   134,
+   700,
+   171
+  ],
+  [
+   765,
+   288,
+   782,
+   305
+  ],
+  [
+   61,
+   546,
+   78,
+   563
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Avda. de Bruselas, pares",
+   "px": [
+    350,
+    90
+   ]
+  },
+  {
+   "name": "Avda. de Bruselas, impares",
+   "px": [
+    293,
+    147
+   ]
+  },
+  {
+   "name": "control point: south platform, Pitis (west) end",
+   "crtm": [
+    -71.5,
+    23.1
+   ],
+   "px": [
+    169,
+    548
+   ],
+   "note": "not an entrance: with only two entrances 16 m apart, the plan scale rests on them and the rails, and the platforms came out ~165 m long. This puts the south (Pitis) platform's drawn ends at CRTM's platform point (its middle, as at Alonso Cano where OSM maps the platforms) +/- 57.5 m along CRTM's direction, i.e. an ASSUMED 115 m platform (Line 7's 6-car trains are ~108 m); only its horizontal position is used"
+  },
+  {
+   "name": "control point: south platform, east end",
+   "crtm": [
+    30.8,
+    75.5
+   ],
+   "px": [
+    741,
+    337
+   ],
+   "note": "not an entrance: with only two entrances 16 m apart, the plan scale rests on them and the rails, and the platforms came out ~165 m long. This puts the south (Pitis) platform's drawn ends at CRTM's platform point (its middle, as at Alonso Cano where OSM maps the platforms) +/- 57.5 m along CRTM's direction, i.e. an ASSUMED 115 m platform (Line 7's 6-car trains are ~108 m); only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points up-left, so east is up-right. The upper Accés stair is Avda. de Bruselas pares (CRTM's easterly point), the lower one impares. Both stairs are thin, too small to be pieces. No lifts are drawn (CRTM: not step-free).",
+ "street_px": {
+  "entrance": "Avda. de Bruselas, pares",
+  "y_px": 90,
+  "note": "top of the pares entrance stair (no street lift)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "bridge": {
+   "name": "Ring of passages over the tracks"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l7"
+ },
+ "lifts": [],
+ "floors": {},
+ "stairs": [
+  {
+   "px": [
+    [
+     350,
+     90
+    ],
+    [
+     300,
+     112
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     293,
+     147
+    ],
+    [
+     245,
+     172
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "bridge"
+  },
+  {
+   "comp": 11,
+   "top": "bridge",
+   "bottom": "l7"
+  },
+  {
+   "comp": 13,
+   "top": "bridge",
+   "bottom": "l7"
+  },
+  {
+   "comp": 14,
+   "top": "bridge",
+   "bottom": "l7"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -15.0,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Manuel Becerra, Mar de Cristal, Colonia Jardín). The plan scale here is 3.08 px/m, so 6.41 px per real metre; Line 7 is drawn ~96 px below the street, giving -15.0 m. That leaves the ring over the tracks ~6 m above the platforms and the vestibule one flight (~4 m) below the street, as drawn. Uncertain: the fit without the platform control points gave a very different view (and the drawing alone -50 m below a vestibule 30 m down, which its single short entrance flights rule out)."
+  }
+ ],
+ "depth_note": "No published depth found and no lifts drawn. The drawing (the rails and stair slopes) places the pieces; real depths are remapped from one ASSUMED anchor (see depth_anchors)."
+}

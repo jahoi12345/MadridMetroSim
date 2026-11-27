@@ -1,0 +1,362 @@
+{
+ "station": "miguel-hernandez",
+ "drawing_config": "scripts/drawings/miguel-hernandez.json",
+ "note": "Authored from Albert's 2D drawing 'Miguel Hernández' (2024; no 3D model). Spanish solution: two tracks between two side platforms and a central one, under Avenida de la Albufera. A long unpaid corridor (piece 0) runs round the west end from the Rafael Alberti Accés to the south Accés (Albufera pares) and the car-park passage ('Accés P+R'); a flight takes it down into the vestibule, where the street lift also lands. Past the gates: a flight down to each side platform, a flight down through an opening in the floor to the central platform, and two lifts down to the central platform's west end, under the vestibule (as drawn; CRTM flags the side platforms step-free by lift and the central one not, the other way round). The 'Del P+R' gate line at the vestibule's east corner is an internal entry from the car park, not modelled.",
+ "real_depths": {
+  "plat": {
+   "m": -15.0,
+   "source": "Line 1 platforms 15 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart of 'desnivel entre calle y andenes' for the 1993-98 extensions, bar 'Miguel Hernández' (ends on the 15 m line, about ±1 m). Drawing alone: -31.94 m (fit with the two drawn lift shafts; the stairs alone give -17.9 m but then the shafts don't reach the platforms)"
+  },
+  "corr": {
+   "m": -5.54,
+   "source": "Drawing fit -11.80 m scaled by 0.470, the factor that puts the platforms at the published depth."
+  },
+  "hall": {
+   "m": -8.64,
+   "source": "Drawing fit -18.39 m scaled by 0.470; lift C's drawn shaft (hall to the central platform) sets how far the hall is above the platforms."
+  }
+ },
+ "floors": [
+  {
+   "id": "corr",
+   "name": "Unpaid corridor round the west end",
+   "level": "corr",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ],
+   "note_join": "1 is the unpaid hall, 2 the paid hall past the gates"
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, north)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L1-CENTRAL",
+   "name": "Line 1 central platform (between the tracks)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    5,
+    4
+   ],
+   "note_join": "4 is its west end under the vestibule, where both lifts land, split off by flight 12 drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    3,
+    5,
+    6
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "corr",
+    "px": [
+     300,
+     128
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     342,
+     172
+    ]
+   },
+   "note": "flight 8; its top on corridor 0 behind lift A's shaft"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     528,
+     215
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS",
+    "px": [
+     588,
+     270
+    ]
+   },
+   "note": "flight 10 from the paid hall's east bump, the landing where the 'Del P+R' gates come in, and flight 11 down to the north platform, as one"
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     472,
+     222
+    ]
+   },
+   "to": {
+    "floor": "L1-CENTRAL",
+    "px": [
+     470,
+     290
+    ]
+   },
+   "note": "flight 9, down through the opening in the paid hall's floor to the central platform's west end (piece 4); its foot is hidden under the hall"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     459,
+     205
+    ]
+   },
+   "to": {
+    "floor": "L1-CENTRAL"
+   },
+   "note": "lift B, down through the opening in the paid hall's floor to the central platform's west end"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     402,
+     226
+    ]
+   },
+   "to": {
+    "floor": "L1-CENTRAL"
+   },
+   "note": "lift C, from the hall's front edge down to the central platform's west end (piece 4)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Rafael Alberti - Ambulatorio",
+   "to": {
+    "floor": "corr",
+    "px": [
+     283,
+     123
+    ]
+   },
+   "note": "flight 7; its foot on corridor 0"
+  },
+  {
+   "name": "Albufera, pares",
+   "to": {
+    "floor": "corr",
+    "px": [
+     404,
+     340
+    ]
+   },
+   "note": "flight 13; its foot at the south end of corridor 0"
+  },
+  {
+   "name": "Aparcamiento",
+   "to": {
+    "floor": "corr",
+    "px": [
+     372,
+     303
+    ]
+   },
+   "note": "'Accés P+R', the car-park passage into corridor 0; modelled as stairs from CRTM's point (the car park's own levels aren't drawn)"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     309,
+     190
+    ]
+   },
+   "note": "street lift A, at CRTM's point; its foot on hall 1"
+  }
+ ],
+ "authored_path": "scripts/authored/miguel-hernandez.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/miguel_hernandez.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "corr",
+   "name": "Unpaid corridor round the west end (to the south Accés and the car park)",
+   "m": -5.54
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule",
+   "m": -8.64
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms (Spanish solution: two side platforms and a central one)",
+   "m": -15.0
+  }
+ ],
+ "entrance_names": [
+  "Rafael Alberti - Ambulatorio",
+  "Albufera, pares",
+  "Aparcamiento",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (corr -> hall) start",
+   0.3
+  ],
+  [
+   "link 0 end",
+   0.1
+  ],
+  [
+   "link 1 (hall -> L1-VALDECARROS) start",
+   0.5
+  ],
+  [
+   "link 1 end",
+   0.5
+  ],
+  [
+   "link 2 (hall -> L1-PINAR) start",
+   1.4
+  ],
+  [
+   "link 2 end",
+   1.0
+  ],
+  [
+   "link 3 (hall -> L1-CENTRAL) start",
+   1.1
+  ],
+  [
+   "link 3 end",
+   0.7
+  ],
+  [
+   "link 4 (hall -> L1-CENTRAL) start",
+   0.2
+  ],
+  [
+   "link 4 lift foot",
+   6.7
+  ],
+  [
+   "link 5 (hall -> L1-CENTRAL) start",
+   1.6
+  ],
+  [
+   "link 5 lift foot",
+   5.0
+  ],
+  [
+   "entrance Rafael Alberti - Ambulatorio",
+   0.5
+  ],
+  [
+   "entrance Albufera, pares",
+   2.7
+  ],
+  [
+   "entrance Aparcamiento",
+   1.0
+  ],
+  [
+   "entrance Ascensor",
+   1.7
+  ]
+ ]
+}

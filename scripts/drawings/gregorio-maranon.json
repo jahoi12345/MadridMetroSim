@@ -1,0 +1,258 @@
+{
+ "station_file": "frontend/lab/gregorio-maranon.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/gregorio_maranon.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7",
+  "10"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   102,
+   0
+  ],
+  "10": [
+   0,
+   0,
+   212
+  ]
+ },
+ "blank": [
+  [
+   1130,
+   198,
+   1214,
+   242
+  ],
+  [
+   1370,
+   268,
+   1392,
+   288
+  ],
+  [
+   556,
+   514,
+   578,
+   536
+  ],
+  [
+   65,
+   123,
+   87,
+   145
+  ],
+  [
+   919,
+   491,
+   941,
+   513
+  ]
+ ],
+ "blank_note": "line badges (7 and 10) in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Miguel Angel",
+   "px": [
+    690,
+    110
+   ],
+   "note": "west 'Accés' stair (piece 17), the southernmost street point"
+  },
+  {
+   "name": "José Abascal",
+   "px": [
+    880,
+    172
+   ],
+   "note": "middle 'Accés' stair (piece 18)"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    917,
+    63
+   ],
+   "note": "street lift shaft"
+  },
+  {
+   "name": "L10 south rail end (control point)",
+   "px": [
+    155,
+    153
+   ],
+   "crtm": [
+    20.5,
+    202.7
+   ],
+   "note": "CONTROL POINT, not an entrance: the CRTM line 10 track where the drawn rails end towards Puerta del Sur. Without it the fitter's first rotation start settles on the 180-degree-flipped view (two crossing straight lines fit both ways) and puts line 10 below line 7."
+  }
+ ],
+ "entrances_note": "Matched by position: south is up-left and west up-right in the drawing (N arrow points down-right); the far up-left stair is Miguel Angel (CRTM z +36 m), the middle stair José Abascal (z +3 m), the shaft the street lift (x -16 m).",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 63,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "land2": {
+   "name": "Landing below the Miguel Angel stair"
+  },
+  "hall": {
+   "name": "Vestibule (ticket hall and paid corridor)"
+  },
+  "nland": {
+   "name": "José Abascal landing above line 10"
+  },
+  "l10": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l10",
+  "-3": "l7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    908,
+    927
+   ],
+   "top_px": 63,
+   "bottom_px": 191,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor) into the ticket hall"
+  },
+  {
+   "x_px": [
+    743,
+    751
+   ],
+   "top_px": 261,
+   "bottom_px": 363,
+   "top": "hall",
+   "bottom": "l10",
+   "weight": 1,
+   "note": "east shaft: hall floor to line 10's far platform (piece 10)"
+  },
+  {
+   "x_px": [
+    743,
+    751
+   ],
+   "top_px": 363,
+   "bottom_px": 461,
+   "top": "l10",
+   "bottom": "l7",
+   "weight": 1,
+   "note": "east shaft continues to line 7's far platform (piece 13)"
+  },
+  {
+   "x_px": [
+    720,
+    737
+   ],
+   "top_px": 296,
+   "bottom_px": 521,
+   "top": "hall",
+   "bottom": "l7",
+   "weight": 0,
+   "note": "west shaft to line 7's near platform (piece 16); its top floor is unclear, so unweighted"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -33.5,
+   "weight": 10,
+   "source": "ASSUMED, for placing the drawing's pieces in plan only: Albert's usual vertical stretch of 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Chamartín, Plaza Elíptica and Manuel Becerra), which puts line 7's level about 33.5 drawn m down (10.4 px/m). Real depths are set in scripts/authored/gregorio-maranon.json (real_depths). Without an anchor the stair-slope fit runs to 48.6 px/m (line 7 at -6.4 m), and the builder's 1.05 m rail-to-platform step then shifts the platform pieces ~15 m off the rails."
+  }
+ ],
+ "depth_note": "No published depth found (Comunidad de Madrid's Line 7 and Line 8/10 project pages give cut-and-cover construction and say line 10's platforms were set 'as close to the surface as possible', but no cota; the local CRTM/UPM PDFs only name the station). Drawn heights (street lift, the east shaft, both lines' rails, stair slopes) fix the levels' order and proportions; the vertical scale for plan placement is ASSUMED (depth_anchors) and the real depths are ASSUMED (authored real_depths).",
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 17,
+   "top": "street",
+   "bottom": "land2"
+  },
+  {
+   "comp": 18,
+   "top": "street",
+   "bottom": "nland"
+  },
+  {
+   "comp": 20,
+   "top": "nland",
+   "bottom": "l10"
+  },
+  {
+   "comp": 21,
+   "top": "l10",
+   "bottom": "l7"
+  },
+  {
+   "comp": 22,
+   "top": "l10",
+   "bottom": "l7"
+  },
+  {
+   "px": [
+    [
+     842,
+     192
+    ],
+    [
+     868,
+     226
+    ]
+   ],
+   "top": "land2",
+   "bottom": "hall",
+   "note": "dark flight from the landing into the ticket hall"
+  },
+  {
+   "px": [
+    [
+     620,
+     306
+    ],
+    [
+     580,
+     398
+    ]
+   ],
+   "top": "hall",
+   "bottom": "l10",
+   "note": "dark flight from the hall corridor over line 10 to its near platform"
+  },
+  {
+   "px": [
+    [
+     630,
+     402
+    ],
+    [
+     548,
+     492
+    ]
+   ],
+   "top": "l10",
+   "bottom": "l7",
+   "note": "dark flight from line 10's near platform to line 7's west corridor"
+  }
+ ],
+ "exits": []
+}

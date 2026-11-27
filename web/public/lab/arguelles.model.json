@@ -1,0 +1,33 @@
+{
+ "file": "models/arguelles.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 0.54,
+ "offset": [
+  29.13,
+  17.61
+ ],
+ "fit": {
+  "points": [
+   "L3 track",
+   "L4 track",
+   "L6 track"
+  ],
+  "residuals_m": [
+   1.1,
+   15.6,
+   1.6
+  ]
+ },
+ "street_y": 6.5,
+ "level_y": {
+  "-2": 1.1920928955078125e-07,
+  "-3": -28.999999940395355
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "867d6f": "6",
+  "faad00": "3",
+  "9f2f00": "4"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "station_file": "scripts/drawings/valdecarros.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/valdecarros.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "fit_tracks_note": "OSM's Línea 1 ways (in the station file): CRTM has only one short track piece here.",
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   458,
+   258,
+   498,
+   298
+  ],
+  [
+   590,
+   500,
+   612,
+   522
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Avda. Ensanche de Vallecas",
+   "px": [
+    330,
+    60
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    271,
+    64
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    37.6,
+    -26.0
+   ],
+   "px": [
+    110,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (terminus) end, drawn u 110: 45 m east along OSM's track of the centre that a view pinned at yaw 185°, tilt 30° puts between the drawn ends (both entrances within 2.4 m there)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -38.3,
+    -74.3
+   ],
+   "px": [
+    555,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 555, 45 m west of the same centre (90 m platforms)"
+  }
+ ],
+ "entrances_note": "North points down. The terminus: one Accés and a street lift side by side at the end of a long unpaid corridor; CRTM's and OSM's entrance points agree within 6 m. The far track is 'via sense servei habitual' (not in regular use).",
+ "street_px": {
+  "entrance": "Avda. Ensanche de Vallecas",
+  "y_px": 60,
+  "note": "top of flight 8"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    263,
+    279
+   ],
+   "top_px": 64,
+   "bottom_px": 150,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift to the unpaid corridor"
+  },
+  {
+   "x_px": [
+    223,
+    240
+   ],
+   "top_px": 325,
+   "bottom_px": 416,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift from the paid hall's front edge to the near platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth found (see the authored file); depths are the drawing's.",
+ "floors": {},
+ "exits": [],
+ "fit_weight_note": "Both entrances are at one end and the track is straight, so the view needs platform-end controls (90 m platforms, centred where a view pinned at yaw 185°, tilt 30° puts the drawn platforms; the pinned scale there gives 77 m). Each point is listed 10 times so fit_view's robust loss doesn't drop them against the rails."
+}

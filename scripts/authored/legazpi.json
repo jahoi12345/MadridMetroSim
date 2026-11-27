@@ -1,0 +1,325 @@
+{
+ "station": "legazpi",
+ "drawing_config": "scripts/drawings/legazpi.json",
+ "note": "Authored from Albert's 2D drawing (2020); no 3D model of Legazpi. Line 3's far platform is level with the south vestibule's corridor; the near platform is reached through the passage under the tracks, which continues as a bridge over line 6. No published depths: all from the drawing. CRTM's street lift ('Ascensor') is not drawn and is placed from CRTM's position; lifts to the platforms are not drawn and are left out.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "South vestibule and corridor (Plaza de Legazpi)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "clip_px": [
+    [
+     750,
+     0
+    ],
+    [
+     1638,
+     0
+    ],
+    [
+     1638,
+     652
+    ],
+    [
+     750,
+     652
+    ]
+   ]
+  },
+  {
+   "id": "L3-far",
+   "name": "Line 3 platform (side, far)",
+   "level": "hall",
+   "line": "3",
+   "pieces": [
+    1
+   ],
+   "clip_px": [
+    [
+     200,
+     150
+    ],
+    [
+     756,
+     150
+    ],
+    [
+     756,
+     330
+    ],
+    [
+     200,
+     330
+    ]
+   ]
+  },
+  {
+   "id": "beata",
+   "name": "Beata María Ana de Jesús vestibule",
+   "level": "beata",
+   "pieces": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "pas",
+   "name": "Passage under line 3 and bridge over line 6",
+   "level": "pas",
+   "pieces": [
+    8,
+    7,
+    4
+   ]
+  },
+  {
+   "id": "L3-near",
+   "name": "Line 3 platform (side, near)",
+   "level": "hall",
+   "line": "3",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "L6-near",
+   "name": "Line 6 platform (side, near) and its south landing",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L6-far",
+   "name": "Line 6 platform (side, far)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    9
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "3",
+   "level": "hall",
+   "pieces": [
+    5
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the strips built beside the rails sit about 4-5 m off the drawn platforms (the rails are fitted 1.05 m below the platform, which this drawing's stretched depth turns into ~12 px), so the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    9,
+    10
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the strips built beside the rails sit about 4-5 m off the drawn platforms (the rails are fitted 1.05 m below the platform, which this drawing's stretched depth turns into ~12 px), so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "L3-far",
+    "px": [
+     745,
+     250
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     758,
+     246
+    ]
+   },
+   "width": 4,
+   "note": "far platform's south end runs on into the corridor (one drawn piece)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "pas"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "pas"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L3-near",
+    "px": [
+     628,
+     298
+    ]
+   },
+   "to": {
+    "floor": "pas",
+    "px": [
+     676,
+     372
+    ]
+   },
+   "note": "near platform down to the passage (green arrows), dark flight"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L3-near",
+    "px": [
+     700,
+     292
+    ]
+   },
+   "to": {
+    "floor": "pas",
+    "px": [
+     748,
+     368
+    ]
+   },
+   "note": "near platform down to the passage (green arrows), dark flight"
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "L3-near"
+   },
+   "to": {
+    "floor": "pas"
+   },
+   "note": "near platform's south end down to the passage, beside a dark flight"
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "pas"
+   },
+   "to": {
+    "floor": "L6-near"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "pas",
+    "px": [
+     1378,
+     282
+    ]
+   },
+   "to": {
+    "floor": "L6-far",
+    "px": [
+     1318,
+     356
+    ]
+   },
+   "note": "dark flight from the bridge to the far line 6 platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "beata",
+    "px": [
+     175,
+     238
+    ]
+   },
+   "to": {
+    "floor": "L3-near",
+    "px": [
+     240,
+     328
+    ]
+   },
+   "note": "north vestibule down to the near platform's north end, seen side-on"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "beata",
+    "px": [
+     170,
+     250
+    ]
+   },
+   "to": {
+    "floor": "L3-far",
+    "px": [
+     236,
+     292
+    ]
+   },
+   "note": "assumed: second strip of the side-on flight read as a flight to the far platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Plaza de Legazpi esquina Bolivar",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1030,
+     145
+    ]
+   }
+  },
+  {
+   "name": "Plaza de Legazpi",
+   "to": {
+    "floor": "hall",
+    "px": [
+     993,
+     172
+    ]
+   }
+  },
+  {
+   "name": "Beata María Ana de Jesús",
+   "to": {
+    "floor": "beata",
+    "px": [
+     78,
+     258
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1008,
+     142
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "station": "bambu",
+ "drawing_config": "scripts/drawings/bambu.json",
+ "note": "Authored from Albert's 2D drawing 'Bambú' (2024; no 3D model). Two side platforms on a line running SSW-NNE. At the north-east end, one Accés from C/ Bambú with the street lift beside it, down a long unpaid corridor (piece 0) to the gates; past them a paid hall over the tracks with a flight down to the far (Pinar) platform, two flights to the near (Valdecarros) one, and a lift to each.",
+ "real_depths": {
+  "plat": {
+   "m": -11.5,
+   "source": "No published figure found (es.wikipedia, Comunidad de Madrid pages, news searched). ASSUMED: the other 2007 Line 1 stations (La Gavia, Las Suertes) come out at about -11.5 m from their drawn flights. This drawing can't give one: its Accés runs off the drawing, and its lift shafts and flights (fit: 1.44 px/m, -26.25 m) don't agree with the plan scale."
+  },
+  "hall": {
+   "m": -5.5,
+   "source": "ASSUMED, as for La Gavia and Las Suertes (vestibule about 5.5-6 m down). Drawing fit -7.70 m at 1.44 px/m."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule: the unpaid corridor and the paid hall over the tracks",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid corridor from the Accés, 1 the paid hall past the gates"
+  },
+  {
+   "id": "L1-VALDECARROS",
+   "name": "Line 1 platform, Sentido Valdecarros (side, east)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    7,
+    6,
+    5,
+    3
+   ],
+   "note_join": "split by the flights and the lift shaft drawn in front"
+  },
+  {
+   "id": "L1-PINAR",
+   "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west)",
+   "level": "plat",
+   "line": "1",
+   "pieces": [
+    4
+   ],
+   "note": "its north-east part is hidden behind the hall"
+  },
+  {
+   "id": "L1-PINAR-hidden",
+   "name": "North-east part of the Pinar de Chamartín platform, hidden behind the hall",
+   "level": "plat",
+   "px": [
+    [
+     420,
+     212
+    ],
+    [
+     600,
+     139
+    ],
+    [
+     600,
+     159
+    ],
+    [
+     420,
+     232
+    ]
+   ],
+   "note": "continues piece 4's strip (parallel to the rails) to its drawn end at u 600, seen in glimpses behind the paid hall and the near lift Not a separate platform (no line): it joins piece 4 at u 420."
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "1",
+   "level": "plat",
+   "pieces": [
+    7,
+    6,
+    5,
+    3,
+    4
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-PINAR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 10,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     514,
+     128
+    ]
+   },
+   "to": {
+    "floor": "L1-PINAR-hidden"
+   },
+   "note": "lift from the paid hall's back edge to the far platform (its foot is hidden)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     561,
+     162
+    ]
+   },
+   "to": {
+    "floor": "L1-VALDECARROS"
+   },
+   "note": "lift from the paid hall's front edge to the near platform"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Bambú",
+   "to": {
+    "floor": "hall",
+    "px": [
+     690,
+     245
+    ]
+   },
+   "note": "the Accés (running off the drawing at piece 2); its foot at the corridor's end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     672,
+     255
+    ]
+   },
+   "note": "street lift beside the Accés, at OSM's Bambú entrance node (CRTM's point is 43 m off; es.wikipedia lists the lift at the same address, C/ Bambú 14; network.EXIT_COORDS)"
+  }
+ ],
+ "authored_path": "scripts/authored/bambu.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/bambu.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule and corridor",
+   "m": -5.5
+  },
+  {
+   "id": "plat",
+   "name": "Line 1 platforms",
+   "m": -11.5
+  }
+ ],
+ "entrance_names": [
+  "Bambú",
+  "Ascensor"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L1-PINAR) start",
+   1.1
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (hall -> L1-VALDECARROS) start",
+   0.9
+  ],
+  [
+   "link 1 end",
+   0.8
+  ],
+  [
+   "link 2 (hall -> L1-VALDECARROS) start",
+   1.0
+  ],
+  [
+   "link 2 end",
+   0.9
+  ],
+  [
+   "link 3 (hall -> L1-PINAR-hidden) start",
+   0.7
+  ],
+  [
+   "link 3 lift foot",
+   3.6
+  ],
+  [
+   "link 4 (hall -> L1-VALDECARROS) start",
+   1.5
+  ],
+  [
+   "link 4 lift foot",
+   6.7
+  ],
+  [
+   "entrance Bambú",
+   6.2
+  ],
+  [
+   "entrance Ascensor",
+   7.1
+  ]
+ ]
+}

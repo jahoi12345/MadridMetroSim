@@ -1,0 +1,185 @@
+{
+ "station_file": "scripts/drawings/los-espartales.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/los_espartales.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   530,
+   127,
+   568,
+   165
+  ],
+  [
+   37,
+   174,
+   55,
+   192
+  ],
+  [
+   790,
+   413,
+   808,
+   431
+  ],
+  [
+   306,
+   186,
+   346,
+   230
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    270,
+    83
+   ],
+   "note": "the street lift labelled Accés (shaft x 260-280)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    9.56,
+    46.66
+   ],
+   "px": [
+    270,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 8.8 deg, solved from the platforms' edge directions, along the track (268,102 px) and across it (their end edges, 9,-12 px), with the track's plan direction from CRTM (tilt 45.4 deg). The free fit's tilt then agrees (44.7 deg)."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    -3.67,
+    9.48
+   ],
+   "px": [
+    168,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn west end (mid-point of its end edge), on the platform's centre line, placed in plan where the drawing puts it relative to the Ascensor; the two ends are 115 m apart (MetroSur platforms are 115 m), which sets the plan scale (5.44 px/m) that nothing else here fixes"
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    89.23,
+    77.27
+   ],
+   "px": [
+    723.5,
+    0
+   ],
+   "note": "not an entrance: the south platform's drawn east end (mid-point of its end edge), on the platform's centre line, placed in plan where the drawing puts it relative to the Ascensor; the two ends are 115 m apart (MetroSur platforms are 115 m), which sets the plan scale (5.44 px/m) that nothing else here fixes"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 83,
+  "note": "top of the street lift shaft (its kiosk roof, about 35 px above the street; that only matters for real depths)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "fixed_m": -16.08,
+   "note": "held by hand, not fitted to the rails: 117.7 px below the street plane at 7.32 depth px/m, which puts the two drawn platforms symmetrically either side of the track axis (track edges at -2.8 and +3.2 m). Albert draws the rails at about platform-top height, not 1.05 m below, so fitting the platform level to the rails put both platforms (and the hall) 1.9 m south of the tracks."
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    260,
+    280
+   ],
+   "top_px": 83,
+   "bottom_px": 166,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): 83 px drawn, of which about 35 px is its kiosk above the street; unweighted. Its foot lands 0.9 m from CRTM's Ascensor in plan."
+  },
+  {
+   "x_px": [
+    307,
+    327
+   ],
+   "top_px": 267,
+   "bottom_px": 305,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft, hall to the south platform. Drawn 228-305 px, but its top stands about 39 px above the hall floor (as at the other MetroSur drawings): the hall-to-platform drop is taken as 38 px, the one that makes the platform flights (drawn parallel) run along the track"
+  },
+  {
+   "x_px": [
+    369,
+    389
+   ],
+   "top_px": 157,
+   "bottom_px": 190,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the bridge's north edge, hall to the north platform; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "hall",
+   "m": -6.6,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/los-espartales.json (from the drawing, not published)"
+  },
+  {
+   "level": "plat",
+   "m": -11.8,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/los-espartales.json (from the drawing, not published)"
+  }
+ ],
+ "depth_mode": "remap",
+ "entrances_note": "North is up (yaw 8.8 deg), as the drawing's arrow shows. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the flight labelled Accés (piece 6) is Avenida de Rigoberta Menchú, cut short, so left out of the fit. Three made-up control points pin the yaw and the plan scale; along the track the platforms are placed where the drawing puts them relative to the Ascensor, which leaves CRTM's platform points 29 m from the platforms' east ends (75% along). OSM's stop positions sit by the hall, 75 m from CRTM's.",
+ "stairs_note": "The three platform flights (pieces 7, 8, 9) are slope constraints (30 deg). With the 38 px drop they give 7.32 depth px per m, 1.35x the plan scale. Flights 7 and 9 alone would give 8.3 px/m, flight 8 6.1 px/m.",
+ "depth_note": "No published depth found. In remap mode the drawn heights place the pieces in plan; real depths are mapped from the anchors. From the drawing at 7.32 depth px/m: street to hall 48 px (the street lift's 83 px less its ~35 px kiosk) = 6.6 m; hall to platforms 38 px = 5.2 m. Platforms -11.8 m."
+}

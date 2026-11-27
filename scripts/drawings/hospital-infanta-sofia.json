@@ -1,0 +1,192 @@
+{
+ "station_file": "frontend/lab/hospital-infanta-sofia.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/hospital_infanta_sofia.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   313,
+   280,
+   352,
+   316
+  ],
+  [
+   12,
+   591,
+   30,
+   609
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow label)",
+ "entrances_px": [
+  {
+   "name": "Poeta Rafael Morales",
+   "crtm": [
+    0.6,
+    -45.6
+   ],
+   "px": [
+    783,
+    50
+   ],
+   "note": "north Accés: top of flight 4; at OSM's node 1514903497 (2 m from CRTM's point)"
+  },
+  {
+   "name": "Hospital Infanta Sofía",
+   "crtm": [
+    62.7,
+    6.7
+   ],
+   "px": [
+    953,
+    295
+   ],
+   "note": "east Accés towards the hospital: top of flight 5; at OSM's node 996145224 (7 m from CRTM's point)"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    894,
+    0
+   ],
+   "note": "street lift beside it (u only)"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    47.62,
+    -30.94
+   ],
+   "px": [
+    894,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the street lift in the direction the view draws straight down the page (yaw 345 deg). The free fit ran to a plan view (tilt 86 deg); the corridor to the east Accés drawn square to the track (track 1 : -0.378, corridor 1 : 0.57) gives a 27.6 deg tilt and this yaw"
+  },
+  {
+   "name": "platform end E",
+   "crtm": [
+    -1.2,
+    -9.6
+   ],
+   "px": [
+    570,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn east end (u only), for 90 m platforms (the published length at Montecarmelo and Las Tablas, taken as Metronorte's) whose east end is at CRTM's platform points, where CRTM's tramos end (this is the terminus)"
+  },
+  {
+   "name": "platform end W",
+   "crtm": [
+    -53.4,
+    63.3
+   ],
+   "px": [
+    140,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn west end (u only), for 90 m platforms (the published length at Montecarmelo and Las Tablas, taken as Metronorte's) whose east end is at CRTM's platform points, where CRTM's tramos end (this is the terminus)"
+  }
+ ],
+ "entrances_note": "North points up. The terminus of 10B. One vestibule east of the platforms' east end with two stair Accés (north to Poeta Rafael Morales, east to the hospital) and a street lift; CRTM's and OSM's points agree within 2 and 7 m. CRTM gives the station no track pieces of its own; its station file carries the two tramos from Reyes Católicos that end here (added by hand, see tracks_note there). A yaw control fixes the view (below). Two platform-end controls (90 m platforms ending at CRTM's platform points, where the tramos end) fix the plan scale; with them the drawn north corridor is ~21 m short of OSM's Poeta Rafael Morales door, which the graph bridges with a level passage.",
+ "street_px": {
+  "entrance": "platform east end",
+  "crtm": [
+   -1.2,
+   -9.6
+  ],
+  "y_px": 284,
+  "note": "the street above the platforms' east end (CRTM's platform points): the rails there are drawn at v 419, and with the published depth (12.6 m: rails 11.55 m down) and the lifts' scale (62 + 85 px for 12.6 m, 11.7 px/m) the street is 135 px higher. Anchored here because the depth fit from the street lift's CRTM point collapsed"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule",
+   "fixed_m": -5.3
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -12.6
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    888,
+    900
+   ],
+   "top_px": 287,
+   "bottom_px": 349,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    552,
+    564
+   ],
+   "top_px": 316,
+   "bottom_px": 398,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "to the north platform"
+  },
+  {
+   "x_px": [
+    599,
+    611
+   ],
+   "top_px": 372,
+   "bottom_px": 459,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 4,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 5,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 6,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/hospital-infanta-sofia.json: platforms 12.6 m (Comunidad de Madrid 2007 Metronorte brochure, 'Hospital del Norte': 'una profundidad máxima de 12,6 metros').",
+ "floors": {},
+ "exits": []
+}

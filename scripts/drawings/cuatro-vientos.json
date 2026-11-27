@@ -1,0 +1,166 @@
+{
+ "station_file": "frontend/lab/cuatro-vientos.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cuatro_vientos.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   0,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   862,
+   453,
+   900,
+   491
+  ],
+  [
+   710,
+   352,
+   728,
+   368
+  ],
+  [
+   38,
+   496,
+   54,
+   512
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrow labels); this 2021 drawing draws Line 10 navy",
+ "entrances_px": [
+  {
+   "name": "Pº de los Húsares",
+   "px": [
+    630,
+    62
+   ],
+   "note": "north Accés: top of flight 12"
+  },
+  {
+   "name": "Ascensor nº1",
+   "px": [
+    528,
+    0
+   ],
+   "note": "north street lift, beside flight 12 (u only)"
+  },
+  {
+   "name": "Pº de Extremadura",
+   "px": [
+    619,
+    232
+   ],
+   "note": "south Accés beside the hall: top of the dark (mechanical) flight"
+  },
+  {
+   "name": "Ascensor nº2",
+   "px": [
+    613,
+    0
+   ],
+   "note": "south street lift beside it (u only)"
+  }
+ ],
+ "entrances_note": "North points up. Two stair Accés, each with a street lift beside it: Pº de los Húsares and Ascensor nº1 at the north end of a long corridor, Pº de Extremadura and Ascensor nº2 by the vestibule. The Cercanías C-5 station and its passage (east, CRTM 'Correspondencia RENFE') are not modelled: the network keeps Line 10 alone under this station.",
+ "street_px": {
+  "entrance": "Ascensor nº2",
+  "y_px": 210,
+  "note": "top of the south street lift's shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule, corridor and hall over the tracks"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    518,
+    539
+   ],
+   "top_px": 78,
+   "bottom_px": 164,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "Ascensor nº1"
+  },
+  {
+   "x_px": [
+    603,
+    623
+   ],
+   "top_px": 210,
+   "bottom_px": 302,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "Ascensor nº2"
+  },
+  {
+   "x_px": [
+    589,
+    609
+   ],
+   "top_px": 326,
+   "bottom_px": 412,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the south platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 12,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "px": [
+    [
+     619,
+     232
+    ],
+    [
+     584,
+     268
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "the dark flight (not a colour piece)"
+  },
+  {
+   "comp": 15,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 16,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth (es.wikipedia: an underground station below the Cercanías one, which is in a cutting). See scripts/authored/cuatro-vientos.json.",
+ "floors": {},
+ "exits": []
+}

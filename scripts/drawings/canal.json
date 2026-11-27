@@ -1,0 +1,189 @@
+{
+  "station_file": "frontend/lab/canal.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/canal.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "2",
+    "7"
+  ],
+  "track_colours": {
+    "7": [
+      255,
+      102,
+      0
+    ]
+  },
+  "blank": [
+    [
+      752,
+      264,
+      767,
+      278
+    ],
+    [
+      46,
+      465,
+      60,
+      479
+    ],
+    [
+      226,
+      282,
+      240,
+      296
+    ],
+    [
+      981,
+      778,
+      995,
+      792
+    ],
+    [
+      391,
+      553,
+      466,
+      588
+    ]
+  ],
+  "blank_note": "line badges (red 2, orange 7) beside the tunnel arrows and under the title",
+  "entrances_px": {
+    "Bravo Murillo, pares": [
+      769,
+      51
+    ],
+    "Bravo Murillo, impares": [
+      874,
+      86
+    ],
+    "Ascensor": [
+      727,
+      124
+    ]
+  },
+  "entrances_note": "North points down-left. The left Accés stair (piece 14) is Bravo Murillo pares, the right one (piece 15) impares, the shaft labelled Accés is the street lift: matches the order of CRTM's and OSM's points (pares east of impares).",
+  "street_px": {
+    "entrance": "Ascensor",
+    "y_px": 124,
+    "note": "top of the street lift shaft"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hall": {
+      "name": "Vestibule"
+    },
+    "l2": {
+      "name": "Line 2 platforms and east landing",
+      "track": "2"
+    },
+    "mezz": {
+      "name": "Mezzanine over Line 7"
+    },
+    "l7": {
+      "name": "Line 7 platforms",
+      "track": "7"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l2",
+    "-3": "l7"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        719,
+        734
+      ],
+      "top_px": 124,
+      "bottom_px": 237,
+      "top": "street",
+      "bottom": "hall",
+      "weight": 1,
+      "note": "street lift (Ascensor)"
+    },
+    {
+      "x_px": [
+        535,
+        551
+      ],
+      "top_px": 212,
+      "bottom_px": 483,
+      "top": "hall",
+      "bottom": "l7",
+      "weight": 1,
+      "note": "west shaft: hall, Line 2 far platform, Line 7 south platform"
+    },
+    {
+      "x_px": [
+        700,
+        716
+      ],
+      "top_px": 231,
+      "bottom_px": 453,
+      "top": "hall",
+      "bottom": "mezz",
+      "weight": 1,
+      "note": "east shaft: hall, Line 2 landing, mezzanine over Line 7"
+    }
+  ],
+  "depth_anchors": [
+    {
+      "level": "l7",
+      "m": -21.5,
+      "weight": 1,
+      "source": "ASSUMED, not station-specific: the drawing alone puts Line 7 at -47.7 m (hall -13.5, Line 2 -22.6), implausible for a cut-and-cover station (Comunidad de Madrid: the 1998 Gregorio Marañón-Canal stations were built cut and cover). -21.5 m is the middle of the UPM thesis's 18-25 m for Madrid stations built 1945-1995 (Canal opened October 1998), as at Méndez Álvaro. Scaling the drawing to it puts Line 2 (opened 1929) at about -10 m, close to the thesis's ~9 m average for 1919-1944 stations, an independent check."
+    }
+  ],
+  "depth_note": "No published depth found (Wikipedia, Comunidad de Madrid's page on the 1998 Line 7 extension Gregorio Marañón-Canal, which says only that the stations were cut and cover and Line 2's profile was raised over 300 m for its new platforms; nothing in the CRTM Plan de Intercambiadores or the other PDFs; no BOE figure). The drawing (three lift shafts, both lines' rails, stair slopes) places the pieces; real depths are remapped from one ASSUMED anchor (see depth_anchors and assumed_depths).",
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 14,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 15,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 16,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 17,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 18,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 19,
+      "top": "l2",
+      "bottom": "mezz"
+    },
+    {
+      "comp": 20,
+      "top": "mezz",
+      "bottom": "l7"
+    },
+    {
+      "comp": 21,
+      "top": "mezz",
+      "bottom": "l7"
+    }
+  ],
+  "exits": [],
+  "depth_mode": "remap",
+  "assumed_depths": {
+    "mezz": -16.0
+  },
+  "assumed_depths_note": "ASSUMED. The mezzanine bridges over Line 7's tracks; the linear remap would leave it only 2.5 m above the platforms, too low to clear a train. -16 m keeps the drawing's own gap (5.5 drawn m above the platforms)."
+}

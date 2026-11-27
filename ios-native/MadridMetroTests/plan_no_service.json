@@ -1,0 +1,90 @@
+{
+ "service_date": "2026-11-13",
+ "day_type": "friday",
+ "depart": 1794619800.0,
+ "arrive_by": null,
+ "itineraries": [],
+ "assumptions": [
+  "Line 3: no published headways, assumed ~4-7 min daytime",
+  "Metro times use the gap between trains published for each line, with an expected wait of half that gap",
+  "Metro headways measured from logged arrivals in 97 of 103 line/time windows (lines 1, 2, 3, 4, 5, 6, 7, 8, 9, R, 10, 11, 12); the others use the published ones",
+  "Metro ride times measured from logged trains on 1200 of 1340 station-to-station hops (30 routes); the others use the timetable",
+  "Reliability uses default variability assumptions (not yet calibrated from logs)"
+ ],
+ "access_stops": 142,
+ "egress_stops": 4,
+ "service_notes": [
+  {
+   "kind": "metro_closed",
+   "reopens": 1794632400.0,
+   "text": "The Metro is closed until 06:00"
+  }
+ ],
+ "leave_by": null,
+ "no_service": {
+  "last": {
+   "leave": 1794615000.0,
+   "arrive": 1794618501.7049186,
+   "summary": "Metro 3 → Metro 12",
+   "lines": [
+    {
+     "mode": "metro",
+     "line": "3",
+     "color": "#FFD000",
+     "text_color": "#000000"
+    },
+    {
+     "mode": "metro",
+     "line": "12",
+     "color": "#A49800",
+     "text_color": "#FFFFFF"
+    }
+   ]
+  },
+  "next": {
+   "leave": 1794626548.1633642,
+   "arrive": 1794631934.6965172,
+   "summary": "10 → C4",
+   "lines": [
+    {
+     "mode": "emt",
+     "line": "10",
+     "color": "#0178BC",
+     "text_color": "#FFFFFF"
+    },
+    {
+     "mode": "cercanias",
+     "line": "C4",
+     "color": "#2C2A86",
+     "text_color": "#FFFFFF"
+    }
+   ]
+  },
+  "reach": {
+   "stop": "E:3901",
+   "name": "Villaverde Alto Cercanías",
+   "lat": 40.34199,
+   "lon": -3.7126,
+   "arrive": 1794623460.3327358,
+   "rides": [
+    {
+     "mode": "emt",
+     "line": "N14",
+     "color": "#0178BC",
+     "text_color": "#FFFFFF",
+     "from": "Neptuno",
+     "to": "Villaverde Alto Cercanías",
+     "depart": 1794621022.3327358,
+     "arrive": 1794623460.3327358
+    }
+   ],
+   "left_m": 4126,
+   "start_m": 12361
+  },
+  "text": [
+   "The last departure that still gets you there tonight was 01:10 (Metro 3 → Metro 12, arriving 02:08)",
+   "The next one leaves at 04:22 (10 → C4), arriving 05:52",
+   "Tonight you can get as far as Villaverde Alto Cercanías (N14, arriving 03:31); no night bus beyond there, about 4 km left in a straight line: a taxi from there"
+  ]
+ }
+}

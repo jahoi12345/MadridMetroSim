@@ -1,0 +1,200 @@
+{
+ "station": "marques-de-la-valdavia",
+ "drawing_config": "scripts/drawings/marques-de-la-valdavia.json",
+ "note": "Authored from Albert's 2D drawing 'Marqués de la Valdavia' (2024; no 3D model). North points up. Two side platforms. Only the east vestibule is modelled: a stair Accés and a street lift down to it, gates, a paid hall at the platforms' east end; from it a flight and a lift to the north platform, and a flight down to a bridge over the tracks (the intermediate level) then a flight to the south platform, plus a lift. The west vestibule and its passage to the Paseo de la Chopera Accés are not modelled (levels unclear).",
+ "real_depths": {
+  "hall": {
+   "m": -7.9,
+   "source": "The street lift (83 px) and the hall-to-platform lifts (147 px) split the published 22 m 36:64 (drawing)."
+  },
+  "inter": {
+   "m": -16.5,
+   "source": "Assumed 5.5 m over the platforms (the bridge over the tracks); the brochure lists 'nivel intermedio' but gives no figure."
+  },
+  "plat": {
+   "m": -22.0,
+   "source": "Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Marqués de la Valdavia page: 'una profundidad de 22 metros'."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "East vestibule and paid hall",
+   "level": "hall",
+   "pieces": [
+    4,
+    1
+   ],
+   "note_join": "4 is the unpaid hall at the Accés and street lift, 1 the paid hall past the gates"
+  },
+  {
+   "id": "bridge",
+   "name": "Bridge over the tracks (intermediate level)",
+   "level": "inter",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "plat-u",
+   "name": "Line 10 platform (side, drawn behind the tracks)",
+   "level": "plat",
+   "line": "10",
+   "px": [
+    [
+     330,
+     245
+    ],
+    [
+     787,
+     416
+    ],
+    [
+     787,
+     436
+    ],
+    [
+     330,
+     265
+    ]
+   ],
+   "note": "its western part is hidden under the bridge and the west hall; outlined along the visible part's back edge (pieces 6 and 7: y = 393 + 0.374 (x - 725)), 20 px deep"
+  },
+  {
+   "id": "plat-l",
+   "name": "Line 10 platform (side, drawn in front of the tracks)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    5,
+    8,
+    9
+   ],
+   "join_gap_px": 60
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    6,
+    7,
+    5,
+    8,
+    9
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     637,
+     269
+    ]
+   },
+   "to": {
+    "floor": "plat-u",
+    "px": [
+     560,
+     334
+    ]
+   },
+   "note": "flight 14, placed by hand (its foot lands on the platform's back edge)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     640,
+     268
+    ]
+   },
+   "to": {
+    "floor": "bridge",
+    "px": [
+     597,
+     262
+    ]
+   },
+   "note": "flight 13, mostly hidden behind flight 14"
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "bridge"
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     653,
+     325
+    ]
+   },
+   "to": {
+    "floor": "plat-l"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     727,
+     245
+    ]
+   },
+   "to": {
+    "floor": "plat-u"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Marqués de la Valdavia",
+   "crtm": [
+    6.7,
+    32.2
+   ],
+   "crtm_m": 43.4,
+   "to": {
+    "floor": "hall",
+    "px": [
+     838,
+     278
+    ]
+   },
+   "note": "flight 10's foot; top where the drawing puts it, on Calle de Navarra 8 m away, 43 m from CRTM's address point (Marqués de la Valdavia 21). Not moved by EXIT_COORDS (not on the named street), so this exit likely keeps the CRTM estimate"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    -6.9,
+    27.3
+   ],
+   "crtm_m": 32.8,
+   "to": {
+    "floor": "hall",
+    "px": [
+     836,
+     264
+    ]
+   },
+   "note": "street lift beside the Accés, where the drawing puts it, 33 m from CRTM's address point"
+  }
+ ]
+}

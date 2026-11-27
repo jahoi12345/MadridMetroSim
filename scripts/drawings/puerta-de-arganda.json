@@ -1,0 +1,147 @@
+{
+ "station_file": "scripts/drawings/puerta-de-arganda.station.json",
+ "station_file_note": "frontend/lab/puerta-de-arganda.json (CRTM) with its Line 9 tracks densified every 4 m, plus OSM's two main-line Cercanías tracks as line key '2' (used only to set the street level: see street_px)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/vicalvaro.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "fit_tracks_note": "Line 9 only. With the Cercanías tracks in the fit the view turns 180 deg (north right) or, held the right way round, the Metro rails stop fitting (15 px): the drawing's Renfe part is at a smaller scale. Fitted on the Metro alone, the drawn Cercanías platforms still land within about 10 m of OSM's.",
+ "track_colours": {
+  "9": [
+   128,
+   0,
+   128
+  ],
+  "2": [
+   212,
+   0,
+   0
+  ]
+ },
+ "blank": [
+  [
+   398,
+   662,
+   436,
+   700
+  ],
+  [
+   458,
+   662,
+   576,
+   700
+  ],
+  [
+   404,
+   128,
+   462,
+   146
+  ],
+  [
+   1488,
+   731,
+   1546,
+   749
+  ],
+  [
+   886,
+   755,
+   904,
+   773
+  ],
+  [
+   155,
+   1169,
+   173,
+   1187
+  ]
+ ],
+ "blank_note": "9b and Cercanías badges in the title and beside the track arrows",
+ "entrances_px": [
+  {
+   "name": "island end NW",
+   "crtm": [
+    -100.31,
+    -68.4
+   ],
+   "px": [
+    240,
+    0
+   ],
+   "note": "not an entrance: the central platform's drawn north-west end, placed in plan on CRTM's ANDEN CENTRAL point's track axis 57.5 m north-west of it, for a 115 m platform (Line 9: 6 cars of about 18 m). With the south-east end it fixes the view's turn and scale: the Metro rails alone fit equally well turned 180 deg"
+  },
+  {
+   "name": "island end SE",
+   "crtm": [
+    -22.67,
+    16.44
+   ],
+   "px": [
+    850,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn south-east end, under the mezzanine, 57.5 m south-east of CRTM's point"
+  }
+ ],
+ "street_px": {
+  "crtm": [
+   8.19,
+   -8.9
+  ],
+  "y_px": 469.8,
+  "note": "Street level set so that the Cercanías rails (OSM's main-line tracks, matched to the drawn red rails with the Metro-fitted view) are at street level: the Renfe station is at grade. The plan point is CRTM's Terminal de Autobuses entrance."
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "acc": {
+   "name": "Access concourse from the bus terminal"
+  },
+  "hall": {
+   "name": "Vestibule, Metro mezzanine and Renfe underpass"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  },
+  "cerc": {
+   "name": "Cercanías platforms",
+   "fixed_m": 1.0,
+   "fixed_note": "at grade: assumed 1.0 m above the rails, which are at street level by street_px"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat",
+  "0": "cerc"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "acc",
+   "bottom": "hall"
+  },
+  {
+   "comp": 16,
+   "top": "acc",
+   "bottom": "hall"
+  },
+  {
+   "comp": 18,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 20,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. Street level is set by the Cercanías rails being at grade (see street_px); from there the drawing's Metro rails and its four Metro flights agree (all at 30 deg) at 6.8 px per m, 0.79x the plan scale: access concourse -3.1 m, vestibule, mezzanine and Renfe underpass -11.5 m, Line 9 platforms -20.9 m; Cercanías platforms assumed +1.0 m. The lift shafts are drawn 1.2-1.9x as tall as these drops and are left out of the depth fit. All depths assumed.",
+ "floors": {},
+ "exits": []
+}

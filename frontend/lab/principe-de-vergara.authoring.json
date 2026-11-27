@@ -1,0 +1,517 @@
+{
+ "station": "principe-de-vergara",
+ "drawing_config": "scripts/drawings/principe-de-vergara.json",
+ "note": "Authored from Albert's 2D drawing (Príncipe de Vergara 2021); no 3D model. No published depths: all from the drawing (two street lift shafts, both lines' rails, stair slopes). Line 2 vestibule at the north-east end of the line 2 platforms with the Alcalá stair; two flights down to the platform ends and one long flight to a landing between the street lifts, then down to the 2021 lift vestibule and the corridor that runs north under Príncipe de Vergara to line 9's vestibule, which has a flight down to each platform. Six lifts (2021): two from the street, one to each line 2 and line 9 platform.",
+ "floors": [
+  {
+   "id": "v2",
+   "name": "Line 2 vestibule (Alcalá)",
+   "level": "v2",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L2-far",
+   "name": "Line 2 platform (side, far)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "L2-near",
+   "name": "Line 2 platform (side, near)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    5,
+    3
+   ]
+  },
+  {
+   "id": "mid",
+   "name": "Landing between the street lifts",
+   "level": "mid",
+   "pieces": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "corr",
+   "name": "Lift vestibule, corridor between lines 2 and 9, line 9 vestibule",
+   "level": "corr",
+   "pieces": [
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "corr-L2",
+   "name": "Passage joining the feet of the two line 2 platform lifts (drawn, not a piece)",
+   "level": "corr",
+   "px": [
+    [
+     1020,
+     262
+    ],
+    [
+     1036,
+     236
+    ],
+    [
+     1056,
+     203
+    ],
+    [
+     1066,
+     208
+    ],
+    [
+     1044,
+     250
+    ],
+    [
+     1036,
+     266
+    ]
+   ]
+  },
+  {
+   "id": "L9-far",
+   "name": "Line 9 platform (side, far)",
+   "level": "l9",
+   "line": "9",
+   "pieces": [
+    11
+   ]
+  },
+  {
+   "id": "L9-near",
+   "name": "Line 9 platform (side, near), with its north-east landing",
+   "level": "l9",
+   "line": "9",
+   "pieces": [
+    13,
+    14,
+    12
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "2",
+   "level": "l2",
+   "pieces": [
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only; the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "9",
+   "level": "l9",
+   "pieces": [
+    11,
+    13
+   ],
+   "sides": [],
+   "note": "rails only; the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "v2"
+   },
+   "to": {
+    "floor": "L2-far"
+   },
+   "note": "over the line 2 track by the vestibule's loop, down to the far platform's end"
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "v2"
+   },
+   "to": {
+    "floor": "L2-near"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "v2"
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "mid",
+    "px": [
+     802,
+     255
+    ]
+   },
+   "to": {
+    "floor": "corr",
+    "px": [
+     758,
+     316
+    ]
+   },
+   "note": "stair piece 19: its top runs behind street lift 1's shaft to the landing, so placed by hand"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "L9-far"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "L9-near"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L2-near",
+    "px": [
+     1030,
+     182
+    ]
+   },
+   "to": {
+    "floor": "corr-L2"
+   },
+   "note": "line 2 near platform lift"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L2-far",
+    "px": [
+     1055,
+     140
+    ]
+   },
+   "to": {
+    "floor": "corr-L2"
+   },
+   "note": "line 2 far platform lift; its foot joins the corridor's end by a short passage (drawn, not a piece)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "corr",
+    "px": [
+     597,
+     336
+    ]
+   },
+   "to": {
+    "floor": "L9-far"
+   },
+   "note": "line 9 far platform lift (foot hidden)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "corr",
+    "px": [
+     565,
+     400
+    ]
+   },
+   "to": {
+    "floor": "L9-near"
+   },
+   "note": "line 9 near platform lift"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "corr",
+    "px": [
+     1016,
+     250
+    ]
+   },
+   "to": {
+    "floor": "corr-L2",
+    "px": [
+     1030,
+     258
+    ]
+   },
+   "width": 2.5,
+   "note": "corridor end to the lift-foot passage (behind the near lift's shaft)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Alcalá",
+   "to": {
+    "floor": "v2",
+    "px": [
+     765,
+     104
+    ]
+   }
+  },
+  {
+   "name": "Príncipe de Vergara - Ascensor 1",
+   "kind": "lift",
+   "to": {
+    "floor": "corr",
+    "px": [
+     791,
+     330
+    ]
+   }
+  },
+  {
+   "name": "Príncipe de Vergara - Ascensor 2",
+   "kind": "lift",
+   "to": {
+    "floor": "corr",
+    "px": [
+     826,
+     318
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/principe-de-vergara.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/principe_de_vergara.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "v2",
+   "name": "Line 2 vestibule (Alcalá)",
+   "m": -3.51
+  },
+  {
+   "id": "l2",
+   "name": "Line 2 platforms",
+   "m": -5.71
+  },
+  {
+   "id": "mid",
+   "name": "Landing between the street lifts",
+   "m": -8.05
+  },
+  {
+   "id": "corr",
+   "name": "Lift vestibule and corridor between lines 2 and 9",
+   "m": -14.52
+  },
+  {
+   "id": "l9",
+   "name": "Line 9 platforms",
+   "m": -20.64
+  }
+ ],
+ "entrance_names": [
+  "Alcalá",
+  "Príncipe de Vergara - Ascensor 1",
+  "Príncipe de Vergara - Ascensor 2"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (v2 -> L2-far) start",
+   0.5
+  ],
+  [
+   "link 0 end",
+   0.8
+  ],
+  [
+   "link 1 (v2 -> L2-near) start",
+   1.2
+  ],
+  [
+   "link 1 end",
+   1.0
+  ],
+  [
+   "link 2 (v2 -> mid) start",
+   1.2
+  ],
+  [
+   "link 2 end",
+   1.4
+  ],
+  [
+   "link 3 (mid -> corr) start",
+   0.4
+  ],
+  [
+   "link 3 end",
+   0.5
+  ],
+  [
+   "link 4 (corr -> L9-far) start",
+   2.5
+  ],
+  [
+   "link 4 end",
+   1.2
+  ],
+  [
+   "link 5 (corr -> L9-near) start",
+   1.2
+  ],
+  [
+   "link 5 end",
+   1.2
+  ],
+  [
+   "link 6 (L2-near -> corr-L2) start",
+   2.3
+  ],
+  [
+   "link 6 lift foot",
+   1.0
+  ],
+  [
+   "link 7 (L2-far -> corr-L2) start",
+   1.3
+  ],
+  [
+   "link 7 lift foot",
+   0.0
+  ],
+  [
+   "link 8 (corr -> L9-far) start",
+   2.9
+  ],
+  [
+   "link 8 lift foot",
+   13.0
+  ],
+  [
+   "link 9 (corr -> L9-near) start",
+   2.3
+  ],
+  [
+   "link 9 lift foot",
+   0.0
+  ],
+  [
+   "link 10 (corr -> corr-L2) start",
+   0.5
+  ],
+  [
+   "link 10 end",
+   0.4
+  ],
+  [
+   "entrance Alcalá",
+   0.3
+  ],
+  [
+   "entrance Príncipe de Vergara - Ascensor 1",
+   2.4
+  ],
+  [
+   "entrance Príncipe de Vergara - Ascensor 2",
+   1.5
+  ]
+ ]
+}

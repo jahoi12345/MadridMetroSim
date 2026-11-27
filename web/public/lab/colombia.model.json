@@ -1,0 +1,30 @@
+{
+ "file": "models/colombia.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 0.29,
+ "offset": [
+  -3.58,
+  31.39
+ ],
+ "fit": {
+  "points": [
+   "L8 track",
+   "L9 track"
+  ],
+  "residuals_m": [
+   1.1,
+   1.1
+  ]
+ },
+ "street_y": 17.0,
+ "level_y": {
+  "-2": 6.0,
+  "-3": 1.0
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "d46195": "8",
+  "570741": "9"
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "station": "plaza-de-espana",
+ "drawing_config": "scripts/drawings/plaza-de-espana.json",
+ "note": "Authored from Albert's 2D drawing (Plaza de España / Noviciado; no 3D model). Depths are from the drawing alone (no published depth found), measured from the street at the west lift. The passage to Noviciado (Line 2) is left out: its heights can't be fixed from the drawing. DEPTH VALIDATION 2026-11: the depths were rescaled to a published street-to-platform figure (real_depths gives each level's old and new depth and the source; docs/station_geometry_sources.md, 'Depth validation, 2026-11'). Depth figures earlier in this note are the old drawing reading.",
+ "floors": [
+  {
+   "id": "hallW",
+   "name": "Plaza de España hall",
+   "level": "hallW",
+   "pieces": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "hallL",
+   "name": "Leganitos hall",
+   "level": "hallL",
+   "pieces": [
+    29,
+    31,
+    32,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "l3_east",
+   "name": "Line 3 platforms, east end landing",
+   "level": "l3",
+   "pieces": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "mid",
+   "name": "Passage towards Line 10",
+   "level": "mid",
+   "pieces": [
+    28
+   ]
+  },
+  {
+   "id": "l10_west",
+   "name": "Line 10 platforms, west end",
+   "level": "l10",
+   "pieces": [
+    25
+   ]
+  },
+  {
+   "id": "hallE",
+   "name": "Conde de Toreno hall",
+   "level": "hallE",
+   "pieces": [
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "3",
+   "level": "l3",
+   "pieces": [
+    24,
+    26
+   ],
+   "max_width": 5
+  },
+  {
+   "line": "10",
+   "level": "l10",
+   "pieces": [
+    19,
+    20
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 47,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "line:3"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 49,
+   "from": {
+    "floor": "hallW"
+   },
+   "to": {
+    "floor": "line:3"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 54,
+   "from": {
+    "floor": "hallL"
+   },
+   "to": {
+    "floor": "l3_east"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "l3_east",
+    "px": [
+     760,
+     1265
+    ]
+   },
+   "to": {
+    "floor": "line:3",
+    "px": [
+     735,
+     1275
+    ]
+   },
+   "width": 3,
+   "note": "east-end landing onto the Line 3 platforms"
+  },
+  {
+   "kind": "stairs",
+   "piece": 53,
+   "from": {
+    "floor": "hallL"
+   },
+   "to": {
+    "floor": "mid"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 52,
+   "from": {
+    "floor": "mid"
+   },
+   "to": {
+    "floor": "l10_west"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "l10_west",
+    "px": [
+     1240,
+     1165
+    ]
+   },
+   "to": {
+    "floor": "line:10",
+    "px": [
+     1290,
+     1150
+    ]
+   },
+   "width": 3,
+   "note": "west-end hall onto the Line 10 platforms"
+  },
+  {
+   "kind": "stairs",
+   "piece": 45,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "line:10"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 46,
+   "from": {
+    "floor": "hallE"
+   },
+   "to": {
+    "floor": "line:10"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallE",
+    "px": [
+     1682,
+     819
+    ]
+   },
+   "to": {
+    "floor": "line:10"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallE",
+    "px": [
+     1735,
+     840
+    ]
+   },
+   "to": {
+    "floor": "line:10"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hallW",
+    "px": [
+     200,
+     1066
+    ]
+   },
+   "to": {
+    "floor": "line:3"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Princesa",
+   "to": {
+    "floor": "hallL",
+    "px": [
+     845,
+     1150
+    ]
+   }
+  },
+  {
+   "name": "Reyes",
+   "to": {
+    "floor": "hallL",
+    "px": [
+     985,
+     1150
+    ]
+   }
+  },
+  {
+   "name": "Leganitos",
+   "to": {
+    "floor": "hallL",
+    "px": [
+     930,
+     1285
+    ]
+   }
+  },
+  {
+   "name": "Gran Vía",
+   "to": {
+    "floor": "hallL",
+    "px": [
+     1110,
+     1225
+    ]
+   }
+  },
+  {
+   "name": "Plaza de España",
+   "to": {
+    "floor": "hallW",
+    "px": [
+     150,
+     1105
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    -52.8,
+    -79.48
+   ],
+   "to": {
+    "floor": "hallW",
+    "px": [
+     222,
+     1060
+    ]
+   }
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "crtm": [
+    164.99,
+    -103.51
+   ],
+   "to": {
+    "floor": "hallE",
+    "px": [
+     1600,
+     818
+    ]
+   }
+  }
+ ],
+ "real_depths": {
+  "mid": {
+   "m": -24.99,
+   "source": "Depth validation 2026-11: -18.70 m rescaled to -24.99 m. Line 10 platforms 42 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); the Comunidad de Madrid's Line 10 page: so deep that two lifts reach the platform). Levels below Line 3 are stretched so Line 10 is at -42 m; Line 3 and the halls above it are unchanged. Before: from the drawing"
+  },
+  "hallE": {
+   "m": -14.92,
+   "source": "Depth validation 2026-11: -13.88 m rescaled to -14.92 m. Line 10 platforms 42 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); the Comunidad de Madrid's Line 10 page: so deep that two lifts reach the platform). Levels below Line 3 are stretched so Line 10 is at -42 m; Line 3 and the halls above it are unchanged. Before: from the drawing"
+  },
+  "l10": {
+   "m": -42.0,
+   "source": "Depth validation 2026-11: -26.84 m rescaled to -42.00 m. Line 10 platforms 42 m below the street (COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars, about ±1 m); the Comunidad de Madrid's Line 10 page: so deep that two lifts reach the platform). Levels below Line 3 are stretched so Line 10 is at -42 m; Line 3 and the halls above it are unchanged. Before: from the drawing"
+  }
+ }
+}

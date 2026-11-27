@@ -1,0 +1,183 @@
+{
+ "station": "conservatorio",
+ "drawing_config": "scripts/drawings/conservatorio.json",
+ "note": "Authored from Albert's 2D drawing 'Conservatorio' (2024); no 3D model. Line 12 (MetroSur) with two side platforms and one vestibule at their north-east end: an unpaid hall (piece 0) where Senda de Mafalda's stairs (piece 6) and the street lift come down, the ticket barriers, then a paid hall that bridges the tracks (piece 1). From the bridge's west edge one flight runs down along the track to each platform's outer landing (north: 7, south: 8), and a lift to each. Depths from the drawing (hall -7.4 m, platforms -14.4 m); none is published.",
+ "real_depths": {
+  "hall": {
+   "m": -7.4,
+   "source": "From the drawing, not published: 50 px below the street (the street lift's 85 px less its ~35 px kiosk; the cut-short Senda de Mafalda flight already rises 52 px at 30 deg) at 6.74 depth px per m, the scale the two platform flights give at 30 deg"
+  },
+  "plat": {
+   "m": -14.4,
+   "source": "From the drawing, not published: 47 px below the hall (see scripts/drawings/conservatorio.json, front shaft) at 6.74 depth px per m: 7.0 m, which clears the trains"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, barriers, and the paid hall bridging the tracks)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north-west; towards Alonso de Mendoza, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     148,
+     460
+    ],
+    [
+     710,
+     243
+    ],
+    [
+     693,
+     223
+    ],
+    [
+     480,
+     305
+    ],
+    [
+     463,
+     288
+    ],
+    [
+     413,
+     307
+    ],
+    [
+     435,
+     330
+    ],
+    [
+     136,
+     446
+    ]
+   ],
+   "note": "the drawn platform (piece 3, track edge 3.5 m from the track axis, 4.3 m wide, widening to 6 m past its stair landing), run on east under the hall to the south platform's drawn east end: 115 m. Its east part is hidden under the hall; its width there is taken as the south platform's (6.2 m)."
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south-east; towards Arroyo Culebro, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     168,
+     484
+    ],
+    [
+     729,
+     266
+    ],
+    [
+     746,
+     287
+    ],
+    [
+     534,
+     369
+    ],
+    [
+     547,
+     388
+    ],
+    [
+     500,
+     406
+    ],
+    [
+     476,
+     382
+    ],
+    [
+     179,
+     497
+    ]
+   ],
+   "note": "the drawn platform (pieces 5, 4, 2, split where its flight and the front shaft are drawn in front) as one outline: 115 m between its drawn ends, 4.0 m wide, 6.2 m past its stair landing"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     666,
+     262
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the bridge's south-east corner, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     603,
+     209
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the bridge's north edge, to the north platform's part under the hall; its foot is hidden"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Senda de Mafalda",
+   "to": {
+    "floor": "hall",
+    "px": [
+     603,
+     138
+    ]
+   },
+   "note": "piece 6, the flight labelled Accés; its foot on the unpaid hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     666,
+     172
+    ]
+   },
+   "note": "the street lift labelled Accés; its foot on the unpaid hall's back edge"
+  }
+ ]
+}

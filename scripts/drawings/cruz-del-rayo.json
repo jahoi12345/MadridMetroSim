@@ -1,0 +1,249 @@
+{
+ "station_file": "frontend/lab/cruz-del-rayo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cruz_del_rayo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   330,
+   435,
+   348,
+   453
+  ],
+  [
+   980,
+   441,
+   1018,
+   479
+  ],
+  [
+   1345,
+   774,
+   1363,
+   792
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Príncipe de Vergara, pares",
+   "crtm": [
+    15.3,
+    -220.34
+   ],
+   "px": [
+    186,
+    61
+   ],
+   "note": "north-east Accés: top of flight 15"
+  },
+  {
+   "name": "Príncipe de Vergara, impares",
+   "crtm": [
+    -10.79,
+    -222.95
+   ],
+   "px": [
+    94,
+    168
+   ],
+   "note": "north-west Accés: top of flight 16"
+  },
+  {
+   "name": "Príncipe de Vergara, pares",
+   "crtm": [
+    -14.89,
+    127.99
+   ],
+   "px": [
+    1910,
+    669
+   ],
+   "note": "south-east Accés: top of flight 22"
+  },
+  {
+   "name": "Príncipe de Vergara, impares",
+   "crtm": [
+    -40.44,
+    125.74
+   ],
+   "px": [
+    1819,
+    772
+   ],
+   "note": "south-west Accés: top of flight 28"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -21.04,
+    -203.63
+   ],
+   "px": [
+    186,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Príncipe de Vergara, pares (north-east Accés) along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 65.3 deg. That yaw (tilt 41.7 deg) is solved from the drawn track direction (0.935, 0.354) and the outer edge of the north corridor over the tracks (-0.650, 0.760), which crosses the track at right angles, as at Pío XII and Concha Espina. One per entrance, so the yaw weighs as much as the entrances: free, the four entrances alone give yaw 60.2 deg and tilt 30.2 deg (corridors drawn about 15 deg off square)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -47.13,
+    -206.24
+   ],
+   "px": [
+    94,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Príncipe de Vergara, impares (north-west Accés) along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 65.3 deg. That yaw (tilt 41.7 deg) is solved from the drawn track direction (0.935, 0.354) and the outer edge of the north corridor over the tracks (-0.650, 0.760), which crosses the track at right angles, as at Pío XII and Concha Espina. One per entrance, so the yaw weighs as much as the entrances: free, the four entrances alone give yaw 60.2 deg and tilt 30.2 deg (corridors drawn about 15 deg off square)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -51.23,
+    144.7
+   ],
+   "px": [
+    1910,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Príncipe de Vergara, pares (south-east Accés) along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 65.3 deg. That yaw (tilt 41.7 deg) is solved from the drawn track direction (0.935, 0.354) and the outer edge of the north corridor over the tracks (-0.650, 0.760), which crosses the track at right angles, as at Pío XII and Concha Espina. One per entrance, so the yaw weighs as much as the entrances: free, the four entrances alone give yaw 60.2 deg and tilt 30.2 deg (corridors drawn about 15 deg off square)."
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -76.78,
+    142.45
+   ],
+   "px": [
+    1819,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from Príncipe de Vergara, impares (south-west Accés) along the direction the drawing shows as vertical, at that Accés's horizontal pixel, for a yaw of 65.3 deg. That yaw (tilt 41.7 deg) is solved from the drawn track direction (0.935, 0.354) and the outer edge of the north corridor over the tracks (-0.650, 0.760), which crosses the track at right angles, as at Pío XII and Concha Espina. One per entrance, so the yaw weighs as much as the entrances: free, the four entrances alone give yaw 60.2 deg and tilt 30.2 deg (corridors drawn about 15 deg off square)."
+  }
+ ],
+ "entrances_note": "North points up-left; the drawing's left end is the north (Paco de Lucía) end, the Sánchez Pacheco vestibule. At each end the Accés drawn further up-right is the east one, the even-numbered (pares) side of Príncipe de Vergara, as CRTM's points lie. CRTM repeats the names at the two ends, so each is given by its CRTM position. No lift is drawn or listed.",
+ "street_px": {
+  "crtm": [
+   15.3,
+   -220.34
+  ],
+  "y_px": 61,
+  "note": "top of the north-east Accés flight (piece 15)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hallN": {
+   "name": "Sánchez Pacheco vestibule (north)"
+  },
+  "landN": {
+   "name": "Landing between the north flights"
+  },
+  "ringN": {
+   "name": "North corridor over the tracks"
+  },
+  "hallS": {
+   "name": "Príncipe de Vergara vestibule (south)"
+  },
+  "landS1": {
+   "name": "Upper landing of the south flights"
+  },
+  "landS2": {
+   "name": "Lower landing of the south flights"
+  },
+  "ringS": {
+   "name": "South corridor over the tracks"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hallN",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "hallN"
+  },
+  {
+   "comp": 16,
+   "top": "street",
+   "bottom": "hallN"
+  },
+  {
+   "comp": 17,
+   "top": "hallN",
+   "bottom": "landN"
+  },
+  {
+   "comp": 18,
+   "top": "landN",
+   "bottom": "ringN"
+  },
+  {
+   "comp": 19,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 20,
+   "top": "ringN",
+   "bottom": "plat"
+  },
+  {
+   "comp": 22,
+   "top": "street",
+   "bottom": "hallS"
+  },
+  {
+   "comp": 28,
+   "top": "street",
+   "bottom": "hallS"
+  },
+  {
+   "comp": 24,
+   "top": "hallS",
+   "bottom": "landS1"
+  },
+  {
+   "comp": 25,
+   "top": "landS1",
+   "bottom": "landS2"
+  },
+  {
+   "comp": 26,
+   "top": "landS2",
+   "bottom": "ringS"
+  },
+  {
+   "comp": 21,
+   "top": "ringS",
+   "bottom": "plat"
+  },
+  {
+   "comp": 27,
+   "top": "ringS",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "exits": [],
+ "depth_note": "No published depth (Albert tags the station 'profunda'). From the drawing with the rails: platforms -29.7 m (8.49 depth px per m, 1.46x the plan scale); the two ends agree to 1 m (vestibules -4.2/-4.0 m, corridors over the tracks -21.3/-22.0 m), so the drawing's depths are used as real ones. Without the rails the south flights run away (the slope rule fixes a height difference's size, not its sign), so that fit is not used; the north end alone gives the same levels (-4.3, -11.8, -20.8 m)."
+}

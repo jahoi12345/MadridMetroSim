@@ -1,0 +1,406 @@
+{
+ "station": "mendez-alvaro",
+ "drawing_config": "scripts/drawings/mendez-alvaro.json",
+ "note": "Authored from Albert's 2D drawing 'Méndez Álvaro' (2020); no 3D model. Line 6 has two side platforms with an east hall (reached from the Cercanías side) and a west vestibule on calle Méndez Álvaro. The Cercanías are included as line C: the two surface Pasillo Verde platforms (C-1/C-7/C-10, curved) and the two C-5 platforms below them, joined to the Metro hall by an underground passage and the bus-station landing. Depths: Pasillo Verde at the surface (Renfe); Line 6 platforms ASSUMED at -21.5 m (no published depth); the rest remapped from the drawing between them. The Estación Sur coach station is not modelled beyond the landing drawn as its access.",
+ "floors": [
+  {
+   "id": "renfe",
+   "name": "Renfe hall (Pasillo Verde station entrance)",
+   "level": "pv",
+   "pieces": [
+    0
+   ],
+   "clip_px": [
+    [
+     500,
+     20
+    ],
+    [
+     640,
+     20
+    ],
+    [
+     640,
+     90
+    ],
+    [
+     505,
+     62
+    ]
+   ]
+  },
+  {
+   "id": "PV-S",
+   "name": "Pasillo Verde platform (south, Vía 1)",
+   "level": "pv",
+   "line": "C",
+   "pieces": [
+    0,
+    1
+   ],
+   "clip_px": [
+    [
+     370,
+     35
+    ],
+    [
+     505,
+     62
+    ],
+    [
+     625,
+     88
+    ],
+    [
+     1170,
+     206
+    ],
+    [
+     1170,
+     300
+    ],
+    [
+     370,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "PV-N",
+   "name": "Pasillo Verde platform (north, Vía 2)",
+   "level": "pv",
+   "line": "C",
+   "pieces": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "fb",
+   "name": "Passage under the Pasillo Verde",
+   "level": "fb",
+   "pieces": [
+    5
+   ]
+  },
+  {
+   "id": "C5-E",
+   "name": "C-5 platform (upper in the drawing)",
+   "level": "c5",
+   "line": "C",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "C5-W",
+   "name": "C-5 platform (lower in the drawing)",
+   "level": "c5",
+   "line": "C",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "bus",
+   "name": "Bus-station landing ('Accés a estació d'autobusos')",
+   "level": "bus",
+   "px": [
+    [
+     452,
+     239
+    ],
+    [
+     490,
+     239
+    ],
+    [
+     490,
+     250
+    ],
+    [
+     452,
+     250
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Interchange corridor and Line 6 hall",
+   "level": "hall",
+   "pieces": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "west",
+   "name": "Line 6 west vestibule (calle Méndez Álvaro)",
+   "level": "west",
+   "pieces": [
+    13,
+    12
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "6",
+   "level": "plat",
+   "pieces": [
+    10,
+    11
+   ],
+   "max_width": 5
+  }
+ ],
+ "links": [
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     560,
+     78
+    ]
+   },
+   "to": {
+    "floor": "PV-S",
+    "px": [
+     560,
+     93
+    ]
+   },
+   "width": 6,
+   "note": "the Renfe hall opens onto the south platform (one drawn piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     545,
+     68
+    ]
+   },
+   "to": {
+    "floor": "fb",
+    "px": [
+     503,
+     150
+    ]
+   },
+   "width": 3,
+   "note": "double flight from the Renfe hall down under the Pasillo Verde tracks; drawn as pieces 14 (top) and 16/17 (foot), hidden in between"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "renfe",
+    "px": [
+     562,
+     70
+    ]
+   },
+   "to": {
+    "floor": "fb",
+    "px": [
+     527,
+     146
+    ]
+   },
+   "width": 3,
+   "note": "second flight of that pair"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "PV-N",
+    "px": [
+     585,
+     124
+    ]
+   },
+   "to": {
+    "floor": "fb",
+    "px": [
+     522,
+     172
+    ]
+   },
+   "note": "dark flight (underside) from the north platform's landing down to the passage"
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "PV-N"
+   },
+   "to": {
+    "floor": "C5-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "fb"
+   },
+   "to": {
+    "floor": "C5-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C5-E",
+    "px": [
+     362,
+     190
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     345,
+     263
+    ]
+   },
+   "note": "piece 19 runs down under the C-5 tracks; its foot is hidden. Taken to land on the corridor (piece 7) where it comes out from under the platforms. Comes out steep (about 48 degrees over a 10 m run): the hidden part probably turns on a landing"
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "C5-W"
+   },
+   "to": {
+    "floor": "bus"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "bus",
+    "px": [
+     478,
+     252
+    ]
+   },
+   "to": {
+    "floor": "hall",
+    "px": [
+     520,
+     297
+    ]
+   },
+   "note": "piece 21: its foot is at the Cercanías ticket gates, which aren't floor; landed just past them on the hall"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "bus",
+    "px": [
+     465,
+     246
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "dark shaft under the landing (my reading)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L6-low"
+   },
+   "note": "to the platform drawn upper (L6-low)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L6-high"
+   },
+   "note": "to the platform drawn lower (L6-high)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L6-high",
+    "px": [
+     1122,
+     480
+    ]
+   },
+   "to": {
+    "floor": "west",
+    "px": [
+     1195,
+     447
+    ]
+   },
+   "note": "dark flight from the north platform's west end up to the west vestibule"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L6-low",
+    "px": [
+     1135,
+     450
+    ]
+   },
+   "to": {
+    "floor": "west",
+    "px": [
+     1205,
+     444
+    ]
+   },
+   "note": "from the south platform's west end (stairwell in its widened end) up to the west vestibule"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Méndez Alvaro, impares",
+   "to": {
+    "floor": "west",
+    "px": [
+     1278,
+     428
+    ]
+   }
+  },
+  {
+   "name": "Méndez Alvaro, pares",
+   "to": {
+    "floor": "west",
+    "px": [
+     1386,
+     437
+    ]
+   }
+  },
+  {
+   "name": "Pedro Bosch",
+   "to": {
+    "floor": "bus",
+    "px": [
+     484,
+     244
+    ]
+   },
+   "note": "the long flight up from the bus-station landing ('Accés'); my matching"
+  }
+ ]
+}

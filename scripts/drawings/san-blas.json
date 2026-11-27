@@ -1,0 +1,140 @@
+{
+ "station_file": "frontend/lab/san-blas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_blas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   426,
+   129,
+   460,
+   163
+  ],
+  [
+   820,
+   253,
+   834,
+   267
+  ],
+  [
+   26,
+   506,
+   40,
+   520
+  ]
+ ],
+ "blank_note": "line badges (orange 7) under the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Pobladura del Valle, pares",
+   "px": [
+    812,
+    66
+   ]
+  },
+  {
+   "name": "Pobladura del Valle, impares",
+   "px": [
+    666,
+    268
+   ]
+  },
+  {
+   "name": "control point: platforms, Pitis end",
+   "crtm": [
+    -38.0,
+    34.3
+   ],
+   "px": [
+    780,
+    272
+   ],
+   "note": "not an entrance: Line 7's two straight tracks leave the scale along them free, and the two entrances alone make the platforms ~165 m long. The platforms' drawn west (Pitis) end, placed 57.5 m from the platform centre along CRTM's track (a 115 m platform for 6 cars of 18 m), the centre taken at CRTM's platform points (where the drawing's impares flight, at 84% of the platform's length, also puts it). Only its horizontal position is used"
+  },
+  {
+   "name": "control point: platforms, Estadio Metropolitano end",
+   "crtm": [
+    65.2,
+    -16.6
+   ],
+   "px": [
+    213,
+    489
+   ],
+   "note": "not an entrance: Line 7's two straight tracks leave the scale along them free, and the two entrances alone make the platforms ~165 m long. The platforms' drawn east (Estadio Metropolitano) end, placed 57.5 m from the platform centre along CRTM's track (a 115 m platform for 6 cars of 18 m), the centre taken at CRTM's platform points (where the drawing's impares flight, at 84% of the platform's length, also puts it). Only its horizontal position is used"
+  }
+ ],
+ "entrances_note": "North points down. The upper-right Accés (flight 9, at the vestibule's far end) is Pobladura del Valle, pares, and the one at the foot of the long corridor (flight 11) is impares, as CRTM's and OSM's points lie (pares 60 m south-west of impares). No lift is drawn or listed.",
+ "street_px": {
+  "entrance": "Pobladura del Valle, pares",
+  "y_px": 66,
+  "note": "top of the pares flight (piece 9) as drawn"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "mezz": {
+   "name": "Mezzanine over the tracks"
+  },
+  "plat": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -18.84,
+   "weight": 1,
+   "source": "the drawing's own fit (rails and stair slopes); no published depth. Anchored at its own value so the remap leaves every level as drawn except the mezzanine (assumed_depths)"
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "mezz"
+  },
+  {
+   "comp": 12,
+   "top": "mezz",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "mezz",
+   "bottom": "plat"
+  }
+ ],
+ "stairs_note": "Flight 11 (impares) is left out of the fit: it is drawn cut short.",
+ "exits": [],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "mezz": -14.0
+ },
+ "assumed_depths_note": "ASSUMED. The mezzanine crosses over the tracks; the slopes of the short flights 12 and 13 alone put it only 2.9 m above the platforms, too low to clear a train. -14 m leaves 4.8 m. Its plan position still comes from its drawn height."
+}

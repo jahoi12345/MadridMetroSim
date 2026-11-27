@@ -1,0 +1,29 @@
+{
+ "station": "alvarado",
+ "drawing_config": "scripts/drawings/alvarado.json",
+ "note": "Authored from Albert's 2D drawing 'Alvarado' (2024; no 3D model). North points up and right. Two side platforms with one vestibule, west of the tracks at their north end, reached by two Accés from Bravo Murillo. From the paid hall, a flight down to a curved corridor that reaches the west platform (Sentido Pinar de Chamartín), and a bridge over the tracks to a flight, a landing and a second flight down to a bay of the east platform (Sentido Valdecarros). No lifts.",
+ "real_depths": {
+  "hall": {"m": -2.8, "source": "Kept 3.2 m above the platforms so a Line 1 train (about 3.6 m over the rail) and the slab clear the bridge over the tracks; the drawing fit (-3.32 m against -6.55 m platforms) scaled by the platforms' factor 0.916 would give -3.04 m, 3.0 m above the platforms."},
+  "land": {"m": -4.4, "source": "The drawing's proportion kept: half way from the bridge (-2.8 m) down to the platforms (drawing fit -4.93 m, half way between -3.32 and -6.55)."},
+  "plat": {"m": -6.0, "source": "Line 1 platforms 6 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -6.55 m (with the platform-end control points; -11.3 m without)"}
+ },
+ "floors": [
+  {"id": "hall", "name": "Vestibule and bridge over the tracks", "level": "hall", "pieces": [0, 1, 2, 4],
+   "note_join": "0 and 1 are the unpaid hall with the two Accés, 2 the paid hall past the gates, 4 the bridge over the tracks to flight 13"},
+  {"id": "land", "name": "Landing east of the tracks", "level": "land", "pieces": [7]},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west), with the curved corridor from flight 12", "level": "plat", "line": "1", "pieces": [5, 3]},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, east), with the bay at the foot of flight 14", "level": "plat", "line": "1", "pieces": [8, 6]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [5, 8], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 12, "from": {"floor": "hall"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 13, "from": {"floor": "hall"}, "to": {"floor": "land"}},
+  {"kind": "stairs", "piece": 14, "from": {"floor": "land"}, "to": {"floor": "L1-VALDECARROS"}}
+ ],
+ "entrances": [
+  {"name": "Bravo Murillo, impares", "to": {"floor": "hall", "px": [630, 118]}, "note": "flights 9 and 10; the foot of 10"},
+  {"name": "Bravo Murillo, pares", "to": {"floor": "hall", "px": [690, 172]}, "note": "flight 11; its foot"}
+ ]
+}

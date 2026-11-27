@@ -1,0 +1,243 @@
+{
+ "station": "begona",
+ "drawing_config": "scripts/drawings/begona.json",
+ "note": "Authored from Albert's 2D drawing 'Begoña' (2026; no 3D model). North points right. Two side platforms. North: San Modesto vestibule, one flight down to a landing over the tracks, then a flight and a lift to each platform (a street lift, not in CRTM's accesses, also comes down to the landing). South: a long passage from the Ciudad Sanitaria La Paz entrance (two flights down) to the south vestibule (a double street lift, not in CRTM's accesses, also lands there), gates, then a flight to the west platform and, over the tracks, a flight to the east one (the drawn lift beside it is not modelled: where its top lands is unclear). Platform-end arms are left in the platform floors.",
+ "real_depths": {
+  "hall_n": {
+   "m": -5.92,
+   "source": "Drawing fit -12.57 m scaled by 0.471, the factor that puts the platforms at the published depth (below)."
+  },
+  "land": {
+   "m": -13.28,
+   "source": "Drawing fit -28.19 m scaled by 0.471; 6.7 m over the platforms, which the landing and the south hall's passage bridge."
+  },
+  "corr7": {
+   "m": -5.29,
+   "source": "Drawing fit -11.23 m scaled by 0.471."
+  },
+  "corr8": {
+   "m": -9.27,
+   "source": "Drawing fit -19.68 m scaled by 0.471."
+  },
+  "plat": {
+   "m": -20.0,
+   "source": "Line 10 platforms 20 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes en estaciones de la Línea 10 (incluye ampliación)' (read off the bar by pixel, 20.2 m; about ±1 m). Drawing alone: -42.46 m (the lift shafts, drawn up past the street, stretch it)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall-n",
+   "name": "North vestibule (San Modesto)",
+   "level": "hall_n",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "0 is the unpaid hall, 1 the paid hall past the gates"
+  },
+  {
+   "id": "land",
+   "name": "Landing over the tracks and the street lift's hall",
+   "level": "land",
+   "pieces": [
+    2,
+    4
+   ],
+   "note_join": "4 is the small hall at the foot of the north-east street lift, past its gates"
+  },
+  {
+   "id": "corr7",
+   "name": "Passage to La Paz, upper part",
+   "level": "corr7",
+   "pieces": [
+    7
+   ]
+  },
+  {
+   "id": "corr8",
+   "name": "Passage to La Paz",
+   "level": "corr8",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "hall-s",
+   "name": "South vestibule (double street lift, La Paz passage) and the paid hall",
+   "level": "land",
+   "pieces": [
+    10,
+    9
+   ],
+   "note_join": "10 is the unpaid hall, 9 the paid hall past the gates, with its passage over the tracks"
+  },
+  {
+   "id": "L10-TRES-OLIVOS",
+   "name": "Line 10 platform, Sentido Tres Olivos (side, west)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L10-PUERTA-DEL-SUR",
+   "name": "Line 10 platform, Sentido Puerta del Sur (side, east)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    5
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    3,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall-n",
+    "px": [
+     2096,
+     262
+    ]
+   },
+   "to": {
+    "floor": "land",
+    "px": [
+     2006,
+     360
+    ]
+   },
+   "note": "flight 14 (with piece 12, its sliver right of the street lift), placed by hand: its top meets the paid hall's corner"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "land",
+    "px": [
+     1860,
+     308
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "land",
+    "px": [
+     1894,
+     347
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "corr7"
+   },
+   "to": {
+    "floor": "corr8"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "corr8"
+   },
+   "to": {
+    "floor": "hall-s"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "hall-s"
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall-s",
+    "px": [
+     1256,
+     641
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR",
+    "px": [
+     1336,
+     657
+    ]
+   },
+   "note": "flight 19, placed by hand"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "San Modesto",
+   "to": {
+    "floor": "hall-n",
+    "px": [
+     2110,
+     136
+    ]
+   },
+   "note": "north, flight 11's foot"
+  },
+  {
+   "name": "Cdad. Sanitaria La Paz",
+   "to": {
+    "floor": "corr7",
+    "px": [
+     116,
+     466
+    ]
+   },
+   "note": "south, at the end of the passage: the short flights either side of floor 6, as one"
+  }
+ ]
+}

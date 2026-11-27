@@ -1,0 +1,21 @@
+// English texts: the iOS app's home sheet and settings (phone/).
+export default {
+  whereTo: "Where to?",
+  setPlace: "Set {label}",
+  saveHint: "Plan a trip there, then tap Set {label}",
+  nearby: "Near you",
+  finding: "Finding you…",
+  locationOff: "Turn on location to see departures near you.",
+  retry: "Try again",
+  noneNear: "No Metro station within 1.5 km.",
+  noLive: "No live times right now",
+  walk: "{n} min walk",
+  now: "Now",
+  back: "Back",
+  settings: "Settings",
+  intro: "Opening animation",
+  introShort: "Short",
+  introOff: "Off",
+  introFull: "Play the full one",
+  trains: "Trains on the map",
+};

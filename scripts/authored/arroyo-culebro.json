@@ -1,0 +1,274 @@
+{
+ "station": "arroyo-culebro",
+ "drawing_config": "scripts/drawings/arroyo-culebro.json",
+ "note": "Authored from Albert's 2D drawing 'Arroyo Culebro' (2024); no 3D model. Line 12 (MetroSur) with two side platforms; one vestibule over their west end: the unpaid hall (piece 1), reached by the street lift at its west end and by the Las Ciencias flights (piece 6 down to a landing, piece 0, then piece 7), and past the barriers the paid hall (piece 2) bridging the tracks. One flight from the paid hall down to each platform (north: piece 8, south: piece 9), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "landing": {
+   "m": -3.4,
+   "source": "Assumed: half the hall's depth (the landing between the two Las Ciencias flights)"
+  },
+  "hall": {
+   "m": -6.8,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 85 px, 6.8 m at 12.6 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.24x the plan scale)"
+  },
+  "plat": {
+   "m": -12.1,
+   "source": "From the drawing, not published: the front shaft from the hall to the south platform is drawn 66.5 px, 5.3 m below the hall at 12.6 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "landing",
+   "name": "Landing between the Las Ciencias flights",
+   "level": "landing",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid hall, paid hall and bridge over the tracks)",
+   "level": "hall",
+   "pieces": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L12-N",
+   "name": "Line 12 platform (side, north; eastbound towards Conservatorio, sentit antihorari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     790.0,
+     528.5
+    ],
+    [
+     224.5,
+     310.0
+    ],
+    [
+     239.0,
+     295.5
+    ],
+    [
+     346.0,
+     337.5
+    ],
+    [
+     354.0,
+     334.5
+    ],
+    [
+     412.0,
+     357.5
+    ],
+    [
+     429.0,
+     339.5
+    ],
+    [
+     471.0,
+     355.5
+    ],
+    [
+     472.5,
+     357.0
+    ],
+    [
+     455.5,
+     376.0
+    ],
+    [
+     458.0,
+     380.5
+    ],
+    [
+     802.0,
+     512.5
+    ]
+   ],
+   "note": "the drawn platform's top face (piece 3: edge lines v = 0.3846 u + 204.7 and + 224.3 px, its east end edge, and the landing at the foot of stair 8); its west part, hidden under the hall, is run on to level with the south platform's west end"
+  },
+  {
+   "id": "L12-S",
+   "name": "Line 12 platform (side, south; westbound towards Parque de los Estados, sentit horari)",
+   "level": "plat",
+   "line": "12",
+   "px": [
+    [
+     757.0,
+     565.5
+    ],
+    [
+     409.0,
+     431.5
+    ],
+    [
+     402.5,
+     437.0
+    ],
+    [
+     389.0,
+     453.5
+    ],
+    [
+     351.0,
+     439.5
+    ],
+    [
+     345.5,
+     436.0
+    ],
+    [
+     359.5,
+     419.0
+    ],
+    [
+     349.0,
+     407.5
+    ],
+    [
+     245,
+     368.2
+    ],
+    [
+     245,
+     394
+    ],
+    [
+     224,
+     388
+    ],
+    [
+     224,
+     360.4
+    ],
+    [
+     207.0,
+     354.5
+    ],
+    [
+     193.5,
+     348.0
+    ],
+    [
+     207.0,
+     334.5
+    ],
+    [
+     214.0,
+     336.5
+    ],
+    [
+     245.0,
+     349.5
+    ],
+    [
+     771.0,
+     550.5
+    ]
+   ],
+   "note": "the drawn platform's top face (pieces 4 and 5: edge lines v = 0.3846 u + 255.2 and + 273.9 px, end edges, the landing at the foot of stair 9), filled where the hall, the front shaft and stair 9 are drawn in front; plus a small landing at the front shaft's foot, which the drawing stands just south of the platform's outer edge"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "12",
+   "level": "plat",
+   "pieces": [
+    3,
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn outlines as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "landing"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 9,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L12-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     231,
+     324
+    ]
+   },
+   "to": {
+    "floor": "L12-S"
+   },
+   "note": "front shaft at the hall's south edge, to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     294,
+     274
+    ]
+   },
+   "to": {
+    "floor": "L12-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Las Ciencias",
+   "to": {
+    "floor": "landing",
+    "px": [
+     168,
+     145
+    ]
+   },
+   "note": "piece 6, down to the landing (piece 0); piece 7 goes on down to the hall"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     104,
+     268
+    ]
+   },
+   "note": "the street lift at the unpaid hall's west end"
+  }
+ ]
+}

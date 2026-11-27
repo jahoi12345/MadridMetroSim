@@ -1,0 +1,246 @@
+{
+ "station_file": "scripts/drawings/pinar-de-chamartin.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pinar_de_chamartin.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1",
+  "4",
+  "12"
+ ],
+ "track_colours": {
+  "1": [
+   42,
+   212,
+   255
+  ],
+  "4": [
+   200,
+   113,
+   55
+  ],
+  "12": [
+   0,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   20,
+   232,
+   44,
+   256
+  ],
+  [
+   68,
+   294,
+   90,
+   316
+  ],
+  [
+   644,
+   480,
+   664,
+   502
+  ],
+  [
+   704,
+   451,
+   727,
+   474
+  ],
+  [
+   770,
+   332,
+   852,
+   375
+  ],
+  [
+   355,
+   175,
+   375,
+   195
+  ],
+  [
+   850,
+   335,
+   895,
+   375
+  ]
+ ],
+ "blank_note": "line badges (1, 4 and ML1) beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Arturo Soria",
+   "px": [
+    152,
+    97
+   ],
+   "note": "top of the dark (underside) flight labelled Accés"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    228,
+    70
+   ],
+   "note": "top of the street lift shaft labelled Accés"
+  }
+ ],
+ "entrances_note": "CRTM lists two entrances: the stair (Arturo Soria) and the street lift; the drawing labels both 'Accés'.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 70,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "land": {
+   "name": "Arturo Soria stair landing"
+  },
+  "ml1": {
+   "name": "Metro Ligero (ML1) platforms"
+  },
+  "hall": {
+   "name": "Main hall"
+  },
+  "plat": {
+   "name": "Line 1 and 4 platforms",
+   "track": "1",
+   "lines": [
+    "4"
+   ]
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    217,
+    238
+   ],
+   "top_px": 70,
+   "bottom_px": 289,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    266,
+    287
+   ],
+   "top_px": 262,
+   "bottom_px": 385,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to line 1's side platform"
+  },
+  {
+   "x_px": [
+    332,
+    353
+   ],
+   "top_px": 236,
+   "bottom_px": 354,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the shared central platform"
+  },
+  {
+   "x_px": [
+    398,
+    419
+   ],
+   "top_px": 211,
+   "bottom_px": 330,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "hall to line 4's side platform: foot hidden under the hall (a sliver shows at about y 330), so unweighted"
+  },
+  {
+   "x_px": [
+    502,
+    523
+   ],
+   "top_px": 129,
+   "bottom_px": 252,
+   "top": "ml1",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "ML1 north platform (with the ML1 track) to the hall"
+  },
+  {
+   "x_px": [
+    554,
+    575
+   ],
+   "top_px": 149,
+   "bottom_px": 270,
+   "top": "ml1",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "ML1 south platform (beside the unused track) to the hall; foot hidden behind flight 13"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -22.3,
+   "weight": 1,
+   "source": "ASSUMED, not published: Albert's vertical scale taken as 2.08x his plan scale (as fitted at Cuatro Caminos and Príncipe Pío; used at Chamartín and Manuel Becerra), i.e. 14.5 px per real metre here. The platforms are drawn ~324 px below the street (rails and the lift chain agree within ~10 px). The drawing's own scale (7.6 px/m) would put them at -42.6 m and the hall at -27.5 m, implausibly deep for a 2007 cut-and-cover terminus whose Metro Ligero lies one level below the street. -22.3 m also sits in the UPM thesis's 18-25 m range for 1945-95 stations."
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "px": [
+    [
+     152,
+     97
+    ],
+    [
+     108,
+     172
+    ]
+   ],
+   "top": "street",
+   "bottom": "land",
+   "note": "dark underside flight from Arturo Soria"
+  },
+  {
+   "comp": 12,
+   "top": "land",
+   "bottom": "hall"
+  },
+  {
+   "comp": 17,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "ml1",
+   "bottom": "hall"
+  },
+  {
+   "comp": 13,
+   "top": "ml1",
+   "bottom": "hall"
+  }
+ ],
+ "exits": [],
+ "station_file_note": "CRTM's station data with its tracks replaced from OpenStreetMap, plus a stand-in for the ML1 rail (see that file's note).",
+ "fit_tracks_note": "'12' is the Metro Ligero 1 rail (dark blue), not line 12: see the station file's note.",
+ "depth_mode": "remap",
+ "depth_note": "No published depth found (web search; the CRTM PDFs and the UPM thesis only name the station). All real depths are scaled from the drawing by one assumed factor (see depth_anchors), so the levels keep the drawing's proportions: the street lift (street to hall), two hall-to-platform lifts and the ML1 lift agree with line 1's rails to ~10 px."
+}

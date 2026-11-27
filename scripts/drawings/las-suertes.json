@@ -1,0 +1,514 @@
+{
+ "station_file": "scripts/drawings/las-suertes.station.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/las_suertes.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "fit_tracks_note": "OSM's Línea 1 ways (in the station file): CRTM has only one short track piece here.",
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   505,
+   228,
+   545,
+   268
+  ],
+  [
+   22,
+   280,
+   42,
+   300
+  ],
+  [
+   640,
+   470,
+   660,
+   490
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Cañada del Santísimo",
+   "px": [
+    380,
+    36
+   ],
+   "note": "the Accés: top of flight 8"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "Ascensor",
+   "px": [
+    321,
+    42
+   ],
+   "note": "street lift, top of its shaft"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end east",
+   "crtm": [
+    25.84,
+    -33.52
+   ],
+   "px": [
+    150,
+    0
+   ],
+   "note": "not an entrance: a control point, the platforms' east (Valdecarros) end, drawn u 150: the point on OSM's track that a view pinned at yaw 175°, tilt 30° (Albert's usual) projects there, with both entrances exact"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  },
+  {
+   "name": "platform end west",
+   "crtm": [
+    -42.51,
+    -78.45
+   ],
+   "px": [
+    600,
+    0
+   ],
+   "note": "not an entrance: the platforms' west end, drawn u 600, from the same pinned view (82 m apart)"
+  }
+ ],
+ "entrances_note": "North points down. One Accés and a street lift side by side at the end of a long unpaid corridor; CRTM's and OSM's entrance points agree within 4 m.",
+ "street_px": {
+  "entrance": "Cañada del Santísimo",
+  "y_px": 36,
+  "note": "top of flight 8"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    314,
+    334
+   ],
+   "top_px": 40,
+   "bottom_px": 126,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift to the unpaid corridor"
+  },
+  {
+   "x_px": [
+    270,
+    286
+   ],
+   "top_px": 299,
+   "bottom_px": 390,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "lift from the paid hall's front edge to the near (Valdecarros) platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth found (see the authored file); depths are the drawing's.",
+ "floors": {},
+ "exits": [],
+ "fit_weight_note": "Both entrances are at one end and the track is straight, so the free fit was degenerate (11° tilt, platforms 290 m). Two platform-end controls come from a view pinned at yaw 175° and tilt 30° (both entrances exact there). Each point is listed 10 times so fit_view's robust loss doesn't drop them against the rails."
+}

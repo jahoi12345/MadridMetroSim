@@ -1,0 +1,138 @@
+{
+ "station": "la-rambla",
+ "drawing_config": "scripts/drawings/la-rambla.json",
+ "note": "Authored from Albert's 2D drawing 'La Rambla' (2026); no 3D model. Line 7 (MetroEste, 7b) with two side platforms; one vestibule over their east half: the unpaid hall (piece 0) with the Honduras stairs and the street lift at its east end, the paid hall (piece 1) past the barriers. One flight from the paid hall down to each platform (pieces 7 and 8), and a lift to each. Depths: no published figure; set from the drawing's lifts (see real_depths).",
+ "real_depths": {
+  "hall": {
+   "m": -5.4,
+   "source": "From the drawing, not published: the street lift (top to the hall) is drawn 78 px, 5.4 m at 14.4 depth px/m, the scale a free fit of the two platform flights at 30 degrees gives (2.31x the plan scale; Albert usually stretches ~2.08x)"
+  },
+  "plat": {
+   "m": -11.9,
+   "source": "From the drawing, not published: the front shaft from the paid hall to the south platform is drawn 93 px, 6.5 m below the hall at 14.4 px/m"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Vestibule (unpaid and paid)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "L7-N",
+   "name": "Line 7 platform (side, north; towards Hospital del Henares)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    3
+   ],
+   "note": "only its part west of the hall is drawn; the rest is hidden under the hall"
+  },
+  {
+   "id": "L7-S",
+   "name": "Line 7 platform (side, south; towards Estadio Metropolitano)",
+   "level": "plat",
+   "line": "7",
+   "pieces": [
+    5,
+    4,
+    2
+   ],
+   "join_gap_px": 60,
+   "note": "three visible parts (west of stair 8, beside the front shaft, under the hall's front edge), joined across the gaps where stair 8 and the shaft are drawn in front"
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "7",
+   "level": "plat",
+   "pieces": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 7,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 8,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L7-S"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     565,
+     195
+    ]
+   },
+   "to": {
+    "floor": "L7-S"
+   },
+   "note": "front shaft, paid hall to the south platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     509,
+     151
+    ]
+   },
+   "to": {
+    "floor": "L7-N"
+   },
+   "note": "back shaft at the paid hall's north edge, to the north platform (its foot is hidden)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Honduras",
+   "to": {
+    "floor": "hall",
+    "px": [
+     731,
+     190
+    ]
+   },
+   "note": "piece 6, from the unpaid hall's east end"
+  },
+  {
+   "name": "Ascensor",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     735,
+     166
+    ]
+   },
+   "note": "the street lift beside the Honduras stairs"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "madridsim-ios",
+  "private": true,
+  "version": "0.1.0",
+  "description": "iOS app shell (Capacitor) around the web app served by the Oracle server",
+  "scripts": {
+    "sync": "cap sync ios",
+    "sync:sim": "MADRIDSIM_APP_URL=http://localhost:8000 cap sync ios",
+    "open": "cap open ios",
+    "sync:dev": "MADRIDSIM_APP_URL=http://localhost:5173/static/ cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.5.3",
+    "@capacitor/geolocation": "8.2.3",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/ios": "8.5.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.3",
+    "typescript": "5.9.3"
+  }
+}

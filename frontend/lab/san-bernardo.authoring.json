@@ -1,0 +1,365 @@
+{
+ "station": "san-bernardo",
+ "drawing_config": "scripts/drawings/san-bernardo.json",
+ "note": "Authored from Albert's 2D drawing (San Bernardo 2020); no 3D model. No published depths: all from the drawing (rails and stair slopes; no lifts drawn). Line 4 (1944) is the shallower line, as Wikipedia ES says. Its two side platforms are reached from vestibules over the track at both ends: Carranza (east) with galleries over the east half of the platforms, and Alberto Aguilera (west). A corridor below the vestibules runs to line 2's two side platforms.",
+ "floors": [
+  {
+   "id": "vestE",
+   "name": "Carranza vestibule, east galleries and the bridge over line 4",
+   "level": "vestE",
+   "pieces": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "vestW",
+   "name": "Alberto Aguilera vestibule and its bridge over line 4",
+   "level": "vestW",
+   "pieces": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "corr",
+   "name": "Corridor to line 2",
+   "level": "corr",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L2-a",
+   "name": "Line 2 platform (side, far)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L2-b",
+   "name": "Line 2 platform (side, near)",
+   "level": "l2",
+   "line": "2",
+   "pieces": [
+    10
+   ]
+  },
+  {
+   "id": "L4-far",
+   "name": "Line 4 platform (side, far)",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "L4-near",
+   "name": "Line 4 platform (side, near)",
+   "level": "l4",
+   "line": "4",
+   "pieces": [
+    6
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 12,
+   "from": {
+    "floor": "vestE"
+   },
+   "to": {
+    "floor": "L4-far"
+   },
+   "note": "from the bridge's far end down to line 4's far platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 13,
+   "from": {
+    "floor": "vestE"
+   },
+   "to": {
+    "floor": "L4-near"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "vestE"
+   },
+   "to": {
+    "floor": "corr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "vestW"
+   },
+   "to": {
+    "floor": "corr"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "L2-a"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "corr"
+   },
+   "to": {
+    "floor": "L2-b"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vestW",
+    "px": [
+     820,
+     150
+    ]
+   },
+   "to": {
+    "floor": "L4-far",
+    "px": [
+     786,
+     176
+    ]
+   },
+   "width": 2,
+   "note": "thin flight from the west bridge arm to the far platform's west end (too small to be a piece)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vestW",
+    "px": [
+     785,
+     196
+    ]
+   },
+   "to": {
+    "floor": "L4-near",
+    "px": [
+     748,
+     222
+    ]
+   },
+   "width": 2,
+   "note": "thin flight from the west vestibule to the near platform's west end (too small to be a piece)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Carranza",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     312,
+     112
+    ]
+   }
+  },
+  {
+   "name": "Alberto Aguilera",
+   "to": {
+    "floor": "vestW",
+    "px": [
+     858,
+     262
+    ]
+   }
+  }
+ ],
+ "authored_path": "scripts/authored/san-bernardo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_bernardo.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Street",
+   "m": 0.0
+  },
+  {
+   "id": "vestE",
+   "name": "Carranza vestibule and east galleries (over line 4)",
+   "m": -3.38
+  },
+  {
+   "id": "vestW",
+   "name": "Alberto Aguilera vestibule (over line 4's west end)",
+   "m": -4.45
+  },
+  {
+   "id": "l4",
+   "name": "Line 4 platforms",
+   "m": -6.56
+  },
+  {
+   "id": "corr",
+   "name": "Corridor to line 2",
+   "m": -6.41
+  },
+  {
+   "id": "l2",
+   "name": "Line 2 platforms",
+   "m": -9.53
+  }
+ ],
+ "entrance_names": [
+  "Alberto Aguilera",
+  "Carranza"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (vestE -> L4-far) start",
+   0.6
+  ],
+  [
+   "link 0 end",
+   1.0
+  ],
+  [
+   "link 1 (vestE -> L4-near) start",
+   0.8
+  ],
+  [
+   "link 1 end",
+   0.4
+  ],
+  [
+   "link 2 (vestE -> corr) start",
+   1.4
+  ],
+  [
+   "link 2 end",
+   1.1
+  ],
+  [
+   "link 3 (vestW -> corr) start",
+   2.9
+  ],
+  [
+   "link 3 end",
+   0.7
+  ],
+  [
+   "link 4 (corr -> L2-a) start",
+   0.5
+  ],
+  [
+   "link 4 end",
+   0.8
+  ],
+  [
+   "link 5 (corr -> L2-b) start",
+   0.8
+  ],
+  [
+   "link 5 end",
+   0.8
+  ],
+  [
+   "link 6 (vestW -> L4-far) start",
+   0.1
+  ],
+  [
+   "link 6 end",
+   1.0
+  ],
+  [
+   "link 7 (vestW -> L4-near) start",
+   0.5
+  ],
+  [
+   "link 7 end",
+   0.2
+  ],
+  [
+   "entrance Carranza",
+   0.2
+  ],
+  [
+   "entrance Alberto Aguilera",
+   2.6
+  ]
+ ]
+}

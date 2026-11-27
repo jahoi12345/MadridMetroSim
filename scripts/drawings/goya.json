@@ -1,0 +1,262 @@
+{
+  "station_file": "frontend/lab/goya.json",
+  "drawing": "https://albertguillaumes.cat/estacions/img/madrid/goya.png",
+  "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+  "fit_tracks": [
+    "2",
+    "4"
+  ],
+  "track_colours": {
+    "2": [
+      252,
+      0,
+      0
+    ],
+    "4": [
+      168,
+      80,
+      24
+    ]
+  },
+  "blank": [
+    [
+      340,
+      188,
+      360,
+      208
+    ],
+    [
+      503,
+      193,
+      583,
+      233
+    ],
+    [
+      60,
+      267,
+      80,
+      287
+    ],
+    [
+      558,
+      500,
+      578,
+      520
+    ],
+    [
+      95,
+      723,
+      115,
+      743
+    ]
+  ],
+  "blank_note": "line badges (red 2, brown 4) in the title and beside the tunnel arrows",
+  "entrances_px": [
+    {
+      "name": "Conde de Peñalver, pares",
+      "px": [
+        248,
+        82
+      ]
+    },
+    {
+      "name": "Conde de Peñalver, impares",
+      "px": [
+        186,
+        132
+      ]
+    },
+    {
+      "name": "Felipe II, impares",
+      "px": [
+        637,
+        242
+      ]
+    },
+    {
+      "name": "Felipe II, pares",
+      "px": [
+        820,
+        262
+      ]
+    },
+    {
+      "name": "Ascensor ext nº4 a A2 L4",
+      "px": [
+        216,
+        281
+      ]
+    },
+    {
+      "name": "Ascensor ext nº2 a A1 L2",
+      "px": [
+        590,
+        350
+      ]
+    },
+    {
+      "name": "Ascensor exterior",
+      "px": [
+        344,
+        520
+      ]
+    },
+    {
+      "name": "General Díaz Porlier",
+      "px": [
+        173,
+        538
+      ]
+    }
+  ],
+  "entrances_note": "Matched by position. Conde de Peñalver's two stairs are the pair at the top left (piece 15, the more easterly, is 'pares'); Felipe II's are the pair at the right (piece 17 beside the lift is 'impares', piece 20 'pares'). The three light-blue shafts are the street lifts 4/5 (to Line 4), 2/3 (to Line 2) and the Díaz Porlier hall's 'Ascensor exterior'. The dark flight labelled Accés at the bottom left is General Díaz Porlier. 'Centro Comercial' (the drawing's 'Accés a grans magatzems', piece 14) is left out of the fit: CRTM puts it ~200 m east of where the drawing and its CRTM hall (Díaz Porlier) place it.",
+  "street_px": {
+    "entrance": "Ascensor ext nº4 a A2 L4",
+    "y_px": 281,
+    "note": "top of the Line 4 street lift shaft"
+  },
+  "levels": {
+    "street": {
+      "name": "Street"
+    },
+    "hall": {
+      "name": "Conde de Peñalver vestibule and hall over Line 2"
+    },
+    "l2": {
+      "name": "Line 2 platforms, transfer corridor and Felipe II vestibule",
+      "track": "2"
+    },
+    "dp": {
+      "name": "Díaz Porlier hall and the long passage to Line 2"
+    },
+    "l4": {
+      "name": "Line 4 platforms",
+      "track": "4"
+    }
+  },
+  "crtm_levels": {
+    "-1": "hall",
+    "-2": "l4"
+  },
+  "lifts": [
+    {
+      "x_px": [
+        206,
+        226
+      ],
+      "top_px": 281,
+      "bottom_px": 441,
+      "top": "street",
+      "bottom": "l4",
+      "weight": 1,
+      "note": "street lifts 4 and 5, to Line 4's platform 2 (piece 7)"
+    },
+    {
+      "x_px": [
+        583,
+        598
+      ],
+      "top_px": 350,
+      "bottom_px": 460,
+      "top": "street",
+      "bottom": "l2",
+      "weight": 1,
+      "note": "street lifts 2 and 3, to the corridor at Line 2's platform 1 end (foot hidden behind the floor)"
+    },
+    {
+      "x_px": [
+        337,
+        351
+      ],
+      "top_px": 520,
+      "bottom_px": 646,
+      "top": "street",
+      "bottom": "dp",
+      "weight": 1,
+      "note": "Ascensor exterior, to the Díaz Porlier hall (piece 11)"
+    }
+  ],
+  "depth_anchors": [],
+  "floors": {},
+  "stairs": [
+    {
+      "comp": 15,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 16,
+      "top": "street",
+      "bottom": "hall"
+    },
+    {
+      "comp": 21,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 19,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 18,
+      "top": "hall",
+      "bottom": "l2"
+    },
+    {
+      "comp": 24,
+      "top": "l2",
+      "bottom": "l4"
+    },
+    {
+      "comp": 25,
+      "top": "l2",
+      "bottom": "l4"
+    },
+    {
+      "px": [
+        [
+          637,
+          242
+        ],
+        [
+          633,
+          346
+        ]
+      ],
+      "top": "street",
+      "bottom": "l2",
+      "width": 3,
+      "note": "Felipe II impares: two flights (pieces 17, 22) with a landing"
+    },
+    {
+      "px": [
+        [
+          820,
+          262
+        ],
+        [
+          806,
+          358
+        ]
+      ],
+      "top": "street",
+      "bottom": "l2",
+      "width": 3,
+      "note": "Felipe II pares: two flights (pieces 20, 23) with a landing"
+    },
+    {
+      "comp": 26,
+      "top": "l2",
+      "bottom": "dp"
+    },
+    {
+      "comp": 27,
+      "top": "dp",
+      "bottom": "l4"
+    }
+  ],
+  "exits": [],
+  "depth_note": "No published depth found (CRTM PDFs, web search). All depths come from the drawing: three street-lift shafts, both lines' rails and stair slopes (hall -3.7, Line 2 -7.6, Díaz Porlier hall -10.9, Line 4 -15.6 m). Line 2 (1924) close to the UPM thesis's ~9 m average for 1919-44 stations. The Felipe II vestibule is put on Line 2's level: its corridor (piece 5) runs flat to Line 2's platform end, and its lift shaft is about as tall as Line 2 is deep."
+}

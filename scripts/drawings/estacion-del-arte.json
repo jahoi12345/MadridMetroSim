@@ -1,0 +1,143 @@
+{
+ "station_file": "frontend/lab/estacion-del-arte.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estacion_del_arte.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "1"
+ ],
+ "track_colours": {
+  "1": [
+   43,
+   182,
+   230
+  ]
+ },
+ "blank": [
+  [
+   695,
+   118,
+   735,
+   157
+  ],
+  [
+   143,
+   122,
+   160,
+   140
+  ],
+  [
+   863,
+   350,
+   880,
+   368
+  ]
+ ],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Atocha",
+   "px": [
+    59,
+    170
+   ],
+   "note": "west Accés: top of its flight"
+  },
+  {
+   "name": "Ministerio",
+   "px": [
+    1014,
+    308
+   ],
+   "note": "east Accés: top of flight 10"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    1.74,
+    -55.87
+   ],
+   "px": [
+    59,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m due north of CRTM's Atocha entrance, which the drawing's north arrow (straight up) puts directly above it (same u). The straight track alone left yaw and tilt free; with north up the rails fit at a 30 deg tilt, Albert's usual view"
+  }
+ ],
+ "entrances_note": "North points up. One Accés at each end; CRTM's and OSM's points agree within 6 m (OSM names the west one 'Plaza del Emperador Carlos V'). A yaw control from the north arrow fixes the view (below).",
+ "street_px": {
+  "entrance": "Ministerio",
+  "y_px": 308,
+  "note": "top of flight 10. The west Accés is drawn cut short: from its top the rails put the platforms above the street"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "wbridge": {
+   "name": "West bridge over the tracks"
+  },
+  "ebridge": {
+   "name": "East landing over the tracks"
+  },
+  "plat": {
+   "name": "Line 1 platforms, with the corridors and halls at their level",
+   "track": "1"
+  }
+ },
+ "crtm_levels": {
+  "-1": "plat",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "px": [
+    [
+     59,
+     170
+    ],
+    [
+     101,
+     185
+    ]
+   ],
+   "top": "street",
+   "bottom": "plat",
+   "note": "west Accés (too thin to be a piece)"
+  },
+  {
+   "comp": 10,
+   "top": "street",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "wbridge",
+   "bottom": "plat"
+  },
+  {
+   "comp": 8,
+   "top": "wbridge",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     802,
+     318
+    ],
+    [
+     764,
+     334
+    ]
+   ],
+   "top": "ebridge",
+   "bottom": "plat",
+   "note": "the flight up from the south platform's east end (too small to be a piece)"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/estacion-del-arte.json (real_depths): platforms 5 m below the street from the COAM Urbanismo no. 33 chart (bar labelled 'Atocha', this station's name until 2019); the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

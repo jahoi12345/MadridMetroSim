@@ -1,0 +1,141 @@
+{
+ "station_file": "frontend/lab/pavones.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pavones.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   145,
+   68,
+   153
+  ]
+ },
+ "blank": [
+  [
+   30,
+   160,
+   50,
+   180
+  ],
+  [
+   645,
+   162,
+   685,
+   200
+  ],
+  [
+   795,
+   403,
+   813,
+   421
+  ]
+ ],
+ "blank_note": "line 9 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Hacienda de Pavones, impares",
+   "px": [
+    300,
+    64
+   ],
+   "note": "north-west Accés: top of flight 10"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    14.13,
+    25.85
+   ],
+   "px": [
+    475.5,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the midpoint of the north platform's centre line (3.65 m north of CRTM's Sentido Puerta de Arganda point) along the direction the drawing shows as vertical, for a yaw of 350.2 deg. That yaw (tilt 41.8 deg) is solved from the drawn track direction (0.933, 0.359) and the vestibule's edges across it (0.655, -0.756), which meet the track at right angles."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    -46.63,
+    -33.45
+   ],
+   "px": [
+    194.0,
+    0
+   ],
+   "note": "not an entrance: the north platform's drawn west end, placed in plan on its centre line 57.5 m west of the midpoint, for a 115 m platform (Line 9: 6 cars of about 18 m)"
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    61.27,
+    6.32
+   ],
+   "px": [
+    757.0,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn east end, 57.5 m east of the midpoint"
+  }
+ ],
+ "entrances_note": "North points up. The Hacienda de Pavones Accés (flights 10 and 11) is in the fit; with the platform controls, CRTM's Terminal Autobuses point falls 2.6 m from the top of the thin Accés flight beside the gates, and its Ascensor point 4.9 m from the top of shaft 9 by the walkway over the tracks.",
+ "street_px": {
+  "entrance": "Hacienda de Pavones, impares",
+  "y_px": 64,
+  "note": "top of the north-west Accés flight (piece 10)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [],
+ "stairs": [
+  {
+   "px": [
+    [
+     300,
+     64
+    ],
+    [
+     357,
+     131
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall",
+   "note": "Accés flights 10 and 11 with the small landing between, as one"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 14,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "No published depth. From the drawing: the rails and the four flights agree (all at 29-30 deg) at 6.7 px per m, 1.19x the plan scale: vestibule -6.8 m, platforms -15.6 m. The lift shafts are left out of the depth fit: drawn, they are 89-104 px tall, which fits street to platform (shaft 1) but not vestibule to platform (shaft 9 would need the vestibule 4.5 m higher than the flights put it). All depths assumed from the drawing.",
+ "floors": {},
+ "exits": []
+}

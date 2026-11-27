@@ -1,0 +1,151 @@
+{
+ "station_file": "frontend/lab/montecarmelo.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/montecarmelo.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   315,
+   92,
+   352,
+   127
+  ],
+  [
+   688,
+   197,
+   706,
+   213
+  ],
+  [
+   28,
+   401,
+   46,
+   417
+  ]
+ ],
+ "blank_note": "line 10b badges (title and tunnel arrow labels)",
+ "entrances_px": [
+  {
+   "name": "yaw control",
+   "crtm": [
+    60.24,
+    -84.74
+   ],
+   "px": [
+    430,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform points' midpoint (drawn at u 430, the platforms' middle) in the direction the view draws straight down the page (yaw 67 deg): the hall's sides drawn square to the track (track 1 : -0.375, hall edge 1 : 1.09) give a 39.7 deg tilt and this yaw"
+  },
+  {
+   "name": "platform end E",
+   "crtm": [
+    59.5,
+    -42.1
+   ],
+   "px": [
+    668,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint along the track, for the 90 m platforms (Comunidad de Madrid 2007 brochure: 'sus andenes tienen una longitud de 90 metros')"
+  },
+  {
+   "name": "platform end W",
+   "crtm": [
+    -12.7,
+    -96.1
+   ],
+   "px": [
+    205,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  }
+ ],
+ "entrances_note": "The drawing's north arrow points down. A stair Accés and a street lift side by side come down to an unpaid hall beside the paid hall that bridges the tracks at the platforms' middle. CRTM's two entrance points (both at the address Monasterio de Silos 63) are 60-70 m from its platform points and hall, where the drawing has the Accés beside the hall, so the view is fitted to the platforms (two end controls for the published 90 m platforms) and a yaw control, not to the entrances.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   23.4,
+   -69.1
+  ],
+  "y_px": 135,
+  "note": "the street above CRTM's platform points' midpoint: the rails there are drawn at v 299, and with the published depth (18 m: rails 16.95 m down) and the lifts' scale (two equal 87 px shafts for 18 m, 9.67 px/m) the street is 164 px higher. CRTM's entrance points are addresses (see entrances_note), so they can't set the street"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Hall over the tracks",
+   "fixed_m": -9.0,
+   "note": "halfway down: the street lift and the hall-to-platform lift are drawn the same height (87 px)"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -18.0,
+   "note": "published: Comunidad de Madrid 2007 brochure, 'profundidad media de 18 metros'"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    488,
+    498
+   ],
+   "top_px": 166,
+   "bottom_px": 253,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    467,
+    477
+   ],
+   "top_px": 270,
+   "bottom_px": 357,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/montecarmelo.json: platforms 18 m (Comunidad de Madrid 2007 Metronorte brochure, 'profundidad media de 18 metros'); the drawing only places the pieces.",
+ "floors": {},
+ "exits": []
+}

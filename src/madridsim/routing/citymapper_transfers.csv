@@ -1,0 +1,11 @@
+observed_on,source,station_key,from_line,arrive_from,to_line,depart_to,trip_from,trip_to,citymapper_min,ours_s_current,ours_s_fitted,ours_basis,note
+2026-10-22,Citymapper app,NUEVOS MINISTERIOS,6,CUATRO CAMINOS,8,COLOMBIA,Cuatro Caminos,Aeropuerto T1-T2-T3,5,240,282,mean over platform pairs (3.9-4.1 min),
+2026-10-22,Citymapper app,NUEVOS MINISTERIOS,10,GREGORIO MARANON,8,COLOMBIA,Tribunal,Aeropuerto T4,1,78,78,mean over platform pairs (0.4-2.3 min),Lines 8 and 10 share platforms here
+2026-10-22,Citymapper app,CUATRO CAMINOS,1,ALVARADO,6,GUZMAN EL BUENO,Estrecho,Metropolitano,4,324,240,mean over platform pairs (5.0-5.5 min),
+2026-10-22,Citymapper app,AVENIDA DE AMERICA,4,PROSPERIDAD,9,NUNEZ DE BALBOA,Prosperidad,Ibiza,4,198,192,mean over platform pairs (2.8-3.8 min),
+2026-10-22,Citymapper app,PLAZA DE CASTILLA,1,VALDEACEDERAS,9,DUQUE DE PASTRANA,Valdeacederas,Herrera Oria,4,198,192,mean over platform pairs (3.0-3.7 min),
+2026-10-22,Citymapper app,ALONSO MARTINEZ,4,COLON,10,GREGORIO MARANON,Colón,Gregorio Marañón,3,198,204,platforms L4-b to L10-b,
+2026-10-22,Citymapper app,SOL,1,TIRSO DE MOLINA,3,LAVAPIES,Antón Martín,Palos de la Frontera,1,72,66,platforms L1-b to L3-a,Albert's model is the 2009-2021 layout of Sol
+2026-10-22,Citymapper app,COLOMBIA,9,CONCHA ESPINA,8,PINAR DEL REY,Concha Espina,Aeropuerto T4,1,36,30,platforms L9-a to L8-a,
+2026-10-22,Citymapper app,AVENIDA DE AMERICA,7,CARTAGENA,6,REPUBLICA ARGENTINA,Cartagena,República Argentina,2,90,78,platforms L7-c to L6-c,
+2026-10-22,Citymapper app,NUEVOS MINISTERIOS,8,COLOMBIA,6,CUATRO CAMINOS,Aeropuerto T1-T2-T3,Cuatro Caminos,5,234,282,platforms L8-a to L6-a,Reverse of the first row

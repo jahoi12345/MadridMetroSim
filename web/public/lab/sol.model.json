@@ -1,0 +1,32 @@
+{
+ "file": "models/sol.gltf",
+ "credit": "3D model by Albert Guillaumes Marcer, albertguillaumes.cat/estacions",
+ "scale": 1.0,
+ "rotation_deg": 359.05,
+ "offset": [
+  31.46,
+  -170.11
+ ],
+ "fit": {
+  "points": [
+   "L3 track",
+   "L1 track",
+   "L2 track"
+  ],
+  "residuals_m": [
+   4.5,
+   1.5,
+   0.8
+  ]
+ },
+ "street_y": 20.0,
+ "level_y": {
+  "0": -1.9999998807907104
+ },
+ "hide_nodes_prefix": "Text",
+ "track_lines": {
+  "2386b8": "1",
+  "faad00": "3",
+  "be0607": "2"
+ }
+}

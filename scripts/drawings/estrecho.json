@@ -1,0 +1,38 @@
+{
+ "station_file": "frontend/lab/estrecho.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/estrecho.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": ["1"],
+ "track_colours": {"1": [43, 182, 230]},
+ "blank": [[480, 183, 522, 222], [48, 483, 67, 502], [1043, 141, 1062, 160]],
+ "blank_note": "line 1 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {"name": "Fulgencio de Miguel", "px": [952, 33], "note": "north-east upper Accés: top of flight 12"},
+  {"name": "Manuel Luna", "px": [1012, 117], "note": "north-east lower Accés: top of flight 14"},
+  {"name": "Navarra", "px": [55, 401], "note": "south-west left Accés: top of the first flight"},
+  {"name": "Juan de Olías", "px": [166, 451], "note": "south-west lower Accés: top of its flight to piece 11"}
+ ],
+ "entrances_note": "North points up and right. Two Accés at each end; CRTM's and OSM's names agree within 8 m. Matched by position: at each end the Accés further east (down and right in the drawing) is Manuel Luna (north-east) and Juan de Olías (south-west).",
+ "street_px": {"entrance": "Fulgencio de Miguel", "y_px": 33, "note": "top of flight 12"},
+ "levels": {
+  "street": {"name": "Street"},
+  "hall": {"name": "Vestibules"},
+  "land": {"name": "Landings over the tracks on the way to the south-east platform"},
+  "plat": {"name": "Line 1 platforms", "track": "1"}
+ },
+ "crtm_levels": {"-1": "hall", "-2": "plat"},
+ "lifts": [],
+ "stairs": [
+  {"px": [[952, 33], [882, 108]], "top": "street", "bottom": "hall", "note": "flights 12 and 13 with the landing between, as one"},
+  {"px": [[55, 401], [113, 436]], "top": "street", "bottom": "hall", "note": "south-west left Accés, two short flights with a landing, as one"},
+  {"comp": 16, "top": "hall", "bottom": "plat"},
+  {"comp": 19, "top": "hall", "bottom": "plat"},
+  {"comp": 17, "top": "hall", "bottom": "land"},
+  {"comp": 18, "top": "land", "bottom": "plat"},
+  {"comp": 20, "top": "hall", "bottom": "land"}
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/estrecho.json (real_depths): platforms 6 m below the street from the COAM Urbanismo no. 33 chart; the drawing only places the pieces in plan.",
+ "floors": {},
+ "exits": []
+}

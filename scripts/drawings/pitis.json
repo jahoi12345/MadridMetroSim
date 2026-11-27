@@ -1,0 +1,214 @@
+{
+ "station_file": "scripts/drawings/pitis.station.json",
+ "station_file_note": "frontend/lab/pitis.json plus OSM's two Cercanías through tracks as line key '2' (see that file's note)",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/pitis.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7",
+  "2"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   102,
+   0
+  ],
+  "2": [
+   212,
+   0,
+   0
+  ]
+ },
+ "blank": [
+  [
+   1300,
+   752,
+   1345,
+   797
+  ],
+  [
+   816,
+   844,
+   840,
+   868
+  ],
+  [
+   1360,
+   752,
+   1405,
+   797
+  ],
+  [
+   20,
+   20,
+   46,
+   44
+  ],
+  [
+   1978,
+   714,
+   2003,
+   739
+  ]
+ ],
+ "blank_note": "line badges (orange 7) and the Cercanías logos (red) in the title and beside the tunnel arrows",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    1164,
+    572
+   ],
+   "note": "the tall shaft labelled Accés"
+  },
+  {
+   "name": "Camino de Peñagrande",
+   "px": [
+    1302,
+    611
+   ],
+   "note": "top of the thin street flight labelled Accés, on the east side of the street hall"
+  }
+ ],
+ "entrances_note": "North points right. The tall shaft labelled Accés is the street lift (CRTM 'Ascensor'), the thin flight labelled Accés the Camino de Peñagrande stairs. CRTM's 'RENFE' (level -1) is the hall's Cercanías side, modelled here, so it is not a street entrance.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 572,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "cerc": {
+   "name": "Cercanías platforms",
+   "track": "2"
+  },
+  "hall": {
+   "name": "Street hall and Cercanías underpass"
+  },
+  "mhall": {
+   "name": "Metro hall over Line 7's tracks"
+  },
+  "p7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "p7"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    1148,
+    1180
+   ],
+   "top_px": 572,
+   "bottom_px": 665,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    1305,
+    1330
+   ],
+   "top_px": 528,
+   "bottom_px": 597,
+   "top": "cerc",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "Vía 2 platform to the hall"
+  },
+  {
+   "x_px": [
+    1365,
+    1388
+   ],
+   "top_px": 470,
+   "bottom_px": 539,
+   "top": "cerc",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "island platform (Vías 1 y 3) to the underpass: foot hidden behind the Vía 2 platform"
+  },
+  {
+   "x_px": [
+    1048,
+    1072
+   ],
+   "top_px": 852,
+   "bottom_px": 925,
+   "top": "mhall",
+   "bottom": "p7",
+   "weight": 0.5,
+   "note": "Metro hall to the south-east (near) Line 7 platform; its top is where the shaft meets the hall, my reading"
+  },
+  {
+   "x_px": [
+    1115,
+    1140
+   ],
+   "top_px": 800,
+   "bottom_px": 870,
+   "top": "mhall",
+   "bottom": "p7",
+   "weight": 0,
+   "note": "Metro hall to the far Line 7 platform: foot hidden behind the hall"
+  }
+ ],
+ "depth_anchors": [
+  {
+   "level": "p7",
+   "m": -18.42,
+   "weight": 1,
+   "source": "ASSUMED, from the drawing alone: the depth the lifts and stair slopes give when the rails are left out of the fit (street lift to hall, Vía 2 lift, Metro hall to platform lift, the four flights). No published depth found."
+  }
+ ],
+ "floors": {},
+ "stairs": [
+  {
+   "px": [
+    [
+     1302,
+     611
+    ],
+    [
+     1235,
+     652
+    ]
+   ],
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 12,
+   "top": "hall",
+   "bottom": "mhall"
+  },
+  {
+   "comp": 13,
+   "top": "mhall",
+   "bottom": "p7"
+  },
+  {
+   "comp": 14,
+   "top": "mhall",
+   "bottom": "p7"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "assumed_depths": {
+  "cerc": -1.99,
+  "hall": -7.7,
+  "mhall": -12.38
+ },
+ "assumed_depths_note": "ASSUMED, from the drawing's lifts and stairs alone (rails left out): Cercanías platforms -2.0, street hall and underpass -7.7, Metro hall -12.4, Line 7 -18.4 m. The drawing cannot be one parallel view: with the rails in the fit (needed to put the platforms on CRTM's and OSM's tracks) the Cercanías come out 16 m below the street and Line 7 32 m, against the lifts' 2 and 18 m. So plan positions come from the rail-consistent fit (Cercanías level drawn at -16.2, Metro hall -25.8, Line 7 -32.5 drawn m) and real heights from the lifts.",
+ "depth_note": "No published depth found. OSM tags the Cercanías platforms level 0 and the Renfe underpass -1 (lifts 11819436198, 11819436201, 11819436205; steps 245315659, 310410262), consistent with the drawing's lifts. Albert draws the Cercanías about 22 m closer to the street hall than OSM's tracks are, and Line 7 about 38 m closer in plan: see assumed_depths_note.",
+ "view_note": "Fitted to CRTM's Line 7 track (extended over the platforms, see the station file) and OSM's Cercanías tracks; rails within 2.9 px, entrances within 0.2 m. The two lines are near parallel in plan but not in the drawing, so the Cercanías rails fit to about 5 px."
+}

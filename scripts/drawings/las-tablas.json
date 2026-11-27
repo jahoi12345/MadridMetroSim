@@ -1,0 +1,169 @@
+{
+ "station_file": "frontend/lab/las-tablas.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/las_tablas.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   0,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   664,
+   405,
+   745,
+   448
+  ],
+  [
+   566,
+   55,
+   585,
+   72
+  ],
+  [
+   1080,
+   375,
+   1098,
+   392
+  ],
+  [
+   40,
+   485,
+   62,
+   502
+  ],
+  [
+   140,
+   260,
+   460,
+   500
+  ],
+  [
+   790,
+   190,
+   1080,
+   380
+  ]
+ ],
+ "blank_note": "line 10 / ML1 badges; the Metro Ligero 1 stop and its track (drawn in Line 10's colour); and Line 10's rails along the platforms and towards Hospital Infanta Sofía, because CRTM's track pieces here run only from the platform points towards Tres Olivos. Only Line 10's rails towards Tres Olivos are fitted",
+ "entrances_px": [
+  {
+   "name": "platform end TO",
+   "crtm": [
+    -48.8,
+    -20.9
+   ],
+   "px": [
+    690,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Tres Olivos (u only), 45 m from CRTM's platform points' midpoint along the track, for the published 90 m platforms (Comunidad de Madrid 2007 brochure: 'sus andenes tienen una longitud de 90 metros')"
+  },
+  {
+   "name": "platform end HIS",
+   "crtm": [
+    9.0,
+    -89.9
+   ],
+   "px": [
+    1050,
+    0
+   ],
+   "note": "not an entrance: the platforms' drawn end towards Hospital Infanta Sofía (u only), 45 m the other way"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -59.84,
+    -57.56
+   ],
+   "px": [
+    870,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from CRTM's platform midpoint (drawn at u 870) in the direction the view draws straight down the page (yaw 273.1 deg). The rails fit equally at any tilt (1.3 px from 30 to 60 deg); the vestibule corridor and the platforms' ends drawn square to the track (track 1 : 0.675, edges 1 : -1.2) give a 64 deg tilt and this yaw"
+  }
+ ],
+ "entrances_note": "North points right. Line 10 only: the Metro Ligero stop beside the road is not modelled. From the street-level forecourt by the ML1 stop, a flight and a street lift come down to the vestibule, which runs east to a paid hall over the tracks at the platforms' Tres Olivos end; a flight and a lift down to each platform. CRTM's entrance points are addresses (both Palas de Rey 30) and are left out of the fit.",
+ "street_px": {
+  "entrance": "platform mid",
+  "crtm": [
+   -19.92,
+   -55.36
+  ],
+  "y_px": 132,
+  "note": "the street above CRTM's platform midpoint: rails drawn at v 252 there; published depth 18.6 m (rails 17.55 m down) at the lifts' scale (57 + 70 px for 18.6 m, 6.83 px/m) puts the street 120 px higher"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and hall over the tracks",
+   "fixed_m": -8.3,
+   "note": "the street lift (57 px) and the hall-to-platform lift (70 px) split the published 18.6 m 45:55"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10",
+   "fixed_m": -18.6,
+   "note": "published, Comunidad de Madrid 2007 brochure ('profundidad media de 18,6 metros')"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    495,
+    502
+   ],
+   "top_px": 145,
+   "bottom_px": 202,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift"
+  },
+  {
+   "x_px": [
+    758,
+    768
+   ],
+   "top_px": 164,
+   "bottom_px": 234,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "hall to the lower platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 19,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 18,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 20,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Platforms 18.6 m: Comunidad de Madrid, 'El Metro llega a Alcobendas y San Sebastián de los Reyes' (2007), Las Tablas page: 'La profundidad media de la estación es de 18,6 metros'.",
+ "floors": {},
+ "exits": []
+}

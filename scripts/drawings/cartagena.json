@@ -1,0 +1,147 @@
+{
+ "station_file": "frontend/lab/cartagena.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/cartagena.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "7"
+ ],
+ "track_colours": {
+  "7": [
+   255,
+   128,
+   45
+  ]
+ },
+ "blank": [
+  [
+   301,
+   335,
+   338,
+   372
+  ],
+  [
+   825,
+   411,
+   842,
+   428
+  ],
+  [
+   30,
+   667,
+   47,
+   684
+  ]
+ ],
+ "blank_note": "line 7 badges beside the tunnel arrows and under the title",
+ "entrances_px": [
+  {
+   "name": "Avda. de América, pares",
+   "px": [
+    830,
+    44
+   ]
+  },
+  {
+   "name": "Avda. de América, impares",
+   "px": [
+    945,
+    195
+   ]
+  },
+  {
+   "name": "control point: south platform middle",
+   "crtm": [
+    79.91,
+    -28.56
+   ],
+   "px": [
+    484,
+    528
+   ],
+   "note": "not an entrance: CRTM's point for the Pitis platform (its middle, as at Alonso Cano, where OSM maps the platforms) matched to the middle of the drawn south platform; only its horizontal position is used. With only two entrances the platforms otherwise came out 165 m long."
+  }
+ ],
+ "entrances_note": "North points down. The upper Accés stair (piece 9) is the southern one, Avda. de América pares; the right-hand one (piece 11) impares. No lifts are drawn (CRTM: not step-free).",
+ "street_px": {
+  "entrance": "Avda. de América, pares",
+  "y_px": 44,
+  "note": "top of the pares entrance stair (no street lift)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "land": {
+   "name": "Landing between the two long flights"
+  },
+  "bridge": {
+   "name": "Bridge over the tracks"
+  },
+  "l7": {
+   "name": "Line 7 platforms",
+   "track": "7"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "l7"
+ },
+ "lifts": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 10,
+   "top": "hall",
+   "bottom": "land"
+  },
+  {
+   "comp": 12,
+   "top": "land",
+   "bottom": "bridge"
+  },
+  {
+   "comp": 14,
+   "top": "bridge",
+   "bottom": "l7"
+  },
+  {
+   "comp": 16,
+   "top": "bridge",
+   "bottom": "l7"
+  },
+  {
+   "comp": 13,
+   "top": "bridge",
+   "bottom": "l7"
+  },
+  {
+   "comp": 15,
+   "top": "bridge",
+   "bottom": "l7"
+  }
+ ],
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "l7",
+   "m": -33.0,
+   "weight": 1,
+   "source": "ASSUMED, not published. Albert tags the station 'profunda'; the neighbouring Avenida de América's Line 7 platforms are at -39.5 m in Albert's 3D model, and Pueblo Nuevo's (same 1975 section) at -27.6 m from its drawing. Albert's usual 2.08x depth stretch gives -23 m here (Line 7 drawn ~174 px below the street at 7.45 px per real metre), but that rests on the fitted tilt (51 degrees, unusually steep for his views; the fit without the platform control point gave 30 degrees and -36.5 m). -33 m gives each of the three long flights below the vestibule a rise of about 9 m. The drawing's own stair-slope fit gives -26 m."
+  }
+ ],
+ "depth_note": "No published depth found and no lifts drawn. The drawing (the rails and stair slopes) places the pieces; real depths are remapped from one ASSUMED anchor (see depth_anchors)."
+}

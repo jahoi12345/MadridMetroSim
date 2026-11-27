@@ -1,0 +1,464 @@
+{
+ "station": "laguna",
+ "drawing_config": "scripts/drawings/laguna.json",
+ "note": "Authored from Albert's 2D drawing 'Laguna' (2020); no 3D model. Line 6 has three platforms (two side platforms and one between the tracks, from its years as a terminus), reached from a vestibule over their north end. A long hall at a single level joins the line 6 vestibule, the Calle Alhambra access (stairs and three street lifts) and the Cercanías C-5 vestibule, which bridges the C-5 tracks; the Cercanías are included as line C. Depths are the drawing's own (no published source).",
+ "floors": [
+  {
+   "id": "acc",
+   "name": "Alhambra access vestibule",
+   "level": "acc",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Long hall: Cercanías vestibule and bridge over the C-5 tracks, Metro corridor",
+   "level": "hall",
+   "pieces": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Landing between the corridor's two flights",
+   "level": "low",
+   "pieces": [
+    11
+   ]
+  },
+  {
+   "id": "vest",
+   "name": "Line 6 vestibule over the platforms' north end",
+   "level": "low",
+   "pieces": [
+    9,
+    6
+   ]
+  },
+  {
+   "id": "L6-E",
+   "name": "Line 6 east side platform (ANDEN 1)",
+   "level": "plat",
+   "line": "6",
+   "pieces": [
+    12
+   ]
+  },
+  {
+   "id": "L6-C",
+   "name": "Line 6 platform between the tracks (ANDEN CENTRAL)",
+   "level": "plat",
+   "line": "6",
+   "pieces": [
+    14
+   ]
+  },
+  {
+   "id": "L6-W",
+   "name": "Line 6 west side platform (ANDEN 2)",
+   "level": "plat",
+   "line": "6",
+   "pieces": [
+    15
+   ]
+  },
+  {
+   "id": "C-N",
+   "name": "Cercanías C-5 north platform",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    8,
+    7,
+    1
+   ],
+   "hull": true,
+   "hull_note": "straight platform hidden in places by the bridge, the gate box and the flights drawn in front: clipped to its straight strip (leaving out the small landings where the flights arrive, which would otherwise fill the hull out over the tracks) and filled out to its outline",
+   "clip_px": [
+    [
+     100,
+     473
+    ],
+    [
+     880,
+     148
+    ],
+    [
+     880,
+     170
+    ],
+    [
+     100,
+     495
+    ]
+   ]
+  },
+  {
+   "id": "C-S",
+   "name": "Cercanías C-5 south platform",
+   "level": "cplat",
+   "line": "C",
+   "pieces": [
+    13,
+    10,
+    5,
+    3
+   ],
+   "hull": true,
+   "hull_note": "straight platform hidden in places by the bridge, the gate box and the flights drawn in front: clipped to its straight strip (leaving out the small landings where the flights arrive, which would otherwise fill the hull out over the tracks) and filled out to its outline",
+   "clip_px": [
+    [
+     140,
+     509
+    ],
+    [
+     900,
+     193
+    ],
+    [
+     900,
+     215
+    ],
+    [
+     140,
+     531
+    ]
+   ]
+  },
+  {
+   "id": "C-N-wl",
+   "name": "Landing at the foot of the north platform's west flight",
+   "level": "cplat",
+   "pieces": [
+    8
+   ],
+   "clip_px": [
+    [
+     326,
+     334
+    ],
+    [
+     374,
+     334
+    ],
+    [
+     374,
+     372
+    ],
+    [
+     326,
+     372
+    ]
+   ]
+  },
+  {
+   "id": "C-S-wl",
+   "name": "Landing at the foot of the south platform's west flight",
+   "level": "cplat",
+   "pieces": [
+    13
+   ],
+   "clip_px": [
+    [
+     390,
+     412
+    ],
+    [
+     436,
+     412
+    ],
+    [
+     436,
+     450
+    ],
+    [
+     390,
+     450
+    ]
+   ]
+  },
+  {
+   "id": "C-S-el",
+   "name": "Landing at the foot of the south platform's east flight",
+   "level": "cplat",
+   "pieces": [
+    5
+   ],
+   "clip_px": [
+    [
+     665,
+     298
+    ],
+    [
+     712,
+     298
+    ],
+    [
+     712,
+     336
+    ],
+    [
+     665,
+     336
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "acc"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 22,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "land"
+   },
+   "note": "from the corridor's side spur"
+  },
+  {
+   "kind": "stairs",
+   "piece": 26,
+   "from": {
+    "floor": "land"
+   },
+   "to": {
+    "floor": "vest"
+   },
+   "note": "the drawing puts the landing and the vestibule at about the corridor's height, so this flight is nearly level"
+  },
+  {
+   "kind": "stairs",
+   "piece": 27,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "L6-W"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 25,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "L6-C"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 21,
+   "from": {
+    "floor": "vest"
+   },
+   "to": {
+    "floor": "L6-E"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1275,
+     410
+    ]
+   },
+   "to": {
+    "floor": "L6-W"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "vest",
+    "px": [
+     1415,
+     310
+    ]
+   },
+   "to": {
+    "floor": "L6-E"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "C-N-wl"
+   },
+   "note": "from the bridge's west end down to the north platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 24,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "C-S-wl"
+   },
+   "note": "from the bridge's south end, westwards down to the south platform"
+  },
+  {
+   "kind": "stairs",
+   "piece": 23,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "C-S-el"
+   },
+   "note": "from the bridge's south end, eastwards down to the south platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     523,
+     214
+    ]
+   },
+   "to": {
+    "floor": "C-N",
+    "px": [
+     625,
+     268
+    ]
+   },
+   "note": "piece 19: from the bridge's north-east corner eastwards down to the north platform; its foot is hidden behind the gate box, so it is taken to land on the platform straight on along the track (my reading)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "C-N-wl",
+    "px": [
+     350,
+     353
+    ]
+   },
+   "to": {
+    "floor": "C-N",
+    "px": [
+     345,
+     375
+    ]
+   },
+   "width": 4,
+   "note": "landing opens onto the platform (one drawn piece)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "C-S-wl",
+    "px": [
+     413,
+     432
+    ]
+   },
+   "to": {
+    "floor": "C-S",
+    "px": [
+     405,
+     410
+    ]
+   },
+   "width": 4,
+   "note": "landing opens onto the platform (one drawn piece)"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "C-S-el",
+    "px": [
+     688,
+     318
+    ]
+   },
+   "to": {
+    "floor": "C-S",
+    "px": [
+     690,
+     292
+    ]
+   },
+   "width": 4,
+   "note": "landing opens onto the platform (one drawn piece)"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Alhambra, pares",
+   "to": {
+    "floor": "acc",
+    "px": [
+     1172,
+     128
+    ]
+   },
+   "note": "long stair (piece 16)"
+  },
+  {
+   "name": "Alhambra, impares",
+   "to": {
+    "floor": "acc",
+    "px": [
+     1305,
+     130
+    ]
+   },
+   "note": "short stair (piece 17)"
+  },
+  {
+   "name": "Ascensor nº1",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1080,
+     278
+    ]
+   }
+  },
+  {
+   "name": "Ascensor nº2",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1090,
+     285
+    ]
+   }
+  },
+  {
+   "name": "Ascensor nº3",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     1100,
+     292
+    ]
+   }
+  }
+ ]
+}

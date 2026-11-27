@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 578" role="img" aria-label="Metro de Madrid">
+  <path d="M480 0 960 289 480 578 0 289Z" fill="#E8112D"/>
+  <path d="M480 115 768 289 480 463 192 289Z" fill="#FFFFFF"/>
+  <rect x="252" y="198" width="456" height="180" fill="#0039A6"/>
+  <text x="480" y="290" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF"
+    font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="140" letter-spacing="-2">Metro</text>
+</svg>

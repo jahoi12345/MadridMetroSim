@@ -1,0 +1,236 @@
+{
+ "station_file": "frontend/lab/begona.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/begona.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "10"
+ ],
+ "track_colours": {
+  "10": [
+   1,
+   83,
+   150
+  ]
+ },
+ "blank": [
+  [
+   1114,
+   266,
+   1144,
+   297
+  ],
+  [
+   1605,
+   199,
+   1621,
+   215
+  ],
+  [
+   771,
+   497,
+   786,
+   512
+  ]
+ ],
+ "blank_note": "line 10 badges (title and tunnel arrows)",
+ "entrances_px": [
+  {
+   "name": "Cdad. Sanitaria La Paz",
+   "px": [
+    68,
+    455
+   ],
+   "note": "far south end: the short flight at the end of the long passage (pieces 7, 8) to the hospital"
+  },
+  {
+   "name": "San Modesto",
+   "px": [
+    2108,
+    66
+   ],
+   "note": "north end: top of flight 11 above vestibule 0"
+  },
+  {
+   "name": "lift control",
+   "crtm": [
+    -17.0,
+    -76.59999999999997
+   ],
+   "px": [
+    2075,
+    0
+   ],
+   "note": "not a CRTM entrance: OSM's street lift (node 13297212165, levels 0;-1), the drawn north-east 'Accés' shaft (u only). CRTM lists it only as a level-0 hall, 'Begoña-Ascensor', 45 m away"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    -110.62,
+    -86.37
+   ],
+   "px": [
+    2108,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from San Modesto in the direction the view draws straight down the page (yaw 275 deg; north points right). Without it the fit settles on the mirror view (yaw 82 deg) that fits the straight rails as well but puts the entrances 300 m off"
+  }
+ ],
+ "entrances_note": "North points right (the drawing's arrow). Two CRTM entrances: San Modesto (north vestibule) and Cdad. Sanitaria La Paz, at the end of a long passage south to the hospital. The drawing also has two street lifts (north-east, by the landing; a double lift at the south vestibule, mid-passage); CRTM has no access rows for them, so they are modelled as lifts to the halls but not linked as entrances. CRTM's and OSM's points agree within 7 m (La Paz) and 9 m (San Modesto). The station file's origin was moved to the platforms' midpoint (scratchpad tool reorigin.py): CRTM's first station point is at the La Paz end, 250 m away, and the fit only uses track within 220 m of the origin.",
+ "street_px": {
+  "entrance": "lift control",
+  "crtm": [
+   -17.0,
+   -76.59999999999997
+  ],
+  "y_px": 247,
+  "note": "top of the north-east street lift's shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall_n": {
+   "name": "North vestibule (San Modesto)"
+  },
+  "land": {
+   "name": "Halls and landing over the tracks (lift level)"
+  },
+  "corr7": {
+   "name": "Upper passage to La Paz"
+  },
+  "corr8": {
+   "name": "Passage to La Paz"
+  },
+  "plat": {
+   "name": "Line 10 platforms",
+   "track": "10"
+  }
+ },
+ "crtm_levels": {
+  "-1": "land",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    2070,
+    2081
+   ],
+   "top_px": 247,
+   "bottom_px": 372,
+   "top": "street",
+   "bottom": "land",
+   "weight": 1,
+   "note": "north-east street lift"
+  },
+  {
+   "x_px": [
+    925,
+    950
+   ],
+   "top_px": 448,
+   "bottom_px": 567,
+   "top": "street",
+   "bottom": "land",
+   "weight": 1,
+   "note": "the south vestibule's double street lift"
+  },
+  {
+   "x_px": [
+    1855,
+    1865
+   ],
+   "top_px": 306,
+   "bottom_px": 373,
+   "top": "land",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "landing to the west platform"
+  },
+  {
+   "x_px": [
+    1890,
+    1899
+   ],
+   "top_px": 345,
+   "bottom_px": 412,
+   "top": "land",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "landing to the east platform"
+  },
+  {
+   "x_px": [
+    1318,
+    1327
+   ],
+   "top_px": 647,
+   "bottom_px": 713,
+   "top": "land",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "south hall to the east platform"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 11,
+   "top": "street",
+   "bottom": "hall_n"
+  },
+  {
+   "comp": 14,
+   "top": "hall_n",
+   "bottom": "land"
+  },
+  {
+   "comp": 13,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 15,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 17,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "comp": 19,
+   "top": "land",
+   "bottom": "plat"
+  },
+  {
+   "px": [
+    [
+     68,
+     452
+    ],
+    [
+     112,
+     460
+    ]
+   ],
+   "top": "street",
+   "bottom": "corr7",
+   "note": "the La Paz Accés: the short flights either side of floor 6"
+  },
+  {
+   "comp": 16,
+   "top": "corr7",
+   "bottom": "corr8"
+  },
+  {
+   "comp": 18,
+   "top": "corr8",
+   "bottom": "land"
+  }
+ ],
+ "depth_anchors": [],
+ "depth_note": "Real depths in scripts/authored/begona.json (real_depths): platforms 20 m below the street from the COAM Urbanismo no. 33 Line 10 chart; the drawing only places the pieces.",
+ "floors": {},
+ "exits": []
+}

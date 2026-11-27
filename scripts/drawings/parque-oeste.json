@@ -1,0 +1,181 @@
+{
+ "station_file": "frontend/lab/parque-oeste.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_oeste.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   345,
+   88,
+   380,
+   123
+  ],
+  [
+   46,
+   367,
+   64,
+   385
+  ],
+  [
+   796,
+   112,
+   814,
+   130
+  ],
+  [
+   240,
+   255,
+   280,
+   300
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    175,
+    114
+   ],
+   "note": "the street lift labelled Accés"
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    0.17,
+    24.36
+   ],
+   "px": [
+    175,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 11 deg, measured from the square top face of the front lift shaft (edges 16x-7 and 9x12 px: yaw 10.7-12.0, tilt 46-50 deg, side ratio 0.84-0.87 predicted vs 0.86 drawn). Free, the fit gives 13.9 deg and draws the platforms 14.5 m apart."
+  },
+  {
+   "name": "platform end 1",
+   "crtm": [
+    8.94,
+    15.75
+   ],
+   "px": [
+    213,
+    369
+   ],
+   "note": "not an entrance: the south platform's drawn west end, placed in plan on the platform's centre line (3.65 m south of CRTM's ANDEN 1 point) where the drawing puts it relative to the Ascensor, for a 115 m platform (MetroSur platforms are 115 m, Comunidad de Madrid). With the east end it sets the plan scale."
+  },
+  {
+   "name": "platform end 2",
+   "crtm": [
+    119.18,
+    -16.99
+   ],
+   "px": [
+    769,
+    157
+   ],
+   "note": "not an entrance: the south platform's drawn east end, 115 m on along CRTM's track"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 114,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    167,
+    184
+   ],
+   "top_px": 114,
+   "bottom_px": 204,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 1,
+   "note": "street lift (Ascensor)"
+  },
+  {
+   "x_px": [
+    306,
+    330
+   ],
+   "top_px": 271,
+   "bottom_px": 361,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: hall to the south platform"
+  },
+  {
+   "x_px": [
+    250,
+    274
+   ],
+   "top_px": 206,
+   "bottom_px": 244,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft: hall to the north platform; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "hall"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_mode": "remap",
+ "depth_anchors": [
+  {
+   "level": "hall",
+   "m": -9.3,
+   "weight": 1,
+   "source": "From the drawing, not published: its street lift and front platform lift (90 px each) and the stair slopes alone give 9.68 depth px per m (1.77x the plan scale), so the hall -9.3 m and the platforms -18.6 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the drawing's depth scale falls to 4.4 px/m, because Albert draws the hall and platforms further apart across the tracks than CRTM's (and OSM's) tracks allow."
+  },
+  {
+   "level": "plat",
+   "m": -18.6,
+   "weight": 1,
+   "source": "From the drawing, not published: its street lift and front platform lift (90 px each) and the stair slopes alone give 9.68 depth px per m (1.77x the plan scale), so the hall -9.3 m and the platforms -18.6 m. Used only as real depths: with the rails in the fit, as here for placing things in plan, the drawing's depth scale falls to 4.4 px/m, because Albert draws the hall and platforms further apart across the tracks than CRTM's (and OSM's) tracks allow."
+  }
+ ]
+}

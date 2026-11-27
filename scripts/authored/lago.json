@@ -1,0 +1,122 @@
+{
+ "station": "lago",
+ "drawing_config": "scripts/drawings/lago.json",
+ "note": "Authored from Albert's 2D drawing 'Lago' (2024; no 3D model). North points up. The line runs east-west through the Casa de Campo in a cutting; two side platforms. One entrance (El Lago) at street level into a hall that bridges the tracks at the platforms' east end: past the gates a flight down to each platform (the north one behind the hall) and a lift to each.",
+ "real_depths": {
+  "plat": {
+   "m": -6.5,
+   "source": "No published depth: the COAM Urbanismo no. 33 Line 10 chart has no bar for Lago (nor Batán, Empalme, or Aluche, which is on a viaduct); CRTM puts the hall at level 0 and the platforms at -1, by lift. The drawing disagrees with itself: its lift shafts give -15.1 m, its flights' slopes -4.2 m. Set at -6.5 m: the hall (-0.5 m) bridges the electrified tracks, which needs about 7 m from rail to hall floor (wide-profile train and catenary plus the slab), and the flights then rise at about 35 degrees. Low confidence."
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall over the tracks (El Lago)",
+   "level": "hall",
+   "pieces": [
+    0,
+    1
+   ],
+   "note_join": "1 is the unpaid hall at the street, 0 the paid hall over the tracks past the gates"
+  },
+  {
+   "id": "L10-TRES-OLIVOS",
+   "name": "Line 10 platform, Sentido Tres Olivos (side, north)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L10-PUERTA-DEL-SUR",
+   "name": "Line 10 platform, Sentido Puerta del Sur (side, south)",
+   "level": "plat",
+   "line": "10",
+   "pieces": [
+    3
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "10",
+   "level": "plat",
+   "pieces": [
+    2,
+    3
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall",
+    "px": [
+     780,
+     128
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS",
+    "px": [
+     752,
+     192
+    ]
+   },
+   "note": "the flight down behind the hall to the north platform's east end (mostly hidden; its foot behind the lift shaft)"
+  },
+  {
+   "kind": "stairs",
+   "piece": 4,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     741,
+     140
+    ]
+   },
+   "to": {
+    "floor": "L10-TRES-OLIVOS"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     773,
+     179
+    ]
+   },
+   "to": {
+    "floor": "L10-PUERTA-DEL-SUR"
+   }
+  }
+ ],
+ "entrances": [
+  {
+   "name": "El Lago",
+   "to": {
+    "floor": "hall",
+    "px": [
+     868,
+     135
+    ]
+   },
+   "note": "at street level (CRTM level 0, step-free)"
+  }
+ ]
+}

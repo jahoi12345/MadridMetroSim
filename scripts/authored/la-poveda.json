@@ -1,0 +1,152 @@
+{
+ "station": "la-poveda",
+ "drawing_config": "scripts/drawings/la-poveda.json",
+ "note": "Authored from Albert's 2D drawing 'La Poveda' (2024; no 3D model). North points up-left. Line 9's TFM section (9B); the same layout as Rivas Vaciamadrid. Two side platforms on a viaduct, 6.6 m above a hall at street level under it, on the south side. From the hall a flight and a lift go up to the near (south) platform; a passage under the viaduct leads to the north side, where a flight runs up along the far platform and a lift rises to it. The underpass is hidden in the drawing (only its mouth beside the front lift shows) and drawn as a rectangle from the far flight's foot and the far shaft. The view's yaw and scale are pinned by control points (115 m platforms centred on CRTM's points); the drawn hall then lands 2-10 m from CRTM's and OSM's hall and station points.",
+ "real_depths": {
+  "hall": {
+   "m": -0.5,
+   "source": "street level (CRTM: vestibule NIVEL 0, step-free entrance); -0.5 m so it is not counted as street (only the listed entrance is), as at El Bercial"
+  },
+  "plat": {
+   "m": 6.1,
+   "source": "from the drawing, 6.6 m above the hall (rails, front lift and the near flight agree)"
+  }
+ },
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Hall at street level under the viaduct (unpaid Accés and paid side, split by the gates)",
+   "level": "hall",
+   "pieces": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "underpass",
+   "name": "Passage under the viaduct to the north side",
+   "level": "hall",
+   "px": [
+    [
+     210.1,
+     356.2
+    ],
+    [
+     337.7,
+     310.8
+    ],
+    [
+     435.2,
+     406.4
+    ],
+    [
+     307.7,
+     451.8
+    ]
+   ],
+   "note": "hidden in the drawing: a rectangle of ground under the viaduct (along the track 22-48 m west of CRTM's points, from 16 m north of the tracks' middle to 17 m south), joining the hall (around and behind the front lift's shaft) to the far flight's foot and the far shaft. OSM maps a short footway tunnel at the hall."
+  },
+  {
+   "id": "L9-PUERTA",
+   "name": "Line 9 platform, Sentido Puerta de Arganda (side, south, near)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    1
+   ]
+  },
+  {
+   "id": "L9-ARGANDA",
+   "name": "Line 9 platform, Sentido Arganda del Rey (side, north, far)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    0
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    0,
+    1
+   ],
+   "sides": [],
+   "note": "rails only: the two tracks are drawn as two lines about 4 m apart, too close for platform_sets to split, so the platforms are the drawn pieces as floors"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 6,
+   "from": {
+    "floor": "L9-PUERTA"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "L9-ARGANDA",
+    "px": [
+     398,
+     242
+    ]
+   },
+   "to": {
+    "floor": "underpass",
+    "px": [
+     326.5,
+     330.1
+    ]
+   },
+   "note": "the far flight: its top is drawn (piece 5, at the far platform's bulge), its lower part shows between the rails; the foot is placed one flight's run (12 m, as the near flight) down along the track, under the viaduct"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L9-PUERTA",
+    "px": [
+     322,
+     368
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   },
+   "note": "front shaft, from the ground under the viaduct (the hall's part behind the shaft, hidden by it) up to the near platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "L9-ARGANDA",
+    "px": [
+     255,
+     317
+    ]
+   },
+   "to": {
+    "floor": "underpass"
+   },
+   "note": "back shaft, standing on the far platform (its head drawn above it, its lower part hidden by the viaduct), down to the passage under the viaduct"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Ctra. Campo Real",
+   "to": {
+    "floor": "hall",
+    "px": [
+     383,
+     462
+    ]
+   },
+   "note": "the Accés, level from the street; CRTM's point is about 6 m from it"
+  }
+ ]
+}

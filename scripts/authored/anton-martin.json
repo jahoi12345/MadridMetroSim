@@ -1,0 +1,39 @@
+{
+ "station": "anton-martin",
+ "drawing_config": "scripts/drawings/anton-martin.json",
+ "note": "Authored from Albert's 2D drawing 'Antón Martín' (2024; no 3D model). North points up. Two side platforms under Atocha street. West vestibule (Antón Martín): the Magdalena Accés along a long corridor and down a short flight, and the Amor de Dios Accés (two flights); past the gates a flight down to the north platform and a flight down to a landing over the tracks with a second flight down to the south platform. East vestibule (Atocha), over the tracks, with the two Atocha Accés (each two flights) and a flight up from each platform's east end. No lifts.",
+ "real_depths": {
+  "corr": {"m": -2.72, "source": "Drawing fit -4.25 m scaled by 0.641, the factor that puts the platforms at the published depth (below)."},
+  "hall": {"m": -5.2, "source": "Set so flight 13 still goes down to the landing (below); the drawing fit (-10.34 m) scaled by 0.641 would give -6.62 m, below where the landing over the tracks can be."},
+  "land": {"m": -6.8, "source": "Kept 3.2 m above the platforms so a Line 1 train and the slab clear this landing over the tracks; the drawing fit (-12.42 m) scaled by 0.641 would give -7.96 m, 2 m above the platforms."},
+  "plat": {"m": -10.0, "source": "Line 1 platforms 10 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -15.61 m"},
+  "ehall": {"m": -6.28, "source": "Drawing fit -9.81 m scaled by 0.641; 3.7 m above the platforms for the vestibule over the tracks."}
+ },
+ "floors": [
+  {"id": "corr", "name": "Magdalena corridor", "level": "corr", "pieces": [0]},
+  {"id": "hall", "name": "West vestibule (Antón Martín)", "level": "hall", "pieces": [1, 2, 3],
+   "note_join": "1 is the unpaid hall, 3 the paid hall past the gates, 2 the head of flight 12"},
+  {"id": "land", "name": "Landing over the tracks", "level": "land", "pieces": [5]},
+  {"id": "ehall", "name": "East vestibule (Atocha), over the tracks", "level": "ehall", "pieces": [7, 8],
+   "note_join": "7 is the paid hall at the head of the two flights from the platforms, 8 the unpaid hall past the gates"},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, north)", "level": "plat", "line": "1", "pieces": [4]},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, south)", "level": "plat", "line": "1", "pieces": [6]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [4, 6], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 11, "from": {"floor": "corr"}, "to": {"floor": "hall"}},
+  {"kind": "stairs", "piece": 12, "from": {"floor": "hall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 13, "from": {"floor": "hall"}, "to": {"floor": "land"}},
+  {"kind": "stairs", "piece": 14, "from": {"floor": "land"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "piece": 15, "from": {"floor": "ehall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "from": {"floor": "ehall", "px": [827, 403]}, "to": {"floor": "L1-PINAR", "px": [776, 435]}, "note": "the flight up from the south platform's east end (cut by the watermark, not a piece)"}
+ ],
+ "entrances": [
+  {"name": "Magdalena", "crtm": [-0.9, 0.7], "to": {"floor": "corr", "px": [101, 101]}, "note": "flight 9; its foot on corridor 0. Top at OSM's Magdalena node, 17 m east of CRTM's point (see the drawing config)"},
+  {"name": "Amor de Dios", "to": {"floor": "hall", "px": [300, 147]}, "note": "flight 10, a landing and a short flight; the foot on hall 1"},
+  {"name": "Atocha, impares", "to": {"floor": "ehall", "px": [935, 393]}, "note": "two flights with a landing; the foot on hall 8"},
+  {"name": "Atocha, pares", "to": {"floor": "ehall", "px": [930, 448]}, "note": "two flights with a landing; the foot on hall 8"}
+ ]
+}

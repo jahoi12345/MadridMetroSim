@@ -1,0 +1,312 @@
+{
+ "station": "oporto",
+ "drawing_config": "scripts/drawings/oporto.json",
+ "note": "Authored from Albert's 2D drawing (Oporto 2020; no 3D model). No published depths: all from the drawing (rails and stair slopes; no lift shafts drawn and CRTM lists no lifts). Line 6's hall (piece 11) is drawn joined to the central platform's east end, so it is on the platforms' level. The long pink flight (pieces 18-20) runs from the hall's north-east corner over the tracks' east ends to the south platform's end loop, and its first stretch meets the north platform's loop: both are modelled as level links from the hall (the climb over the tracks is not drawn, so these underestimate by roughly 10-15 s). Line 5's two side platforms are joined at their west end by a bridge (piece 4) over the tracks.",
+ "floors": [
+  {
+   "id": "vestE",
+   "name": "General Ricardos vestibule",
+   "level": "vestE",
+   "pieces": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "vestW",
+   "name": "Valle de Oro vestibule",
+   "level": "vestW",
+   "pieces": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "c5",
+   "name": "Corridor to Line 5's south platform",
+   "level": "l5",
+   "pieces": [
+    6
+   ]
+  },
+  {
+   "id": "br5",
+   "name": "Bridge over Line 5 (west end)",
+   "level": "br5",
+   "pieces": [
+    4
+   ]
+  },
+  {
+   "id": "hall6",
+   "name": "Line 6 hall (east end of the platforms)",
+   "level": "l6",
+   "pieces": [
+    11
+   ]
+  },
+  {
+   "id": "L5-N",
+   "name": "Line 5 platform (side, north)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    2
+   ]
+  },
+  {
+   "id": "L5-S",
+   "name": "Line 5 platform (side, south)",
+   "level": "l5",
+   "line": "5",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L6-N",
+   "name": "Line 6 platform (side, north)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    8
+   ]
+  },
+  {
+   "id": "L6-C",
+   "name": "Line 6 platform (between the tracks)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L6-S",
+   "name": "Line 6 platform (side, south)",
+   "level": "l6",
+   "line": "6",
+   "pieces": [
+    10
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "5",
+   "level": "l5",
+   "pieces": [
+    2,
+    3
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors"
+  },
+  {
+   "line": "6",
+   "level": "l6",
+   "pieces": [
+    8,
+    9,
+    10
+   ],
+   "max_width": 5,
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors, so the side platforms' end loops (where the flights from the Line 6 hall land) are included"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 14,
+   "from": {
+    "floor": "vestE"
+   },
+   "to": {
+    "floor": "L5-N"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "vestE"
+   },
+   "to": {
+    "floor": "L5-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "vestW",
+    "px": [
+     1100,
+     346
+    ]
+   },
+   "to": {
+    "floor": "c5",
+    "px": [
+     1100,
+     334
+    ]
+   },
+   "note": "short flight from the paid side of the Valle de Oro vestibule up to the Line 5 corridor (too small to be a piece); the yellow blocks beside it are ticket barriers"
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "c5",
+    "px": [
+     1205,
+     300
+    ]
+   },
+   "to": {
+    "floor": "L5-S",
+    "px": [
+     1222,
+     305
+    ]
+   },
+   "width": 4
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "br5"
+   },
+   "to": {
+    "floor": "c5"
+   }
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "br5",
+    "px": [
+     1172,
+     240
+    ]
+   },
+   "to": {
+    "floor": "L5-N",
+    "px": [
+     1212,
+     274
+    ]
+   },
+   "width": 2.5
+  },
+  {
+   "kind": "stairs",
+   "piece": 17,
+   "from": {
+    "floor": "vestW"
+   },
+   "to": {
+    "floor": "hall6"
+   }
+  },
+  {
+   "kind": "passage",
+   "from": {
+    "floor": "hall6",
+    "px": [
+     835,
+     540
+    ]
+   },
+   "to": {
+    "floor": "L6-C",
+    "px": [
+     808,
+     536
+    ]
+   },
+   "width": 4,
+   "note": "assumed: the central platform runs on into the hall (drawn touching; the long flight is drawn over the join)"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall6",
+    "px": [
+     942,
+     460
+    ]
+   },
+   "to": {
+    "floor": "L6-N",
+    "px": [
+     866,
+     500
+    ]
+   },
+   "note": "uncertain: first stretch of the long flight (piece 18) from the hall's north-east corner to the north platform's end loop, modelled level"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "hall6",
+    "px": [
+     942,
+     460
+    ]
+   },
+   "to": {
+    "floor": "L6-S",
+    "px": [
+     743,
+     578
+    ]
+   },
+   "note": "uncertain: the long flight (pieces 18-20) over the tracks' east ends to the south platform's end loop, modelled level"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "General Ricardos, pares",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     1880,
+     112
+    ]
+   }
+  },
+  {
+   "name": "General Ricardos, impares",
+   "to": {
+    "floor": "vestE",
+    "px": [
+     1898,
+     145
+    ]
+   }
+  },
+  {
+   "name": "Oca",
+   "to": {
+    "floor": "vestW",
+    "px": [
+     870,
+     300
+    ]
+   }
+  },
+  {
+   "name": "Valle de Oro",
+   "to": {
+    "floor": "vestW",
+    "px": [
+     985,
+     417
+    ]
+   }
+  }
+ ]
+}

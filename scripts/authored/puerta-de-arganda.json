@@ -1,0 +1,345 @@
+{
+ "station": "puerta-de-arganda",
+ "drawing_config": "scripts/drawings/puerta-de-arganda.json",
+ "note": "Authored from Albert's 2D drawing 'Puerta de Arganda / Vicálvaro' (2021; no 3D model). North points left. Where Line 9 from Paco de Lucía (CRTM section 9A) meets the separate section to Arganda del Rey (9B, short trains), with a cross-platform change, and the Renfe Cercanías station Vicálvaro (C-2, C-7) at grade above. Metro: two tracks, a side platform and a central platform (Albert tags it asymmetric, cross-platform). The north-east track, between the side platform and the central platform, ends under the mezzanine: it is Line 9's terminus track (side platform and the central platform's north-east face). The south-west track runs on to Arganda del Rey (Albert marks it 9b): 9B uses the central platform's south-west face. The central platform is modelled as two floors, one per face, side by side (nothing between them), so the change is across the platform. From the street: the access concourse from the bus terminal (the drawn Accés), two flights down to the vestibule; the Metro gates lead to the mezzanine over the platforms' south-east end, with a flight and a lift down to the side platform and a flight, a short flight and a lift to the central platform. The Renfe gates lead to the underpass below the Cercanías tracks, with a flight and a lift up to each of the two Cercanías platforms in service. Left out: the side Cercanías platform at the out-of-service track (and its flight), the short flight 17 by the Metro gates, and CRTM's 'Correspondencia RENFE' access (the Renfe link is modelled inside the station). Depth validation 2026-11 follow-up: the drawing's depths (Line 9 -20.9 m) are overridden in real_depths: Line 9 -11 m (COAM 1998 chart; 5 m cover under the Cercanías at this station, Comunidad de Madrid), vestibule -6 m, access concourse -1.6 m.",
+ "floors": [
+  {
+   "id": "acc",
+   "name": "Access concourse from the bus terminal",
+   "level": "acc",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Vestibule, Metro mezzanine and Renfe underpass",
+   "level": "hall",
+   "pieces": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "join_gap_px": 45,
+   "note_join": "piece 6 is the unpaid vestibule; the Metro gates join it to the mezzanine (piece 7), the Renfe gates to the Renfe side (piece 5, the curved passage and the underpass, piece 4)"
+  },
+  {
+   "id": "underpass-hidden",
+   "name": "Renfe underpass under the tracks (hidden)",
+   "level": "hall",
+   "px": [
+    [
+     1048,
+     587
+    ],
+    [
+     984,
+     551
+    ],
+    [
+     1091,
+     510
+    ],
+    [
+     1167,
+     553
+    ],
+    [
+     1080,
+     602
+    ]
+   ],
+   "note": "hidden by the Cercanías platforms drawn in front: the underpass carried on from piece 4 under the tracks to the foot of the south-east Cercanías platform's flight and lift; outlined by hand, overlapping piece 4"
+  },
+  {
+   "id": "L9-S",
+   "name": "Line 9 platform, side (north-east; Line 9 terminus track, from and to Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    9
+   ]
+  },
+  {
+   "id": "L9-C",
+   "name": "Line 9 platform, central, north-east face (Line 9 terminus track, from and to Paco de Lucía)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    8
+   ],
+   "clip_px": [
+    [
+     247,
+     1143
+    ],
+    [
+     837,
+     779
+    ],
+    [
+     522,
+     268
+    ],
+    [
+     -68,
+     632
+    ]
+   ],
+   "note_clip": "the central platform's half towards the north-east track; the split is the drawn platform's centre line"
+  },
+  {
+   "id": "L9B-C",
+   "name": "Line 9 platform, central, south-west face (9B, from and to Arganda del Rey)",
+   "level": "plat",
+   "line": "9",
+   "pieces": [
+    8
+   ],
+   "clip_px": [
+    [
+     247,
+     1143
+    ],
+    [
+     837,
+     779
+    ],
+    [
+     1152,
+     1290
+    ],
+    [
+     562,
+     1654
+    ]
+   ],
+   "note_clip": "the central platform's half towards the south-west track (9B)"
+  },
+  {
+   "id": "C-NW",
+   "name": "Cercanías platform (north-west, in service)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    0
+   ]
+  },
+  {
+   "id": "C-SE",
+   "name": "Cercanías platform (south-east, in service)",
+   "level": "cerc",
+   "line": "C",
+   "pieces": [
+    2
+   ]
+  }
+ ],
+ "platform_sets": [
+  {
+   "line": "9",
+   "level": "plat",
+   "pieces": [
+    8,
+    9
+   ],
+   "sides": [],
+   "note": "rails only: the platforms are the drawn pieces as floors (the central one split by face)"
+  }
+ ],
+ "links": [
+  {
+   "kind": "stairs",
+   "piece": 15,
+   "from": {
+    "floor": "acc"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 16,
+   "from": {
+    "floor": "acc"
+   },
+   "to": {
+    "floor": "hall"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 18,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-S"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 20,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-C"
+   }
+  },
+  {
+   "kind": "stairs",
+   "piece": 19,
+   "from": {
+    "floor": "hall"
+   },
+   "to": {
+    "floor": "L9-C"
+   }
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     525,
+     800
+    ]
+   },
+   "to": {
+    "floor": "L9-S"
+   },
+   "note": "shaft through the mezzanine down to the side platform"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     644,
+     830
+    ]
+   },
+   "to": {
+    "floor": "L9-C"
+   },
+   "note": "shaft through the mezzanine down to the central platform"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-NW",
+    "px": [
+     930,
+     449
+    ]
+   },
+   "to": {
+    "floor": "underpass-hidden",
+    "px": [
+     1068,
+     592
+    ]
+   },
+   "note": "the flight up through the opening in the north-west Cercanías platform (piece 11 is its top), from the underpass; its foot hidden, placed 21.6 m along the platform at a standard slope"
+  },
+  {
+   "kind": "stairs",
+   "from": {
+    "floor": "C-SE",
+    "px": [
+     994,
+     408
+    ]
+   },
+   "to": {
+    "floor": "underpass-hidden",
+    "px": [
+     1132,
+     551
+    ]
+   },
+   "note": "the flight up through the opening in the south-east Cercanías platform (pieces 10 and 12), from the hidden part of the underpass; its foot placed 21.6 m along the platform at a standard slope"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-NW",
+    "px": [
+     1037,
+     490
+    ]
+   },
+   "to": {
+    "floor": "hall"
+   },
+   "note": "lift from the north-west Cercanías platform down to the underpass"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "C-SE",
+    "px": [
+     1071,
+     440
+    ]
+   },
+   "to": {
+    "floor": "underpass-hidden"
+   },
+   "note": "lift from the south-east Cercanías platform down to the underpass"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Terminal de Autobuses",
+   "to": {
+    "floor": "acc",
+    "px": [
+     728,
+     523
+    ]
+   },
+   "note": "the drawn Accés, the access concourse's open north end (towards the bus terminal)"
+  },
+  {
+   "name": "Terminal Autobús - RENFE",
+   "to": {
+    "floor": "acc",
+    "px": [
+     728,
+     523
+    ]
+   },
+   "note": "CRTM's second access point, 5 m from the first; the drawing shows one Accés"
+  },
+  {
+   "name": "Ascensor no acceso independiente",
+   "kind": "lift",
+   "to": {
+    "floor": "hall",
+    "px": [
+     925,
+     637
+    ]
+   },
+   "note": "lift (CRTM: not an independent access), shaft 42, beside the vestibule flights; its foot in the vestibule"
+  }
+ ],
+ "real_depths": {
+  "acc": {
+   "m": -1.64,
+   "source": "Depth validation 2026-11 follow-up: -3.13 m rescaled to -1.64 m (factor 0.525; the vestibule and mezzanine over the tracks kept 5 m above the platforms). Line 9 platforms 11 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) (row labelled 'Vicálvaro Renfe', the planning name, mapped by order), and Comunidad de Madrid, 'Prolongación a Vicálvaro de la Línea 9. Tramo: Pavones-Puerta de Arganda' (comunidad.madrid/node/73071): the line passes under the Cercanías 'en la Estación de Puerta de Arganda' 'con una cobertura de tan sólo 5 metros', the stations were placed 'lo más cerca posible de la superficie', and at Puerta de Arganda 'se percibe la continuidad espacial entre los andenes y el vestíbulo'. 5 m of cover under the at-grade railway puts the platforms at about 10-12 m, matching the chart; the drawing's 20.9 m came from its stair slopes alone. Before: from the drawing config (scripts/drawings/puerta-de-arganda.json)"
+  },
+  "hall": {
+   "m": -6.0,
+   "source": "Depth validation 2026-11 follow-up: -11.48 m rescaled to -6.00 m (factor 0.525; the vestibule and mezzanine over the tracks kept 5 m above the platforms). Line 9 platforms 11 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) (row labelled 'Vicálvaro Renfe', the planning name, mapped by order), and Comunidad de Madrid, 'Prolongación a Vicálvaro de la Línea 9. Tramo: Pavones-Puerta de Arganda' (comunidad.madrid/node/73071): the line passes under the Cercanías 'en la Estación de Puerta de Arganda' 'con una cobertura de tan sólo 5 metros', the stations were placed 'lo más cerca posible de la superficie', and at Puerta de Arganda 'se percibe la continuidad espacial entre los andenes y el vestíbulo'. 5 m of cover under the at-grade railway puts the platforms at about 10-12 m, matching the chart; the drawing's 20.9 m came from its stair slopes alone. Before: from the drawing config (scripts/drawings/puerta-de-arganda.json)"
+  },
+  "plat": {
+   "m": -11.0,
+   "source": "Depth validation 2026-11 follow-up: -20.94 m rescaled to -11.00 m (factor 0.525; the vestibule and mezzanine over the tracks kept 5 m above the platforms). Line 9 platforms 11 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel entre calle y andenes' (read off the bars by two readers, about ±1 m) (row labelled 'Vicálvaro Renfe', the planning name, mapped by order), and Comunidad de Madrid, 'Prolongación a Vicálvaro de la Línea 9. Tramo: Pavones-Puerta de Arganda' (comunidad.madrid/node/73071): the line passes under the Cercanías 'en la Estación de Puerta de Arganda' 'con una cobertura de tan sólo 5 metros', the stations were placed 'lo más cerca posible de la superficie', and at Puerta de Arganda 'se percibe la continuidad espacial entre los andenes y el vestíbulo'. 5 m of cover under the at-grade railway puts the platforms at about 10-12 m, matching the chart; the drawing's 20.9 m came from its stair slopes alone. Before: from the drawing config (scripts/drawings/puerta-de-arganda.json)"
+  }
+ }
+}

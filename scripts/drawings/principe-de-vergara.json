@@ -1,0 +1,668 @@
+{
+ "station_file": "frontend/lab/principe-de-vergara.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/principe_de_vergara.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "2",
+  "9"
+ ],
+ "track_colours": {
+  "9": [
+   128,
+   0,
+   128
+  ]
+ },
+ "blank": [
+  [
+   430,
+   216,
+   514,
+   261
+  ],
+  [
+   838,
+   72,
+   862,
+   96
+  ],
+  [
+   1298,
+   224,
+   1322,
+   248
+  ],
+  [
+   735,
+   367,
+   759,
+   392
+  ],
+  [
+   43,
+   605,
+   67,
+   629
+  ]
+ ],
+ "blank_note": "line badges (red 2, purple 9) in the title and beside the tunnel arrows, which share the rail colours",
+ "entrances_px": [
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ]
+  },
+  {
+   "name": "Príncipe de Vergara - Ascensor 1",
+   "px": [
+    791,
+    207
+   ]
+  },
+  {
+   "name": "Príncipe de Vergara - Ascensor 2",
+   "px": [
+    838,
+    192
+   ]
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    1266,
+    230
+   ],
+   "crtm": [
+    -79.9,
+    66.7
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): south-west ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    990,
+    140
+   ],
+   "crtm": [
+    -1.75,
+    22.25
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): north-east ends of OSM's two L2 platform ways (avg) vs the drawn platforms' ends"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    345,
+    500
+   ],
+   "crtm": [
+    -9.5,
+    -141.0
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): middle of CRTM's two L9 platform points vs the middle of the drawn L9 platforms"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    815,
+    200
+   ],
+   "crtm": [
+    -24.5,
+    -41.3
+   ],
+   "note": "CONTROL POINT (horizontal position only, not an entrance): midpoint of the two street lifts, CRTM vs drawn"
+  },
+  {
+   "name": "Alcalá",
+   "px": [
+    727,
+    65
+   ],
+   "note": "CONTROL POINT: repeats the Alcalá entrance to weight it like the others"
+  }
+ ],
+ "entrances_note": "North is down-left. The upper-left Accés (stair piece 15) at the L2 vestibule's north-east end is Alcalá; the two Accés lift shafts are the street lifts, the left (more northerly) one Ascensor 1, the right one Ascensor 2, by CRTM position (4.8 m apart).",
+ "street_px": {
+  "entrance": "Príncipe de Vergara - Ascensor 1",
+  "y_px": 207,
+  "note": "top of street lift 1's shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "v2": {
+   "name": "Line 2 vestibule (Alcalá)"
+  },
+  "l2": {
+   "name": "Line 2 platforms",
+   "track": "2"
+  },
+  "mid": {
+   "name": "Landing between the street lifts"
+  },
+  "corr": {
+   "name": "Lift vestibule and corridor between lines 2 and 9"
+  },
+  "l9": {
+   "name": "Line 9 platforms",
+   "track": "9"
+  }
+ },
+ "crtm_levels": {
+  "-1": "v2",
+  "-2": "l2"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    783,
+    800
+   ],
+   "top_px": 207,
+   "bottom_px": 349,
+   "top": "street",
+   "bottom": "corr",
+   "weight": 1,
+   "note": "street lift 1 (Ascensor 1) to the lift vestibule"
+  },
+  {
+   "x_px": [
+    829,
+    848
+   ],
+   "top_px": 192,
+   "bottom_px": 334,
+   "top": "street",
+   "bottom": "corr",
+   "weight": 1,
+   "note": "street lift 2 (Ascensor 2) to the lift vestibule"
+  },
+  {
+   "x_px": [
+    1022,
+    1038
+   ],
+   "top_px": 166,
+   "bottom_px": 258,
+   "top": "l2",
+   "bottom": "corr",
+   "weight": 0,
+   "note": "line 2 near platform lift; shaft drawn above the platform, so unweighted"
+  },
+  {
+   "x_px": [
+    1047,
+    1062
+   ],
+   "top_px": 120,
+   "bottom_px": 205,
+   "top": "l2",
+   "bottom": "corr",
+   "weight": 0,
+   "note": "line 2 far platform lift; shaft drawn above the platform, so unweighted"
+  },
+  {
+   "x_px": [
+    590,
+    605
+   ],
+   "top_px": 333,
+   "bottom_px": 420,
+   "top": "corr",
+   "bottom": "l9",
+   "weight": 0,
+   "note": "line 9 far platform lift (foot hidden)"
+  },
+  {
+   "x_px": [
+    558,
+    573
+   ],
+   "top_px": 385,
+   "bottom_px": 482,
+   "top": "corr",
+   "bottom": "l9",
+   "weight": 0,
+   "note": "line 9 near platform lift"
+  }
+ ],
+ "depth_anchors": [],
+ "floors": {},
+ "stairs": [
+  {
+   "comp": 15,
+   "top": "street",
+   "bottom": "v2"
+  },
+  {
+   "comp": 16,
+   "top": "v2",
+   "bottom": "l2"
+  },
+  {
+   "comp": 17,
+   "top": "v2",
+   "bottom": "l2"
+  },
+  {
+   "comp": 18,
+   "top": "v2",
+   "bottom": "mid"
+  },
+  {
+   "comp": 19,
+   "top": "mid",
+   "bottom": "corr"
+  },
+  {
+   "comp": 20,
+   "top": "corr",
+   "bottom": "l9"
+  },
+  {
+   "comp": 21,
+   "top": "corr",
+   "bottom": "l9"
+  }
+ ],
+ "exits": [],
+ "depth_note": "No published depth found: the local CRTM/thesis PDFs don't mention the station; Comunidad de Madrid's 2020-21 releases on its 6 new lifts give no depths. Depths come from the drawing: the two street lift shafts (weighted), both lines' rails and stair slopes. Line 2 platforms -5.7 m (shallow for a 1924 station; the UPM era average is about -9 m, but not absurd, so not overridden), line 9 -20.6 m (inside the 18-25 m range for 1945-95 stations). The unweighted line 2 lift shafts agree (drawn 8.7-9.4 m vs fitted 8.8 m).",
+ "control_note": "The drawing's rails alone left the scale free (it fitted ~7-8 px/m, making line 9's 115 m platforms ~65 m long), so entrances_px also carries CONTROL POINTS (horizontal pixel only), each repeated 8 times to outweigh the rails: OSM's line 2 platform ends, CRTM's line 9 platform middle, the street lifts' midpoint and Alcalá. The drawing is not uniform: the street lifts are drawn ~15 m too close to line 2 and line 2's platforms ~70 m long against OSM's 90 m."
+}

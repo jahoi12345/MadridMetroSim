@@ -1,0 +1,183 @@
+{
+ "station_file": "frontend/lab/el-carrascal.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/el_carrascal.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   380,
+   192,
+   420,
+   232
+  ],
+  [
+   18,
+   543,
+   38,
+   564
+  ],
+  [
+   1059,
+   177,
+   1080,
+   197
+  ],
+  [
+   630,
+   258,
+   672,
+   304
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    721,
+    159.5
+   ],
+   "note": "the street lift labelled Accés (shaft centre)"
+  },
+  {
+   "name": "Avda. Rey Juan Carlos I, impares",
+   "px": [
+    765,
+    47
+   ],
+   "note": "street end of the north flight (piece 6)"
+  },
+  {
+   "name": "Avda. Rey Juan Carlos I, pares",
+   "px": [
+    974,
+    196
+   ],
+   "note": "street end of the east flight (piece 7)"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    -48.94,
+    106.22
+   ],
+   "px": [
+    721.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m south of the Ascensor along the direction the drawing shows as vertical (yaw 13.5 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    -2.26,
+    -88.26
+   ],
+   "px": [
+    721.0,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m north of the Ascensor along the direction the drawing shows as vertical (yaw 13.5 deg), at the Ascensor's horizontal pixel. The pair pins the view's yaw"
+  }
+ ],
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 159.5,
+  "note": "front corner of the street lift's top face"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    711,
+    731
+   ],
+   "top_px": 159.5,
+   "bottom_px": 240.5,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corner of its top face to its foot on the unpaid hall, 81 px. Unweighted: it is tied to CRTM's lift position across the track, which the drawn rails need not agree with; the hall is placed against the platforms by the front shaft"
+  },
+  {
+   "x_px": [
+    643,
+    663
+   ],
+   "top_px": 314.5,
+   "bottom_px": 400.5,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south platform, front corner of its top face to its foot, 86 px"
+  },
+  {
+   "x_px": [
+    587,
+    607
+   ],
+   "top_px": 250,
+   "bottom_px": 270,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 7,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 8,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 9,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -13.6,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/el-carrascal.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

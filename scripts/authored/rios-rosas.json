@@ -1,0 +1,32 @@
+{
+ "station": "rios-rosas",
+ "drawing_config": "scripts/drawings/rios-rosas.json",
+ "note": "Authored from Albert's 2D drawing 'Ríos Rosas' (2024; no 3D model). North points up and left. Two side platforms along Santa Engracia. North-west vestibule (Ríos Rosas) with two Accés, gates, then a flight down to each platform (the west one from a landing over the tracks). South-east vestibule (Bretón de los Herreros) with one Accés (two short flights) and gates, below platform level: a flight comes down from the east platform's end to a passage (piece 5) under the tracks, and the west platform's end turns into a corridor (drawn flat, part of the platform piece) that meets the passage at the gates; that last step down is modelled as a short flight. No lifts.",
+ "real_depths": {
+  "hall": {"m": -3.8, "source": "Kept 3.2 m above the platforms so a Line 1 train (about 3.6 m over the rail) and the slab clear the landing over the tracks (piece 2); the drawing fit (-5.52 m) scaled by the platforms' factor 0.783 would give -4.32 m."},
+  "plat": {"m": -7.0, "source": "Line 1 platforms 7 m below the street: COAM Urbanismo no. 33 (c.1998) pp. 48-55, I. de Matías, chart 'Desnivel calle-andenes en estaciones de la Línea 1 (hasta 1994)' (read off the bars, about ±1 m; bars fall on whole metres). Drawing alone: -8.94 m"},
+  "se": {"m": -9.2, "source": "Drawing fit -11.74 m (2.8 m below the platforms) scaled by 0.783. Doubtful: a passage under the tracks would need its floor about 4.5 m below the platforms, and the south-east Accés is drawn about 3 m lower than the north-west ones (Santa Engracia falls to the south), which one street level per station can't show."}
+ },
+ "floors": [
+  {"id": "hall", "name": "North-west vestibule (Ríos Rosas)", "level": "hall", "pieces": [0, 1, 2],
+   "note_join": "0 is the unpaid hall with the two Accés, 1 the paid hall past the gates, 2 the landing over the tracks at the top of flight 10"},
+  {"id": "se", "name": "South-east vestibule (Bretón de los Herreros) and the passage under the tracks", "level": "se", "pieces": [5, 6],
+   "note_join": "6 is the unpaid hall with the Accés, 5 the paid passage at the foot of flight 11; the gates between"},
+  {"id": "L1-VALDECARROS", "name": "Line 1 platform, Sentido Valdecarros (side, east)", "level": "plat", "line": "1", "pieces": [3]},
+  {"id": "L1-PINAR", "name": "Line 1 platform, Sentido Pinar de Chamartín (side, west), with its south-east corridor to the gates", "level": "plat", "line": "1", "pieces": [4]}
+ ],
+ "platform_sets": [
+  {"line": "1", "level": "plat", "pieces": [3, 4], "sides": [], "note": "rails only: the platforms are the drawn pieces as floors"}
+ ],
+ "links": [
+  {"kind": "stairs", "piece": 9, "from": {"floor": "hall"}, "to": {"floor": "L1-VALDECARROS"}},
+  {"kind": "stairs", "piece": 10, "from": {"floor": "hall"}, "to": {"floor": "L1-PINAR"}},
+  {"kind": "stairs", "from": {"floor": "L1-VALDECARROS", "px": [776, 426]}, "to": {"floor": "se", "px": [818, 477]}, "note": "flight 11; its foot is hidden behind the rails, so it is placed by hand on passage 5"},
+  {"kind": "stairs", "from": {"floor": "L1-PINAR", "px": [770, 494]}, "to": {"floor": "se", "px": [806, 506]}, "note": "assumed: the west platform's corridor is drawn flat up to the gates beside passage 5, which the drawing puts 2.8 m lower; modelled as a short flight"}
+ ],
+ "entrances": [
+  {"name": "Ríos Rosas, impares", "to": {"floor": "hall", "px": [311, 114]}, "note": "flight 7; its foot"},
+  {"name": "Ríos Rosas, pares", "to": {"floor": "hall", "px": [356, 157]}, "note": "flight 8; its foot"},
+  {"name": "Sta. Engracia - Pza. Descubridor Diego de Ordás", "to": {"floor": "se", "px": [873, 551]}, "note": "south-east Accés, flight 12, a landing and a second short flight; the foot of the second"}
+ ]
+}

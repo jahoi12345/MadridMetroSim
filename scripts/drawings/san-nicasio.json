@@ -1,0 +1,189 @@
+{
+ "station_file": "frontend/lab/san-nicasio.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/san_nicasio.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   580,
+   165,
+   618,
+   203
+  ],
+  [
+   57,
+   211,
+   75,
+   229
+  ],
+  [
+   859,
+   469,
+   877,
+   487
+  ],
+  [
+   292,
+   205,
+   335,
+   245
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "hall control",
+   "crtm": [
+    -22.63,
+    -7.93
+   ],
+   "px": [
+    322,
+    0
+   ],
+   "note": "not an entrance: CRTM's vestibule point, at the drawn vestibule's middle (pieces 0 and 1). The drawn street flights are cut short (their tops span 12 m against CRTM's 60 m), so no street access can place the drawing"
+  },
+  {
+   "name": "north platform, west end",
+   "crtm": [
+    -29.8,
+    -24.1
+   ],
+   "px": [
+    258.8,
+    0
+   ],
+   "note": "not an entrance: the north-east platform's drawn north-west end (hidden under the vestibule), on its centre line 3.65 m north-east of CRTM's ANDEN 2 track, placed for a 115 m platform (MetroSur platforms are 115 m) with the vestibule control above. As drawn, the platforms run south-east from the vestibule; CRTM's (and OSM's) platform points are 116 m north-west of the platform centre this gives"
+  },
+  {
+   "name": "north platform, east end",
+   "crtm": [
+    50.93,
+    57.78
+   ],
+   "px": [
+    821.8,
+    0
+   ],
+   "note": "not an entrance: the same platform's drawn south-east end, 115 m on along CRTM's track"
+  },
+  {
+   "name": "yaw control a",
+   "crtm": [
+    -48.85,
+    88.57
+   ],
+   "px": [
+    322,
+    0
+   ],
+   "note": "not an entrance: a plan point 100 m from the vestibule control along the direction the drawing shows as vertical (yaw 15.2 deg, solved from the rails against the platforms' south-east end edges, tilt 41.2 deg; the drawing's north arrow agrees). The pair pins the yaw"
+  },
+  {
+   "name": "yaw control b",
+   "crtm": [
+    3.59,
+    -104.43
+   ],
+   "px": [
+    322,
+    0
+   ],
+   "note": "the other yaw control"
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés is the street lift (CRTM Ascensor); the long flight from the unpaid hall's north end (piece 5) is La Encina, the short flight off its south-west corner (drawn nearly level, not extracted as a piece) Avda. del Mar Mediterráneo. Control points pin the view (see their notes); only horizontal positions feed the fit.",
+ "street_px": {
+  "crtm": [
+   -18.85,
+   -18.62
+  ],
+  "y_px": 184.4,
+  "note": "front corner of the street lift's top face; the lift's plan position is not used for placement (only the street height reference)"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    211,
+    231
+   ],
+   "top_px": 184.4,
+   "bottom_px": 269.9,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor): front corner of its top face to its foot on the unpaid hall, 85.5 px. Unweighted: tied to a street reference only"
+  },
+  {
+   "x_px": [
+    305,
+    325
+   ],
+   "top_px": 259.4,
+   "bottom_px": 325.6,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: paid hall to the south-west platform, front corner of its top face to its foot, 66 px (shorter than the street lift's 85.5 px)"
+  },
+  {
+   "x_px": [
+    357,
+    377
+   ],
+   "top_px": 199.75,
+   "bottom_px": 220,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the paid hall's north edge, to the north-east platform; only its head above the hall is drawn"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 6,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 7,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": [],
+ "depth_anchors": [
+  {
+   "level": "plat",
+   "m": -12.1,
+   "weight": 1,
+   "source": "same as real_depths in scripts/authored/san-nicasio.json (from the drawing, not published); here it only fixes the depth scale, which does not affect placement"
+  }
+ ]
+}

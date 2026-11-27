@@ -1,0 +1,357 @@
+{
+ "station": "aeropuerto-t4",
+ "drawing_config": "scripts/drawings/aeropuerto-t4.json",
+ "note": "Authored from Albert's 2D drawing 'Aeropuerto T4' (2020); no 3D model. Under Barajas Terminal 4: one station hall on the terminal floor (CRTM level 0, treated as street level), with two landings reaching out over the tracks. The south landing serves the Line 8 island platform (two escalators, two lifts); the north landing serves the Cercanías island platform (C-1/C-10, included as line C; three escalators, two lifts). Line 8's island is given as two platforms on the same piece, one per CRTM direction, as at Príncipe Pío. Metro and Cercanías connect only through the hall. Depths from the drawing alone (no published source): the hall is placed 0.45 m below the street reference, and the platforms come out about 9.2 m below the hall.",
+ "floors": [
+  {
+   "id": "hall",
+   "name": "Station hall (terminal floor) and the two landings",
+   "level": "hall",
+   "pieces": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "L8-a",
+   "name": "Line 8 island platform (sentido Aeropuerto T4, arrivals)",
+   "level": "plat8",
+   "line": "8",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "L8-b",
+   "name": "Line 8 island platform (sentido Nuevos Ministerios)",
+   "level": "plat8",
+   "line": "8",
+   "pieces": [
+    3
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Cercanías island platform (C-1, C-10)",
+   "level": "platc",
+   "line": "C",
+   "pieces": [
+    4
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     252,
+     173
+    ]
+   },
+   "to": {
+    "floor": "L8-a",
+    "px": [
+     300,
+     256
+    ]
+   },
+   "note": "south landing, front escalator (pieces 6 and 10)"
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     272,
+     161
+    ]
+   },
+   "to": {
+    "floor": "L8-b",
+    "px": [
+     322,
+     244
+    ]
+   },
+   "note": "south landing, back escalator (pieces 5 and 9)"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     221,
+     161
+    ]
+   },
+   "to": {
+    "floor": "L8-a"
+   },
+   "note": "south landing, front shaft"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     243,
+     150
+    ]
+   },
+   "to": {
+    "floor": "L8-b"
+   },
+   "note": "south landing, back shaft"
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     190,
+     221
+    ]
+   },
+   "to": {
+    "floor": "C",
+    "px": [
+     237,
+     284
+    ]
+   },
+   "note": "north landing's front corner, over Line 8's west track (pieces 11 and 14)"
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     118,
+     188
+    ]
+   },
+   "to": {
+    "floor": "C",
+    "px": [
+     175,
+     273
+    ]
+   },
+   "note": "piece 12; its top is seen through the opening in the north landing (my reading: it rises through the opening)"
+  },
+  {
+   "kind": "escalator",
+   "from": {
+    "floor": "hall",
+    "px": [
+     139,
+     175
+    ]
+   },
+   "to": {
+    "floor": "C",
+    "px": [
+     198,
+     262
+    ]
+   },
+   "note": "piece 13; its top is piece 7, seen through the opening in the north landing"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     90,
+     176
+    ]
+   },
+   "to": {
+    "floor": "C"
+   },
+   "note": "north landing, front shaft"
+  },
+  {
+   "kind": "lift",
+   "from": {
+    "floor": "hall",
+    "px": [
+     111,
+     165
+    ]
+   },
+   "to": {
+    "floor": "C"
+   },
+   "note": "north landing, back shaft"
+  }
+ ],
+ "entrances": [
+  {
+   "name": "Terminal T4",
+   "to": {
+    "floor": "hall",
+    "px": [
+     300,
+     150
+    ]
+   },
+   "note": "CRTM's only entrance (level 0): the terminal floor. Landed on the hall near CRTM's point; the drawing's 'Accés a terminal' ramp and glazed lifts lead on to the terminal's other floors"
+  }
+ ],
+ "authored_path": "scripts/authored/aeropuerto-t4.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/aeropuerto_t4.png",
+ "levels": [
+  {
+   "id": "street",
+   "name": "Terminal T4 floor (treated as street)",
+   "m": 0.0
+  },
+  {
+   "id": "hall",
+   "name": "Station hall and the two landings over the tracks",
+   "m": -0.45
+  },
+  {
+   "id": "plat8",
+   "name": "Line 8 platform",
+   "m": -9.62
+  },
+  {
+   "id": "platc",
+   "name": "Cercanías platform",
+   "m": -9.85
+  }
+ ],
+ "entrance_names": [
+  "Terminal T4"
+ ],
+ "pieces": [
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "floor"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  },
+  {
+   "kind": "stairs"
+  }
+ ],
+ "snaps": [
+  [
+   "link 0 (hall -> L8-a) start",
+   2.1
+  ],
+  [
+   "link 0 end",
+   0.9
+  ],
+  [
+   "link 1 (hall -> L8-b) start",
+   1.1
+  ],
+  [
+   "link 1 end",
+   1.8
+  ],
+  [
+   "link 2 (hall -> L8-a) start",
+   0.1
+  ],
+  [
+   "link 2 lift foot",
+   1.0
+  ],
+  [
+   "link 3 (hall -> L8-b) start",
+   0.5
+  ],
+  [
+   "link 3 lift foot",
+   1.0
+  ],
+  [
+   "link 4 (hall -> C) start",
+   1.6
+  ],
+  [
+   "link 4 end",
+   0.8
+  ],
+  [
+   "link 5 (hall -> C) start",
+   1.0
+  ],
+  [
+   "link 5 end",
+   1.5
+  ],
+  [
+   "link 6 (hall -> C) start",
+   0.6
+  ],
+  [
+   "link 6 end",
+   0.8
+  ],
+  [
+   "link 7 (hall -> C) start",
+   0.1
+  ],
+  [
+   "link 7 lift foot",
+   1.0
+  ],
+  [
+   "link 8 (hall -> C) start",
+   0.6
+  ],
+  [
+   "link 8 lift foot",
+   1.0
+  ],
+  [
+   "entrance Terminal T4",
+   0.6
+  ]
+ ]
+}

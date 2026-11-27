@@ -1,0 +1,166 @@
+{
+ "station_file": "frontend/lab/parque-de-lisboa.json",
+ "drawing": "https://albertguillaumes.cat/estacions/img/madrid/parque_lisboa.png",
+ "credit": "Traced from Albert Guillaumes Marcer's drawing, albertguillaumes.cat/estacions",
+ "fit_tracks": [
+  "12"
+ ],
+ "track_colours": {
+  "12": [
+   164,
+   153,
+   1
+  ]
+ },
+ "blank": [
+  [
+   515,
+   110,
+   551,
+   146
+  ],
+  [
+   21,
+   170,
+   38,
+   186
+  ],
+  [
+   875,
+   445,
+   892,
+   462
+  ],
+  [
+   325,
+   170,
+   365,
+   210
+  ]
+ ],
+ "blank_note": "line 12 badges beside the tunnel arrows and under the title, and the yellow ticket barriers in the hall",
+ "entrances_px": [
+  {
+   "name": "Ascensor",
+   "px": [
+    289,
+    132
+   ]
+  },
+  {
+   "name": "yaw control",
+   "crtm": [
+    5.85,
+    52.43
+   ],
+   "px": [
+    289,
+    0
+   ],
+   "note": "not an entrance: a plan point 40 m from the Ascensor along the direction the drawing shows as vertical, at the Ascensor's horizontal pixel. It pins the view's yaw at 9 deg, measured from the square top face of the back lift shaft (edges 12x4.5 and 7x-8.5 px: yaw 8.5, tilt 42.4 deg, side ratio 0.82 predicted vs 0.86 drawn) and the bridge's cross edges (yaw 9.7, tilt 44.6 deg). With one straight track the tilt is otherwise free: the free fit gave 23 deg, which draws the platforms 22 m apart and 9-12 m wide."
+  },
+  {
+   "name": "south platform, west end",
+   "crtm": [
+    5.75,
+    2.77
+   ],
+   "px": [
+    246,
+    240
+   ],
+   "note": "not an entrance: the south platform's drawn west end, placed in plan on the platform's centre line (3.65 m south of CRTM's south track) where the drawing puts it relative to the Ascensor (43 px west of it), for a 115 m platform (Comunidad de Madrid: MetroSur platforms are 115 m). With the east end it sets the plan scale, which nothing else here fixes."
+  },
+  {
+   "name": "south platform, east end",
+   "crtm": [
+    96.93,
+    72.84
+   ],
+   "px": [
+    802,
+    452
+   ],
+   "note": "not an entrance: the drawn east end, 115 m on from the west end along CRTM's track"
+  }
+ ],
+ "entrances_note": "North points up. The tall shaft labelled Accés is the street lift (CRTM Ascensor). The long flight rising north-west from the hall's west end (piece 9, labelled Accés) is Avda. de Leganés; it is drawn cut short, so it is left out of the fit (its CRTM point would pull the plan scale to 3.9 px/m and the platforms to 161 m). Three made-up control points (see their notes) pin the yaw and the plan scale. Only horizontal positions feed the fit.",
+ "street_px": {
+  "entrance": "Ascensor",
+  "y_px": 132,
+  "note": "top of the street lift shaft"
+ },
+ "levels": {
+  "street": {
+   "name": "Street"
+  },
+  "hall": {
+   "name": "Vestibule and bridge over the tracks"
+  },
+  "plat": {
+   "name": "Line 12 platforms",
+   "track": "12"
+  }
+ },
+ "crtm_levels": {
+  "-1": "hall",
+  "-2": "plat"
+ },
+ "lifts": [
+  {
+   "x_px": [
+    349,
+    365
+   ],
+   "top_px": 218,
+   "bottom_px": 313,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 1,
+   "note": "front shaft: hall to the south platform (top drawn above the hall floor)"
+  },
+  {
+   "x_px": [
+    281,
+    297
+   ],
+   "top_px": 132,
+   "bottom_px": 227,
+   "top": "street",
+   "bottom": "hall",
+   "weight": 0,
+   "note": "street lift (Ascensor); unweighted: its foot is drawn at the hall's front edge, below the hall floor"
+  },
+  {
+   "x_px": [
+    409,
+    426
+   ],
+   "top_px": 149,
+   "bottom_px": 185,
+   "top": "hall",
+   "bottom": "plat",
+   "weight": 0,
+   "note": "back shaft at the hall's north edge, hall to the north platform; its foot is hidden"
+  }
+ ],
+ "stairs": [
+  {
+   "comp": 9,
+   "top": "street",
+   "bottom": "hall"
+  },
+  {
+   "comp": 11,
+   "top": "hall",
+   "bottom": "plat"
+  },
+  {
+   "comp": 13,
+   "top": "hall",
+   "bottom": "plat"
+  }
+ ],
+ "floors": {},
+ "exits": []
+}
